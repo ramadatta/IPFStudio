@@ -161,3 +161,13 @@ def test_reviewed_entries_are_frozen_and_changes_proposed(gold, tmp_path):
     proposals = []
     write_preserving_reviews(path, entries[:2], proposals)
     assert proposals == [] and json.loads(path.read_text().splitlines()[0])["human_reviewed"] is True
+
+
+def test_parse_metrics_reported_even_when_precision_withheld(gold):
+    entries, sources = gold
+    pm = {"extraction": {"ext-x": {"model": {"id": "fam-a-x"}, "calls": 8, "parse_failure_rate": 0.25,
+                                   "final_parse_failure_rate": 0.125, "refusals": 0}}}
+    r = metrics.evaluate(preds_from_gold(entries), None, entries, sources, parse_metrics=pm)
+    assert r["before_verification"] is None and r["parse_metrics"] == pm
+    block = metrics.readme_block(r, entries)
+    assert "withheld" in block and "Parse reliability" in block and "| extraction | `fam-a-x` | 8 | 0.25 | 0.125 | 0 |" in block

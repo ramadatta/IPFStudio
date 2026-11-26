@@ -243,7 +243,8 @@ def evaluate(drafts: list[ClaimRecord], evidence: list[ClaimRecord] | None,
              processed: set[str] | None = None,
              pred_aliases: list[AliasAssertion] | None = None,
              alias_evidence: list[AliasAssertion] | None = None,
-             gold_aliases: list[GoldAlias] | None = None) -> dict:
+             gold_aliases: list[GoldAlias] | None = None,
+             parse_metrics: dict | None = None) -> dict:
     """Scores ONLY human-reviewed gold. Gold a model derived from the same cached text the
     pipeline reads is circular, so unreviewed entries are reported as counts but never scored."""
     reviewed = [g for g in gold if g.human_reviewed]
@@ -261,6 +262,9 @@ def evaluate(drafts: list[ClaimRecord], evidence: list[ClaimRecord] | None,
         "gold_alias_groups": len(gold_aliases or []),
         "gold_alias_groups_human_reviewed": len(reviewed_aliases),
         "metrics_reportable": len(reviewed) >= MIN_GOLD_FOR_METRICS,
+        # First-class, gold-independent: a model that cannot produce valid JSON is a different
+        # failure from a model that extracts wrongly.
+        "parse_metrics": parse_metrics or {},
         "withheld_reason": withheld,
         "processed_sources": sorted(set(processed or ()) | {source_key(d) for d in drafts}),
         "n_drafts": len(drafts),
@@ -273,6 +277,44 @@ def evaluate(drafts: list[ClaimRecord], evidence: list[ClaimRecord] | None,
         "aliases_after_verification": score_aliases(a_after, reviewed_aliases, sources, processed)
         if reviewed_aliases and alias_evidence is not None else None,
     }
+
+
+def collect_parse_metrics(draft_paths: list[Path], evidence: list[ClaimRecord] | None) -> dict:
+    runs = ROOT / "data" / "runs"
+    out: dict = {}
+    for p in draft_paths:
+        mf = runs / f"{p.stem}.json"
+        if mf.exists():
+            m = json.loads(mf.read_text())
+            out.setdefault("extraction", {})[p.stem] = {"model": m.get("model"), **(m.get("parse_metrics") or {})}
+    ids = {d.stem for d in draft_paths}
+    ver_runs = {r.verification_run_id for r in (evidence or []) if r.extraction_run_id in ids and r.verification_run_id}
+    for rid in sorted(ver_runs):
+        mf = runs / f"{rid}.json"
+        if mf.exists():
+            m = json.loads(mf.read_text())
+            out.setdefault("verification", {})[rid] = {"model": m.get("model"), **(m.get("parse_metrics") or {})}
+            if m.get("audit"):
+                out.setdefault("audit", {})[rid] = {"model": m["audit"].get("audit_model"),
+                                                    "disagreement_rate": m["audit"].get("disagreement_rate"),
+                                                    **(m["audit"].get("parse_metrics") or {})}
+    return out
+
+
+def _parse_rows(pm: dict) -> list[str]:
+    rows = []
+    for stage in ("extraction", "verification", "audit"):
+        for run_id, v in (pm.get(stage) or {}).items():
+            model = v.get("model") or {}
+            mid = model.get("id") if isinstance(model, dict) else model
+            rows.append(f"| {stage} | `{mid}` | {v.get('calls')} | {v.get('parse_failure_rate')} | "
+                        f"{v.get('final_parse_failure_rate')} | {v.get('refusals')} |")
+    if not rows:
+        return []
+    return ["", "**Parse reliability** (independent of gold; a model that can't produce valid JSON is a "
+                "different failure from one that extracts wrongly):", "",
+            "| stage | model | calls | calls with any parse/schema failure | failed after retries | refusals |",
+            "|---|---|---|---|---|---|"] + rows
 
 
 def readme_block(report: dict | None, gold: list[GoldEntry]) -> str:
@@ -294,6 +336,7 @@ def readme_block(report: dict | None, gold: list[GoldEntry]) -> str:
                          ("recall", "recall"), ("citation_error_rate", "citation error rate"),
                          ("n_predictions", "claims")]:
             lines.append(f"| {label} | {b.get(k)} | {a.get(k)} |")
+    lines += _parse_rows((report or {}).get("parse_metrics") or {})
     lines += ["", README_END]
     return "\n".join(lines)
 
@@ -333,7 +376,7 @@ def main(argv: list[str] | None = None) -> int:
         alias_ev_path = ROOT / "data" / "aliases.jsonl"
         report = evaluate(drafts, evidence, gold, sources, processed, pred_aliases,
                           load_aliases(alias_ev_path) if alias_ev_path.exists() else None,
-                          load_gold_aliases())
+                          load_gold_aliases(), collect_parse_metrics(a.drafts, evidence))
         REPORTS.mkdir(parents=True, exist_ok=True)
         out = REPORTS / f"{date.today().isoformat()}-{a.drafts[0].stem}.json"
         out.write_text(json.dumps(report, indent=2) + "\n")

@@ -148,6 +148,13 @@ explicitly equate them. Do not silently unify names.
 
 - **Pipeline**: Python 3.11+. Pydantic for the schema. NCBI E-utilities and Europe PMC for
   retrieval. Store as JSONL plus DuckDB for querying.
+- **LLM backend**: behind a provider interface (`pipeline/llm.py`); currently Blablador
+  (OpenAI-compatible, `BLABLADOR_API_KEY`). Model ids and families live only in
+  `config/models.json` and are checked against `GET /v1/models` at the start of every stage.
+  Assume weak structured output: JSON-only contract, tolerant parsing, bounded retries, and
+  parse failures counted and reported as a metric in their own right. Sources are processed in
+  section chunks (`pipeline/chunk.py`); every quote records its chunk. Every stage is
+  resumable through the LLM response cache (`data/llm_cache/`).
 - **Frontend**: Vite + TypeScript. Three.js for the 3D niche module. No backend — the pipeline
   emits static JSON the site reads.
 - **Tests**: pytest. Every schema change needs a migration test.
@@ -171,6 +178,9 @@ Source bytes go through **git-lfs** (`.gitattributes`); `*.meta.json` sidecars a
 for every cached file, and the known layout (`papers/ trials/ url/ search/`). Raising a cap is
 a decision for `DECISIONS.md`, not a quiet edit. Manual captures can never be re-fetched, so
 they must never be dropped from the cache.
+
+`data/llm_cache/` keeps every raw model response, which is the audit trail of what each model
+actually said. It is committed in plain git and capped at 200 MB by the same test.
 
 ---
 

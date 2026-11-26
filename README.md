@@ -22,8 +22,8 @@ eval      ──►  eval/reports/      precision, recall, citation error rate v
 | Stage | Module | What it guarantees |
 |---|---|---|
 | Retrieve | [pipeline/retrieve.py](pipeline/retrieve.py) | Uses Europe PMC (OA full text), NCBI esummary cross-check, ClinicalTrials.gov v2 and plain URLs. Every response is cached once with a SHA-256. Later stages never touch the network. |
-| Extract | [pipeline/extract.py](pipeline/extract.py) | The model proposes claims. Code then empties any quote, number, figure label, accession, funding or COI text that isn't in the source. Bibliographic fields come from API metadata only. |
-| Verify | [pipeline/verify.py](pipeline/verify.py) | A **different model** gets the claim card (statement, entities, relation, direction, species, evidence class) and the document, nothing from the extraction. It must quote the source verbatim. Code then decides the status. |
+| Extract | [pipeline/extract.py](pipeline/extract.py) | Runs one call per section chunk ([pipeline/chunk.py](pipeline/chunk.py)). The model proposes claims; code then empties any quote not verbatim in the section it was shown, and any number, figure label, accession, funding or COI text that isn't in the source. Bibliographic fields come from API metadata only. |
+| Verify | [pipeline/verify.py](pipeline/verify.py) | A model from a **different family** gets the claim card (statement, entities, relation, direction, species, evidence class) and source sections chosen from that card, nothing from the extraction. It must quote the source verbatim. Code then decides the status. A third-family model re-verifies a sample every run. |
 | Registry | [pipeline/registry.py](pipeline/registry.py), [data/entities.jsonl](data/entities.jsonl) | Normalises entities to canonical ids. Aliases are provisional until a fetched source states the equivalence. |
 | Schema | [schema/models.py](schema/models.py) | Pydantic v2 models and JSON Schema export. A verified record must have a quote plus a pmid, a doi, or a url + sha256 + cache path. |
 
@@ -32,11 +32,34 @@ eval      ──►  eval/reports/      precision, recall, citation error rate v
 ```bash
 uv sync
 git lfs install --local             # raw source bytes are stored with git-lfs
-export ANTHROPIC_API_KEY=...        # extraction and verification
+export BLABLADOR_API_KEY=...        # LLM backend (OpenAI-compatible, Helmholtz / FZ Jülich)
 export NCBI_API_KEY=...             # optional: raises NCBI limit from 3/s to 10/s
-# optional overrides; all three must differ
-export IPF_EXTRACT_MODEL=claude-opus-5-5 IPF_VERIFY_MODEL=claude-sonnet-5-5 IPF_AUDIT_MODEL=claude-fable-5-2
 ```
+
+**0. Choose models from the live catalog (no ids are hardcoded).**
+
+```bash
+uv run python -m pipeline.model_config list    # prints + logs GET /v1/models; writes config/models.json template
+# edit config/models.json: an exact id and its family for extract, verify, audit;
+# three DIFFERENT families (two sizes of one family are not independent)
+uv run python -m pipeline.model_config check   # validates ids against the catalog and the family rules
+```
+
+Every stage repeats this check at startup and fails loudly if a configured id has left the
+catalog. Optional tuning: `IPF_CHUNK_CHARS` (section chunk budget, default 20000),
+`IPF_VERIFY_CONTEXT_CHARS` (default 24000), `IPF_VERIFY_WINDOWS` (default 3), `IPF_AUDIT_N`
+(default 20), `IPF_JSON_MODE=1` (also request `response_format=json_object`).
+
+**Smoke run (one paper).**
+
+```bash
+uv run python -m pipeline.extract paper 34666752
+uv run python -m pipeline.verify data/drafts/<ext-run-id>.jsonl         # includes the routine audit
+uv run python -m pipeline.run_report <ext-run-id> --verify-run <ver-run-id>
+```
+
+If a run is throttled or killed, re-run the same command with `--run-id <id>`. Finished
+calls replay from `data/llm_cache/`.
 
 **1. Primary source for BEACON-IPF (one-time, by hand).** Pliant's IR site blocks automated
 clients. Save the 27 June 2025 release from a browser ("Webpage, HTML only"), then:
@@ -55,9 +78,8 @@ From then on, the IR capture is the cited source and the newswire reprints are
 ```bash
 uv run python -m pipeline.extract paper 33859634 34666752 38843105
 uv run python -m pipeline.extract beacon
-uv run python -m pipeline.verify data/drafts/<ext-run-id>.jsonl      # claims + aliases
+uv run python -m pipeline.verify data/drafts/<ext-run-id>.jsonl      # claims + aliases + routine audit
 uv run python -m pipeline.run_report <ext-run-id> --verify-run <ver-run-id>
-uv run python -m eval.verifier_audit --drafts data/drafts/<ext-run-id>.jsonl --n 20
 uv run python -m pipeline.store --export
 ```
 

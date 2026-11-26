@@ -189,3 +189,53 @@ independent IPF tissues" fit neither integer field. They stay verbatim in
   the quote came from and which chunks the verifier saw.
 - Older records keep the new fields empty. Back-filling the model would be
   inventing provenance.
+
+## 2026-11-27: Blablador backend, weak structured output, chunking
+
+- **Provider interface.** `Provider.chat()` and `Provider.list_models()` sit under
+  `JsonLLM.complete_json()`. Extraction and verification see only `complete_json`.
+  Switching to another OpenAI-compatible host means a new entry in `PROVIDERS`
+  plus `config/models.json`.
+- **No model ids in code.** `config/models.json` lists one id and one family per
+  role. Each stage starts by calling `GET /v1/models`, logs the catalog to
+  `data/runs/catalog-*.json`, and fails if a configured id is missing.
+- **Families.** extract, verify and audit must have pairwise-different ids and
+  declared families. As a cross-check, family names found in the id strings
+  (llama, qwen, mistral and so on) must agree with the declaration, and no two
+  roles may share one. Known gap: a fine-tune whose id hides its base model
+  (e.g. a Llama derivative with a brand name) can't be caught from the string.
+  The declared family is then trusted, and the run logs a warning.
+- **Ids that look like aliases** get a warning. The model behind an alias can
+  change between runs, which breaks per-record provenance.
+- **Structured output is assumed weak.** The JSON-only contract (schema in the
+  system prompt) is checked by a tolerant parser that strips `<think>` blocks
+  and code fences, takes the first balanced object, and recovers from trailing
+  commas. Validation uses jsonschema. Up to 2 correction retries feed the error
+  back. Counted per call: `parse_failures` (not JSON), `schema_failures` (wrong
+  shape), `refusal_texts`, retries, and calls that still failed. They're
+  reported in the manifests, the run report, the eval report and the README.
+  `IPF_JSON_MODE=1` also sends `response_format=json_object` for servers that
+  support it.
+- **Refusals with open models.** `finish_reason=content_filter` counts as a
+  refusal. So does a reply where every attempt is refusal-like prose. There is
+  no categorised `stop_details` here.
+- **Chunking.** Calls go by section, not by character count. Claims come from
+  abstract, results, figure legends, tables and press-release sections.
+  Aliases are also taken from methods, introduction and discussion. Funding
+  and COI come from one dedicated provenance call. A quote must be verbatim in
+  the *section the model was shown*, which is stricter than "anywhere in the
+  paper". The location is recorded as `chunk#part`.
+- **Verifier excerpts.** Chunks are ranked by overlap with the claim card,
+  never by the extraction's chunk, up to 24k characters per window. A
+  `not_found` verdict tries the next window, up to 3 windows, so a claim isn't
+  failed just because the ranking missed its section.
+- **Duplicates.** The same statement from two sections is kept once (first
+  seen). Paraphrased duplicates across sections are *not* merged automatically.
+  They will appear as precision misses, which is the honest default.
+- **Rate limits and resuming.** On a 429, wait max(Retry-After, 60 s × 2^k),
+  capped at 15 min, for up to 8 attempts. Transient 5xx and timeouts back off
+  from 5 s. Every response is cached atomically in `data/llm_cache/`. Re-running
+  with `--run-id` replays finished calls for free. Extraction flushes outputs
+  after each source, and verification merges evidence after each claim.
+- **Routine audit.** It now runs at the end of every `pipeline.verify`, on a
+  stratified 20-claim sample (`--no-audit` to skip).

@@ -32,3 +32,12 @@ def test_every_cached_source_has_a_meta_sidecar():
 def test_only_known_layout():
     tops = {p.relative_to(RAW).parts[0] for p in _files()}
     assert tops <= ALLOWED_TOP, f"unexpected data/raw subdirectories: {tops - ALLOWED_TOP}"
+
+
+LLM_CACHE = ROOT / "data" / "llm_cache"
+MAX_LLM_CACHE_BYTES = 200 * 1024 * 1024
+
+
+def test_llm_cache_under_cap():
+    total = sum(p.stat().st_size for p in LLM_CACHE.rglob("*") if p.is_file()) if LLM_CACHE.exists() else 0
+    assert total <= MAX_LLM_CACHE_BYTES, f"data/llm_cache is {total} bytes (cap {MAX_LLM_CACHE_BYTES})"
