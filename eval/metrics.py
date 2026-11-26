@@ -298,7 +298,8 @@ def readme_block(report: dict | None, gold: list[GoldEntry]) -> str:
     return "\n".join(lines)
 
 
-def write_readme(block: str, path: Path = README) -> None:
+def write_readme(block: str, path: Path | None = None) -> None:
+    path = path or README
     text = path.read_text() if path.exists() else ""
     if README_START in text and README_END in text:
         pre, rest = text.split(README_START, 1)

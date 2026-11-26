@@ -27,7 +27,8 @@ def load_records(path: Path = EVIDENCE) -> list[ClaimRecord]:
     return [migrate(json.loads(l)) for l in path.read_text().splitlines() if l.strip()]
 
 
-def build(path: Path = EVIDENCE, db: Path = DB) -> duckdb.DuckDBPyConnection:
+def build(path: Path | None = None, db: Path | None = None) -> duckdb.DuckDBPyConnection:
+    path, db = path or EVIDENCE, db or DB
     records = load_records(path)  # validates every row against the schema first
     con = duckdb.connect(str(db))
     con.execute("DROP TABLE IF EXISTS evidence")

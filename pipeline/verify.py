@@ -169,7 +169,8 @@ def verify_one(rec: ClaimRecord, client: L.LLM, model: str, run_id: str,
     return ClaimRecord.model_validate({**rec.model_dump(), **upd}), call
 
 
-def merge_into_evidence(records: list[ClaimRecord], path: Path = EVIDENCE) -> None:
+def merge_into_evidence(records: list[ClaimRecord], path: Path | None = None) -> None:
+    path = path or EVIDENCE  # resolved at call time, not import time
     existing: dict[str, str] = {}
     if path.exists():
         for line in path.read_text().splitlines():

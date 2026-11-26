@@ -145,3 +145,21 @@ independent IPF tissues" fit neither integer field. They stay verbatim in
   computes no precision or recall at all, only counts.
 - **Registry trial aliases** (PLN-74809-IPF-202/206, both NCT IDs) take Lancaster as
   their evidence. `cohort:integris-ipf` was added.
+
+## 2026-11-27: Verifier audit and run report
+
+- **The audit verifier is a third model.** You asked to re-verify a sample "with
+  the stronger model". The stronger pipeline model, `claude-opus-5-5`, is the
+  extractor, so using it would break the different-model rule. `eval.verifier_audit`
+  defaults to `claude-fable-5-2` and refuses any model that is the extractor or the
+  primary verifier. It uses a stratified 20-claim sample, so failures and
+  unverifieds are represented, and it never writes to evidence.jsonl.
+- **`pipeline.run_report`** gives draft vs verified counts and buckets every
+  non-verified outcome and every extraction error by reason. Refusals are broken
+  out by `stop_details.category`.
+- **Two bugs fixed.** (1) Several functions bound default output paths at
+  import time, so a monkeypatched path in tests didn't apply, and an end-to-end
+  test wrote two fake claims into the real `data/evidence.jsonl` (deleted; no
+  real run had happened). (2) A session-wide guard in `tests/conftest.py` now
+  fails the suite if any test modifies `data/`, gold, reports, the README or the
+  schema.
