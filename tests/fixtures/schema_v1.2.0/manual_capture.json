@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.2.0",
+  "claim_id": "fixture-v120",
+  "statement": "Fixture claim used only by schema migration tests.",
+  "entities": [{"type": "drug", "id": "drug:fixture", "label": "fixture"}],
+  "relation": "reduces",
+  "direction": "down",
+  "evidence_class": "clinical_outcome",
+  "species": "human",
+  "provenance": {"peer_reviewed": false},
+  "source": {"url": "https://ir.example.com/pr", "capture_method": "manual", "captured_on": "2026-11-27",
+             "content_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+             "raw_cache_path": "data/raw/url/ir.example.com/x.html"},
+  "source_access": "press_release"
+}

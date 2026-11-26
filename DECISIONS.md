@@ -176,3 +176,16 @@ independent IPF tissues" fit neither integer field. They stay verbatim in
 - **Caveat.** Any remote you push to must support LFS, and LFS storage on hosted
   remotes is metered. Check the quota before the corpus grows past a few hundred
   papers.
+
+## 2026-11-27: Schema v1.3.0, model provenance per record
+
+- **Backend.** It is now Blablador (OpenAI-compatible). You don't have an
+  Anthropic key.
+- `extraction_model` and `verification_model` (`ModelRef{provider, id, family}`)
+  go on every claim and alias record. A record with both models refs is rejected if
+  the ids match or the **families** match. Two sizes of one family aren't
+  independent.
+- `supporting_quote_chunk` and `verification_chunks` record which section chunk
+  the quote came from and which chunks the verifier saw.
+- Older records keep the new fields empty. Back-filling the model would be
+  inventing provenance.

@@ -18,7 +18,7 @@ from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, Field, HttpUrl, model_validator
 
-SCHEMA_VERSION = "1.2.0"
+SCHEMA_VERSION = "1.3.0"
 
 
 class Strict(BaseModel):
@@ -53,6 +53,26 @@ MAX_QUOTE_WORDS = 25
 
 # --------------------------------------------------------------------------- #
 # Source and provenance
+# --------------------------------------------------------------------------- #
+class ModelRef(Strict):
+    """The exact model that produced or checked a record. `family` is declared in
+    config/models.json and cross-checked against the id; it is never inferred silently."""
+
+    provider: str
+    id: str = Field(min_length=1)
+    family: str = Field(min_length=1)
+
+
+def _check_models(where: str, status: str, ext: "ModelRef | None", ver: "ModelRef | None") -> None:
+    if status == "verified" and ext is not None and ver is None:
+        raise ValueError(f"{where}: verified requires verification_model when extraction_model is recorded")
+    if ext and ver:
+        if ext.id == ver.id:
+            raise ValueError(f"{where}: extraction and verification used the same model {ext.id!r}")
+        if ext.family.lower() == ver.family.lower():
+            raise ValueError(f"{where}: extraction and verification models are both family {ext.family!r}")
+
+
 # --------------------------------------------------------------------------- #
 def _check_capture(where: str, method: str | None, captured_on, sha: str | None, path: str | None) -> None:
     if method == "manual" and not (captured_on and sha and path):
@@ -270,7 +290,7 @@ def _gene_case_ok(label: str, species: str) -> bool:
 # The spine
 # --------------------------------------------------------------------------- #
 class ClaimRecord(Strict):
-    schema_version: Literal["1.2.0"] = SCHEMA_VERSION
+    schema_version: Literal["1.3.0"] = SCHEMA_VERSION
     claim_id: str = Field(pattern=r"^[a-z0-9]+(-[a-z0-9]+)*$")
     statement: str = Field(min_length=1)
     entities: list[Entity] = Field(min_length=1)
@@ -295,6 +315,10 @@ class ClaimRecord(Strict):
     verified_on: date | None = None
     extraction_run_id: str | None = None
     verification_run_id: str | None = None
+    extraction_model: ModelRef | None = None
+    verification_model: ModelRef | None = None
+    supporting_quote_chunk: str | None = None   # section chunk the quote was found in
+    verification_chunks: list[str] = []          # chunks the verifier was shown
     label_mapping: list[LabelMapping] = []
     contested: Contested | None = None
 
@@ -312,6 +336,7 @@ class ClaimRecord(Strict):
                 raise ValueError(f"{where}: verified requires verification_run_id")
             if self.verification_run_id == self.extraction_run_id:
                 raise ValueError(f"{where}: self-verified (same run extracted and verified)")
+        _check_models(where, self.verification_status, self.extraction_model, self.verification_model)
 
         # Rule 6: reviews are maps, not evidence.
         if self.found_via and self.found_via in {self.source.pmid, self.source.doi}:
@@ -356,10 +381,14 @@ class AliasAssertion(Strict):
     verified_on: date | None = None
     extraction_run_id: str | None = None
     verification_run_id: str | None = None
+    extraction_model: ModelRef | None = None
+    verification_model: ModelRef | None = None
+    supporting_quote_chunk: str | None = None
 
     @model_validator(mode="after")
     def _rules(self) -> "AliasAssertion":
         where = self.alias_id
+        _check_models(where, self.verification_status, self.extraction_model, self.verification_model)
         _check_fidelity(self.verification_status, self.supporting_quote, self.source,
                         self.verification_reason, where)
         if self.verification_status == "verified":

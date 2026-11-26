@@ -43,7 +43,7 @@ regression, however good it looks.
 
 ---
 
-## Evidence schema (v1.2.0)
+## Evidence schema (v1.3.0)
 
 One row = one claim. This is the spine; every page in the app is a query over this table.
 The authoritative definition is `schema/models.py` (`SCHEMA_VERSION`). This section must
@@ -51,7 +51,7 @@ match it; `tests/test_claude_md.py` fails if a field or the version drifts. Why 
 happened is recorded in `DECISIONS.md`.
 
 ```
-schema_version      "1.2.0"; older records are upgraded by schema/migrations.py
+schema_version      "1.3.0"; older records are upgraded by schema/migrations.py
 claim_id            stable slug
 statement           one sentence, plain language, no hedging
 entities            [{type: gene|cell_state|pathway|organ|drug|cohort|protein_complex,
@@ -91,6 +91,11 @@ verification_reason required for every status except unverified
 verified_on         ISO date
 extraction_run_id   run that produced the draft
 verification_run_id run that checked it; must differ from extraction_run_id
+extraction_model    ModelRef {provider, id, family} — exact id from the provider catalog
+verification_model  ModelRef; different id AND different family from extraction_model
+supporting_quote_chunk  section chunk the quote came from (e.g. "results/3", "figure_legends/1")
+verification_chunks chunks the verifier was shown (chosen from the claim card, never from
+                    the extraction's chunk)
 label_mapping       for cell states: each atlas's original label + provisional: bool
 contested           optional: what is disputed about this claim and by whom
 ```
@@ -104,8 +109,12 @@ says. It is not a quality grade; quality is carried by `source_access` and
 Any source without a PMID must carry `content_sha256`. A `manual` capture requires
 `captured_on`, `content_sha256` and `raw_cache_path`.
 
-The verifier must be a **different model** from the extractor (same-model agreement is partly
-style agreement and inflates precision). The pipeline refuses to run otherwise.
+The verifier must be a **different model from a different family** than the extractor. Two
+sizes of one family share training data and failure modes, so their agreement is not
+independent; same-model agreement is partly style agreement and inflates precision. The
+routine audit model must differ in family from both. Model ids are never hardcoded: they are
+configured in `config/models.json`, checked against the provider's `GET /v1/models` at the
+start of every stage, and the run fails loudly if one is missing.
 
 ### Entity registry
 
@@ -122,7 +131,8 @@ gold alias groups in `eval/gold/aliases.jsonl`:
 AliasAssertion      {alias_id, entity_type, name, alias, resolved_entity_id, source,
                      source_access, supporting_quote, verification_status,
                      verification_reason, verified_on, extraction_run_id,
-                     verification_run_id}
+                     verification_run_id, extraction_model, verification_model,
+                     supporting_quote_chunk}
                     verified => the supporting quote contains both names
 ```
 

@@ -1,5 +1,32 @@
 {
   "$defs": {
+    "ModelRef": {
+      "additionalProperties": false,
+      "description": "The exact model that produced or checked a record. `family` is declared in\nconfig/models.json and cross-checked against the id; it is never inferred silently.",
+      "properties": {
+        "family": {
+          "minLength": 1,
+          "title": "Family",
+          "type": "string"
+        },
+        "id": {
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "provider": {
+          "title": "Provider",
+          "type": "string"
+        }
+      },
+      "required": [
+        "provider",
+        "id",
+        "family"
+      ],
+      "title": "ModelRef",
+      "type": "object"
+    },
     "Source": {
       "additionalProperties": false,
       "properties": {
@@ -276,7 +303,7 @@
       "type": "object"
     }
   },
-  "$id": "ipfstudio/AliasAssertion/1.2.0",
+  "$id": "ipfstudio/AliasAssertion/1.3.0",
   "additionalProperties": false,
   "description": "Extracted and verified like a claim. A registry alias may be non-provisional only\nwhen a verified AliasAssertion (or a hand-checked equivalent) supports it.",
   "properties": {
@@ -302,6 +329,17 @@
       ],
       "title": "Entity Type",
       "type": "string"
+    },
+    "extraction_model": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/ModelRef"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
     },
     "extraction_run_id": {
       "anyOf": [
@@ -356,6 +394,29 @@
       ],
       "default": null,
       "title": "Supporting Quote"
+    },
+    "supporting_quote_chunk": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Supporting Quote Chunk"
+    },
+    "verification_model": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/ModelRef"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
     },
     "verification_reason": {
       "anyOf": [

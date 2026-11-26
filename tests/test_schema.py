@@ -205,7 +205,7 @@ def test_v100_cohort_migrates_and_keeps_subjects():
     raw = {**base(), "schema_version": "1.0.0",
            "cohort_n": {"arms": [{"label": "IPF", "role": "disease", "n_subjects": 4}]}}
     rec = migrate(raw)
-    assert rec.schema_version == "1.2.0"
+    assert rec.schema_version == "1.3.0"
     assert rec.cohort_n.arms[0].n_subjects == 4 and rec.cohort_n.arms[0].n_samples is None
 
 
@@ -241,3 +241,21 @@ def test_alias_assertion_verified_quote_must_name_both():
         AliasAssertion.model_validate({**a, "supporting_quote": "Bexotegrast is an oral drug"})
     with pytest.raises(ValidationError, match="self-verified"):
         AliasAssertion.model_validate({**a, "verification_run_id": "e"})
+
+
+def _m(id_, fam):
+    return {"provider": "blablador", "id": id_, "family": fam}
+
+
+def test_model_refs_enforce_different_family():
+    v = verified(extraction_model=_m("m-a-70b", "fam-a"), verification_model=_m("m-b-8b", "fam-b"))
+    ClaimRecord.model_validate(v)
+    with pytest.raises(ValidationError, match="both family"):
+        ClaimRecord.model_validate({**v, "verification_model": _m("m-a-8b", "FAM-A")})
+    with pytest.raises(ValidationError, match="same model"):
+        ClaimRecord.model_validate({**v, "verification_model": _m("m-a-70b", "fam-b")})
+
+
+def test_verified_requires_verification_model_only_when_extraction_model_recorded():
+    # pre-1.3.0 style records (no model refs) remain valid; new pipeline records always carry them
+    ClaimRecord.model_validate(verified())

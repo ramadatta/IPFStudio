@@ -221,6 +221,33 @@
       "title": "LabelMapping",
       "type": "object"
     },
+    "ModelRef": {
+      "additionalProperties": false,
+      "description": "The exact model that produced or checked a record. `family` is declared in\nconfig/models.json and cross-checked against the id; it is never inferred silently.",
+      "properties": {
+        "family": {
+          "minLength": 1,
+          "title": "Family",
+          "type": "string"
+        },
+        "id": {
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "provider": {
+          "title": "Provider",
+          "type": "string"
+        }
+      },
+      "required": [
+        "provider",
+        "id",
+        "family"
+      ],
+      "title": "ModelRef",
+      "type": "object"
+    },
     "Provenance": {
       "additionalProperties": false,
       "description": "None means 'not retrieved'; an empty list/'none declared' string means checked.",
@@ -556,7 +583,7 @@
       "type": "object"
     }
   },
-  "$id": "ipfstudio/ClaimRecord/1.2.0",
+  "$id": "ipfstudio/ClaimRecord/1.3.0",
   "additionalProperties": false,
   "properties": {
     "assay": {
@@ -650,6 +677,17 @@
       "title": "Evidence Class",
       "type": "string"
     },
+    "extraction_model": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/ModelRef"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
     "extraction_run_id": {
       "anyOf": [
         {
@@ -725,8 +763,8 @@
       "title": "Result"
     },
     "schema_version": {
-      "const": "1.2.0",
-      "default": "1.2.0",
+      "const": "1.3.0",
+      "default": "1.3.0",
       "title": "Schema Version",
       "type": "string"
     },
@@ -771,6 +809,18 @@
       "default": null,
       "title": "Supporting Quote"
     },
+    "supporting_quote_chunk": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Supporting Quote Chunk"
+    },
     "system": {
       "anyOf": [
         {
@@ -782,6 +832,25 @@
       ],
       "default": null,
       "title": "System"
+    },
+    "verification_chunks": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Verification Chunks",
+      "type": "array"
+    },
+    "verification_model": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/ModelRef"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
     },
     "verification_reason": {
       "anyOf": [

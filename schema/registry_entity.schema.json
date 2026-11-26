@@ -424,7 +424,7 @@
       "type": "object"
     }
   },
-  "$id": "ipfstudio/RegistryEntity/1.2.0",
+  "$id": "ipfstudio/RegistryEntity/1.3.0",
   "additionalProperties": false,
   "properties": {
     "aliases": {

@@ -20,9 +20,17 @@ def _v110_to_v120(raw: dict) -> dict:
     return raw
 
 
+def _v120_to_v130(raw: dict) -> dict:
+    # Additive: extraction_model / verification_model (ModelRef), supporting_quote_chunk,
+    # verification_chunks. Older records keep them empty: the model that made them was not
+    # recorded per record, and guessing it would be inventing provenance.
+    return raw
+
+
 MIGRATIONS: dict[str, tuple[str, Callable[[dict], dict]]] = {
     "1.0.0": ("1.1.0", _v100_to_v110),
     "1.1.0": ("1.2.0", _v110_to_v120),
+    "1.2.0": ("1.3.0", _v120_to_v130),
 }
 
 
