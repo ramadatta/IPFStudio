@@ -1,0 +1,75 @@
+{
+  "pmid": "33859634",
+  "pmcid": "PMC8042271",
+  "doi": "10.3389/fimmu.2021.595811",
+  "title": "Disparate Interferon Signaling and Shared Aberrant Basaloid Cells in Single-Cell Profiling of Idiopathic Pulmonary Fibrosis and Systemic Sclerosis-Associated Interstitial Lung Disease.",
+  "first_author": "Valenzi E",
+  "author_string": "Valenzi E, Tabib T, Papazoglou A, Sembrat J, Trejo Bittar HE, Rojas M, Lafyatis R.",
+  "journal": "Front Immunol",
+  "year": 2021,
+  "is_open_access": true,
+  "license": "cc by",
+  "pub_types": [
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+  ],
+  "retracted": false,
+  "grants": [
+    {
+      "agency": "NHLBI NIH HHS",
+      "acronym": "HL",
+      "grantId": "U01 HL145550",
+      "orderIn": 0
+    },
+    {
+      "agency": "NIAMS NIH HHS",
+      "acronym": "AR",
+      "grantId": "P50 AR060780",
+      "orderIn": 0
+    },
+    {
+      "agency": "NIAID NIH HHS",
+      "acronym": "AI",
+      "grantId": "T32 AI089443",
+      "orderIn": 0
+    },
+    {
+      "agency": "NHLBI NIH HHS",
+      "acronym": "HL",
+      "grantId": "T32 HL007563",
+      "orderIn": 0
+    },
+    {
+      "agency": "National Heart, Lung, and Blood Institute",
+      "orderIn": 0
+    }
+  ],
+  "source_access": "full_text_oa",
+  "metadata": {
+    "path": "data/raw/papers/33859634/epmc_core.json",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A33859634+AND+SRC%3AMED&format=json&resultType=core",
+    "sha256": "fd8e6c5d463e2b99545b27094f9cd77286cae01f2b619bf89d9eaa594b8d2636",
+    "fetched_at": "2026-11-26T22:39:05+00:00",
+    "status": 200,
+    "content_type": "application/json;charset=UTF-8"
+  },
+  "fulltext": {
+    "path": "data/raw/papers/33859634/fulltext.xml",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8042271/fullTextXML",
+    "sha256": "6d394b804850d8f5a4aa0eb0fd529cf37ce8b87076a690f4e9d83e7718f3a7d2",
+    "fetched_at": "2026-11-26T22:39:22+00:00",
+    "status": 200,
+    "content_type": "application/xml"
+  },
+  "ncbi_summary": {
+    "path": "data/raw/papers/33859634/ncbi_esummary.json",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?tool=ipfstudio&db=pubmed&id=33859634&retmode=json",
+    "sha256": "ae7ff748af1a19ef6c6bfc9670d5e9fff7cc7c110f67c0b02793caac217aeb66",
+    "fetched_at": "2026-11-26T22:39:22+00:00",
+    "status": 200,
+    "content_type": "application/json; charset=UTF-8"
+  },
+  "ncbi_doi": "10.3389/fimmu.2021.595811",
+  "warnings": []
+}

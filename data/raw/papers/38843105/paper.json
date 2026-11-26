@@ -1,0 +1,54 @@
+{
+  "pmid": "38843105",
+  "pmcid": "PMC11351797",
+  "doi": "10.1164/rccm.202403-0636oc",
+  "title": "Bexotegrast in Patients with Idiopathic Pulmonary Fibrosis: The INTEGRIS-IPF Clinical Trial.",
+  "first_author": "Lancaster L",
+  "author_string": "Lancaster L, Cottin V, Ramaswamy M, Wuyts WA, Jenkins RG, Scholand MB, Kreuter M, Valenzuela C, Ryerson CJ, Goldin J, Kim GHJ, Jurek M, Decaris M, Clark A, Turner S, Barnes CN, Achneck HE, Cosgrove GP, Lefebvre \u00c9A, Flaherty KR, PLN-74809-IPF-202 Trial Investigators.",
+  "journal": "Am J Respir Crit Care Med",
+  "year": 2024,
+  "is_open_access": true,
+  "license": "cc by-nc-nd",
+  "pub_types": [
+    "Clinical Trial, Phase II",
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Multicenter Study",
+    "Randomized Controlled Trial",
+    "Journal Article"
+  ],
+  "retracted": false,
+  "grants": [
+    {
+      "agency": "Pliant Therapeutics",
+      "orderIn": 0
+    }
+  ],
+  "source_access": "full_text_oa",
+  "metadata": {
+    "path": "data/raw/papers/38843105/epmc_core.json",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A38843105+AND+SRC%3AMED&format=json&resultType=core",
+    "sha256": "95b9b810f591a3222af1320449260f9824b9ad7769017f22c678d6fbaf915334",
+    "fetched_at": "2026-11-26T22:40:03+00:00",
+    "status": 200,
+    "content_type": "application/json;charset=UTF-8"
+  },
+  "fulltext": {
+    "path": "data/raw/papers/38843105/fulltext.xml",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11351797/fullTextXML",
+    "sha256": "a6ffe43991da734fb6818c04ef504f29940b71533aa47d3504637fe2b9983d15",
+    "fetched_at": "2026-11-26T22:40:25+00:00",
+    "status": 200,
+    "content_type": "application/xml"
+  },
+  "ncbi_summary": {
+    "path": "data/raw/papers/38843105/ncbi_esummary.json",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?tool=ipfstudio&db=pubmed&id=38843105&retmode=json",
+    "sha256": "88e0188c15a27b84d3fdbab522f59250df7c7ee1fbbd4c6ac16dd95e997b1630",
+    "fetched_at": "2026-11-26T22:40:26+00:00",
+    "status": 200,
+    "content_type": "application/json; charset=UTF-8"
+  },
+  "ncbi_doi": "10.1164/rccm.202403-0636OC",
+  "warnings": []
+}

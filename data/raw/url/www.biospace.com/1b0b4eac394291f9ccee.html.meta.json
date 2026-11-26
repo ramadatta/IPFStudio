@@ -1,0 +1,8 @@
+{
+  "path": "data/raw/url/www.biospace.com/1b0b4eac394291f9ccee.html",
+  "url": "https://www.biospace.com/press-releases/pliant-therapeutics-provides-update-on-beacon-ipf",
+  "sha256": "11d4057b0760f859ef4f6524a8a9fcddc385ab877124593e161d7d8773862329",
+  "fetched_at": "2026-11-26T22:41:35+00:00",
+  "status": 200,
+  "content_type": "text/html;charset=UTF-8"
+}

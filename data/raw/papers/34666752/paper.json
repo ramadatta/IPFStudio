@@ -1,0 +1,45 @@
+{
+  "pmid": "34666752",
+  "pmcid": "PMC8524858",
+  "doi": "10.1186/s12931-021-01863-0",
+  "title": "Dual inhibition of \u03b1<sub>v</sub>\u03b2<sub>6</sub> and \u03b1<sub>v</sub>\u03b2<sub>1</sub> reduces fibrogenesis in lung tissue explants from patients with IPF.",
+  "first_author": "Decaris ML",
+  "author_string": "Decaris ML, Schaub JR, Chen C, Cha J, Lee GG, Rexhepaj M, Ho SS, Rao V, Marlow MM, Kotak P, Budi EH, Hooi L, Wu J, Fridlib M, Martin SP, Huang S, Chen M, Mu\u00f1oz M, Hom TF, Wolters PJ, Desai TJ, Rock F, Leftheris K, Morgans DJ, Lepist EI, Andre P, Lefebvre EA, Turner SM.",
+  "journal": "Respir Res",
+  "year": 2021,
+  "is_open_access": true,
+  "license": "cc by",
+  "pub_types": [
+    "research-article",
+    "Journal Article"
+  ],
+  "retracted": false,
+  "grants": [],
+  "source_access": "full_text_oa",
+  "metadata": {
+    "path": "data/raw/papers/34666752/epmc_core.json",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A34666752+AND+SRC%3AMED&format=json&resultType=core",
+    "sha256": "d7099934b9ff1c65578e3429c316a1524febe68109dd80f152c9acc4ac7b1022",
+    "fetched_at": "2026-11-26T22:39:33+00:00",
+    "status": 200,
+    "content_type": "application/json;charset=UTF-8"
+  },
+  "fulltext": {
+    "path": "data/raw/papers/34666752/fulltext.xml",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8524858/fullTextXML",
+    "sha256": "a4dd114b3bf832544a610bff6487ca59101c998bdea98b16ae52ed572f938442",
+    "fetched_at": "2026-11-26T22:39:36+00:00",
+    "status": 200,
+    "content_type": "application/xml"
+  },
+  "ncbi_summary": {
+    "path": "data/raw/papers/34666752/ncbi_esummary.json",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?tool=ipfstudio&db=pubmed&id=34666752&retmode=json",
+    "sha256": "6bc830cf6288943980e3e94c4846792415136a33457ad4a68a95f66bdd823534",
+    "fetched_at": "2026-11-26T22:39:37+00:00",
+    "status": 200,
+    "content_type": "application/json; charset=UTF-8"
+  },
+  "ncbi_doi": "10.1186/s12931-021-01863-0",
+  "warnings": []
+}

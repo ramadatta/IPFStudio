@@ -1,0 +1,8 @@
+{
+  "path": "data/raw/trials/NCT04396756.json",
+  "url": "https://clinicaltrials.gov/api/v2/studies/NCT04396756?format=json",
+  "sha256": "8aa09ebf820ed6c4d4cc3eff2db68800184564b40855e51fc74e4dc64e24ab89",
+  "fetched_at": "2026-11-26T22:39:37+00:00",
+  "status": 200,
+  "content_type": "application/json"
+}

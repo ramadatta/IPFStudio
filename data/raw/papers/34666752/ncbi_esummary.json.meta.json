@@ -1,0 +1,8 @@
+{
+  "path": "data/raw/papers/34666752/ncbi_esummary.json",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?tool=ipfstudio&db=pubmed&id=34666752&retmode=json",
+  "sha256": "6bc830cf6288943980e3e94c4846792415136a33457ad4a68a95f66bdd823534",
+  "fetched_at": "2026-11-26T22:39:37+00:00",
+  "status": 200,
+  "content_type": "application/json; charset=UTF-8"
+}

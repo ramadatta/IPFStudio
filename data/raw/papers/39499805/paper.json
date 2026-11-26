@@ -1,0 +1,51 @@
+{
+  "pmid": "39499805",
+  "pmcid": "PMC11892667",
+  "doi": "10.1513/annalsats.202409-969oc",
+  "title": "Bexotegrast Shows Dose-Dependent Integrin \u03b1&lt;sub&gt;v&lt;/sub&gt;\u03b2&lt;sub&gt;6&lt;/sub&gt; Receptor Occupancy in Lungs of Participants with Idiopathic Pulmonary Fibrosis: A Phase 2, Open-Label Clinical Trial.",
+  "first_author": "Mooney JJ",
+  "author_string": "Mooney JJ, Jacobs S, Lefebvre \u00c9A, Cosgrove GP, Clark A, Turner SM, Decaris M, Barnes CN, Jurek M, Williams B, Duan H, Kimura R, Rizzo G, Searle G, Wardak M, Guo HH.",
+  "journal": "Ann Am Thorac Soc",
+  "year": 2025,
+  "is_open_access": true,
+  "license": "cc by-nc-nd",
+  "pub_types": [
+    "Clinical Trial, Phase II",
+    "research-article",
+    "Journal Article"
+  ],
+  "retracted": false,
+  "grants": [
+    {
+      "agency": "Pliant Therapeutics, Inc.",
+      "orderIn": 0
+    }
+  ],
+  "source_access": "full_text_oa",
+  "metadata": {
+    "path": "data/raw/papers/39499805/epmc_core.json",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A39499805+AND+SRC%3AMED&format=json&resultType=core",
+    "sha256": "ae9258e12e908bb0d0a56c6c2e58cd1e4e582dc9da2e8124198119aec45c6fb3",
+    "fetched_at": "2026-11-26T22:40:28+00:00",
+    "status": 200,
+    "content_type": "application/json;charset=UTF-8"
+  },
+  "fulltext": {
+    "path": "data/raw/papers/39499805/fulltext.xml",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11892667/fullTextXML",
+    "sha256": "0953b53d17734aa4e78186426e5f6236f537eea0632c6b6ad0e8fd66dcdde117",
+    "fetched_at": "2026-11-26T22:40:43+00:00",
+    "status": 200,
+    "content_type": "application/xml"
+  },
+  "ncbi_summary": {
+    "path": "data/raw/papers/39499805/ncbi_esummary.json",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?tool=ipfstudio&db=pubmed&id=39499805&retmode=json",
+    "sha256": "3a890c8fa03dd54ef277151314d6fb90ee58a7065a093caa7c2c60c9da74eb72",
+    "fetched_at": "2026-11-26T22:40:43+00:00",
+    "status": 200,
+    "content_type": "application/json; charset=UTF-8"
+  },
+  "ncbi_doi": "10.1513/AnnalsATS.202409-969OC",
+  "warnings": []
+}
