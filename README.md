@@ -31,23 +31,46 @@ eval      ──►  eval/reports/      precision, recall, citation error rate v
 
 ```bash
 uv sync
+git lfs install --local             # raw source bytes are stored with git-lfs
 export ANTHROPIC_API_KEY=...        # extraction and verification
 export NCBI_API_KEY=...             # optional: raises NCBI limit from 3/s to 10/s
-# optional overrides; they must differ
-export IPF_EXTRACT_MODEL=claude-opus-5-5 IPF_VERIFY_MODEL=claude-sonnet-5-5
+# optional overrides; all three must differ
+export IPF_EXTRACT_MODEL=claude-opus-5-5 IPF_VERIFY_MODEL=claude-sonnet-5-5 IPF_AUDIT_MODEL=claude-fable-5-2
+```
 
-uv run python -m pipeline.retrieve paper 33859634 34666752
-uv run python -m pipeline.retrieve url https://www.biospace.com/press-releases/pliant-therapeutics-provides-update-on-beacon-ipf
-uv run python -m pipeline.extract paper 33859634 34666752
-uv run python -m pipeline.extract url https://www.biospace.com/press-releases/pliant-therapeutics-provides-update-on-beacon-ipf \
-    --publisher "Pliant Therapeutics, Inc. (GLOBE NEWSWIRE; copy hosted by BioSpace)"
-uv run python -m pipeline.verify data/drafts/<ext-run-id>.jsonl
+**1. Primary source for BEACON-IPF (one-time, by hand).** Pliant's IR site blocks automated
+clients. Save the 27 June 2025 release from a browser ("Webpage, HTML only"), then:
+
+```bash
+uv run python -m pipeline.retrieve register-manual ~/Downloads/release.html \
+    --url "<the IR page URL>" --captured-on YYYY-MM-DD --label pliant-beacon-ipf-2025-06-27
+uv run python -m pipeline.build_registry && uv run python -m eval.build_gold
+```
+
+From then on, the IR capture is the cited source and the newswire reprints are
+`corroborated_by` only. Every quote must appear in every copy, or the build aborts.
+
+**2. Extract, verify, report.**
+
+```bash
+uv run python -m pipeline.extract paper 33859634 34666752 38843105
+uv run python -m pipeline.extract beacon
+uv run python -m pipeline.verify data/drafts/<ext-run-id>.jsonl      # claims + aliases
+uv run python -m pipeline.run_report <ext-run-id> --verify-run <ver-run-id>
+uv run python -m eval.verifier_audit --drafts data/drafts/<ext-run-id>.jsonl --n 20
+uv run python -m pipeline.store --export
+```
+
+**3. Score, only once gold is human-reviewed.** In `eval/gold/claims.jsonl` and
+`eval/gold/aliases.jsonl`, set `"human_reviewed": true` on each entry you have checked
+against the source. `build_gold` never overwrites a reviewed entry: if it would produce
+something different, it writes `eval/gold/proposed_changes.jsonl` instead. With no
+reviewed gold, `eval.metrics` computes no precision or recall at all.
+
+```bash
 uv run python -m eval.metrics --drafts data/drafts/<ext-run-id>.jsonl --write-readme
 uv run pytest
 ```
-
-Rebuilding the hand-curated files checks every quote against the cache again:
-`uv run python -m pipeline.build_registry` and `uv run python -m eval.build_gold`.
 
 ## What the status means
 
@@ -81,18 +104,18 @@ only "PLN-74809". The equivalence is taken from the trial's own publication, Lan
 and it resolves to `drug:bexotegrast` at extraction.
 
 **The discontinuation** is stored on the drug's registry entry as `development_status`,
-not as an evidence claim. The release was retrieved from two independent newswire
-copies with identical text. Pliant's own IR site returned HTTP 403 to automated
-clients, and no 8-K was filed that day.
+not as an evidence claim. Pliant's own IR page (HTTP 403 to automated clients; no 8-K
+that day) becomes the source once it is captured by hand. Until then, a newswire reprint
+stands in, and a second reprint with identical text corroborates it.
 
 ## Measurement
 
 <!-- metrics:start -->
 
-_Last updated: 2026-11-26_
+_Last updated: 2026-11-27_
 
 **Gold set:** 11 claims (0 human-reviewed). Hard cases: assertion_mismatch × 4, mouse_only × 1, null_result × 5, press_release × 5, tissue_level_not_cell_type × 2.
 
-**Precision, recall and citation error rate are withheld** until the gold set reaches 50 claims (11/50). A number computed over 11 claims is noise.
+**Precision, recall and citation error rate are withheld** until 50 gold claims are human-reviewed (0/50). Unreviewed gold was derived from the same cached text the pipeline reads, so scoring against it would be circular; and a number over a handful of claims is noise.
 
 <!-- metrics:end -->
