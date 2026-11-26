@@ -85,3 +85,23 @@ independent IPF tissues" fit neither integer field. They stay verbatim in
   switches the model, which could make the verifier the same model as the
   extractor. A refusal is recorded as a reject (extraction), or as
   `unverified` with a reason (verification).
+
+## 2026-11-26: Gold set and metrics
+
+- **Gold entries are not marked human-reviewed.** Claude built the 11 gold
+  records from cached text, and three of them correspond to your assertions.
+  All 11 have `human_reviewed=false` and record status `unverified` until you
+  sign off on each record as written. Where the source disagrees with an
+  assertion, the disagreement is listed in `discrepancies`.
+- **Precision is computed only on sources whose gold is exhaustive.** On other
+  sources, an unmatched prediction may simply be a claim nobody has curated
+  yet. Currently only the BEACON release is exhaustive. When expanding to 50,
+  curate some papers exhaustively (every own-data finding in the Results
+  section) so precision has a real denominator.
+- **Recall scope comes from the extraction run manifest, not from the
+  predictions.** Otherwise a source that yielded zero claims would silently
+  drop out of the denominator. A test caught exactly that bug.
+- **Citation error rate** has four checks: (a) missing or non-verbatim quote,
+  (b) identifier disagrees with API metadata, (c) wrong figure label on a
+  matched claim, (d) a claim attributed to an exhaustive source that doesn't
+  contain it.

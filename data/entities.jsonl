@@ -4,3 +4,5 @@
 {"id":"cs:aberrant-basaloid","type":"cell_state","label":"aberrant basaloid","xrefs":{},"aliases":[{"alias":"aberrant basaloid cells","provisional":true}],"members":[],"development_status":[]}
 {"id":"drug:compound-a","type":"drug","label":"Compound A (Pliant αvβ1 inhibitor)","xrefs":{},"aliases":[{"alias":"Compound A","provisional":true},{"alias":"Cpd A","provisional":true}],"members":[],"development_status":[]}
 {"id":"drug:3g9","type":"drug","label":"3G9 (anti-αvβ6 antibody)","xrefs":{},"aliases":[{"alias":"3G9","provisional":true}],"members":[],"development_status":[]}
+{"id":"cohort:beacon-ipf","type":"cohort","label":"BEACON-IPF","xrefs":{},"aliases":[{"alias":"BEACON-IPF Phase 2b/3","provisional":true}],"members":[],"development_status":[]}
+{"id":"organ:lung","type":"organ","label":"lung","xrefs":{},"aliases":[{"alias":"lungs","provisional":true},{"alias":"pulmonary","provisional":true}],"members":[],"development_status":[]}

@@ -121,6 +121,7 @@ class SourceContext:
     peer_reviewed: bool
     funders: list[str] = field(default_factory=list)
     key: str = ""
+    source_key: str = ""      # "pmid:<n>" or "url:<url>", the key eval uses for scoping
 
 
 def paper_context(pmid: str) -> SourceContext:
@@ -142,6 +143,7 @@ def paper_context(pmid: str) -> SourceContext:
         peer_reviewed=peer,
         funders=sorted({g["agency"] for g in rec.grants if g.get("agency")}),
         key=f"pmid-{pmid}",
+        source_key=f"pmid:{pmid}",
     )
 
 
@@ -154,6 +156,7 @@ def url_context(url: str, publisher: str | None = None) -> SourceContext:
         source_access="press_release",
         peer_reviewed=False,
         key="url-" + hashlib.sha256(url.encode()).hexdigest()[:10],
+        source_key=f"url:{url}",
     )
 
 
@@ -300,12 +303,12 @@ def run(contexts: list[SourceContext], client: L.LLM, model: str | None = None,
             res = client.complete_json(model=model, system=SYSTEM, user=user, schema=OUTPUT_SCHEMA)
         except L.LLMError as e:
             all_rejects.append({"source": ctx.key, "kind": "llm_error", "error": str(e)})
-            calls.append({"source": ctx.key, "error": str(e)})
+            calls.append({"source": ctx.key, "source_key": ctx.source_key, "error": str(e)})
             continue
         recs, rej = build_records(res.data, ctx, registry, run_id)
         all_records += recs
         all_rejects += [{"source": ctx.key, **r} for r in rej]
-        calls.append({"source": ctx.key, "served_model": res.served_model, "request_id": res.request_id,
+        calls.append({"source": ctx.key, "source_key": ctx.source_key, "served_model": res.served_model, "request_id": res.request_id,
                       "input_tokens": res.input_tokens, "output_tokens": res.output_tokens,
                       "n_claims": len(recs)})
 
@@ -313,7 +316,7 @@ def run(contexts: list[SourceContext], client: L.LLM, model: str | None = None,
         "run_id": run_id, "stage": "extract", "model": model,
         "served_models": sorted({c["served_model"] for c in calls if c.get("served_model")}),
         "prompt_sha256": hashlib.sha256((SYSTEM + json.dumps(OUTPUT_SCHEMA, sort_keys=True)).encode()).hexdigest(),
-        "started": run_id, "calls": calls,
+        "source_keys": [c.source_key for c in contexts], "calls": calls,
         "n_records": len(all_records), "n_rejects": len(all_rejects),
     }
     if write:

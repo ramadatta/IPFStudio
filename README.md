@@ -1,0 +1,98 @@
+# IPF Studio: evidence pipeline
+
+**Every claim traced to its source.** This repository holds the data layer for IPF
+Studio: a table of single-sentence claims about idiopathic pulmonary fibrosis. Each
+claim is tied to a retrieved, hashed copy of its source and to a verbatim supporting
+quote. Every claim was checked by a verification pass that re-read the source
+without seeing how the claim was extracted.
+
+Milestone 1 includes no UI. The rules are in [CLAUDE.md](CLAUDE.md), and the places
+where practice refined them are in [DECISIONS.md](DECISIONS.md).
+
+## Pipeline
+
+```
+retrieve  ──►  data/raw/          cached API responses + sha256 sidecars (write-once)
+extract   ──►  data/drafts/       draft claims, all `unverified`, plus a rejects/notes file
+verify    ──►  data/evidence.jsonl  each claim: verified | failed | conflicting | unverified + reason
+store     ──►  data/evidence.duckdb, data/exports/evidence.json
+eval      ──►  eval/reports/      precision, recall, citation error rate vs eval/gold/
+```
+
+| Stage | Module | What it guarantees |
+|---|---|---|
+| Retrieve | [pipeline/retrieve.py](pipeline/retrieve.py) | Uses Europe PMC (OA full text), NCBI esummary cross-check, ClinicalTrials.gov v2 and plain URLs. Every response is cached once with a SHA-256. Later stages never touch the network. |
+| Extract | [pipeline/extract.py](pipeline/extract.py) | The model proposes claims. Code then empties any quote, number, figure label, accession, funding or COI text that isn't in the source. Bibliographic fields come from API metadata only. |
+| Verify | [pipeline/verify.py](pipeline/verify.py) | A **different model** gets the claim card (statement, entities, relation, direction, species, evidence class) and the document, nothing from the extraction. It must quote the source verbatim. Code then decides the status. |
+| Registry | [pipeline/registry.py](pipeline/registry.py), [data/entities.jsonl](data/entities.jsonl) | Normalises entities to canonical ids. Aliases are provisional until a fetched source states the equivalence. |
+| Schema | [schema/models.py](schema/models.py) | Pydantic v2 models and JSON Schema export. A verified record must have a quote plus a pmid, a doi, or a url + sha256 + cache path. |
+
+## Running it
+
+```bash
+uv sync
+export ANTHROPIC_API_KEY=...        # extraction and verification
+export NCBI_API_KEY=...             # optional: raises NCBI limit from 3/s to 10/s
+# optional overrides; they must differ
+export IPF_EXTRACT_MODEL=claude-opus-5-5 IPF_VERIFY_MODEL=claude-sonnet-5-5
+
+uv run python -m pipeline.retrieve paper 33859634 34666752
+uv run python -m pipeline.retrieve url https://www.biospace.com/press-releases/pliant-therapeutics-provides-update-on-beacon-ipf
+uv run python -m pipeline.extract paper 33859634 34666752
+uv run python -m pipeline.extract url https://www.biospace.com/press-releases/pliant-therapeutics-provides-update-on-beacon-ipf \
+    --publisher "Pliant Therapeutics, Inc. (GLOBE NEWSWIRE; copy hosted by BioSpace)"
+uv run python -m pipeline.verify data/drafts/<ext-run-id>.jsonl
+uv run python -m eval.metrics --drafts data/drafts/<ext-run-id>.jsonl --write-readme
+uv run pytest
+```
+
+Rebuilding the hand-curated files checks every quote against the cache again:
+`uv run python -m pipeline.build_registry` and `uv run python -m eval.build_gold`.
+
+## What the status means
+
+`verified` is about **fidelity**: the retrieved bytes say what the claim says. It is
+not a quality grade. Quality is shown separately by `source_access` (full text,
+abstract only, preprint, press release) and `provenance.peer_reviewed`. A verified
+press-release claim is a faithful report of what the sponsor said, and nothing more.
+
+## Seed corpus: what the sources say vs. what was asserted
+
+The three seed sources were given as hand-verified assertions. When each was fetched
+and checked, the source disagreed with the assertion in five places. They are recorded
+on the gold entries (`discrepancies`) and **not reconciled**:
+
+1. **Valenzi 2021, cohort.** The counts 8 / 8 / 5 are *samples* ("IPF (n=8 samples)"),
+   with upper and lower lobes taken per patient. The paper does not state patient
+   counts, so `n_subjects` is null.
+2. **Valenzi 2021, figure.** The Fig 5C legend *shows* ITGAV/ITGB6 expression. The
+   sentence stating "elevated integrin αVβ6" cites Supplemental Figure 12.
+3. **Decaris 2021.** The 54% COL1A1 reduction is for PLN-74809. The other dual-inhibition
+   arm (3G9 + Compound A) gave 39%.
+4. **BEACON-IPF.** 72 mL (p<0.05) at Week 12 is the 160 mg arm. The 320 mg arm gave
+   46 mL (p>0.05).
+5. **BEACON-IPF.** The release says "average time to disease progression ... 33 weeks".
+   It does not say mean.
+
+**bexotegrast = PLN-74809.** The trial registry records (NCT04396756, NCT04072315) name
+only "PLN-74809". The equivalence is taken from the trial's own publication, Lancaster
+2024 ([PMID 38843105](https://doi.org/10.1164/rccm.202403-0636oc)): "Bexotegrast
+(PLN-74809) is an oral, once-daily, investigational drug". Decaris names only PLN-74809,
+and it resolves to `drug:bexotegrast` at extraction.
+
+**The discontinuation** is stored on the drug's registry entry as `development_status`,
+not as an evidence claim. The release was retrieved from two independent newswire
+copies with identical text. Pliant's own IR site returned HTTP 403 to automated
+clients, and no 8-K was filed that day.
+
+## Measurement
+
+<!-- metrics:start -->
+
+_Last updated: 2026-11-26_
+
+**Gold set:** 11 claims (0 human-reviewed). Hard cases: assertion_mismatch × 4, mouse_only × 1, null_result × 5, press_release × 5, tissue_level_not_cell_type × 2.
+
+**Precision, recall and citation error rate are withheld** until the gold set reaches 50 claims (11/50). A number computed over 11 claims is noise.
+
+<!-- metrics:end -->

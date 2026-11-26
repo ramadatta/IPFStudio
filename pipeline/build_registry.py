@@ -89,6 +89,10 @@ def seeds() -> list[dict]:
          "aliases": [{"alias": "Compound A", "provisional": True}, {"alias": "Cpd A", "provisional": True}]},
         {"id": "drug:3g9", "type": "drug", "label": "3G9 (anti-αvβ6 antibody)",
          "aliases": [{"alias": "3G9", "provisional": True}]},
+        {"id": "cohort:beacon-ipf", "type": "cohort", "label": "BEACON-IPF",
+         "aliases": [{"alias": "BEACON-IPF Phase 2b/3", "provisional": True}]},
+        {"id": "organ:lung", "type": "organ", "label": "lung",
+         "aliases": [{"alias": "lungs", "provisional": True}, {"alias": "pulmonary", "provisional": True}]},
     ]
 
 
