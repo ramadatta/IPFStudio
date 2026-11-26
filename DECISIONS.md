@@ -61,3 +61,27 @@ worked out by arithmetic, but the paper never states it, so `n_subjects` stays
 null (Rule 2) and the counts go in `n_samples`. Ranges such as Decaris's "4–5
 independent IPF tissues" fit neither integer field. They stay verbatim in
 `result`, and both counts stay null.
+
+## 2026-11-26: Extraction
+
+- **Source for bexotegrast = PLN-74809.** The registry records NCT04396756 and
+  NCT04072315 list the intervention only as "PLN-74809", with no `otherNames`.
+  "Bexotegrast" appears there only in auto-linked (`DERIVED`) citations, which
+  the registry doesn't itself assert. The alias's evidence is therefore the
+  trial's own publication, Lancaster 2024 (PMID 38843105): "Bexotegrast
+  (PLN-74809) is an oral, once-daily, investigational drug". Mooney 2025 (PMID
+  39499805) independently says the same.
+- **Bibliographic fields never come from the model.** pmid, doi, journal, year,
+  first author and retraction status are copied from the cached API metadata.
+- **Deterministic guards after the model.** Quotes, funding and COI must be
+  verbatim. Numbers in `result` and cohort counts must appear in the source.
+  Figure labels and accessions must appear in the source. Anything that fails
+  is emptied, and a note is written to `*.rejects.jsonl`.
+- **Unresolved entities** get an id of the form `unresolved:<type>:<slug>`.
+  They stay visible and are never guessed into a registry id.
+- **Integrin complex membership** (αvβ6 = ITGAV+ITGB6) is recorded as
+  nomenclature on the registry entity, not as a sourced claim.
+- **Refusal fallbacks are not enabled.** A server-side fallback silently
+  switches the model, which could make the verifier the same model as the
+  extractor. A refusal is recorded as a reject (extraction), or as
+  `unverified` with a reason (verification).
