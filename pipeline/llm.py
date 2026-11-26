@@ -43,7 +43,7 @@ class LLMResult:
 
 class LLM(Protocol):
     def complete_json(self, *, model: str, system: str, user: str, schema: dict,
-                      max_tokens: int = 32000) -> LLMResult: ...
+                      max_tokens: int = 32000, cached_context: str | None = None) -> LLMResult: ...
 
 
 def extract_model() -> str:
@@ -71,13 +71,20 @@ class AnthropicLLM:
         self.effort = effort
 
     def complete_json(self, *, model: str, system: str, user: str, schema: dict,
-                      max_tokens: int = 32000) -> LLMResult:
+                      max_tokens: int = 32000, cached_context: str | None = None) -> LLMResult:
+        """`cached_context` (e.g. the source document) goes after the instructions in the
+        system prompt behind a cache breakpoint, so repeated calls on one source reuse it."""
         a = self._anthropic
+        system_blocks = [{"type": "text", "text": system}]
+        if cached_context:
+            system_blocks.append(
+                {"type": "text", "text": cached_context, "cache_control": {"type": "ephemeral"}}
+            )
         try:
             with self.client.messages.stream(
                 model=model,
                 max_tokens=max_tokens,
-                system=system,
+                system=system_blocks,
                 thinking={"type": "adaptive"},
                 output_config={
                     "effort": self.effort,

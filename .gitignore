@@ -4,3 +4,4 @@ __pycache__/
 .pytest_cache/
 .env
 data/runs/*.log
+data/evidence.duckdb

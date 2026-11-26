@@ -9,8 +9,8 @@ class FakeLLM:
         self.prompts = []
         self.served_model = served_model
 
-    def complete_json(self, *, model, system, user, schema, max_tokens=32000):
-        self.prompts.append({"model": model, "system": system, "user": user})
+    def complete_json(self, *, model, system, user, schema, max_tokens=32000, cached_context=None):
+        self.prompts.append({"model": model, "system": system, "user": user, "cached_context": cached_context})
         r = self.responses.pop(0)
         if isinstance(r, Exception):
             raise r
