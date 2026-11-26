@@ -18,7 +18,8 @@ class FakeProvider:
     def list_models(self):
         return [{"id": m, "owned_by": "x"} for m in self._models]
 
-    def chat(self, *, model, messages, max_tokens, json_mode=False):
+    def chat(self, *, model, messages, max_tokens, json_mode=False, extra_body=None):
+        self.extra_bodies = getattr(self, "extra_bodies", []) + [extra_body]
         self.calls.append(messages)
         r = self.script.pop(0)
         if isinstance(r, Exception):
@@ -154,3 +155,20 @@ def test_family_rules(bad, match):
 def test_detected_families_no_substring_false_positive():
     assert MC.detected_families("dolphin-7b") == set()
     assert MC.detected_families("Mixtral-8x7B") == {"mistral"}
+
+
+def test_extra_body_passed_and_part_of_cache_key(tmp_path):
+    spec = L.ModelSpec(role="extract", provider="fake", id="fam-a-big", family="fam-a",
+                       extra_body_json='{"chat_template_kwargs": {"thinking": false}}')
+    j, p, _ = make(['{"verdict": "yes", "n": 1}', '{"verdict": "no", "n": 1}'], tmp_path)
+    assert j.complete_json(model=spec, system="s", user="u", schema=SCHEMA).data["verdict"] == "yes"
+    assert p.extra_bodies == [{"chat_template_kwargs": {"thinking": False}}]
+    # same prompt without the option is a different request, not a cache hit
+    assert j.complete_json(model=SPEC, system="s", user="u", schema=SCHEMA).data["verdict"] == "no"
+
+
+def test_config_extra_body_parsed_and_validated():
+    c = cfg(extract={"id": "fam-a-big", "family": "fam-a", "extra_body": {"chat_template_kwargs": {"thinking": False}}})
+    assert MC.specs_from_config(c)["extract"].extra_body == {"chat_template_kwargs": {"thinking": False}}
+    with pytest.raises(L.LLMError, match="extra_body"):
+        MC.specs_from_config(cfg(extract={"id": "fam-a-big", "family": "fam-a", "extra_body": "nope"}))

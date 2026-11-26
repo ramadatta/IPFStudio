@@ -1,0 +1,21 @@
+{
+  "provider": "blablador",
+  "extract": {
+    "id": "15 - DeepSeek-V4.1-Flash on JUWELS Booster",
+    "family": "deepseek",
+    "extra_body": {
+      "chat_template_kwargs": {
+        "thinking": false
+      }
+    }
+  },
+  "verify": {
+    "id": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+    "family": "gpt-oss"
+  },
+  "audit": {
+    "id": "10 - A good european model - Mistral 4 Large",
+    "family": "mistral"
+  },
+  "_note": "extract.extra_body: DeepSeek-V4.1-Flash spent >240 s reasoning on a 2.2k-char abstract without emitting output (probe 2026-11-27); with thinking off it answers in ~90 s."
+}

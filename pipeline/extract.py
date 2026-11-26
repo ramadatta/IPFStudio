@@ -438,7 +438,7 @@ def run(contexts: list[SourceContext], client: L.LLM, model: L.ModelSpec,
     def flush(complete: bool) -> dict:
         manifest = {
             "run_id": run_id, "stage": "extract", "complete": complete,
-            "model": model.ref(), "startup": startup_info,
+            "model": model.ref(), "model_options": model.extra_body, "startup": startup_info,
             "served_models": sorted({c["served_model"] for c in calls if c.get("served_model")}),
             "prompt_sha256": hashlib.sha256(json.dumps({k: [v[0], v[1]] for k, v in TASKS.items()},
                                                        sort_keys=True).encode()).hexdigest(),

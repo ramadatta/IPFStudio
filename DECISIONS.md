@@ -239,3 +239,26 @@ independent IPF tissues" fit neither integer field. They stay verbatim in
   after each source, and verification merges evidence after each claim.
 - **Routine audit.** It now runs at the end of every `pipeline.verify`, on a
   stratified 20-claim sample (`--no-audit` to skip).
+
+## 2026-11-27: First real calls; DeepSeek thinking switched off for extraction
+
+- **What happened.** The first smoke run hung. All three models answered a
+  one-word prompt in 0.3–1.5 s. On the Decaris abstract, though,
+  DeepSeek-V4.1-Flash produced 13,318 characters of hidden reasoning in 240 s
+  without starting its answer. The client's 300 s total timeout then fired, and
+  the backoff loop retried the *identical* request. That can never succeed, so
+  the run stalled.
+- **Fix 1: per-model options in config.** `config/models.json` takes an
+  optional `extra_body` per role. The extractor uses
+  `chat_template_kwargs: {thinking: false}`. A probe showed the first output
+  token at 0.7 s and the abstract done in ~90 s. The options are recorded in
+  each run manifest and are part of the LLM cache key.
+- **Fix 2: streaming with a total budget.** Responses stream, and the read
+  timeout (120 s) applies to gaps between chunks, not the whole generation.
+  `IPF_CALL_BUDGET_S` (default 600) ends runaway generations with a hard error
+  that is never retried identically. Hidden reasoning volume is counted per
+  call (`reasoning_chars`).
+- **Trade-off.** Extraction without thinking may be less careful. The
+  deterministic guards (verbatim quotes, numbers in source) and the blind
+  verifier exist to catch exactly that. The verifier and auditor keep their
+  defaults until a run shows they need changing.

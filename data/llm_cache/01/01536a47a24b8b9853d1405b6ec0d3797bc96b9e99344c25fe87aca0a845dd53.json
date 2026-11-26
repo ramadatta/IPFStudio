@@ -1,0 +1,25 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "15 - DeepSeek-V4.1-Flash on JUWELS Booster",
+  "created": "2026-11-27T00:33:40"
+ },
+ "response": {
+  "text": "{\"funding_statement\":\"The study design, and collection, analysis, and interpretation of data was funded by Pliant Therapeutics, Inc. Editorial assistance was provided by Alpharmaxim Healthcare Communications and was funded by Pliant Therapeutics, Inc.\",\"author_coi\":\"MLD, JRS, CC, JC, GGL, MR, SSH, VR, MMM, PK, EHB, LH, JW, MF, SPM, SH, MC, MM, TFH, FR, KL, E-IL, EAL, SMT: Employee of Pliant Therapeutics and holds shares in the company. PJW, TJD: Received funding from Pliant Therapeutics for tissue collection/research. DJM, PA: Former employee of Pliant Therapeutics and holds shares in the company.\"}",
+  "finish_reason": "stop",
+  "served_model": "15 - DeepSeek-V4.1-Flash on JUWELS Booster",
+  "usage": {
+   "completion_tokens": 364,
+   "prompt_tokens": 735,
+   "total_tokens": 1099,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 195,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens_details": null
+  }
+ }
+}

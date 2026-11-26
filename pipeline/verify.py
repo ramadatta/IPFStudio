@@ -279,7 +279,8 @@ def run(drafts: list[ClaimRecord], client: L.LLM, model: L.ModelSpec, run_id: st
         if write:
             merge_into_evidence([r])
     manifest = {
-        "run_id": run_id, "stage": "verify", "model": model.ref(), "startup": startup_info,
+        "run_id": run_id, "stage": "verify", "model": model.ref(), "model_options": model.extra_body,
+        "startup": startup_info,
         "extraction_models": sorted(f"{i} [{f}]" for i, f in refs),
         "served_models": sorted({c["served_model"] for c in calls if c.get("served_model")}),
         "prompt_sha256": hashlib.sha256((SYSTEM + json.dumps(OUTPUT_SCHEMA, sort_keys=True)).encode()).hexdigest(),

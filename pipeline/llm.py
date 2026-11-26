@@ -74,9 +74,14 @@ class ModelSpec:
     provider: str
     id: str
     family: str
+    extra_body_json: str = "{}"   # per-model request options from config (e.g. thinking off)
 
     def ref(self) -> dict:
         return {"provider": self.provider, "id": self.id, "family": self.family}
+
+    @property
+    def extra_body(self) -> dict:
+        return json.loads(self.extra_body_json)
 
 
 @dataclass
@@ -85,6 +90,7 @@ class ChatResponse:
     finish_reason: str | None
     served_model: str | None
     usage: dict | None = None
+    reasoning_chars: int = 0
 
 
 @dataclass
@@ -96,6 +102,7 @@ class CallStats:
     cache_hits: int = 0
     rate_limit_waits: int = 0
     waited_seconds: float = 0.0
+    reasoning_chars: int = 0     # hidden reasoning the model emitted (not used as output)
 
     def to_dict(self) -> dict:
         return asdict(self)
@@ -123,15 +130,15 @@ class Provider(Protocol):
 
     def list_models(self) -> list[dict]: ...
 
-    def chat(self, *, model: str, messages: list[dict], max_tokens: int,
-             json_mode: bool = False) -> ChatResponse: ...
+    def chat(self, *, model: str, messages: list[dict], max_tokens: int, json_mode: bool = False,
+             extra_body: dict | None = None) -> ChatResponse: ...
 
 
 # --------------------------------------------------------------------------- #
 # Providers
 # --------------------------------------------------------------------------- #
 class OpenAICompatProvider:
-    def __init__(self, name: str, base_url: str, key_env: str, client=None, timeout: float = 300):
+    def __init__(self, name: str, base_url: str, key_env: str, client=None, timeout: float = 120):
         import openai
 
         self._openai = openai
@@ -149,12 +156,39 @@ class OpenAICompatProvider:
         except self._openai.APIError as e:
             raise LLMError(f"GET /models failed on {self.name}: {e}") from e
 
-    def chat(self, *, model: str, messages: list[dict], max_tokens: int, json_mode: bool = False) -> ChatResponse:
+    def chat(self, *, model: str, messages: list[dict], max_tokens: int, json_mode: bool = False,
+             extra_body: dict | None = None) -> ChatResponse:
+        """Streams, so a slow-but-alive generation is not killed by a read timeout. A total
+        wall-clock budget (IPF_CALL_BUDGET_S, default 600) ends runaway generations; that is
+        a hard LLMError, never retried identically (the same request would run away again)."""
         o = self._openai
+        budget = float(os.environ.get("IPF_CALL_BUDGET_S", 600))
         kw = {"response_format": {"type": "json_object"}} if json_mode else {}
+        if extra_body:
+            kw["extra_body"] = extra_body
+        t0 = time.monotonic()
+        text, reasoning, finish, served, usage = [], 0, None, None, None
         try:
-            r = self.client.chat.completions.create(model=model, messages=messages, max_tokens=max_tokens,
-                                                    temperature=0, **kw)
+            stream = self.client.chat.completions.create(model=model, messages=messages, max_tokens=max_tokens,
+                                                         temperature=0, stream=True,
+                                                         stream_options={"include_usage": True}, **kw)
+            for ev in stream:
+                served = getattr(ev, "model", None) or served
+                if getattr(ev, "usage", None):
+                    usage = ev.usage.model_dump()
+                if ev.choices:
+                    ch = ev.choices[0]
+                    d = ch.delta
+                    r = getattr(d, "reasoning_content", None) or getattr(d, "reasoning", None)
+                    if r:
+                        reasoning += len(r)
+                    if d.content:
+                        text.append(d.content)
+                    finish = ch.finish_reason or finish
+                if time.monotonic() - t0 > budget:
+                    stream.close()
+                    raise LLMError(f"generation exceeded {budget:.0f}s budget ({reasoning} reasoning chars, "
+                                   f"{sum(map(len, text))} output chars); not retried")
         except o.RateLimitError as e:
             ra = e.response.headers.get("retry-after") if getattr(e, "response", None) is not None else None
             raise RateLimited(f"429 from {self.name}", float(ra) if ra and ra.replace(".", "", 1).isdigit() else None) from e
@@ -164,11 +198,8 @@ class OpenAICompatProvider:
             if e.status_code in (502, 503, 504):
                 raise TransientError(f"HTTP {e.status_code}") from e
             raise LLMError(f"HTTP {e.status_code} from {self.name}: {e.message}") from e
-        if not r.choices:
-            raise TransientError("no choices in response")
-        ch = r.choices[0]
-        return ChatResponse(text=ch.message.content or "", finish_reason=ch.finish_reason, served_model=r.model,
-                            usage=r.usage.model_dump() if getattr(r, "usage", None) else None)
+        return ChatResponse(text="".join(text), finish_reason=finish, served_model=served, usage=usage,
+                            reasoning_chars=reasoning)
 
 
 class AnthropicProvider:
@@ -184,7 +215,8 @@ class AnthropicProvider:
     def list_models(self) -> list[dict]:
         return [m.model_dump() for m in self.client.models.list()]
 
-    def chat(self, *, model: str, messages: list[dict], max_tokens: int, json_mode: bool = False) -> ChatResponse:
+    def chat(self, *, model: str, messages: list[dict], max_tokens: int, json_mode: bool = False,
+             extra_body: dict | None = None) -> ChatResponse:
         a = self._anthropic
         system = "\n\n".join(m["content"] for m in messages if m["role"] == "system")
         rest = [m for m in messages if m["role"] != "system"]
@@ -280,9 +312,9 @@ class ResponseCache:
 
     @staticmethod
     def key(provider: str, base_url: str | None, model: str, messages: list[dict], max_tokens: int,
-            json_mode: bool) -> str:
+            json_mode: bool, extra_body: dict | None = None) -> str:
         blob = json.dumps({"p": provider, "u": base_url, "m": model, "msgs": messages, "mt": max_tokens,
-                           "j": json_mode, "t": 0}, sort_keys=True, ensure_ascii=False)
+                           "j": json_mode, "t": 0, "x": extra_body or {}}, sort_keys=True, ensure_ascii=False)
         return hashlib.sha256(blob.encode()).hexdigest()
 
     def _path(self, k: str) -> Path:
@@ -331,15 +363,17 @@ class JsonLLM:
         self.json_mode = (os.environ.get("IPF_JSON_MODE") == "1") if json_mode is None else json_mode
         self.log = log
 
-    def _call(self, model: str, messages: list[dict], max_tokens: int, stats: CallStats) -> ChatResponse:
-        k = ResponseCache.key(self.provider.name, self.provider.base_url, model, messages, max_tokens, self.json_mode)
+    def _call(self, model: str, messages: list[dict], max_tokens: int, stats: CallStats,
+              extra_body: dict | None = None) -> ChatResponse:
+        k = ResponseCache.key(self.provider.name, self.provider.base_url, model, messages, max_tokens, self.json_mode,
+                              extra_body)
         if (hit := self.cache.get(k)) is not None:
             stats.cache_hits += 1
             return hit
         for attempt in range(self.max_backoff_attempts):
             try:
                 resp = self.provider.chat(model=model, messages=messages, max_tokens=max_tokens,
-                                          json_mode=self.json_mode)
+                                          json_mode=self.json_mode, extra_body=extra_body)
                 break
             except RateLimited as e:
                 wait = min(self.max_wait, max(e.retry_after or 0, self.min_throttle_wait * 2 ** attempt))
@@ -351,7 +385,7 @@ class JsonLLM:
             self.sleep(wait)
         else:
             raise LLMError(f"gave up after {self.max_backoff_attempts} throttled/transient attempts")
-        self.cache.put(k, resp, {"provider": self.provider.name, "model": model,
+        self.cache.put(k, resp, {"provider": self.provider.name, "model": model, "extra_body": extra_body or {},
                                  "created": time.strftime("%Y-%m-%dT%H:%M:%S")})
         return resp
 
@@ -365,7 +399,8 @@ class JsonLLM:
         validator = jsonschema.Draft202012Validator(schema)
         for _ in range(self.max_parse_retries + 1):
             stats.attempts += 1
-            resp = self._call(model.id, messages, max_tokens, stats)
+            resp = self._call(model.id, messages, max_tokens, stats, model.extra_body)
+            stats.reasoning_chars += resp.reasoning_chars
             raws.append(resp.text)
             if resp.finish_reason == "content_filter":
                 raise LLMRefusal(f"content filter (finish_reason=content_filter) on {model.id}")

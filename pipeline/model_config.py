@@ -66,7 +66,11 @@ def specs_from_config(cfg: dict, roles: tuple[str, ...] = ROLES) -> dict[str, Mo
         r = cfg.get(role) or {}
         if not r.get("id") or not r.get("family"):
             raise LLMError(f"config/models.json: role {role!r} needs both 'id' and 'family'")
-        out[role] = ModelSpec(role=role, provider=provider, id=r["id"], family=r["family"].strip().lower())
+        extra = r.get("extra_body") or {}
+        if not isinstance(extra, dict):
+            raise LLMError(f"config/models.json: {role}.extra_body must be an object")
+        out[role] = ModelSpec(role=role, provider=provider, id=r["id"], family=r["family"].strip().lower(),
+                              extra_body_json=json.dumps(extra, sort_keys=True))
     return out
 
 
@@ -148,7 +152,7 @@ def main(argv: list[str] | None = None) -> int:
         else:
             _, specs, _ = startup(ROLES)
             for s in specs.values():
-                print(f"{s.role:8} {s.id}  [family: {s.family}]")
+                print(f"{s.role:8} {s.id}  [family: {s.family}]" + (f"  options: {s.extra_body}" if s.extra_body else ""))
             print("OK")
     except LLMError as e:
         print(f"FAILED: {e}", file=sys.stderr)
