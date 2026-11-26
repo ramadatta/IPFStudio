@@ -199,3 +199,11 @@ def test_unknown_version_rejected():
 
 def test_committed_json_schema_is_current():
     assert export.main(check=True) == 0, "run `uv run python -m schema.export`"
+
+
+def test_v100_cohort_migrates_and_keeps_subjects():
+    raw = {**base(), "schema_version": "1.0.0",
+           "cohort_n": {"arms": [{"label": "IPF", "role": "disease", "n_subjects": 4}]}}
+    rec = migrate(raw)
+    assert rec.schema_version == "1.1.0"
+    assert rec.cohort_n.arms[0].n_subjects == 4 and rec.cohort_n.arms[0].n_samples is None

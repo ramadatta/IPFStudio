@@ -52,3 +52,12 @@ number computed over 3 claims is noise.
   `schema_version`, and `source.{pmcid, publisher, published_on, retracted,
   raw_cache_path, content_sha256}`;
 - the entity type `protein_complex`.
+
+## 2026-11-26: Schema v1.1.0, adding `CohortArm.n_samples`
+
+Valenzi 2021 reports "IPF (n=8 samples) and SSc-ILD (n=8) ... (n=5)", taking
+separate upper- and lower-lobe samples per patient. The patient count can be
+worked out by arithmetic, but the paper never states it, so `n_subjects` stays
+null (Rule 2) and the counts go in `n_samples`. Ranges such as Decaris's "4–5
+independent IPF tissues" fit neither integer field. They stay verbatim in
+`result`, and both counts stay null.

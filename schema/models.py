@@ -18,7 +18,7 @@ from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, Field, HttpUrl, model_validator
 
-SCHEMA_VERSION = "1.0.0"
+SCHEMA_VERSION = "1.1.0"
 
 
 class Strict(BaseModel):
@@ -154,7 +154,8 @@ class RegistryEntity(Strict):
 class CohortArm(Strict):
     label: str                             # source's wording: "IPF", "SSc-ILD", "COPD"
     role: Literal["disease", "comparator_disease", "control"]
-    n_subjects: int | None = Field(None, ge=0)
+    n_subjects: int | None = Field(None, ge=0)   # people, only if the source states it
+    n_samples: int | None = Field(None, ge=0)    # specimens; may exceed n_subjects (e.g. lobes)
 
 
 class Cohort(Strict):
@@ -236,7 +237,7 @@ def _gene_case_ok(label: str, species: str) -> bool:
 # The spine
 # --------------------------------------------------------------------------- #
 class ClaimRecord(Strict):
-    schema_version: Literal["1.0.0"] = SCHEMA_VERSION
+    schema_version: Literal["1.1.0"] = SCHEMA_VERSION
     claim_id: str = Field(pattern=r"^[a-z0-9]+(-[a-z0-9]+)*$")
     statement: str = Field(min_length=1)
     entities: list[Entity] = Field(min_length=1)

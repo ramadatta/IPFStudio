@@ -67,6 +67,19 @@
           "title": "Label",
           "type": "string"
         },
+        "n_samples": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "N Samples"
+        },
         "n_subjects": {
           "anyOf": [
             {
@@ -441,7 +454,7 @@
       "type": "object"
     }
   },
-  "$id": "ipfstudio/ClaimRecord/1.0.0",
+  "$id": "ipfstudio/ClaimRecord/1.1.0",
   "additionalProperties": false,
   "properties": {
     "assay": {
@@ -610,8 +623,8 @@
       "title": "Result"
     },
     "schema_version": {
-      "const": "1.0.0",
-      "default": "1.0.0",
+      "const": "1.1.0",
+      "default": "1.1.0",
       "title": "Schema Version",
       "type": "string"
     },

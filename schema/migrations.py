@@ -8,7 +8,15 @@ from typing import Callable
 from schema.models import SCHEMA_VERSION, ClaimRecord
 
 # from_version -> function(dict) -> dict at the next version
-MIGRATIONS: dict[str, tuple[str, Callable[[dict], dict]]] = {}
+def _v100_to_v110(raw: dict) -> dict:
+    # Additive: CohortArm.n_samples (optional). Existing n_subjects values are kept;
+    # we cannot know whether a v1.0.0 count was of people or specimens, so nothing moves.
+    return raw
+
+
+MIGRATIONS: dict[str, tuple[str, Callable[[dict], dict]]] = {
+    "1.0.0": ("1.1.0", _v100_to_v110),
+}
 
 
 def migrate(raw: dict) -> ClaimRecord:
