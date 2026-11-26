@@ -205,5 +205,25 @@ def test_v100_cohort_migrates_and_keeps_subjects():
     raw = {**base(), "schema_version": "1.0.0",
            "cohort_n": {"arms": [{"label": "IPF", "role": "disease", "n_subjects": 4}]}}
     rec = migrate(raw)
-    assert rec.schema_version == "1.1.0"
+    assert rec.schema_version == "1.2.0"
     assert rec.cohort_n.arms[0].n_subjects == 4 and rec.cohort_n.arms[0].n_samples is None
+
+
+def test_manual_capture_requires_date_hash_and_path():
+    src = {"url": "https://ir.example.com/pr", "capture_method": "manual"}
+    with pytest.raises(ValidationError, match="manual capture"):
+        ClaimRecord.model_validate(base(source=src, source_access="press_release"))
+    ClaimRecord.model_validate(base(
+        source={**src, "captured_on": "2026-11-27", "content_sha256": SHA,
+                "raw_cache_path": "data/raw/url/ir.example.com/x.html"},
+        source_access="press_release"))
+
+
+def test_corroborating_copy_validated():
+    copy = {"url": "https://wire.example.com/pr", "raw_cache_path": "data/raw/url/w/x.html",
+            "content_sha256": SHA, "capture_method": "http_fetch"}
+    rec = ClaimRecord.model_validate(base(source={"pmid": "12345678", "corroborated_by": [copy]}))
+    assert rec.source.corroborated_by[0].capture_method == "http_fetch"
+    with pytest.raises(ValidationError):
+        ClaimRecord.model_validate(base(source={"pmid": "12345678",
+                                                "corroborated_by": [{**copy, "capture_method": "manual"}]}))

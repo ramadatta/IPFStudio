@@ -43,14 +43,20 @@ regression, however good it looks.
 
 ---
 
-## Evidence schema
+## Evidence schema (v1.2.0)
 
 One row = one claim. This is the spine; every page in the app is a query over this table.
+The authoritative definition is `schema/models.py` (`SCHEMA_VERSION`). This section must
+match it; `tests/test_claude_md.py` fails if a field or the version drifts. Why each change
+happened is recorded in `DECISIONS.md`.
 
 ```
+schema_version      "1.2.0"; older records are upgraded by schema/migrations.py
 claim_id            stable slug
 statement           one sentence, plain language, no hedging
-entities            [{type: gene|cell_state|pathway|organ|drug|cohort, id, label}]
+entities            [{type: gene|cell_state|pathway|organ|drug|cohort|protein_complex,
+                      id, label, source_label}]
+                    id = canonical registry id; source_label = the source's own wording
 relation            expresses | activates | inhibits | correlates_with |
                     differentiates_into | predicts | localizes_to | reduces | increases
 direction           up | down | unchanged | n/a
@@ -59,22 +65,54 @@ evidence_class      rna_expression | protein_in_tissue | spatial | inferred_sign
                     clinical_outcome
 species             human | mouse | rat | in_vitro_human | other
 system              e.g. "explanted lung, transplant", "precision-cut lung slice", "bleomycin mouse"
-cohort_n            {disease: int, control: int}  — null if not stated
+cohort_n            {arms: [CohortArm], n_cells: int|null}  — null if not stated
+  CohortArm         {label, role: disease|comparator_disease|control,
+                     n_subjects: int|null, n_samples: int|null}
+                    n_subjects = people, only if stated; n_samples = specimens.
+                    Ranges ("4-5 tissues") stay verbatim in result; both counts null.
 dataset_accession   [GEO/EGA/SRA ids]  — two papers on one dataset = one cohort
 assay               scRNA-seq | IHC | Visium | ECL | qPCR | GWAS | RCT | ...
 comparator          what it was measured against
 result              numbers and p-values exactly as reported
 limitation          what this specifically does NOT show
-provenance          {funder, author_coi, peer_reviewed: bool}
-source              {pmid, doi, journal, year, first_author, figure, url}
+provenance          {funding_statement, funders, author_coi, sponsor_affiliated,
+                     peer_reviewed: bool}   — null = not retrieved; verbatim when present
+source              {pmid, pmcid, doi, url, journal, publisher, year, published_on,
+                     first_author, figure, retracted, raw_cache_path, content_sha256,
+                     capture_method: api|http_fetch|manual, captured_on,
+                     corroborated_by: [SourceCopy]}
+  SourceCopy        {url, publisher, raw_cache_path, content_sha256, capture_method,
+                     captured_on}  — corroboration only, never cited
 source_access       full_text_oa | abstract_only | preprint | press_release
 found_via           optional: review or paper that pointed here
 supporting_quote    verbatim span from the source, <= 25 words
 verification_status verified | unverified | failed | conflicting
+verification_reason required for every status except unverified
 verified_on         ISO date
+extraction_run_id   run that produced the draft
+verification_run_id run that checked it; must differ from extraction_run_id
 label_mapping       for cell states: each atlas's original label + provisional: bool
 contested           optional: what is disputed about this claim and by whom
 ```
+
+### What "verified" means
+
+`verified` is about **fidelity**: retrieved bytes were re-read and they say what the claim
+says. It is not a quality grade; quality is carried by `source_access` and
+`provenance.peer_reviewed`. A verified record requires `supporting_quote` AND one of:
+`source.pmid`, `source.doi`, or `source.url` + `content_sha256` + `raw_cache_path`.
+Any source without a PMID must carry `content_sha256`. A `manual` capture requires
+`captured_on`, `content_sha256` and `raw_cache_path`.
+
+The verifier must be a **different model** from the extractor (same-model agreement is partly
+style agreement and inflates precision). The pipeline refuses to run otherwise.
+
+### Entity registry
+
+`data/entities.jsonl` holds canonical entities. Synonyms (code name ↔ INN) are aliases that
+stay `provisional` until a fetched source states the equivalence. A drug's development
+status (e.g. "discontinued in IPF") is a sourced field on the registry entity, not an
+evidence claim: it is not evidence about biology.
 
 ### Cell-state label harmonization
 
@@ -108,6 +146,10 @@ A hand-curated **gold standard of >= 50 claims** lives in `/eval/gold/`. Every p
 reports precision and recall against it, plus citation error rate before and after
 verification. These numbers go in the README. They are the main evidence that this project is
 rigorous rather than merely large, and they are what makes it credible to an employer.
+
+Only gold entries with `human_reviewed: true` are scored. Gold that a model derived from the
+same cached text the pipeline reads is circular, so it does not count. No precision or recall
+goes in the README until there are >= 50 human-reviewed claims.
 
 Include hard cases in the gold set deliberately: a null result, a mouse-only finding, a
 tissue-level effect that could be misattributed to one cell type, and a retracted or

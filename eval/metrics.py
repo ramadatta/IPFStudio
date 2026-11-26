@@ -36,6 +36,7 @@ from pathlib import Path
 from eval.gold_schema import GoldEntry, GoldSource
 from pipeline.retrieve import ROOT, RetrievalError, load_paper
 from pipeline.text import load_paper_text, load_url_text, normalise, quote_in_text
+from schema.migrations import migrate
 from schema.models import ClaimRecord
 
 GOLD_DIR = Path(__file__).parent / "gold"
@@ -56,15 +57,20 @@ def norm_fig(f: str | None) -> str | None:
 
 
 def load_gold(gold_dir: Path = GOLD_DIR) -> tuple[list[GoldEntry], dict[str, GoldSource]]:
-    entries = [GoldEntry.model_validate_json(l)
-               for p in sorted(gold_dir.glob("*.jsonl")) for l in p.read_text().splitlines() if l.strip()]
+    entries = []
+    for p in sorted(gold_dir.glob("claims*.jsonl")):
+        for line in p.read_text().splitlines():
+            if line.strip():
+                raw = json.loads(line)
+                raw["record"] = migrate(raw["record"]).model_dump(mode="json")
+                entries.append(GoldEntry.model_validate(raw))
     srcs_path = gold_dir / "sources.json"
     srcs = [GoldSource.model_validate(s) for s in json.loads(srcs_path.read_text())] if srcs_path.exists() else []
     return entries, {s.source_key: s for s in srcs}
 
 
 def load_jsonl(path: Path) -> list[ClaimRecord]:
-    return [ClaimRecord.model_validate_json(l) for l in path.read_text().splitlines() if l.strip()]
+    return [migrate(json.loads(l)) for l in path.read_text().splitlines() if l.strip()]
 
 
 def is_match(pred: ClaimRecord, g: GoldEntry) -> bool:

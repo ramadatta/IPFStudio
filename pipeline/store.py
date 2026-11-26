@@ -13,6 +13,7 @@ from pathlib import Path
 import duckdb
 
 from pipeline.retrieve import ROOT
+from schema.migrations import migrate
 from schema.models import ClaimRecord
 
 EVIDENCE = ROOT / "data" / "evidence.jsonl"
@@ -23,7 +24,7 @@ EXPORTS = ROOT / "data" / "exports"
 def load_records(path: Path = EVIDENCE) -> list[ClaimRecord]:
     if not path.exists():
         return []
-    return [ClaimRecord.model_validate_json(l) for l in path.read_text().splitlines() if l.strip()]
+    return [migrate(json.loads(l)) for l in path.read_text().splitlines() if l.strip()]
 
 
 def build(path: Path = EVIDENCE, db: Path = DB) -> duckdb.DuckDBPyConnection:

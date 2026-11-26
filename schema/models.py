@@ -18,7 +18,7 @@ from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, Field, HttpUrl, model_validator
 
-SCHEMA_VERSION = "1.1.0"
+SCHEMA_VERSION = "1.2.0"
 
 
 class Strict(BaseModel):
@@ -40,6 +40,7 @@ EvidenceClass = Literal[
 ]
 Species = Literal["human", "mouse", "rat", "in_vitro_human", "other"]
 SourceAccess = Literal["full_text_oa", "abstract_only", "preprint", "press_release"]
+CaptureMethod = Literal["api", "http_fetch", "manual"]
 VerificationStatus = Literal["verified", "unverified", "failed", "conflicting"]
 
 PMID_RE = r"^\d{1,9}$"
@@ -53,6 +54,29 @@ MAX_QUOTE_WORDS = 25
 # --------------------------------------------------------------------------- #
 # Source and provenance
 # --------------------------------------------------------------------------- #
+def _check_capture(where: str, method: str | None, captured_on, sha: str | None, path: str | None) -> None:
+    if method == "manual" and not (captured_on and sha and path):
+        raise ValueError(f"{where}: manual capture requires captured_on, content_sha256 and raw_cache_path")
+
+
+class SourceCopy(Strict):
+    """Another copy of the same document (e.g. a newswire reprint). Corroboration only:
+    the claim cites the parent Source, never a copy."""
+
+    url: HttpUrl
+    publisher: str | None = None
+    raw_cache_path: str
+    content_sha256: str = Field(pattern=SHA256_RE)
+    capture_method: CaptureMethod
+    captured_on: date | None = None
+
+    @model_validator(mode="after")
+    def _capture(self) -> "SourceCopy":
+        _check_capture(f"copy {self.url}", self.capture_method, self.captured_on,
+                       self.content_sha256, self.raw_cache_path)
+        return self
+
+
 class Source(Strict):
     pmid: str | None = Field(None, pattern=PMID_RE)
     pmcid: str | None = Field(None, pattern=PMCID_RE)
@@ -67,9 +91,18 @@ class Source(Strict):
     retracted: bool | None = None         # None = not checked
     raw_cache_path: str | None = None     # data/raw/... : the bytes the verifier re-read
     content_sha256: str | None = Field(None, pattern=SHA256_RE)
+    capture_method: CaptureMethod | None = None   # how raw_cache_path was obtained
+    captured_on: date | None = None               # required for manual captures
+    corroborated_by: list[SourceCopy] = []
 
     def has_identifier(self) -> bool:
         return bool(self.pmid or self.doi or self.url)
+
+    @model_validator(mode="after")
+    def _capture(self) -> "Source":
+        _check_capture("source", self.capture_method, self.captured_on,
+                       self.content_sha256, self.raw_cache_path)
+        return self
 
 
 class Provenance(Strict):
@@ -237,7 +270,7 @@ def _gene_case_ok(label: str, species: str) -> bool:
 # The spine
 # --------------------------------------------------------------------------- #
 class ClaimRecord(Strict):
-    schema_version: Literal["1.1.0"] = SCHEMA_VERSION
+    schema_version: Literal["1.2.0"] = SCHEMA_VERSION
     claim_id: str = Field(pattern=r"^[a-z0-9]+(-[a-z0-9]+)*$")
     statement: str = Field(min_length=1)
     entities: list[Entity] = Field(min_length=1)

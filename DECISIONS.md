@@ -45,13 +45,11 @@ the model that actually served each response.
 **No precision/recall in the README until the gold set has ≥ 50 claims.** A
 number computed over 3 claims is noise.
 
-## CLAUDE.md is now out of date on
+## CLAUDE.md sync
 
-- the `cohort_n` shape (see above);
-- the fields `verification_reason`, `extraction_run_id`, `verification_run_id`,
-  `schema_version`, and `source.{pmcid, publisher, published_on, retracted,
-  raw_cache_path, content_sha256}`;
-- the entity type `protein_complex`.
+~~CLAUDE.md is out of date~~. Resolved on 2026-11-27: CLAUDE.md now documents the
+current schema, and `tests/test_claude_md.py` fails if a field or the version drifts.
+CLAUDE.md states the rules; this file records why each one changed.
 
 ## 2026-11-26: Schema v1.1.0, adding `CohortArm.n_samples`
 
@@ -105,3 +103,21 @@ independent IPF tissues" fit neither integer field. They stay verbatim in
   (b) identifier disagrees with API metadata, (c) wrong figure label on a
   matched claim, (d) a claim attributed to an exhaustive source that doesn't
   contain it.
+
+## 2026-11-27: Schema v1.2.0, provenance of the bytes themselves
+
+- `Source.capture_method` (`api | http_fetch | manual`) and `captured_on`. Pliant's IR
+  page blocks automated clients, and we don't spoof a user agent. The user will
+  capture it from a browser instead. A `manual` capture must carry
+  `captured_on`, `content_sha256` and `raw_cache_path`.
+- `Source.corroborated_by: [SourceCopy]`. Newswire reprints of a release are kept
+  as corroboration only. The claim cites the sponsor's own page. Reprints are
+  never cited and never stand in for the original.
+- The user asked for CLAUDE.md "at 1.1.0". By the time it was updated, the
+  manual-capture fields had already moved the schema to 1.2.0, so CLAUDE.md
+  documents 1.2.0.
+- All JSONL loaders (verify, store, eval) now run `schema.migrations.migrate`, so
+  older records upgrade on load instead of failing.
+- Scoring uses only `human_reviewed` gold entries (see the CLAUDE.md
+  Measurement section). Gold derived by a model from the pipeline's own cached
+  text is circular.

@@ -283,6 +283,36 @@
     "Source": {
       "additionalProperties": false,
       "properties": {
+        "capture_method": {
+          "anyOf": [
+            {
+              "enum": [
+                "api",
+                "http_fetch",
+                "manual"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Capture Method"
+        },
+        "captured_on": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Captured On"
+        },
         "content_sha256": {
           "anyOf": [
             {
@@ -295,6 +325,14 @@
           ],
           "default": null,
           "title": "Content Sha256"
+        },
+        "corroborated_by": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/SourceCopy"
+          },
+          "title": "Corroborated By",
+          "type": "array"
         },
         "doi": {
           "anyOf": [
@@ -452,9 +490,73 @@
       },
       "title": "Source",
       "type": "object"
+    },
+    "SourceCopy": {
+      "additionalProperties": false,
+      "description": "Another copy of the same document (e.g. a newswire reprint). Corroboration only:\nthe claim cites the parent Source, never a copy.",
+      "properties": {
+        "capture_method": {
+          "enum": [
+            "api",
+            "http_fetch",
+            "manual"
+          ],
+          "title": "Capture Method",
+          "type": "string"
+        },
+        "captured_on": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Captured On"
+        },
+        "content_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Content Sha256",
+          "type": "string"
+        },
+        "publisher": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Publisher"
+        },
+        "raw_cache_path": {
+          "title": "Raw Cache Path",
+          "type": "string"
+        },
+        "url": {
+          "format": "uri",
+          "maxLength": 2083,
+          "minLength": 1,
+          "title": "Url",
+          "type": "string"
+        }
+      },
+      "required": [
+        "url",
+        "raw_cache_path",
+        "content_sha256",
+        "capture_method"
+      ],
+      "title": "SourceCopy",
+      "type": "object"
     }
   },
-  "$id": "ipfstudio/ClaimRecord/1.1.0",
+  "$id": "ipfstudio/ClaimRecord/1.2.0",
   "additionalProperties": false,
   "properties": {
     "assay": {
@@ -623,8 +725,8 @@
       "title": "Result"
     },
     "schema_version": {
-      "const": "1.1.0",
-      "default": "1.1.0",
+      "const": "1.2.0",
+      "default": "1.2.0",
       "title": "Schema Version",
       "type": "string"
     },

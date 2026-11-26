@@ -14,8 +14,15 @@ def _v100_to_v110(raw: dict) -> dict:
     return raw
 
 
+def _v110_to_v120(raw: dict) -> dict:
+    # Additive: Source.capture_method, captured_on, corroborated_by (all optional).
+    # capture_method is left unset rather than guessed for older records.
+    return raw
+
+
 MIGRATIONS: dict[str, tuple[str, Callable[[dict], dict]]] = {
     "1.0.0": ("1.1.0", _v100_to_v110),
+    "1.1.0": ("1.2.0", _v110_to_v120),
 }
 
 

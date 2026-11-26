@@ -37,6 +37,7 @@ from pathlib import Path
 from pipeline import llm as L
 from pipeline.retrieve import ROOT, RetrievalError
 from pipeline.text import SourceText, load_paper_text, load_url_text, quote_in_text
+from schema.migrations import migrate
 from schema.models import ClaimRecord, MAX_QUOTE_WORDS
 
 EVIDENCE = ROOT / "data" / "evidence.jsonl"
@@ -213,7 +214,7 @@ def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(prog="pipeline.verify")
     ap.add_argument("drafts", type=Path)
     a = ap.parse_args(argv)
-    drafts = [ClaimRecord.model_validate_json(l) for l in a.drafts.read_text().splitlines() if l.strip()]
+    drafts = [migrate(json.loads(l)) for l in a.drafts.read_text().splitlines() if l.strip()]
     res = run(drafts, L.AnthropicLLM())
     m = res["manifest"]
     print(f"{m['run_id']}: {m['counts']} -> data/evidence.jsonl")
