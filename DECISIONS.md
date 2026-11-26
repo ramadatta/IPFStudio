@@ -1,0 +1,54 @@
+# Design decisions
+
+Decisions that refine or depart from CLAUDE.md. Each one says what changed and why.
+
+## 2026-11-26: Schema v1.0.0
+
+**What "verified" means.** It means FIDELITY: someone re-read the retrieved bytes
+and they say what the claim says. It says nothing about source QUALITY, which
+`source_access` and `provenance.peer_reviewed` already carry. A verified record
+needs `supporting_quote` plus one of: `pmid`, `doi`, or `url` + `content_sha256` +
+`raw_cache_path`. Any source without a PMID must carry `content_sha256` so the
+verification can be reproduced.
+
+**`cohort_n` is a list of arms.** CLAUDE.md has `{disease, control}`. That shape
+can't represent two disease arms (Valenzi: IPF + SSc-ILD) or a disease
+comparator (Adams: COPD), and it has no field for cell counts. It is now
+`Cohort{arms: [CohortArm{label, role, n_subjects}], n_cells}` with
+`role ∈ {disease, comparator_disease, control}`.
+
+**`protein_complex` entity type.** αvβ6 is not a gene. Calling it ITGAV or ITGB6
+misattributes the claim. Member genes go on the registry entity.
+
+**Drug development status is not evidence.** A sponsor's decision to discontinue
+a programme says nothing about biology. It goes on the drug's
+`RegistryEntity.development_status` as a sourced field and appears on the
+Therapeutics view, never in the evidence ledger. Trial *numbers* from a press
+release are `clinical_outcome` with `source_access=press_release` and
+`peer_reviewed=false`. That combination is what marks them provisional; no
+separate evidence class is used.
+
+**Entity normalisation.** Claims point at a canonical registry id and keep the
+source's own wording in `source_label`. Synonyms (e.g. code name ↔ INN) are
+`EntityAlias` rows with `provisional=true` until a fetched page states the
+equivalence (`evidence_url` + `evidence_quote`).
+
+**Added fields:** `verification_reason`, `extraction_run_id`,
+`verification_run_id`, `schema_version`. A record whose two run ids match is
+rejected as self-verified.
+
+**Verifier model differs from extractor model.** When two runs of the same model
+agree, part of that agreement is shared style, which inflates precision. The
+pipeline refuses to run if both models are configured the same, and it records
+the model that actually served each response.
+
+**No precision/recall in the README until the gold set has ≥ 50 claims.** A
+number computed over 3 claims is noise.
+
+## CLAUDE.md is now out of date on
+
+- the `cohort_n` shape (see above);
+- the fields `verification_reason`, `extraction_run_id`, `verification_run_id`,
+  `schema_version`, and `source.{pmcid, publisher, published_on, retracted,
+  raw_cache_path, content_sha256}`;
+- the entity type `protein_complex`.

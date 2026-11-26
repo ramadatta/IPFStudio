@@ -1,0 +1,201 @@
+import json
+from datetime import date
+from pathlib import Path
+
+import pytest
+from pydantic import ValidationError
+
+from schema import export
+from schema.migrations import migrate
+from schema.models import (
+    ClaimRecord, CohortArm, EntityAlias, LabelMapping, RegistryEntity, DevelopmentStatus,
+)
+
+SHA = "a" * 64
+
+
+def base(**over):
+    rec = {
+        "claim_id": "test-claim",
+        "statement": "Test statement.",
+        "entities": [{"type": "gene", "id": "gene:ITGB6", "label": "ITGB6"}],
+        "relation": "expresses",
+        "direction": "up",
+        "evidence_class": "rna_expression",
+        "species": "human",
+        "provenance": {"peer_reviewed": True},
+        "source": {"pmid": "12345678"},
+        "source_access": "full_text_oa",
+    }
+    rec.update(over)
+    return rec
+
+
+def verified(**over):
+    rec = base(
+        supporting_quote="a short verbatim quote",
+        verification_status="verified",
+        verification_reason="quote found in cached full text",
+        verified_on=date(2026, 11, 26).isoformat(),
+        extraction_run_id="ext-1",
+        verification_run_id="ver-1",
+    )
+    rec.update(over)
+    return rec
+
+
+def test_minimal_unverified_ok():
+    ClaimRecord.model_validate(base())
+
+
+def test_verified_ok():
+    ClaimRecord.model_validate(verified())
+
+
+@pytest.mark.parametrize("field", ["supporting_quote"])
+def test_verified_requires_quote(field):
+    with pytest.raises(ValidationError, match="supporting_quote"):
+        ClaimRecord.model_validate(verified(**{field: None}))
+
+
+def test_verified_without_pmid_or_doi_needs_url_sha_and_cache():
+    src = {"url": "https://example.org/pr"}
+    with pytest.raises(ValidationError):
+        ClaimRecord.model_validate(verified(source=src, source_access="press_release"))
+    with pytest.raises(ValidationError):
+        ClaimRecord.model_validate(
+            verified(source={**src, "content_sha256": SHA}, source_access="press_release")
+        )
+    ClaimRecord.model_validate(
+        verified(
+            source={**src, "content_sha256": SHA, "raw_cache_path": "data/raw/url/x.html"},
+            source_access="press_release",
+        )
+    )
+
+
+def test_verified_doi_only_still_needs_sha():
+    with pytest.raises(ValidationError, match="content_sha256"):
+        ClaimRecord.model_validate(verified(source={"doi": "10.1000/xyz"}))
+    ClaimRecord.model_validate(verified(source={"doi": "10.1000/xyz", "content_sha256": SHA}))
+
+
+def test_source_needs_an_identifier():
+    with pytest.raises(ValidationError, match="identifier|pmid, doi, url"):
+        ClaimRecord.model_validate(base(source={"journal": "X"}))
+
+
+def test_non_unverified_status_needs_reason():
+    with pytest.raises(ValidationError, match="verification_reason"):
+        ClaimRecord.model_validate(base(verification_status="failed"))
+
+
+def test_self_verification_rejected():
+    with pytest.raises(ValidationError, match="self-verified"):
+        ClaimRecord.model_validate(verified(verification_run_id="ext-1"))
+
+
+def test_quote_word_limit():
+    with pytest.raises(ValidationError, match="25 words"):
+        ClaimRecord.model_validate(base(supporting_quote=" ".join(["w"] * 26)))
+
+
+def test_found_via_cannot_be_source():
+    with pytest.raises(ValidationError, match="found_via"):
+        ClaimRecord.model_validate(base(found_via="12345678"))
+
+
+@pytest.mark.parametrize(
+    "species,label,ok",
+    [
+        ("human", "ITGB6", True), ("human", "Itgb6", False), ("human", "C1orf112", True),
+        ("mouse", "Itgb6", True), ("mouse", "ITGB6", False), ("mouse", "H2", True),
+        ("in_vitro_human", "COL1A1", True),
+    ],
+)
+def test_gene_case_follows_species(species, label, ok):
+    rec = base(species=species, entities=[{"type": "gene", "id": f"gene:{label}", "label": label}])
+    if ok:
+        ClaimRecord.model_validate(rec)
+    else:
+        with pytest.raises(ValidationError, match="wrong case"):
+            ClaimRecord.model_validate(rec)
+
+
+def test_cohort_arm_roles():
+    for role in ("disease", "comparator_disease", "control"):
+        CohortArm(label="x", role=role, n_subjects=1)
+    with pytest.raises(ValidationError):
+        CohortArm(label="x", role="healthy")
+
+
+def test_removed_enum_values_rejected():
+    with pytest.raises(ValidationError):
+        ClaimRecord.model_validate(base(evidence_class="sponsor_disclosure"))
+    with pytest.raises(ValidationError):
+        ClaimRecord.model_validate(base(relation="development_discontinued"))
+
+
+def test_label_mapping_requires_cell_state_and_default_provisional():
+    lm = {"cell_state_id": "cs:aberrant-basaloid",
+          "atlas_labels": [{"atlas": "Habermann 2020", "label": "KRT5-/KRT17+"}]}
+    with pytest.raises(ValidationError, match="cell_state"):
+        ClaimRecord.model_validate(base(label_mapping=[lm]))
+    rec = ClaimRecord.model_validate(base(
+        entities=[{"type": "cell_state", "id": "cs:aberrant-basaloid", "label": "aberrant basaloid"}],
+        label_mapping=[lm],
+    ))
+    assert rec.label_mapping[0].provisional is True
+    with pytest.raises(ValidationError, match="equated_by_pmid"):
+        LabelMapping.model_validate({**lm, "provisional": False})
+
+
+def test_alias_non_provisional_needs_evidence():
+    with pytest.raises(ValidationError):
+        EntityAlias(alias="PLN-74809", provisional=False)
+    EntityAlias(alias="PLN-74809", provisional=False,
+                evidence_url="https://clinicaltrials.gov/study/NCT00000000",
+                evidence_quote="Drug: PLN-74809")
+
+
+def test_development_status_only_on_drug_and_follows_fidelity_rules():
+    ds = {"indication": "IPF", "status": "discontinued",
+          "source": {"url": "https://example.org/pr"}, "source_access": "press_release",
+          "supporting_quote": "q", "verification_status": "verified",
+          "verification_reason": "r"}
+    with pytest.raises(ValidationError):
+        DevelopmentStatus.model_validate(ds)  # no sha/cache for a URL-only source
+    ds["source"].update(content_sha256=SHA, raw_cache_path="data/raw/url/x.html")
+    RegistryEntity(id="drug:x", type="drug", label="x", development_status=[ds])
+    with pytest.raises(ValidationError, match="drug"):
+        RegistryEntity(id="gene:x", type="gene", label="X", development_status=[ds])
+
+
+def test_members_only_on_complex():
+    RegistryEntity(id="pc:avb6", type="protein_complex", label="αvβ6",
+                   members=["gene:ITGAV", "gene:ITGB6"])
+    with pytest.raises(ValidationError):
+        RegistryEntity(id="gene:ITGAV", type="gene", label="ITGAV", members=["x"])
+
+
+def test_extra_fields_forbidden():
+    with pytest.raises(ValidationError):
+        ClaimRecord.model_validate(base(made_up_field=1))
+
+
+# ---- migration tests -------------------------------------------------------
+FIXTURES = Path(__file__).parent / "fixtures"
+
+
+@pytest.mark.parametrize("path", sorted(FIXTURES.glob("schema_v*/*.json")), ids=lambda p: p.name)
+def test_old_fixtures_migrate(path):
+    migrate(json.loads(path.read_text()))
+
+
+def test_unknown_version_rejected():
+    with pytest.raises(ValueError, match="no migration"):
+        migrate({**base(), "schema_version": "0.0.1"})
+
+
+def test_committed_json_schema_is_current():
+    assert export.main(check=True) == 0, "run `uv run python -m schema.export`"

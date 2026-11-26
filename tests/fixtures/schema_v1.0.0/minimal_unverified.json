@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0.0",
+  "claim_id": "fixture-minimal",
+  "statement": "Fixture claim used only by schema migration tests.",
+  "entities": [{"type": "gene", "id": "gene:FIXTURE1", "label": "FIXTURE1"}],
+  "relation": "expresses",
+  "direction": "n/a",
+  "evidence_class": "rna_expression",
+  "species": "human",
+  "provenance": {"peer_reviewed": true},
+  "source": {"url": "https://example.org/fixture"},
+  "source_access": "full_text_oa"
+}

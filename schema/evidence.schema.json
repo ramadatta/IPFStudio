@@ -1,0 +1,734 @@
+{
+  "$defs": {
+    "AtlasLabel": {
+      "additionalProperties": false,
+      "properties": {
+        "atlas": {
+          "title": "Atlas",
+          "type": "string"
+        },
+        "atlas_pmid": {
+          "anyOf": [
+            {
+              "pattern": "^\\d{1,9}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Atlas Pmid"
+        },
+        "label": {
+          "title": "Label",
+          "type": "string"
+        }
+      },
+      "required": [
+        "atlas",
+        "label"
+      ],
+      "title": "AtlasLabel",
+      "type": "object"
+    },
+    "Cohort": {
+      "additionalProperties": false,
+      "properties": {
+        "arms": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/CohortArm"
+          },
+          "title": "Arms",
+          "type": "array"
+        },
+        "n_cells": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "N Cells"
+        }
+      },
+      "title": "Cohort",
+      "type": "object"
+    },
+    "CohortArm": {
+      "additionalProperties": false,
+      "properties": {
+        "label": {
+          "title": "Label",
+          "type": "string"
+        },
+        "n_subjects": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "N Subjects"
+        },
+        "role": {
+          "enum": [
+            "disease",
+            "comparator_disease",
+            "control"
+          ],
+          "title": "Role",
+          "type": "string"
+        }
+      },
+      "required": [
+        "label",
+        "role"
+      ],
+      "title": "CohortArm",
+      "type": "object"
+    },
+    "Contested": {
+      "additionalProperties": false,
+      "properties": {
+        "disputing_sources": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Disputing Sources",
+          "type": "array"
+        },
+        "summary": {
+          "title": "Summary",
+          "type": "string"
+        }
+      },
+      "required": [
+        "summary",
+        "disputing_sources"
+      ],
+      "title": "Contested",
+      "type": "object"
+    },
+    "Entity": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "label": {
+          "minLength": 1,
+          "title": "Label",
+          "type": "string"
+        },
+        "source_label": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Label"
+        },
+        "type": {
+          "enum": [
+            "gene",
+            "cell_state",
+            "pathway",
+            "organ",
+            "drug",
+            "cohort",
+            "protein_complex"
+          ],
+          "title": "Type",
+          "type": "string"
+        }
+      },
+      "required": [
+        "type",
+        "id",
+        "label"
+      ],
+      "title": "Entity",
+      "type": "object"
+    },
+    "LabelMapping": {
+      "additionalProperties": false,
+      "properties": {
+        "atlas_labels": {
+          "items": {
+            "$ref": "#/$defs/AtlasLabel"
+          },
+          "minItems": 1,
+          "title": "Atlas Labels",
+          "type": "array"
+        },
+        "cell_state_id": {
+          "title": "Cell State Id",
+          "type": "string"
+        },
+        "equated_by_pmid": {
+          "anyOf": [
+            {
+              "pattern": "^\\d{1,9}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Equated By Pmid"
+        },
+        "provisional": {
+          "default": true,
+          "title": "Provisional",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "cell_state_id",
+        "atlas_labels"
+      ],
+      "title": "LabelMapping",
+      "type": "object"
+    },
+    "Provenance": {
+      "additionalProperties": false,
+      "description": "None means 'not retrieved'; an empty list/'none declared' string means checked.",
+      "properties": {
+        "author_coi": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Author Coi"
+        },
+        "funders": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Funders",
+          "type": "array"
+        },
+        "funding_statement": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Funding Statement"
+        },
+        "peer_reviewed": {
+          "title": "Peer Reviewed",
+          "type": "boolean"
+        },
+        "sponsor_affiliated": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Sponsor Affiliated"
+        }
+      },
+      "required": [
+        "peer_reviewed"
+      ],
+      "title": "Provenance",
+      "type": "object"
+    },
+    "Source": {
+      "additionalProperties": false,
+      "properties": {
+        "content_sha256": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Content Sha256"
+        },
+        "doi": {
+          "anyOf": [
+            {
+              "pattern": "^10\\.\\d{4,9}/\\S+$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Doi"
+        },
+        "figure": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Figure"
+        },
+        "first_author": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "First Author"
+        },
+        "journal": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Journal"
+        },
+        "pmcid": {
+          "anyOf": [
+            {
+              "pattern": "^PMC\\d+$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Pmcid"
+        },
+        "pmid": {
+          "anyOf": [
+            {
+              "pattern": "^\\d{1,9}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Pmid"
+        },
+        "published_on": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Published On"
+        },
+        "publisher": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Publisher"
+        },
+        "raw_cache_path": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Raw Cache Path"
+        },
+        "retracted": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Retracted"
+        },
+        "url": {
+          "anyOf": [
+            {
+              "format": "uri",
+              "maxLength": 2083,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Url"
+        },
+        "year": {
+          "anyOf": [
+            {
+              "maximum": 2100,
+              "minimum": 1900,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Year"
+        }
+      },
+      "title": "Source",
+      "type": "object"
+    }
+  },
+  "$id": "ipfstudio/ClaimRecord/1.0.0",
+  "additionalProperties": false,
+  "properties": {
+    "assay": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Assay"
+    },
+    "claim_id": {
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "title": "Claim Id",
+      "type": "string"
+    },
+    "cohort_n": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Cohort"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "comparator": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Comparator"
+    },
+    "contested": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Contested"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "dataset_accession": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Dataset Accession",
+      "type": "array"
+    },
+    "direction": {
+      "enum": [
+        "up",
+        "down",
+        "unchanged",
+        "n/a"
+      ],
+      "title": "Direction",
+      "type": "string"
+    },
+    "entities": {
+      "items": {
+        "$ref": "#/$defs/Entity"
+      },
+      "minItems": 1,
+      "title": "Entities",
+      "type": "array"
+    },
+    "evidence_class": {
+      "enum": [
+        "rna_expression",
+        "protein_in_tissue",
+        "spatial",
+        "inferred_signalling",
+        "perturbation_ex_vivo",
+        "perturbation_in_vivo",
+        "genetic_association",
+        "clinical_outcome"
+      ],
+      "title": "Evidence Class",
+      "type": "string"
+    },
+    "extraction_run_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Extraction Run Id"
+    },
+    "found_via": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Found Via"
+    },
+    "label_mapping": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/LabelMapping"
+      },
+      "title": "Label Mapping",
+      "type": "array"
+    },
+    "limitation": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Limitation"
+    },
+    "provenance": {
+      "$ref": "#/$defs/Provenance"
+    },
+    "relation": {
+      "enum": [
+        "expresses",
+        "activates",
+        "inhibits",
+        "correlates_with",
+        "differentiates_into",
+        "predicts",
+        "localizes_to",
+        "reduces",
+        "increases"
+      ],
+      "title": "Relation",
+      "type": "string"
+    },
+    "result": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Result"
+    },
+    "schema_version": {
+      "const": "1.0.0",
+      "default": "1.0.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "source": {
+      "$ref": "#/$defs/Source"
+    },
+    "source_access": {
+      "enum": [
+        "full_text_oa",
+        "abstract_only",
+        "preprint",
+        "press_release"
+      ],
+      "title": "Source Access",
+      "type": "string"
+    },
+    "species": {
+      "enum": [
+        "human",
+        "mouse",
+        "rat",
+        "in_vitro_human",
+        "other"
+      ],
+      "title": "Species",
+      "type": "string"
+    },
+    "statement": {
+      "minLength": 1,
+      "title": "Statement",
+      "type": "string"
+    },
+    "supporting_quote": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Supporting Quote"
+    },
+    "system": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "System"
+    },
+    "verification_reason": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Verification Reason"
+    },
+    "verification_run_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Verification Run Id"
+    },
+    "verification_status": {
+      "default": "unverified",
+      "enum": [
+        "verified",
+        "unverified",
+        "failed",
+        "conflicting"
+      ],
+      "title": "Verification Status",
+      "type": "string"
+    },
+    "verified_on": {
+      "anyOf": [
+        {
+          "format": "date",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Verified On"
+    }
+  },
+  "required": [
+    "claim_id",
+    "statement",
+    "entities",
+    "relation",
+    "direction",
+    "evidence_class",
+    "species",
+    "provenance",
+    "source",
+    "source_access"
+  ],
+  "title": "ClaimRecord",
+  "type": "object"
+}
