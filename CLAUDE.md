@@ -152,6 +152,18 @@ explicitly equate them. Do not silently unify names.
 
 ---
 
+### Raw cache policy
+
+`data/raw/` holds the exact bytes every claim was verified against, so it is committed.
+Source bytes go through **git-lfs** (`.gitattributes`); `*.meta.json` sidecars and
+`paper.json` manifests stay in plain git so provenance diffs stay readable.
+`tests/test_raw_cache_policy.py` enforces: <= 25 MB per file, <= 1 GB total, a meta sidecar
+for every cached file, and the known layout (`papers/ trials/ url/ search/`). Raising a cap is
+a decision for `DECISIONS.md`, not a quiet edit. Manual captures can never be re-fetched, so
+they must never be dropped from the cache.
+
+---
+
 ## Measurement (do not skip)
 
 A hand-curated **gold standard of >= 50 claims** lives in `/eval/gold/`. Every pipeline change

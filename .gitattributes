@@ -1,0 +1,5 @@
+# Raw source bytes are stored with git-lfs (size policy: see CLAUDE.md "Raw cache policy").
+data/raw/** filter=lfs diff=lfs merge=lfs -text
+# Metadata sidecars stay in plain git so provenance diffs are readable.
+data/raw/**/*.meta.json -filter -diff -merge text
+data/raw/**/paper.json -filter -diff -merge text

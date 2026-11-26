@@ -163,3 +163,16 @@ independent IPF tissues" fit neither integer field. They stay verbatim in
   real run had happened). (2) A session-wide guard in `tests/conftest.py` now
   fails the suite if any test modifies `data/`, gold, reports, the README or the
   schema.
+
+## 2026-11-27: Raw cache size policy
+
+- **What changed.** Source bytes in `data/raw/` move to git-lfs from now on. The
+  1.1 MB already in git history stays there, since rewriting history for that
+  isn't worth it. Sidecars and manifests stay in plain git.
+- **Caps** are enforced by a test: 25 MB per file, 1 GB total.
+- **Why not just stop committing raw bytes** and re-fetch by sha256? Manual
+  captures (the Pliant IR page) can't be re-fetched, and OA pages can change or
+  disappear. The cached bytes are the evidence that verification was run against.
+- **Caveat.** Any remote you push to must support LFS, and LFS storage on hosted
+  remotes is metered. Check the quota before the corpus grows past a few hundred
+  papers.
