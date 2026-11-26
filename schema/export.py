@@ -10,12 +10,13 @@ import json
 import sys
 from pathlib import Path
 
-from schema.models import SCHEMA_VERSION, ClaimRecord, RegistryEntity
+from schema.models import SCHEMA_VERSION, AliasAssertion, ClaimRecord, RegistryEntity
 
 OUT_DIR = Path(__file__).parent
 TARGETS = {
     "evidence.schema.json": ClaimRecord,
     "registry_entity.schema.json": RegistryEntity,
+    "alias_assertion.schema.json": AliasAssertion,
 }
 
 

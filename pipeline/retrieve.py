@@ -57,6 +57,10 @@ class CacheEntry:
     fetched_at: str
     status: int
     content_type: str | None
+    capture_method: str = "api"        # api | http_fetch | manual
+    captured_on: str | None = None     # ISO date, required for manual
+    label: str | None = None           # stable handle for manual captures
+    note: str | None = None
 
 
 def _rel(p: Path) -> str:
@@ -97,9 +101,11 @@ class Fetcher:
             time.sleep(wait)
         self._last[host] = time.monotonic()
 
-    def get(self, url: str, dest: Path, params: dict | None = None) -> CacheEntry:
-        if not self.refresh and (hit := read_cache(dest)):
-            return hit
+    def get(self, url: str, dest: Path, params: dict | None = None,
+            capture_method: str = "api") -> CacheEntry:
+        hit = read_cache(dest)
+        if hit and (not self.refresh or hit.capture_method == "manual"):
+            return hit  # a manual capture is never overwritten by a fetch
         host = urlparse(url).netloc
         self._throttle(host)
         try:
@@ -119,6 +125,7 @@ class Fetcher:
             fetched_at=datetime.now(timezone.utc).isoformat(timespec="seconds"),
             status=resp.status_code,
             content_type=resp.headers.get("content-type"),
+            capture_method=capture_method,
         )
         _meta_path(dest).write_text(json.dumps(asdict(entry), indent=2) + "\n")
         return entry
@@ -290,7 +297,49 @@ def fetch_url(url: str, fetcher: Fetcher | None = None) -> CacheEntry:
     if urlparse(url).scheme not in ("http", "https"):
         raise RetrievalError(f"refusing non-http url {url!r}")
     f = fetcher or Fetcher()
-    return f.get(url, url_cache_path(url))
+    return f.get(url, url_cache_path(url), capture_method="http_fetch")
+
+
+def register_manual(file: Path, url: str, captured_on: str, label: str, note: str | None = None) -> CacheEntry:
+    """Place a page saved from a browser into the cache as a `manual` capture.
+
+    Only the bytes are read. The file is never executed or parsed beyond a sanity check.
+    """
+    from datetime import date as _date
+
+    if urlparse(url).scheme not in ("http", "https"):
+        raise RetrievalError(f"refusing non-http url {url!r}")
+    _date.fromisoformat(captured_on)
+    if not re.fullmatch(r"[a-z0-9][a-z0-9-]{2,80}", label):
+        raise RetrievalError("label must be lowercase letters, digits and hyphens")
+    data = Path(file).read_bytes()
+    head = data[:2048].lstrip().lower()
+    if not (head.startswith(b"<!doctype html") or head.startswith(b"<html") or b"<html" in head):
+        raise RetrievalError("only HTML captures are supported (save the page as 'Webpage, HTML only')")
+    if (other := find_manual(label)) and other.url != url:
+        raise RetrievalError(f"label {label!r} already used for {other.url}")
+    dest = url_cache_path(url)
+    existing = read_cache(dest)
+    if existing and existing.capture_method == "manual" and existing.sha256 != hashlib.sha256(data).hexdigest():
+        raise RetrievalError(f"a different manual capture already exists at {existing.path}; remove it first")
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    dest.write_bytes(data)
+    entry = CacheEntry(
+        path=_rel(dest), url=url, sha256=hashlib.sha256(data).hexdigest(),
+        fetched_at=datetime.now(timezone.utc).isoformat(timespec="seconds"), status=200,
+        content_type="text/html", capture_method="manual", captured_on=captured_on,
+        label=label, note=note,
+    )
+    _meta_path(dest).write_text(json.dumps(asdict(entry), indent=2) + "\n")
+    return entry
+
+
+def find_manual(label: str) -> CacheEntry | None:
+    for meta in sorted((RAW / "url").glob("*/*.meta.json")):
+        d = json.loads(meta.read_text())
+        if d.get("capture_method") == "manual" and d.get("label") == label:
+            return CacheEntry(**d)
+    return None
 
 
 # --------------------------------------------------------------------------- #
@@ -302,7 +351,18 @@ def main(argv: list[str] | None = None) -> int:
     s = sub.add_parser("search"); s.add_argument("query"); s.add_argument("--max", type=int, default=25)
     t = sub.add_parser("trial"); t.add_argument("ncts", nargs="+")
     u = sub.add_parser("url"); u.add_argument("urls", nargs="+")
+    m = sub.add_parser("register-manual", help="add a browser-saved HTML page as a manual capture")
+    m.add_argument("file", type=Path); m.add_argument("--url", required=True)
+    m.add_argument("--captured-on", required=True, help="YYYY-MM-DD"); m.add_argument("--label", required=True)
+    m.add_argument("--note")
     a = ap.parse_args(argv)
+    if a.cmd == "register-manual":
+        try:
+            e = register_manual(a.file, a.url, a.captured_on, a.label, a.note)
+        except (RetrievalError, ValueError, OSError) as e:
+            print(f"FAILED: {e}", file=sys.stderr); return 1
+        print(f"{e.path}\t{e.sha256}\tmanual {e.captured_on}\t{e.label}")
+        return 0
     f = Fetcher(refresh=a.refresh)
     rc = 0
     if a.cmd == "paper":

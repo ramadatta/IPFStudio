@@ -227,3 +227,17 @@ def test_corroborating_copy_validated():
     with pytest.raises(ValidationError):
         ClaimRecord.model_validate(base(source={"pmid": "12345678",
                                                 "corroborated_by": [{**copy, "capture_method": "manual"}]}))
+
+
+def test_alias_assertion_verified_quote_must_name_both():
+    from schema.models import AliasAssertion
+    a = dict(alias_id="a-1", entity_type="drug", name="Bexotegrast", alias="PLN-74809",
+             source={"pmid": "38843105"}, source_access="full_text_oa",
+             supporting_quote="Bexotegrast (PLN-74809) is an oral drug",
+             verification_status="verified", verification_reason="r", verified_on="2026-11-27",
+             extraction_run_id="e", verification_run_id="v")
+    AliasAssertion.model_validate(a)
+    with pytest.raises(ValidationError, match="both names"):
+        AliasAssertion.model_validate({**a, "supporting_quote": "Bexotegrast is an oral drug"})
+    with pytest.raises(ValidationError, match="self-verified"):
+        AliasAssertion.model_validate({**a, "verification_run_id": "e"})

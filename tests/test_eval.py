@@ -15,6 +15,10 @@ def preds_from_gold(entries):
     return [g.record for g in entries]
 
 
+def reviewed(entries):
+    return [g.model_copy(update={"human_reviewed": True}) for g in entries]
+
+
 def test_gold_set_is_valid_and_flags_review_state(gold):
     entries, sources = gold
     assert len(entries) == 11
@@ -85,7 +89,7 @@ def test_before_after_split_uses_verification_status(gold):
                                      "verification_reason": "r", "verified_on": date.today(),
                                      "verification_run_id": "ver-x"})
                 for k, d in enumerate(drafts)]
-    r = metrics.evaluate(drafts, evidence, entries, sources)
+    r = metrics.evaluate(drafts, evidence, reviewed(entries), sources)
     assert r["before_verification"]["n_predictions"] == 11
     assert r["after_verification"]["n_predictions"] == 6
     assert r["metrics_reportable"] is False
@@ -93,10 +97,10 @@ def test_before_after_split_uses_verification_status(gold):
 
 def test_readme_withholds_metrics_below_50(gold, tmp_path):
     entries, sources = gold
-    report = metrics.evaluate(preds_from_gold(entries), None, entries, sources)
+    report = metrics.evaluate(preds_from_gold(entries), None, reviewed(entries), sources)
     block = metrics.readme_block(report, entries)
     assert "withheld" in block and "| precision" not in block
-    big = entries * 5  # 55 entries: table allowed
+    big = reviewed(entries) * 5  # 55 reviewed entries: table allowed
     report["after_verification"] = report["before_verification"]
     assert "| precision" in metrics.readme_block(report, big)
     readme = tmp_path / "README.md"
@@ -104,3 +108,56 @@ def test_readme_withholds_metrics_below_50(gold, tmp_path):
     metrics.write_readme(block, readme)
     metrics.write_readme(block, readme)
     assert readme.read_text().count(metrics.README_START) == 1
+
+
+def test_unreviewed_gold_is_never_scored(gold):
+    entries, sources = gold
+    r = metrics.evaluate(preds_from_gold(entries), None, entries, sources)
+    assert r["before_verification"] is None and r["withheld_reason"]
+    assert r["gold_human_reviewed"] == 0 and r["metrics_reportable"] is False
+    # 55 unreviewed entries still do not unlock the README table
+    assert "| precision" not in metrics.readme_block(r, entries * 5)
+
+
+# ---- alias scoring ---------------------------------------------------------------
+def _alias(name, alias, pmid="38843105"):
+    from schema.models import AliasAssertion
+    return AliasAssertion(alias_id=f"a-{abs(hash((name, alias)))}", entity_type="cohort", name=name, alias=alias,
+                          source={"pmid": pmid}, source_access="full_text_oa")
+
+
+def test_alias_scoring_groups_and_trap(gold):
+    _, sources = gold
+    g = [x.model_copy(update={"human_reviewed": True}) for x in metrics.load_gold_aliases()]
+    preds = [_alias("Bexotegrast", "PLN-74809"),
+             _alias("INTEGRIS-IPF", "PLN-74809-IPF-202"), _alias("PLN-74809-IPF-202", "NCT04396756"),
+             _alias("BEACON-IPF", "NCT06097260"),          # group only partly connected
+             _alias("PLN-74809", "PLN-74809-109")]          # the trap
+    s = metrics.score_aliases(preds, g, sources)
+    assert s["n_gold_groups_in_scope"] == 3
+    assert s["recall_groups"] == round(2 / 3, 4)
+    assert s["precision_exhaustive_sources"] == 0.8
+    assert s["false_pairs_on_exhaustive_sources"] == ["PLN-74809 = PLN-74809-109"]
+
+
+# ---- review freeze ---------------------------------------------------------------
+def test_reviewed_entries_are_frozen_and_changes_proposed(gold, tmp_path):
+    from eval.build_gold import write_preserving_reviews
+    entries, _ = gold
+    path = tmp_path / "claims.jsonl"
+    write_preserving_reviews(path, entries[:2], [])
+    lines = path.read_text().splitlines()
+    import json
+    first = json.loads(lines[0]); first["human_reviewed"] = True
+    path.write_text("\n".join([json.dumps(first), lines[1]]) + "\n")
+    # builder now produces a changed record for the reviewed entry
+    changed = entries[0].model_copy(update={"record": entries[0].record.model_copy(update={"statement": "Changed."})})
+    proposals = []
+    write_preserving_reviews(path, [changed, entries[1]], proposals)
+    kept = json.loads(path.read_text().splitlines()[0])
+    assert kept["human_reviewed"] is True and kept["record"]["statement"] != "Changed."
+    assert proposals and proposals[0]["changed_fields"] == ["record.statement"]
+    # unchanged rebuild proposes nothing and keeps the flag
+    proposals = []
+    write_preserving_reviews(path, entries[:2], proposals)
+    assert proposals == [] and json.loads(path.read_text().splitlines()[0])["human_reviewed"] is True

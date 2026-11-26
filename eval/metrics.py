@@ -33,11 +33,11 @@ from collections import Counter
 from datetime import date
 from pathlib import Path
 
-from eval.gold_schema import GoldEntry, GoldSource
+from eval.gold_schema import GoldAlias, GoldEntry, GoldSource
 from pipeline.retrieve import ROOT, RetrievalError, load_paper
 from pipeline.text import load_paper_text, load_url_text, normalise, quote_in_text
 from schema.migrations import migrate
-from schema.models import ClaimRecord
+from schema.models import AliasAssertion, ClaimRecord
 
 GOLD_DIR = Path(__file__).parent / "gold"
 REPORTS = Path(__file__).parent / "reports"
@@ -188,35 +188,105 @@ def score(preds: list[ClaimRecord], gold: list[GoldEntry], sources: dict[str, Go
     }
 
 
+def load_gold_aliases(gold_dir: Path = GOLD_DIR) -> list[GoldAlias]:
+    return [GoldAlias.model_validate_json(l)
+            for p in sorted(gold_dir.glob("aliases*.jsonl")) for l in p.read_text().splitlines() if l.strip()]
+
+
+def load_aliases(path: Path) -> list[AliasAssertion]:
+    if not path.exists():
+        return []
+    return [AliasAssertion.model_validate_json(l) for l in path.read_text().splitlines() if l.strip()]
+
+
+def alias_source_key(x) -> str:
+    return f"pmid:{x.source.pmid}" if x.source.pmid else f"url:{x.source.url}"
+
+
+def score_aliases(preds: list[AliasAssertion], gold: list[GoldAlias], sources: dict[str, GoldSource],
+                  processed: set[str] | None = None) -> dict:
+    """A predicted pair is correct when both names fall in one gold group from the same source.
+    A gold group is recalled when the correct predicted pairs connect all of its names."""
+    processed = set(processed or ()) | {alias_source_key(p) for p in preds}
+    scope = [g for g in gold if alias_source_key(g) in processed]
+    tp_preds, recalled = set(), 0
+    for g in scope:
+        names = {normalise(n) for n in g.names}
+        parent = {n: n for n in names}
+
+        def find(x):
+            while parent[x] != x:
+                x = parent[x]
+            return x
+
+        for i, p in enumerate(preds):
+            a, b = normalise(p.name), normalise(p.alias)
+            if alias_source_key(p) == alias_source_key(g) and a in names and b in names and a != b:
+                tp_preds.add(i)
+                parent[find(a)] = find(b)
+        if len({find(n) for n in names}) == 1:
+            recalled += 1
+    exh = [i for i, p in enumerate(preds)
+           if sources.get(alias_source_key(p)) and sources[alias_source_key(p)].aliases_exhaustive]
+    ratio = lambda a, b: round(a / b, 4) if b else None
+    return {
+        "n_predicted_pairs": len(preds),
+        "n_gold_groups_in_scope": len(scope),
+        "recall_groups": ratio(recalled, len(scope)),
+        "precision_exhaustive_sources": ratio(sum(i in tp_preds for i in exh), len(exh)),
+        "false_pairs_on_exhaustive_sources": [f"{preds[i].name} = {preds[i].alias}" for i in exh if i not in tp_preds],
+    }
+
+
 def evaluate(drafts: list[ClaimRecord], evidence: list[ClaimRecord] | None,
              gold: list[GoldEntry], sources: dict[str, GoldSource],
-             processed: set[str] | None = None) -> dict:
+             processed: set[str] | None = None,
+             pred_aliases: list[AliasAssertion] | None = None,
+             alias_evidence: list[AliasAssertion] | None = None,
+             gold_aliases: list[GoldAlias] | None = None) -> dict:
+    """Scores ONLY human-reviewed gold. Gold a model derived from the same cached text the
+    pipeline reads is circular, so unreviewed entries are reported as counts but never scored."""
+    reviewed = [g for g in gold if g.human_reviewed]
+    reviewed_aliases = [g for g in (gold_aliases or []) if g.human_reviewed]
     status = {r.claim_id: r for r in (evidence or [])}
     after = [status[d.claim_id] for d in drafts if d.claim_id in status and status[d.claim_id].verification_status == "verified"]
+    astatus = {a.alias_id: a for a in (alias_evidence or [])}
+    a_after = [astatus[a.alias_id] for a in (pred_aliases or [])
+               if a.alias_id in astatus and astatus[a.alias_id].verification_status == "verified"]
+    withheld = None if reviewed else "no human-reviewed gold claims; scoring would be circular"
     return {
         "date": date.today().isoformat(),
         "gold_size": len(gold),
-        "gold_human_reviewed": sum(g.human_reviewed for g in gold),
-        "metrics_reportable": len(gold) >= MIN_GOLD_FOR_METRICS,
+        "gold_human_reviewed": len(reviewed),
+        "gold_alias_groups": len(gold_aliases or []),
+        "gold_alias_groups_human_reviewed": len(reviewed_aliases),
+        "metrics_reportable": len(reviewed) >= MIN_GOLD_FOR_METRICS,
+        "withheld_reason": withheld,
         "processed_sources": sorted(set(processed or ()) | {source_key(d) for d in drafts}),
-        "before_verification": score(drafts, gold, sources, processed),
-        "after_verification": score(after, gold, sources, processed) if evidence is not None else None,
+        "n_drafts": len(drafts),
         "verification_status_counts": dict(Counter(status[d.claim_id].verification_status
                                                    for d in drafts if d.claim_id in status)),
+        "before_verification": score(drafts, reviewed, sources, processed) if reviewed else None,
+        "after_verification": score(after, reviewed, sources, processed) if reviewed and evidence is not None else None,
+        "aliases_before_verification": score_aliases(pred_aliases or [], reviewed_aliases, sources, processed)
+        if reviewed_aliases else None,
+        "aliases_after_verification": score_aliases(a_after, reviewed_aliases, sources, processed)
+        if reviewed_aliases and alias_evidence is not None else None,
     }
 
 
 def readme_block(report: dict | None, gold: list[GoldEntry]) -> str:
-    n = len(gold)
     reviewed = sum(g.human_reviewed for g in gold)
+    n = reviewed  # only reviewed entries count toward the threshold
     hard = Counter(h for g in gold for h in g.hard_cases)
     lines = [README_START, "", f"_Last updated: {date.today().isoformat()}_", "",
-             f"**Gold set:** {n} claims ({reviewed} human-reviewed). Hard cases: "
+             f"**Gold set:** {len(gold)} claims ({reviewed} human-reviewed). Hard cases: "
              + ", ".join(f"{k} × {v}" for k, v in sorted(hard.items())) + "."]
-    if n < MIN_GOLD_FOR_METRICS or report is None:
-        lines += ["", f"**Precision, recall and citation error rate are withheld** until the gold set "
-                      f"reaches {MIN_GOLD_FOR_METRICS} claims ({n}/{MIN_GOLD_FOR_METRICS}). A number "
-                      f"computed over {n} claims is noise."]
+    if n < MIN_GOLD_FOR_METRICS or report is None or not report.get("before_verification"):
+        lines += ["", f"**Precision, recall and citation error rate are withheld** until "
+                      f"{MIN_GOLD_FOR_METRICS} gold claims are human-reviewed ({n}/{MIN_GOLD_FOR_METRICS}). "
+                      "Unreviewed gold was derived from the same cached text the pipeline reads, so "
+                      "scoring against it would be circular; and a number over a handful of claims is noise."]
     else:
         b, a = report["before_verification"], report["after_verification"] or {}
         lines += ["", "| | before verification | after verification |", "|---|---|---|"]
@@ -258,14 +328,20 @@ def main(argv: list[str] | None = None) -> int:
             else:
                 print(f"warning: no run manifest for {p.name}; recall scope inferred from claims",
                       file=sys.stderr)
-        report = evaluate(drafts, evidence, gold, sources, processed)
+        pred_aliases = [x for p in a.drafts for x in load_aliases(p.with_name(p.stem + ".aliases.jsonl"))]
+        alias_ev_path = ROOT / "data" / "aliases.jsonl"
+        report = evaluate(drafts, evidence, gold, sources, processed, pred_aliases,
+                          load_aliases(alias_ev_path) if alias_ev_path.exists() else None,
+                          load_gold_aliases())
         REPORTS.mkdir(parents=True, exist_ok=True)
         out = REPORTS / f"{date.today().isoformat()}-{a.drafts[0].stem}.json"
         out.write_text(json.dumps(report, indent=2) + "\n")
         print(json.dumps({k: v for k, v in report.items()}, indent=2))
         print(f"\nreport written to {out.relative_to(ROOT)}")
     if not (report or {}).get("metrics_reportable", False):
-        print(f"\ngold set has {len(gold)} claims (< {MIN_GOLD_FOR_METRICS}): metrics are NOT reportable",
+        n_rev = sum(g.human_reviewed for g in gold)
+        print(f"\n{n_rev}/{len(gold)} gold claims human-reviewed (< {MIN_GOLD_FOR_METRICS}): metrics are NOT "
+              "reportable" + ("; precision/recall not computed at all (circular)" if not n_rev else ""),
               file=sys.stderr)
     if a.write_readme:
         write_readme(readme_block(report, gold))

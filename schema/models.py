@@ -334,3 +334,40 @@ class ClaimRecord(Strict):
                         f"{where}: label_mapping {m.cell_state_id!r} is not among the entities"
                     )
         return self
+
+
+# --------------------------------------------------------------------------- #
+# Alias assertions: "the document states X and Y name the same thing"
+# --------------------------------------------------------------------------- #
+class AliasAssertion(Strict):
+    """Extracted and verified like a claim. A registry alias may be non-provisional only
+    when a verified AliasAssertion (or a hand-checked equivalent) supports it."""
+
+    alias_id: str = Field(pattern=r"^[a-z0-9]+(-[a-z0-9]+)*$")
+    entity_type: EntityType
+    name: str = Field(min_length=1)
+    alias: str = Field(min_length=1)
+    resolved_entity_id: str | None = None
+    source: Source
+    source_access: SourceAccess
+    supporting_quote: str | None = None
+    verification_status: VerificationStatus = "unverified"
+    verification_reason: str | None = None
+    verified_on: date | None = None
+    extraction_run_id: str | None = None
+    verification_run_id: str | None = None
+
+    @model_validator(mode="after")
+    def _rules(self) -> "AliasAssertion":
+        where = self.alias_id
+        _check_fidelity(self.verification_status, self.supporting_quote, self.source,
+                        self.verification_reason, where)
+        if self.verification_status == "verified":
+            if not (self.verified_on and self.verification_run_id):
+                raise ValueError(f"{where}: verified requires verified_on and verification_run_id")
+            if self.verification_run_id == self.extraction_run_id:
+                raise ValueError(f"{where}: self-verified")
+            from_quote = self.supporting_quote.lower()
+            if self.name.lower() not in from_quote or self.alias.lower() not in from_quote:
+                raise ValueError(f"{where}: verified alias quote must contain both names")
+        return self

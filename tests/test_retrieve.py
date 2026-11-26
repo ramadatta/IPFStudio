@@ -86,3 +86,37 @@ def test_quote_matching_normalises_typography():
     assert quote_in_text("integrin αVβ6 – elevated", "Integrin αVβ6 - elevated here")
     assert not quote_in_text("", "anything")
     assert normalise("A  B") == "a b"
+
+
+HTML = b"<!DOCTYPE html><html><body>Pliant release text</body></html>"
+
+
+def test_register_manual_capture_and_never_overwritten(tmp_root, tmp_path):
+    f = tmp_path / "saved.html"
+    f.write_bytes(HTML)
+    url = "https://ir.example.com/release"
+    e = retrieve.register_manual(f, url, "2026-11-27", "example-release", note="saved from browser")
+    assert e.capture_method == "manual" and e.captured_on == "2026-11-27"
+    assert retrieve.find_manual("example-release").sha256 == e.sha256
+    # A refresh fetch must not clobber a manual capture, and must not even hit the network.
+    def boom(req):
+        raise AssertionError("network called")
+    fetcher = make_fetcher(boom)
+    fetcher.refresh = True
+    assert retrieve.fetch_url(url, fetcher).capture_method == "manual"
+
+
+def test_register_manual_rejects_non_html_and_conflicts(tmp_root, tmp_path):
+    pdf = tmp_path / "x.pdf"
+    pdf.write_bytes(b"%PDF-1.7 ...")
+    with pytest.raises(retrieve.RetrievalError, match="HTML"):
+        retrieve.register_manual(pdf, "https://ir.example.com/a", "2026-11-27", "lbl-a")
+    with pytest.raises(ValueError):
+        retrieve.register_manual(pdf, "https://ir.example.com/a", "27/11/2026", "lbl-a")
+    h = tmp_path / "a.html"; h.write_bytes(HTML)
+    retrieve.register_manual(h, "https://ir.example.com/a", "2026-11-27", "lbl-a")
+    with pytest.raises(retrieve.RetrievalError, match="already used"):
+        retrieve.register_manual(h, "https://ir.example.com/b", "2026-11-27", "lbl-a")
+    h.write_bytes(HTML.replace(b"text", b"edited"))
+    with pytest.raises(retrieve.RetrievalError, match="different manual capture"):
+        retrieve.register_manual(h, "https://ir.example.com/a", "2026-11-27", "lbl-a")

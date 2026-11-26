@@ -38,9 +38,10 @@ from pipeline import llm as L
 from pipeline.retrieve import ROOT, RetrievalError
 from pipeline.text import SourceText, load_paper_text, load_url_text, quote_in_text
 from schema.migrations import migrate
-from schema.models import ClaimRecord, MAX_QUOTE_WORDS
+from schema.models import AliasAssertion, ClaimRecord, MAX_QUOTE_WORDS
 
 EVIDENCE = ROOT / "data" / "evidence.jsonl"
+ALIASES = ROOT / "data" / "aliases.jsonl"
 RUNS = ROOT / "data" / "runs"
 
 SYSTEM = f"""You are an independent fact-checker for a biomedical evidence database. You will be \
@@ -210,14 +211,122 @@ def run(drafts: list[ClaimRecord], client: L.LLM, model: str | None = None,
     return {"manifest": manifest, "records": out}
 
 
+# --------------------------------------------------------------------------- #
+# Alias assertions
+# --------------------------------------------------------------------------- #
+ALIAS_SYSTEM = f"""You are an independent fact-checker. You will be given ONE document and TWO names. \
+Decide whether the document EXPLICITLY states that the two names refer to the same entity \
+(e.g. "Name (CODE)", "also known as", "formerly"). Context-based inference does not count. A study or \
+protocol code that merely contains a drug code is NOT the same entity as the drug.
+
+- "stated": the document explicitly equates them.
+- "not_stated": it does not (including when both appear but are never equated).
+- "contradicted": the document indicates they are different entities.
+
+Copy 1-3 VERBATIM spans (each at most {MAX_QUOTE_WORDS} words) that bear on your verdict."""
+
+ALIAS_SCHEMA = L.obj({
+    "verdict": L.enum(["stated", "not_stated", "contradicted"]),
+    "quotes": L.arr(L.STR),
+    "reason": L.STR,
+})
+
+
+def decide_alias(a: AliasAssertion, v: dict, text: str) -> tuple[str, str, str | None]:
+    from pipeline.text import normalise
+
+    located = [q for q in v.get("quotes", []) if len(q.split()) <= MAX_QUOTE_WORDS and quote_in_text(q, text)]
+    base = f"verifier verdict={v['verdict']}; {v.get('reason', '').strip()}"
+    if not located:
+        return "unverified", f"verifier quote(s) not found verbatim in cached source; {base}", None
+    if v["verdict"] == "not_stated":
+        return "failed", base, located[0]
+    if v["verdict"] == "contradicted":
+        return "conflicting", base, located[0]
+    both = [q for q in located if normalise(a.name) in normalise(q) and normalise(a.alias) in normalise(q)]
+    if not both:
+        return "unverified", f"no verifier quote contains both names; {base}", located[0]
+    return "verified", base, both[0]
+
+
+def verify_alias(a: AliasAssertion, client: L.LLM, model: str, run_id: str,
+                 forbidden_models: set[str]) -> tuple[AliasAssertion, dict]:
+    upd: dict = {"verification_run_id": run_id, "verified_on": None}
+    call: dict = {"alias_id": a.alias_id}
+    try:
+        src = load_source_text(a)  # same loader: uses source.pmid / source.url
+    except (FileNotFoundError, RetrievalError) as e:
+        upd.update(verification_status="unverified", verification_reason=f"source not available: {e}")
+        return AliasAssertion.model_validate({**a.model_dump(), **upd}), {**call, "error": str(e)}
+    if a.source.content_sha256 and src.sha256 != a.source.content_sha256:
+        upd.update(verification_status="unverified",
+                   verification_reason="cached source bytes changed since extraction (sha256 mismatch)")
+        return AliasAssertion.model_validate({**a.model_dump(), **upd}), {**call, "error": "sha mismatch"}
+    user = "Names to check:\n" + json.dumps({"entity_type": a.entity_type, "name_1": a.name, "name_2": a.alias},
+                                             ensure_ascii=False)
+    try:
+        res = client.complete_json(model=model, system=ALIAS_SYSTEM, user=user, schema=ALIAS_SCHEMA,
+                                   max_tokens=8000, cached_context=f"<document>\n{src.text}\n</document>")
+    except L.LLMError as e:
+        upd.update(verification_status="unverified", verification_reason=f"verifier error: {e}")
+        return AliasAssertion.model_validate({**a.model_dump(), **upd}), {**call, "error": str(e)}
+    call.update(served_model=res.served_model, verdict=res.data.get("verdict"))
+    if res.served_model in forbidden_models:
+        upd.update(verification_status="unverified",
+                   verification_reason=f"verifier was served by {res.served_model}, the extraction model")
+        return AliasAssertion.model_validate({**a.model_dump(), **upd}), call
+    status, reason, located = decide_alias(a, res.data, src.text)
+    upd.update(verification_status=status, verification_reason=reason)
+    if status == "verified":
+        upd["verified_on"] = date.today()
+        upd["supporting_quote"] = located  # contains both names, independently located
+    call["status"] = status
+    return AliasAssertion.model_validate({**a.model_dump(), **upd}), call
+
+
+def run_aliases(aliases: list[AliasAssertion], client: L.LLM, model: str | None = None,
+                run_id: str | None = None, write: bool = True) -> dict:
+    model = model or L.verify_model()
+    ext_models = _extraction_models({x.extraction_run_id for x in aliases if x.extraction_run_id})
+    for m in ext_models:
+        L.assert_models_differ(m, model)
+    run_id = run_id or f"ver-{datetime.now(timezone.utc):%Y%m%dT%H%M%S}-{uuid.uuid4().hex[:6]}"
+    out, calls = [], []
+    for a in aliases:
+        r, c = verify_alias(a, client, model, run_id, ext_models)
+        out.append(r)
+        calls.append(c)
+    if write:
+        existing: dict[str, str] = {}
+        if ALIASES.exists():
+            for line in ALIASES.read_text().splitlines():
+                if line.strip():
+                    existing[json.loads(line)["alias_id"]] = line
+        for r in out:
+            existing[r.alias_id] = r.model_dump_json()
+        ALIASES.write_text("".join(existing[k] + "\n" for k in sorted(existing)))
+    counts: dict[str, int] = {}
+    for r in out:
+        counts[r.verification_status] = counts.get(r.verification_status, 0) + 1
+    return {"records": out, "calls": calls, "counts": counts, "run_id": run_id}
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(prog="pipeline.verify")
     ap.add_argument("drafts", type=Path)
     a = ap.parse_args(argv)
     drafts = [migrate(json.loads(l)) for l in a.drafts.read_text().splitlines() if l.strip()]
-    res = run(drafts, L.AnthropicLLM())
+    client = L.AnthropicLLM()
+    res = run(drafts, client)
     m = res["manifest"]
     print(f"{m['run_id']}: {m['counts']} -> data/evidence.jsonl")
+    alias_path = a.drafts.with_name(a.drafts.stem + ".aliases.jsonl")
+    if alias_path.exists():
+        aliases = [AliasAssertion.model_validate_json(l) for l in alias_path.read_text().splitlines() if l.strip()]
+        ar = run_aliases(aliases, client, run_id=m["run_id"])
+        m["alias_counts"], m["alias_calls"] = ar["counts"], ar["calls"]
+        (RUNS / f"{m['run_id']}.json").write_text(json.dumps(m, indent=2, default=str) + "\n")
+        print(f"aliases: {ar['counts']} -> data/aliases.jsonl")
     return 0
 
 

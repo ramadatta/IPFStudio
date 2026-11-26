@@ -31,7 +31,7 @@ from pipeline import llm as L
 from pipeline.registry import Registry, slug
 from pipeline.retrieve import ROOT, load_paper
 from pipeline.text import SourceText, load_paper_text, load_url_text, normalise, quote_in_text
-from schema.models import ClaimRecord, MAX_QUOTE_WORDS
+from schema.models import AliasAssertion, ClaimRecord, MAX_QUOTE_WORDS
 
 DRAFTS = ROOT / "data" / "drafts"
 RUNS = ROOT / "data" / "runs"
@@ -70,6 +70,11 @@ For scRNA-seq measurements, the measured entities are genes even if the paper na
 - funding_statement and author_coi: copy verbatim from the document's funding and \
 competing-interest sections, or null if absent. Same values for every claim.
 - statement: one plain-language sentence, no hedging words.
+- stated_aliases: pairs of names that the document EXPLICITLY states refer to the same drug, \
+compound, trial/cohort, gene or cell state (e.g. "Drugname (CODE-123)", "TRIAL (PROTOCOL-ID; \
+NCT01234567)"). One pair per row. Do not infer equivalence from context; do not treat a study or \
+protocol code that merely contains a drug code (e.g. "CODE-123-109") as a drug alias. \
+supporting_quote: a verbatim span containing BOTH names.
 """
 
 ENTITY = L.obj({
@@ -107,6 +112,12 @@ OUTPUT_SCHEMA = L.obj({
     "funding_statement": L.nullable(L.STR),
     "author_coi": L.nullable(L.STR),
     "claims": L.arr(CLAIM),
+    "stated_aliases": L.arr(L.obj({
+        "entity_type": L.enum(["drug", "cohort", "gene", "cell_state", "protein_complex", "pathway", "organ"]),
+        "name": L.STR,
+        "alias": L.STR,
+        "supporting_quote": L.STR,
+    })),
 })
 
 
@@ -138,6 +149,7 @@ def paper_context(pmid: str) -> SourceContext:
             "year": rec.year, "first_author": first, "retracted": rec.retracted,
             "url": f"https://europepmc.org/article/MED/{rec.pmid}",
             "raw_cache_path": txt.raw_path, "content_sha256": txt.sha256,
+            "capture_method": "api",
         },
         source_access=rec.source_access if peer else "preprint",
         peer_reviewed=peer,
@@ -147,12 +159,20 @@ def paper_context(pmid: str) -> SourceContext:
     )
 
 
-def url_context(url: str, publisher: str | None = None) -> SourceContext:
+def url_context(url: str, publisher: str | None = None, copies: list[dict] | None = None,
+                published_on: str | None = None) -> SourceContext:
+    """`copies` are SourceCopy dicts (corroboration only, never cited)."""
+    from pipeline.retrieve import read_cache, url_cache_path
+
     txt = load_url_text(url)
+    meta = read_cache(url_cache_path(url))
     return SourceContext(
         text=txt,
-        source={"url": url, "publisher": publisher, "raw_cache_path": txt.raw_path,
-                "content_sha256": txt.sha256},
+        source={"url": url, "publisher": publisher, "published_on": published_on,
+                "raw_cache_path": txt.raw_path, "content_sha256": txt.sha256,
+                "capture_method": meta.capture_method if meta else None,
+                "captured_on": meta.captured_on if meta else None,
+                "corroborated_by": copies or None},
         source_access="press_release",
         peer_reviewed=False,
         key="url-" + hashlib.sha256(url.encode()).hexdigest()[:10],
@@ -288,15 +308,49 @@ def build_records(out: dict, ctx: SourceContext, registry: Registry, run_id: str
     return records, rejects
 
 
+def build_aliases(out: dict, ctx: SourceContext, registry: Registry, run_id: str
+                  ) -> tuple[list[AliasAssertion], list[dict]]:
+    text = ctx.text.text
+    aliases, rejects = [], []
+    source = {k: v for k, v in ctx.source.items() if v is not None}
+    for raw in out.get("stated_aliases") or []:
+        name, alias, q = raw["name"].strip(), raw["alias"].strip(), raw.get("supporting_quote")
+        notes = []
+        if not q or len(q.split()) > MAX_QUOTE_WORDS or not quote_in_text(q, text):
+            notes.append("alias quote not verbatim in source (or too long); emptied")
+            q = None
+        elif normalise(name) not in normalise(q) or normalise(alias) not in normalise(q):
+            notes.append("alias quote does not contain both names; emptied")
+            q = None
+        resolved = None
+        for n in (name, alias):
+            e = registry.resolve(raw["entity_type"], n, "human")
+            if not e.id.startswith(("unresolved:", "gene:")):
+                resolved = e.id
+                break
+        pair = "-".join(sorted([slug(name), slug(alias)]))
+        rec = AliasAssertion(
+            alias_id=f"{ctx.key}-alias-{pair}"[:120].strip("-"),
+            entity_type=raw["entity_type"], name=name, alias=alias, resolved_entity_id=resolved,
+            source=source, source_access=ctx.source_access, supporting_quote=q,
+            extraction_run_id=run_id,
+        )
+        aliases.append(rec)
+        if notes:
+            rejects.append({"alias_id": rec.alias_id, "kind": "alias_guard_notes", "notes": notes})
+    return aliases, rejects
+
+
 def run(contexts: list[SourceContext], client: L.LLM, model: str | None = None,
         registry: Registry | None = None, run_id: str | None = None, write: bool = True) -> dict:
     model = model or L.extract_model()
     registry = registry or Registry.load()
     run_id = run_id or f"ext-{datetime.now(timezone.utc):%Y%m%dT%H%M%S}-{uuid.uuid4().hex[:6]}"
-    all_records, all_rejects, calls = [], [], []
+    all_records, all_rejects, calls, all_aliases = [], [], [], []
     for ctx in contexts:
         user = (
-            f"Source metadata (from API; do not repeat in claims): {json.dumps(ctx.source)}\n\n"
+            "Source metadata (from API; do not repeat in claims): "
+            f"{json.dumps({k: v for k, v in ctx.source.items() if k != 'corroborated_by'}, default=str)}\n\n"
             f"<document>\n{ctx.text.text}\n</document>"
         )
         try:
@@ -306,26 +360,30 @@ def run(contexts: list[SourceContext], client: L.LLM, model: str | None = None,
             calls.append({"source": ctx.key, "source_key": ctx.source_key, "error": str(e)})
             continue
         recs, rej = build_records(res.data, ctx, registry, run_id)
+        als, arej = build_aliases(res.data, ctx, registry, run_id)
+        all_aliases += als
+        rej = rej + arej
         all_records += recs
         all_rejects += [{"source": ctx.key, **r} for r in rej]
         calls.append({"source": ctx.key, "source_key": ctx.source_key, "served_model": res.served_model, "request_id": res.request_id,
                       "input_tokens": res.input_tokens, "output_tokens": res.output_tokens,
-                      "n_claims": len(recs)})
+                      "n_claims": len(recs), "n_aliases": len(als)})
 
     manifest = {
         "run_id": run_id, "stage": "extract", "model": model,
         "served_models": sorted({c["served_model"] for c in calls if c.get("served_model")}),
         "prompt_sha256": hashlib.sha256((SYSTEM + json.dumps(OUTPUT_SCHEMA, sort_keys=True)).encode()).hexdigest(),
         "source_keys": [c.source_key for c in contexts], "calls": calls,
-        "n_records": len(all_records), "n_rejects": len(all_rejects),
+        "n_records": len(all_records), "n_aliases": len(all_aliases), "n_rejects": len(all_rejects),
     }
     if write:
         DRAFTS.mkdir(parents=True, exist_ok=True)
         RUNS.mkdir(parents=True, exist_ok=True)
         (DRAFTS / f"{run_id}.jsonl").write_text("".join(r.model_dump_json() + "\n" for r in all_records))
+        (DRAFTS / f"{run_id}.aliases.jsonl").write_text("".join(a.model_dump_json() + "\n" for a in all_aliases))
         (DRAFTS / f"{run_id}.rejects.jsonl").write_text("".join(json.dumps(r) + "\n" for r in all_rejects))
         (RUNS / f"{run_id}.json").write_text(json.dumps(manifest, indent=2) + "\n")
-    return {"manifest": manifest, "records": all_records, "rejects": all_rejects}
+    return {"manifest": manifest, "records": all_records, "rejects": all_rejects, "aliases": all_aliases}
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -333,8 +391,18 @@ def main(argv: list[str] | None = None) -> int:
     sub = ap.add_subparsers(dest="cmd", required=True)
     p = sub.add_parser("paper"); p.add_argument("pmids", nargs="+")
     u = sub.add_parser("url"); u.add_argument("urls", nargs="+"); u.add_argument("--publisher")
+    sub.add_parser("beacon", help="the BEACON-IPF release, from its chosen primary copy")
     a = ap.parse_args(argv)
-    ctxs = [paper_context(x) for x in a.pmids] if a.cmd == "paper" else [url_context(x, a.publisher) for x in a.urls]
+    if a.cmd == "paper":
+        ctxs = [paper_context(x) for x in a.pmids]
+    elif a.cmd == "url":
+        ctxs = [url_context(x, a.publisher) for x in a.urls]
+    else:
+        from pipeline import sources
+        b = sources.beacon()
+        if b.pending_manual_capture:
+            print("WARNING: Pliant IR manual capture not registered; using newswire reprint", file=sys.stderr)
+        ctxs = [url_context(b.url, b.publisher, b.copies, sources.BEACON_PUBLISHED_ON)]
     out = run(ctxs, L.AnthropicLLM())
     m = out["manifest"]
     print(f"{m['run_id']}: {m['n_records']} draft claims, {m['n_rejects']} rejects/notes "

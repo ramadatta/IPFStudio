@@ -9,12 +9,12 @@ from __future__ import annotations
 import json
 import sys
 
+from pipeline import sources
 from pipeline.registry import REGISTRY_PATH
 from pipeline.retrieve import ROOT, load_paper, read_cache, url_cache_path
 from pipeline.text import load_paper_text, load_url_text, quote_in_text
 from schema.models import RegistryEntity
 
-BEACON_URL = "https://www.biospace.com/press-releases/pliant-therapeutics-provides-update-on-beacon-ipf"
 
 
 def paper_alias(alias: str, pmid: str, quote: str) -> dict:
@@ -31,21 +31,26 @@ def paper_alias(alias: str, pmid: str, quote: str) -> dict:
     }
 
 
-def url_status(url: str, quote: str, **fields) -> dict:
+def url_status(chosen: "sources.ChosenSource", quote: str, published_on: str, **fields) -> dict:
+    url = chosen.url
     entry = read_cache(url_cache_path(url))
     txt = load_url_text(url)
     if not quote_in_text(quote, txt.text):
         raise SystemExit(f"status quote not found in {url}: {quote!r}")
-    publisher = fields.pop("publisher")
-    published_on = fields.pop("published_on")
+    for c in chosen.copies:
+        if not quote_in_text(quote, load_url_text(c["url"]).text):
+            raise SystemExit(f"corroborating copy {c['url']} lacks the status quote")
     return {
         **fields,
         "source": {
             "url": url,
-            "publisher": publisher,
+            "publisher": chosen.publisher,
             "published_on": published_on,
             "raw_cache_path": entry.path,
             "content_sha256": entry.sha256,
+            "capture_method": entry.capture_method,
+            "captured_on": entry.captured_on,
+            "corroborated_by": chosen.copies,
         },
         "source_access": "press_release",
         "supporting_quote": quote,
@@ -68,13 +73,12 @@ def seeds() -> list[dict]:
             ],
             "development_status": [
                 url_status(
-                    BEACON_URL,
+                    sources.beacon(),
                     "the Company has discontinued development of bexotegrast in idiopathic pulmonary fibrosis (IPF)",
+                    published_on=sources.BEACON_PUBLISHED_ON,
                     indication="idiopathic pulmonary fibrosis",
                     status="discontinued",
                     as_of="2025-06-27",
-                    publisher="Pliant Therapeutics, Inc. (GLOBE NEWSWIRE; copy hosted by BioSpace)",
-                    published_on="2025-06-27",
                 )
             ],
         },
@@ -90,13 +94,29 @@ def seeds() -> list[dict]:
         {"id": "drug:3g9", "type": "drug", "label": "3G9 (anti-αvβ6 antibody)",
          "aliases": [{"alias": "3G9", "provisional": True}]},
         {"id": "cohort:beacon-ipf", "type": "cohort", "label": "BEACON-IPF",
-         "aliases": [{"alias": "BEACON-IPF Phase 2b/3", "provisional": True}]},
+         "aliases": [
+             {"alias": "BEACON-IPF Phase 2b/3", "provisional": True},
+             paper_alias("PLN-74809-IPF-206", "38843105",
+                         "BEACON-IPF trial (PLN-74809-IPF-206; ClinicalTrials.gov: NCT06097260)"),
+             paper_alias("NCT06097260", "38843105",
+                         "BEACON-IPF trial (PLN-74809-IPF-206; ClinicalTrials.gov: NCT06097260)"),
+         ]},
+        {"id": "cohort:integris-ipf", "type": "cohort", "label": "INTEGRIS-IPF",
+         "aliases": [
+             paper_alias("PLN-74809-IPF-202", "38843105",
+                         "INTEGRIS-IPF (PLN-74809-IPF-202; ClinicalTrials.gov: NCT04396756)"),
+             paper_alias("NCT04396756", "38843105",
+                         "INTEGRIS-IPF (PLN-74809-IPF-202; ClinicalTrials.gov: NCT04396756)"),
+         ]},
         {"id": "organ:lung", "type": "organ", "label": "lung",
          "aliases": [{"alias": "lungs", "provisional": True}, {"alias": "pulmonary", "provisional": True}]},
     ]
 
 
 def main() -> int:
+    if sources.beacon().pending_manual_capture:
+        print(f"WARNING: manual capture {sources.BEACON_LABEL!r} not registered; BEACON status cites "
+              "a newswire reprint for now", file=sys.stderr)
     rows = [RegistryEntity.model_validate(s) for s in seeds()]
     REGISTRY_PATH.parent.mkdir(parents=True, exist_ok=True)
     REGISTRY_PATH.write_text("".join(r.model_dump_json(exclude_none=True) + "\n" for r in rows))

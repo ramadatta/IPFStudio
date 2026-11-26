@@ -14,15 +14,14 @@ import json
 import sys
 from pathlib import Path
 
-from eval.gold_schema import GoldEntry, GoldSource
+from eval.gold_schema import GoldAlias, GoldEntry, GoldSource
+from pipeline import sources as named_sources
 from pipeline.extract import build_records, paper_context, url_context
 from pipeline.registry import Registry
-from pipeline.text import quote_in_text
+from pipeline.text import load_paper_text, load_url_text, normalise, quote_in_text
 
 GOLD = Path(__file__).parent / "gold"
 CURATED_BY = "claude-opus-5-5 (from cached source text, 2026-11-26)"
-BEACON_URL = "https://www.biospace.com/press-releases/pliant-therapeutics-provides-update-on-beacon-ipf"
-BEACON_PUBLISHER = "Pliant Therapeutics, Inc. (GLOBE NEWSWIRE; copy hosted by BioSpace)"
 
 VALENZI_FUNDING = ("Research reported in this publication was supported by the National Institutes of "
                    "Health NIAMS 2P50AR060780 (RL) and NHLBI 2T32HL007563-31 (EV).")
@@ -67,8 +66,12 @@ def build_source(ctx, funding, coi, items, registry) -> list[GoldEntry]:
                 any("provisional alias" not in x for x in n.get("notes", []))]
     if problems or len(records) != len(items):
         raise SystemExit(f"gold build failed for {ctx.key}: {json.dumps(problems, indent=1)}")
+    copies = [load_url_text(c["url"]).text for c in (ctx.source.get("corroborated_by") or [])]
     entries = []
     for rec, (claim, match, meta) in zip(records, items):
+        for t in copies:
+            if rec.supporting_quote and not quote_in_text(rec.supporting_quote, t):
+                raise SystemExit(f"{rec.claim_id}: quote not present in a corroborating copy")
         ids = {e.id for e in rec.entities}
         missing = set(match) - ids
         if missing:
@@ -199,7 +202,8 @@ def decaris(reg) -> list[GoldEntry]:
 
 
 def beacon(reg) -> list[GoldEntry]:
-    ctx = url_context(BEACON_URL, BEACON_PUBLISHER)
+    b = named_sources.beacon()
+    ctx = url_context(b.url, b.publisher, b.copies, named_sources.BEACON_PUBLISHED_ON)
     common = dict(evidence_class="clinical_outcome", species="human",
                   system="BEACON-IPF randomized, double-blind, placebo-controlled Phase 2b/3 trial",
                   comparator="placebo", assay="RCT")
@@ -259,25 +263,113 @@ def beacon(reg) -> list[GoldEntry]:
     ], reg)
 
 
-SOURCES = [
-    GoldSource(source_key="pmid:33859634", exhaustive=False,
+def lancaster_aliases() -> list[GoldAlias]:
+    """Lancaster 2024 (INTEGRIS-IPF): the paper the bexotegrast alias rests on."""
+    ctx = paper_context("38843105")
+    text = ctx.text.text
+    source = {k: v for k, v in ctx.source.items() if v is not None}
+    groups = [
+        ("gold-alias-bexotegrast-pln74809", "drug", ["Bexotegrast", "PLN-74809"],
+         "Bexotegrast (PLN-74809) is an oral, once-daily, investigational drug",
+         "Basis of the registry alias drug:bexotegrast <- PLN-74809."),
+        ("gold-alias-integris-ipf", "cohort", ["INTEGRIS-IPF", "PLN-74809-IPF-202", "NCT04396756"],
+         "INTEGRIS-IPF (PLN-74809-IPF-202; ClinicalTrials.gov: NCT04396756)", None),
+        ("gold-alias-beacon-ipf", "cohort", ["BEACON-IPF", "PLN-74809-IPF-206", "NCT06097260"],
+         "BEACON-IPF trial (PLN-74809-IPF-206; ClinicalTrials.gov: NCT06097260)", None),
+    ]
+    out = []
+    for gid, etype, names, quote, note in groups:
+        if not quote_in_text(quote, text):
+            raise SystemExit(f"{gid}: quote not in cached Lancaster text")
+        missing = [n for n in names if normalise(n) not in normalise(quote)]
+        if missing:
+            raise SystemExit(f"{gid}: quote lacks {missing}")
+        out.append(GoldAlias(gold_id=gid, entity_type=etype, names=names, source=source,
+                             source_access=ctx.source_access, supporting_quote=quote,
+                             curated_by=CURATED_BY, note=note))
+    return out
+
+
+def sources_index() -> list[GoldSource]:
+    b = named_sources.beacon()
+    return [
+        GoldSource(source_key="pmid:33859634", exhaustive=False,
                scope="Only the αvβ6 / aberrant basaloid claim has been curated."),
-    GoldSource(source_key="pmid:34666752", exhaustive=False,
+        GoldSource(source_key="pmid:34666752", exhaustive=False,
                scope="Fig. 1A COL1A1 claims and the Fig. 4 in vivo collagen claim have been curated; "
                      "Figs 2, 3, 5, 6 have not."),
-    GoldSource(source_key=f"url:{BEACON_URL}", exhaustive=True,
-               scope="All IPF clinical-outcome findings in the release. Excludes the development decision "
-                     "(on the registry) and the PLN-101095 oncology programme (out of scope)."),
-]
+        GoldSource(source_key="pmid:38843105", exhaustive=False, aliases_exhaustive=True,
+                   scope="Aliases only: every explicitly stated drug and trial name equivalence. Study codes "
+                         "such as 'PLN-74809-109' are deliberately NOT aliases of the drug (extractor trap). "
+                         "No claims curated."),
+        GoldSource(source_key=f"url:{b.url}", exhaustive=True,
+                   scope="All IPF clinical-outcome findings in the release. Excludes the development decision "
+                         "(on the registry) and the PLN-101095 oncology programme (out of scope)."),
+    ]
+
+
+def _flatten(d, prefix=""):
+    if isinstance(d, dict):
+        out = {}
+        for k, v in d.items():
+            out.update(_flatten(v, f"{prefix}{k}."))
+        return out
+    return {prefix.rstrip("."): json.dumps(d, sort_keys=True, default=str)}
+
+
+def write_preserving_reviews(path: Path, entries: list, proposals: list[dict]) -> None:
+    """Human-reviewed entries are frozen. If the builder now produces something different
+    for a reviewed gold_id, the reviewed entry is kept and the new version is written to
+    proposed_changes.jsonl for a human to accept or reject."""
+    old: dict[str, dict] = {}
+    if path.exists():
+        for line in path.read_text().splitlines():
+            if line.strip():
+                d = json.loads(line)
+                old[d["gold_id"]] = d
+    lines, seen = [], set()
+    for e in entries:
+        new = json.loads(e.model_dump_json(exclude_none=True))
+        prev = old.get(e.gold_id)
+        seen.add(e.gold_id)
+        if prev and prev.get("human_reviewed"):
+            a = _flatten({k: v for k, v in prev.items() if k != "human_reviewed"})
+            b = _flatten({k: v for k, v in new.items() if k != "human_reviewed"})
+            if a != b:
+                changed = sorted(k for k in set(a) | set(b) if a.get(k) != b.get(k))
+                proposals.append({"gold_id": e.gold_id, "file": path.name, "changed_fields": changed,
+                                  "proposed": new})
+            lines.append(json.dumps(prev, ensure_ascii=False))
+        else:
+            lines.append(json.dumps(new, ensure_ascii=False))
+    for gid, prev in old.items():
+        if gid not in seen and prev.get("human_reviewed"):
+            proposals.append({"gold_id": gid, "file": path.name, "changed_fields": ["<builder no longer produces it>"],
+                              "proposed": None})
+            lines.append(json.dumps(prev, ensure_ascii=False))
+    path.write_text("".join(l + "\n" for l in lines))
 
 
 def main() -> int:
     reg = Registry.load()
+    if named_sources.beacon().pending_manual_capture:
+        print(f"WARNING: manual capture {named_sources.BEACON_LABEL!r} not registered; BEACON gold cites a "
+              "newswire reprint. Review the BEACON entries AFTER registering it.", file=sys.stderr)
     entries = valenzi(reg) + decaris(reg) + beacon(reg)
+    aliases = lancaster_aliases()
     GOLD.mkdir(parents=True, exist_ok=True)
-    (GOLD / "claims.jsonl").write_text("".join(e.model_dump_json(exclude_none=True) + "\n" for e in entries))
-    (GOLD / "sources.json").write_text(json.dumps([s.model_dump() for s in SOURCES], indent=2) + "\n")
-    print(f"wrote {len(entries)} gold claims to eval/gold/claims.jsonl")
+    proposals: list[dict] = []
+    write_preserving_reviews(GOLD / "claims.jsonl", entries, proposals)
+    write_preserving_reviews(GOLD / "aliases.jsonl", aliases, proposals)
+    (GOLD / "sources.json").write_text(json.dumps([s.model_dump() for s in sources_index()], indent=2) + "\n")
+    prop = GOLD / "proposed_changes.jsonl"
+    if proposals:
+        prop.write_text("".join(json.dumps(p, ensure_ascii=False) + "\n" for p in proposals))
+        print(f"{len(proposals)} reviewed entr(ies) would change; see {prop.relative_to(GOLD.parent.parent)}",
+              file=sys.stderr)
+    elif prop.exists():
+        prop.unlink()
+    print(f"gold: {len(entries)} claims, {len(aliases)} alias groups")
     return 0
 
 

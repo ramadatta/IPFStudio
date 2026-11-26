@@ -121,3 +121,27 @@ independent IPF tissues" fit neither integer field. They stay verbatim in
 - Scoring uses only `human_reviewed` gold entries (see the CLAUDE.md
   Measurement section). Gold derived by a model from the pipeline's own cached
   text is circular.
+
+## 2026-11-27: Manual capture, alias gold, review freeze
+
+- **BEACON primary source.** Pliant's IR page, once you register it with
+  `pipeline.retrieve register-manual ... --label pliant-beacon-ipf-2025-06-27`, becomes
+  the source automatically (`pipeline/sources.py`). The newswire reprints then move
+  into `corroborated_by`. Each gold quote and the registry status quote must also
+  appear in every corroborating copy, or the build aborts. A refresh never overwrites
+  a manual capture.
+- **What "add Lancaster to gold" meant here.** The alias is an equivalence ("X is
+  Y"), which a ClaimRecord can't express. Aliases became their own extracted and
+  verified record (`AliasAssertion`), scored against gold *groups*. Lancaster states
+  three: the drug, INTEGRIS-IPF and BEACON-IPF (each with protocol code and NCT ID).
+  Its alias gold is exhaustive, and it includes a trap: the study code
+  "PLN-74809-109" is not a drug alias. No Lancaster *claims* (INTEGRIS-IPF outcomes)
+  are in gold yet.
+- **Reviewed gold is frozen.** `build_gold` never overwrites an entry with
+  `human_reviewed: true`. If it would produce something different, it keeps the
+  reviewed entry and writes the new version, with the changed fields, to
+  `eval/gold/proposed_changes.jsonl`.
+- **Scoring uses reviewed gold only.** With zero reviewed entries, `eval.metrics`
+  computes no precision or recall at all, only counts.
+- **Registry trial aliases** (PLN-74809-IPF-202/206, both NCT IDs) take Lancaster as
+  their evidence. `cohort:integris-ipf` was added.

@@ -2,16 +2,25 @@
   {
     "source_key": "pmid:33859634",
     "exhaustive": false,
+    "aliases_exhaustive": false,
     "scope": "Only the \u03b1v\u03b26 / aberrant basaloid claim has been curated."
   },
   {
     "source_key": "pmid:34666752",
     "exhaustive": false,
+    "aliases_exhaustive": false,
     "scope": "Fig. 1A COL1A1 claims and the Fig. 4 in vivo collagen claim have been curated; Figs 2, 3, 5, 6 have not."
+  },
+  {
+    "source_key": "pmid:38843105",
+    "exhaustive": false,
+    "aliases_exhaustive": true,
+    "scope": "Aliases only: every explicitly stated drug and trial name equivalence. Study codes such as 'PLN-74809-109' are deliberately NOT aliases of the drug (extractor trap). No claims curated."
   },
   {
     "source_key": "url:https://www.biospace.com/press-releases/pliant-therapeutics-provides-update-on-beacon-ipf",
     "exhaustive": true,
+    "aliases_exhaustive": false,
     "scope": "All IPF clinical-outcome findings in the release. Excludes the development decision (on the registry) and the PLN-101095 oncology programme (out of scope)."
   }
 ]

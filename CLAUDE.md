@@ -114,6 +114,18 @@ stay `provisional` until a fetched source states the equivalence. A drug's devel
 status (e.g. "discontinued in IPF") is a sourced field on the registry entity, not an
 evidence claim: it is not evidence about biology.
 
+Equivalences a source states ("Bexotegrast (PLN-74809)") are extracted and verified as
+**alias assertions**, a separate table from claims (`data/aliases.jsonl`), and scored against
+gold alias groups in `eval/gold/aliases.jsonl`:
+
+```
+AliasAssertion      {alias_id, entity_type, name, alias, resolved_entity_id, source,
+                     source_access, supporting_quote, verification_status,
+                     verification_reason, verified_on, extraction_run_id,
+                     verification_run_id}
+                    verified => the supporting quote contains both names
+```
+
 ### Cell-state label harmonization
 
 Adams, Habermann, Tsukui and Valenzi use different names for overlapping populations. Always

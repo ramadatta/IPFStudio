@@ -1,0 +1,419 @@
+{
+  "$defs": {
+    "Source": {
+      "additionalProperties": false,
+      "properties": {
+        "capture_method": {
+          "anyOf": [
+            {
+              "enum": [
+                "api",
+                "http_fetch",
+                "manual"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Capture Method"
+        },
+        "captured_on": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Captured On"
+        },
+        "content_sha256": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Content Sha256"
+        },
+        "corroborated_by": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/SourceCopy"
+          },
+          "title": "Corroborated By",
+          "type": "array"
+        },
+        "doi": {
+          "anyOf": [
+            {
+              "pattern": "^10\\.\\d{4,9}/\\S+$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Doi"
+        },
+        "figure": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Figure"
+        },
+        "first_author": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "First Author"
+        },
+        "journal": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Journal"
+        },
+        "pmcid": {
+          "anyOf": [
+            {
+              "pattern": "^PMC\\d+$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Pmcid"
+        },
+        "pmid": {
+          "anyOf": [
+            {
+              "pattern": "^\\d{1,9}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Pmid"
+        },
+        "published_on": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Published On"
+        },
+        "publisher": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Publisher"
+        },
+        "raw_cache_path": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Raw Cache Path"
+        },
+        "retracted": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Retracted"
+        },
+        "url": {
+          "anyOf": [
+            {
+              "format": "uri",
+              "maxLength": 2083,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Url"
+        },
+        "year": {
+          "anyOf": [
+            {
+              "maximum": 2100,
+              "minimum": 1900,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Year"
+        }
+      },
+      "title": "Source",
+      "type": "object"
+    },
+    "SourceCopy": {
+      "additionalProperties": false,
+      "description": "Another copy of the same document (e.g. a newswire reprint). Corroboration only:\nthe claim cites the parent Source, never a copy.",
+      "properties": {
+        "capture_method": {
+          "enum": [
+            "api",
+            "http_fetch",
+            "manual"
+          ],
+          "title": "Capture Method",
+          "type": "string"
+        },
+        "captured_on": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Captured On"
+        },
+        "content_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Content Sha256",
+          "type": "string"
+        },
+        "publisher": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Publisher"
+        },
+        "raw_cache_path": {
+          "title": "Raw Cache Path",
+          "type": "string"
+        },
+        "url": {
+          "format": "uri",
+          "maxLength": 2083,
+          "minLength": 1,
+          "title": "Url",
+          "type": "string"
+        }
+      },
+      "required": [
+        "url",
+        "raw_cache_path",
+        "content_sha256",
+        "capture_method"
+      ],
+      "title": "SourceCopy",
+      "type": "object"
+    }
+  },
+  "$id": "ipfstudio/AliasAssertion/1.2.0",
+  "additionalProperties": false,
+  "description": "Extracted and verified like a claim. A registry alias may be non-provisional only\nwhen a verified AliasAssertion (or a hand-checked equivalent) supports it.",
+  "properties": {
+    "alias": {
+      "minLength": 1,
+      "title": "Alias",
+      "type": "string"
+    },
+    "alias_id": {
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "title": "Alias Id",
+      "type": "string"
+    },
+    "entity_type": {
+      "enum": [
+        "gene",
+        "cell_state",
+        "pathway",
+        "organ",
+        "drug",
+        "cohort",
+        "protein_complex"
+      ],
+      "title": "Entity Type",
+      "type": "string"
+    },
+    "extraction_run_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Extraction Run Id"
+    },
+    "name": {
+      "minLength": 1,
+      "title": "Name",
+      "type": "string"
+    },
+    "resolved_entity_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Resolved Entity Id"
+    },
+    "source": {
+      "$ref": "#/$defs/Source"
+    },
+    "source_access": {
+      "enum": [
+        "full_text_oa",
+        "abstract_only",
+        "preprint",
+        "press_release"
+      ],
+      "title": "Source Access",
+      "type": "string"
+    },
+    "supporting_quote": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Supporting Quote"
+    },
+    "verification_reason": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Verification Reason"
+    },
+    "verification_run_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Verification Run Id"
+    },
+    "verification_status": {
+      "default": "unverified",
+      "enum": [
+        "verified",
+        "unverified",
+        "failed",
+        "conflicting"
+      ],
+      "title": "Verification Status",
+      "type": "string"
+    },
+    "verified_on": {
+      "anyOf": [
+        {
+          "format": "date",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Verified On"
+    }
+  },
+  "required": [
+    "alias_id",
+    "entity_type",
+    "name",
+    "alias",
+    "source",
+    "source_access"
+  ],
+  "title": "AliasAssertion",
+  "type": "object"
+}
