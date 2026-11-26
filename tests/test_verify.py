@@ -3,10 +3,10 @@ import json
 import pytest
 
 from pipeline import extract, verify
-from pipeline.llm import LLMError, LLMRefusal
+from pipeline.llm import CallStats, LLMError, LLMRefusal, ModelSpec, ParseFailure
 from pipeline.registry import Registry
-from tests.fakes import FakeLLM
-from tests.test_extract import PMID, claim, output
+from tests.fakes import EXT, VER, FakeLLM, RoutedFakeLLM
+from tests.test_extract import PMID, PROV, claim, output
 
 GOOD_QUOTE = "did not significantly reduce COL1A1 mRNA expression in PCLSs from the same individuals"
 SUPPORT_QUOTE = "significantly reduced collagen type I alpha I (COL1A1) mRNA expression by 54% and 39%, respectively"
@@ -15,7 +15,7 @@ SUPPORT_QUOTE = "significantly reduced collagen type I alpha I (COL1A1) mRNA exp
 @pytest.fixture(scope="module")
 def draft():
     ctx = extract.paper_context(PMID)
-    out = extract.run([ctx], FakeLLM([output(claim())]), model="test-extractor",
+    out = extract.run([ctx], RoutedFakeLLM({"results/1": output(claim()), "funding_coi": PROV}), EXT,
                       registry=Registry.load(), run_id="ext-test", write=False)
     return out["records"][0]
 
@@ -28,51 +28,69 @@ def verdict(**over):
     return v
 
 
-def run(draft, *responses, served=None):
+def run(draft, *responses, served=None, model=VER):
     fake = FakeLLM(responses, served_model=served)
-    res = verify.run([draft], fake, model="test-verifier", run_id="ver-test", write=False)
-    return res["records"][0], fake
+    res = verify.run([draft], fake, model, run_id="ver-test", write=False)
+    return res["records"][0], fake, res["manifest"]
 
 
 # ---- the separation ------------------------------------------------------------
 def test_verifier_never_sees_extraction_fields(draft):
-    _, fake = run(draft, verdict())
-    prompt = fake.prompts[0]
-    shown = prompt["user"] + prompt["system"]
-    for leaked in [draft.supporting_quote, draft.result, draft.limitation, draft.source.figure,
-                   draft.comparator, draft.system, "ext-test", "test-extractor"]:
+    _, fake, _ = run(draft, verdict())
+    p = fake.prompts[0]
+    shown = p["user"] + p["system"] + (p["cached_context"] or "")
+    # the document legitimately contains the quote text; what must not leak is the extraction
+    for leaked in [draft.result, draft.limitation, draft.comparator, draft.system, draft.supporting_quote_chunk,
+                   "ext-test", EXT.id]:
         assert leaked and leaked not in shown, f"leaked into verifier prompt: {leaked!r}"
-    card = json.loads(prompt["user"].split("Claim to check:\n", 1)[1])
+    card = json.loads(p["user"].split("Claim to check:\n", 1)[1])
     assert set(card) == set(verify.CARD_FIELDS) | {"entities"}
-    # The document is supplied, but as a separate cached block, not as the extraction.
-    assert "54%" in prompt["cached_context"]
+    assert "supporting_quote" not in p["user"]
 
 
-def test_same_model_refused(draft, monkeypatch, tmp_path):
-    monkeypatch.setattr(verify, "RUNS", tmp_path)
-    (tmp_path / "ext-test.json").write_text(json.dumps({"model": "m1", "served_models": ["m1"]}))
-    with pytest.raises(LLMError, match="must differ"):
-        verify.run([draft], FakeLLM([verdict()]), model="m1", write=False)
+def test_chunks_chosen_from_card_not_from_extraction_chunk(draft):
+    moved = draft.model_copy(update={"supporting_quote_chunk": "discussion/1#bogus"})
+    _, f1, _ = run(draft, verdict())
+    _, f2, _ = run(moved, verdict())
+    assert f1.prompts[0]["cached_context"] == f2.prompts[0]["cached_context"]
+    assert 'id="funding_coi' not in f1.prompts[0]["cached_context"]
 
 
-def test_served_model_equal_to_extractor_is_unverified(draft, monkeypatch, tmp_path):
-    monkeypatch.setattr(verify, "RUNS", tmp_path)
-    (tmp_path / "ext-test.json").write_text(json.dumps({"model": "m1", "served_models": ["m1"]}))
-    fake = FakeLLM([verdict()], served_model="m1")
-    rec = verify.run([draft], fake, model="m2", write=False)["records"][0]
+def test_not_found_widens_to_next_window(draft, monkeypatch):
+    monkeypatch.setenv("IPF_VERIFY_CONTEXT_CHARS", "9000")
+    rec, fake, _ = run(draft, verdict(verdict="not_found"), verdict(verdict="not_found"), verdict())
+    assert len(fake.prompts) == 3 and rec.verification_status == "verified"
+    assert len(rec.verification_chunks) >= 3
+
+
+def test_records_verification_model(draft):
+    rec, _, _ = run(draft, verdict())
+    assert rec.verification_model.id == VER.id and rec.verification_model.family == "fam-b"
+
+
+@pytest.mark.parametrize("bad,match", [
+    (ModelSpec("verify", "fake", EXT.id, "fam-z"), "is the extraction model"),
+    (ModelSpec("verify", "fake", "fam-a-small", "FAM-A"), "same family"),
+])
+def test_same_model_or_family_refused(draft, bad, match):
+    with pytest.raises(LLMError, match=match):
+        verify.run([draft], FakeLLM([verdict()]), bad, write=False)
+
+
+def test_served_model_equal_to_extractor_is_unverified(draft):
+    rec, _, _ = run(draft, verdict(), served=EXT.id)
     assert rec.verification_status == "unverified" and "extraction model" in rec.verification_reason
 
 
 # ---- status mapping ------------------------------------------------------------
 def test_supported_with_located_quote_is_verified(draft):
-    rec, _ = run(draft, verdict())
-    assert rec.verification_status == "verified"
-    assert rec.verified_on and rec.verification_run_id == "ver-test"
+    rec, _, _ = run(draft, verdict())
+    assert rec.verification_status == "verified" and rec.verified_on and rec.verification_run_id == "ver-test"
     assert rec.supporting_quote == draft.supporting_quote
 
 
 def test_invented_verifier_quote_is_unverified(draft):
-    rec, _ = run(draft, verdict(quotes=["PLN-74809 cured fibrosis"]))
+    rec, _, _ = run(draft, verdict(quotes=["PLN-74809 cured fibrosis"]))
     assert rec.verification_status == "unverified" and "not found verbatim" in rec.verification_reason
 
 
@@ -85,32 +103,38 @@ def test_invented_verifier_quote_is_unverified(draft):
     ({"direction_in_source": "unchanged"}, "conflicting"),
 ])
 def test_status_mapping(draft, over, status):
-    rec, _ = run(draft, verdict(**over))
+    rec, _, _ = run(draft, verdict(**over))
     assert rec.verification_status == status and rec.verification_reason
 
 
-def test_refusal_is_unverified_not_dropped(draft):
-    rec, _ = run(draft, LLMRefusal("model refused (category=bio)"))
-    assert rec.verification_status == "unverified" and "refused" in rec.verification_reason
+def test_refusal_and_parse_failure_are_unverified_and_counted(draft):
+    rec, _, m = run(draft, LLMRefusal("content filter"))
+    assert rec.verification_status == "unverified" and "refusal" in rec.verification_reason
+    assert m["parse_metrics"]["refusals"] == 1
+    pf = ParseFailure("x", CallStats(attempts=3, parse_failures=3), ["junk"] * 3)
+    rec, _, m = run(draft, pf)
+    assert rec.verification_status == "unverified" and "unparseable after 3 attempts" in rec.verification_reason
+    assert m["parse_metrics"]["calls_failed_after_retries"] == 1 and m["parse_metrics"]["parse_failures"] == 3
 
 
 def test_retracted_source_never_verified(draft):
     d = draft.model_copy(update={"source": draft.source.model_copy(update={"retracted": True})})
-    rec, _ = run(d, verdict())
+    rec, _, _ = run(d, verdict())
     assert rec.verification_status == "conflicting" and "retracted" in rec.verification_reason
 
 
 def test_changed_source_bytes_are_unverified(draft):
     d = draft.model_copy(update={"source": draft.source.model_copy(update={"content_sha256": "0" * 64})})
-    rec, fake = run(d, verdict())
+    rec, fake, _ = run(d, verdict())
     assert rec.verification_status == "unverified" and "sha256" in rec.verification_reason
-    assert fake.prompts == []  # never asked the model
+    assert fake.prompts == []
 
 
 def test_missing_extractor_quote_filled_from_verifier(draft):
-    d = draft.model_copy(update={"supporting_quote": None})
-    rec, _ = run(d, verdict())
+    d = draft.model_copy(update={"supporting_quote": None, "supporting_quote_chunk": None})
+    rec, _, _ = run(d, verdict())
     assert rec.verification_status == "verified" and rec.supporting_quote == SUPPORT_QUOTE
+    assert rec.supporting_quote_chunk.startswith("results/1#")
 
 
 def test_merge_replaces_by_claim_id(draft, tmp_path):

@@ -8,8 +8,8 @@ from eval import metrics
 from pipeline import extract, run_report, verify
 from pipeline.llm import LLMRefusal
 from pipeline.registry import Registry
-from tests.fakes import FakeLLM
-from tests.test_extract import claim, output
+from tests.fakes import EXT, VER, FakeLLM, RoutedFakeLLM
+from tests.test_extract import PROV, claim, output
 
 
 @pytest.fixture
@@ -30,14 +30,15 @@ def test_full_cycle(paths, monkeypatch):
                  entities=[{"type": "drug", "source_label": "3G9"}, {"type": "gene", "source_label": "COL1A1"}],
                  direction="unchanged", result=None,
                  supporting_quote="did not significantly reduce COL1A1 mRNA expression in PCLSs from the same individuals")
-    ext = extract.run([ctx], FakeLLM([output(claim(), null)]), model="opus-x", registry=Registry.load())
+    ext = extract.run([ctx], RoutedFakeLLM({"results/1": output(claim(), null), "funding_coi": PROV}), EXT,
+                      registry=Registry.load())
     run_id = ext["manifest"]["run_id"]
     assert ext["manifest"]["source_keys"] == ["pmid:34666752"]
 
     good = {"verdict": "supported", "quotes": ["significantly reduced collagen type I alpha I (COL1A1) mRNA expression by 54%"],
             "location": None, "species_in_source": "human", "direction_in_source": "down",
             "is_own_data": True, "reason": "ok"}
-    ver = verify.run(ext["records"], FakeLLM([good, LLMRefusal("model refused (category=bio)")]), model="sonnet-x")
+    ver = verify.run(ext["records"], FakeLLM([good, LLMRefusal("content filter on fam-b-verifier")]), VER)
     statuses = sorted(r.verification_status for r in ver["records"])
     assert statuses == ["unverified", "verified"]
 
@@ -45,7 +46,7 @@ def test_full_cycle(paths, monkeypatch):
     monkeypatch.setattr(run_report, "ROOT", paths)
     (paths / "data" / "evidence.jsonl").write_text(verify.EVIDENCE.read_text())
     md = run_report.build(run_id, ver["manifest"]["run_id"])
-    assert "verified: **1**" in md and "refusal: bio" in md
+    assert "verified: **1**" in md and "refusal" in md
 
     entries, sources = metrics.load_gold()
     r = metrics.evaluate(ext["records"], ver["records"], entries, sources, {"pmid:34666752"})

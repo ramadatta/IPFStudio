@@ -23,6 +23,9 @@ DRAFTS = ROOT / "data" / "drafts"
 # (bucket, regex over the reason text); first match wins
 REASON_BUCKETS = [
     ("refusal", r"model refused \(category=([^)]*)\)"),
+    ("refusal: content filter", r"content filter|content_filter"),
+    ("refusal: refusal text", r"refusal text"),
+    ("verifier output unparseable (after retries)", r"unparseable after"),
     ("verifier served by extraction model", r"served by .* the extraction model"),
     ("source bytes changed (sha256)", r"sha256 mismatch"),
     ("source not available", r"source not available"),
@@ -44,7 +47,9 @@ def bucket(reason: str | None) -> str:
     for name, pat in REASON_BUCKETS:
         m = re.search(pat, reason)
         if m:
-            return f"refusal: {m.group(1) or 'uncategorised'}" if name == "refusal" else name
+            if name == "refusal":
+                return f"refusal: {m.group(1) or 'uncategorised'}"
+            return name
     return "other"
 
 
@@ -60,15 +65,44 @@ def build(ext_run: str, ver_run: str | None) -> str:
     evidence = {r["claim_id"]: r for r in load_jsonl(ROOT / "data" / "evidence.jsonl")}
     alias_ev = {r["alias_id"]: r for r in load_jsonl(ROOT / "data" / "aliases.jsonl")}
 
+    def mref(m):
+        return f"`{m.get('id')}` (family {m.get('family')}, {m.get('provider')})" if isinstance(m, dict) else f"`{m}`"
+
+    vm = json.loads((RUNS / f"{ver_run}.json").read_text()) if ver_run and (RUNS / f"{ver_run}.json").exists() else {}
     L = [f"# Run report: {ext_run}", ""]
-    L += [f"- extraction model: `{ext_m.get('model')}` (served: {', '.join(ext_m.get('served_models', [])) or 'n/a'})"]
-    if ver_run and (RUNS / f"{ver_run}.json").exists():
-        vm = json.loads((RUNS / f"{ver_run}.json").read_text())
-        L += [f"- verification model: `{vm.get('model')}` (served: {', '.join(vm.get('served_models', [])) or 'n/a'})"]
-    L += ["", "## Extraction", "", "| source | drafts | aliases | error |", "|---|---|---|---|"]
+    L += [f"- extraction model: {mref(ext_m.get('model'))}; complete: {ext_m.get('complete')}"]
+    if vm:
+        L += [f"- verification model: {mref(vm.get('model'))}"]
+        if vm.get("audit"):
+            L += [f"- audit model: {mref(vm['audit'].get('audit_model'))}"]
+
+    def parse_table(title, pm):
+        if not pm:
+            return []
+        keys = ["calls", "calls_with_any_parse_or_schema_failure", "calls_failed_after_retries", "parse_failures",
+                "schema_failures", "refusals", "refusal_texts", "other_errors", "attempts", "cache_hits",
+                "rate_limit_waits", "waited_seconds", "parse_failure_rate", "final_parse_failure_rate"]
+        return ["", f"### Parse metrics: {title}", "", "| metric | value |", "|---|---|"] + \
+               [f"| {k} | {pm.get(k)} |" for k in keys]
+
+    L += ["", "## Extraction", "", "| source | section | task | claims | aliases | attempts | error |",
+          "|---|---|---|---|---|---|---|"]
     for c in ext_m.get("calls", []):
-        L.append(f"| {c.get('source_key') or c.get('source')} | {c.get('n_claims', 0)} | {c.get('n_aliases', 0)} | "
-                 f"{bucket(c['error']) + ': ' + c['error'] if c.get('error') else ''} |")
+        st = c.get("stats") or {}
+        L.append(f"| {c.get('source_key') or c.get('source')} | {c.get('chunk_id', '')} | {c.get('task', '')} | "
+                 f"{c.get('n_claims', '')} | {c.get('n_aliases', '')} | {st.get('attempts', '')} | "
+                 f"{(c.get('error_kind') or '') + (': ' + c['error'][:120] if c.get('error') else '')} |")
+    L += parse_table("extraction", ext_m.get("parse_metrics"))
+    L += parse_table("verification (claims)", vm.get("parse_metrics"))
+    L += parse_table("verification (aliases)", vm.get("alias_parse_metrics"))
+    if vm.get("audit"):
+        au = vm["audit"]
+        L += ["", "## Routine verifier audit", "",
+              f"n={au.get('n')}, disagreement rate **{au.get('disagreement_rate')}**; "
+              f"primary verified but audit not: {au.get('primary_verified_audit_not')}; "
+              f"primary not verified but audit verified: {au.get('primary_not_verified_audit_verified')}",
+              "", f"matrix: `{au.get('matrix_primary_to_audit')}`", f"full report: `{au.get('report')}`"]
+        L += parse_table("audit", au.get("parse_metrics"))
     kinds = Counter(r.get("kind") for r in rejects)
     guard_notes = Counter()
     for r in rejects:

@@ -28,6 +28,7 @@ from pathlib import Path
 from pydantic import ValidationError
 
 from pipeline import llm as L
+from pipeline.chunk import ALIAS_ONLY_KINDS, CLAIM_KINDS, PROVENANCE_KINDS, Chunk, chunk_paper, chunk_text_source
 from pipeline.registry import Registry, slug
 from pipeline.retrieve import ROOT, load_paper
 from pipeline.text import SourceText, load_paper_text, load_url_text, normalise, quote_in_text
@@ -39,43 +40,55 @@ RUNS = ROOT / "data" / "runs"
 # --------------------------------------------------------------------------- #
 # Prompt and output schema
 # --------------------------------------------------------------------------- #
-SYSTEM = f"""You extract atomic, literature-traceable claims about idiopathic pulmonary fibrosis \
-(IPF) from ONE source document for a curated evidence database.
+COMMON_RULES = f"""Rules (non-negotiable):
+- Leave a field null rather than guess. Never infer a sample size, never round, never write \
+"approximately". If the text gives a range ("4-5 tissues"), put it verbatim in `result` and \
+leave integer counts null. Distinguish people (n_subjects) from specimens (n_samples).
+- Every supporting_quote is a VERBATIM span copied character-for-character from the SECTION \
+you are given, at most {MAX_QUOTE_WORDS} words.
+"""
 
-Rules (non-negotiable):
+CLAIM_SYSTEM = f"""You extract atomic, literature-traceable claims about idiopathic pulmonary \
+fibrosis (IPF) from ONE SECTION of a source document for a curated evidence database.
+
+{COMMON_RULES}
 - Extract only what THIS document reports from its own data. Statements that cite other work \
-(background, discussion of prior studies) are NOT claims of this document; skip them.
+are NOT claims of this document; skip them. If the section has no such findings, return \
+{{"claims": [], "stated_aliases": []}}.
 - One claim = one finding: one relation between entities, in one species and one system. \
 Split multi-part findings. Null results ("did not significantly change") are claims: \
 direction "unchanged".
 - Never merge species. A mouse result and a human result are separate claims.
-- Leave a field null rather than guess. Never infer a sample size, never round, never write \
-"approximately". If the document gives a range ("4-5 tissues"), put it verbatim in `result` and \
-leave integer counts null. Distinguish people (n_subjects) from specimens (n_samples).
-- supporting_quote: a VERBATIM span copied character-for-character from the document, at most \
-{MAX_QUOTE_WORDS} words, that on its own supports the statement. Prefer the results text or \
-figure legend over the abstract.
-- result: numbers and p-values exactly as written in the document.
-- figure: the label exactly as the document writes it (e.g. "Fig. 1A", "Figure 5C"), or null.
-- limitation: what this specific finding does NOT show (e.g. RNA not protein; ex vivo; \
-association not causation; tissue-level not cell-type-specific; sponsor-reported, not peer reviewed).
-- evidence_class reflects the assay: scRNA-seq/qPCR -> rna_expression; IHC/IF -> protein_in_tissue; \
-treatment of explanted human tissue or cells -> perturbation_ex_vivo; treated animals -> \
-perturbation_in_vivo; trial endpoints -> clinical_outcome.
-- species: "human" for human subjects or human explanted tissue; "in_vitro_human" for human cell \
+- result: numbers and p-values exactly as written.
+- figure: the label exactly as written (e.g. "Fig. 1A", "Figure 5C"), or null.
+- limitation: what this finding does NOT show (e.g. RNA not protein; ex vivo; association not \
+causation; tissue-level not cell-type-specific; sponsor-reported, not peer reviewed).
+- evidence_class reflects the assay: scRNA-seq/qPCR -> rna_expression; IHC/IF -> \
+protein_in_tissue; treatment of explanted human tissue or cells -> perturbation_ex_vivo; treated \
+animals -> perturbation_in_vivo; trial endpoints -> clinical_outcome.
+- species: "human" for human subjects or explanted human tissue; "in_vitro_human" for human cell \
 lines or cultured primary human cells; "mouse"/"rat" for animal work.
-- entities: list the genes (official symbol as written), protein complexes (e.g. integrin \
-"αvβ6"), drugs (exactly as written, e.g. code names), cell states and organs involved. \
-For scRNA-seq measurements, the measured entities are genes even if the paper names the protein.
-- funding_statement and author_coi: copy verbatim from the document's funding and \
-competing-interest sections, or null if absent. Same values for every claim.
+- entities: genes (official symbol as written), protein complexes (e.g. integrin "αvβ6"), drugs \
+(exactly as written, e.g. code names), cell states, organs. For scRNA-seq measurements the \
+measured entities are genes even if the paper names the protein.
 - statement: one plain-language sentence, no hedging words.
-- stated_aliases: pairs of names that the document EXPLICITLY states refer to the same drug, \
-compound, trial/cohort, gene or cell state (e.g. "Drugname (CODE-123)", "TRIAL (PROTOCOL-ID; \
-NCT01234567)"). One pair per row. Do not infer equivalence from context; do not treat a study or \
-protocol code that merely contains a drug code (e.g. "CODE-123-109") as a drug alias. \
-supporting_quote: a verbatim span containing BOTH names.
+- stated_aliases: see below.
 """
+
+ALIAS_RULES = """stated_aliases: pairs of names the text EXPLICITLY states refer to the same drug, \
+compound, trial/cohort, gene or cell state (e.g. "Drugname (CODE-123)", "TRIAL (PROTOCOL-ID; \
+NCT01234567)"). One pair per row. Do not infer equivalence from context; a study or protocol code \
+that merely contains a drug code (e.g. "CODE-123-109") is NOT a drug alias. supporting_quote: a \
+verbatim span containing BOTH names."""
+
+ALIAS_SYSTEM = f"""You find explicitly stated name equivalences in ONE SECTION of a biomedical \
+document. {ALIAS_RULES} If there are none, return {{"stated_aliases": []}}.
+
+{COMMON_RULES}"""
+
+PROVENANCE_SYSTEM = """You copy the funding statement and the competing-interest (conflict of \
+interest) statement VERBATIM from the funding / declarations sections of a document. Copy the \
+text exactly; do not summarise. Use null for anything absent."""
 
 ENTITY = L.obj({
     "type": L.enum(["gene", "cell_state", "pathway", "organ", "drug", "cohort", "protein_complex"]),
@@ -108,17 +121,20 @@ CLAIM = L.obj({
     "figure": L.nullable(L.STR),
     "supporting_quote": L.nullable(L.STR),
 })
-OUTPUT_SCHEMA = L.obj({
-    "funding_statement": L.nullable(L.STR),
-    "author_coi": L.nullable(L.STR),
-    "claims": L.arr(CLAIM),
-    "stated_aliases": L.arr(L.obj({
-        "entity_type": L.enum(["drug", "cohort", "gene", "cell_state", "protein_complex", "pathway", "organ"]),
-        "name": L.STR,
-        "alias": L.STR,
-        "supporting_quote": L.STR,
-    })),
+ALIAS_ITEM = L.obj({
+    "entity_type": L.enum(["drug", "cohort", "gene", "cell_state", "protein_complex", "pathway", "organ"]),
+    "name": L.STR,
+    "alias": L.STR,
+    "supporting_quote": L.STR,
 })
+CLAIM_SCHEMA = L.obj({"claims": L.arr(CLAIM), "stated_aliases": L.arr(ALIAS_ITEM)})
+ALIAS_SCHEMA = L.obj({"stated_aliases": L.arr(ALIAS_ITEM)})
+PROVENANCE_SCHEMA = L.obj({"funding_statement": L.nullable(L.STR), "author_coi": L.nullable(L.STR)})
+TASKS = {
+    "claims": (CLAIM_SYSTEM + "\n" + ALIAS_RULES, CLAIM_SCHEMA),
+    "aliases": (ALIAS_SYSTEM, ALIAS_SCHEMA),
+    "provenance": (PROVENANCE_SYSTEM, PROVENANCE_SCHEMA),
+}
 
 
 # --------------------------------------------------------------------------- #
@@ -133,6 +149,7 @@ class SourceContext:
     funders: list[str] = field(default_factory=list)
     key: str = ""
     source_key: str = ""      # "pmid:<n>" or "url:<url>", the key eval uses for scoping
+    chunks: list = field(default_factory=list)   # pipeline.chunk.Chunk
 
 
 def paper_context(pmid: str) -> SourceContext:
@@ -156,6 +173,7 @@ def paper_context(pmid: str) -> SourceContext:
         funders=sorted({g["agency"] for g in rec.grants if g.get("agency")}),
         key=f"pmid-{pmid}",
         source_key=f"pmid:{pmid}",
+        chunks=chunk_paper(pmid),
     )
 
 
@@ -177,6 +195,7 @@ def url_context(url: str, publisher: str | None = None, copies: list[dict] | Non
         peer_reviewed=False,
         key="url-" + hashlib.sha256(url.encode()).hexdigest()[:10],
         source_key=f"url:{url}",
+        chunks=chunk_text_source(txt.text),
     )
 
 
@@ -247,20 +266,40 @@ def verbatim_or_none(s: str | None, text: str, label: str, notes: list[str]) -> 
 
 
 # --------------------------------------------------------------------------- #
-def build_records(out: dict, ctx: SourceContext, registry: Registry, run_id: str
-                  ) -> tuple[list[ClaimRecord], list[dict]]:
+def sponsor_from_coi(coi: str | None) -> bool | None:
+    if not coi:
+        return None
+    return bool(re.search(r"\b(employee|employed by|holds? shares|stock)\b", coi, re.I)) or None
+
+
+def _chunk_quote(q: str | None, chunk: Chunk | None, text: str, notes: list[str], what: str) -> tuple[str | None, str | None]:
+    """Quote must be verbatim in the chunk the model was shown (or the full text if no chunk)."""
+    if not q:
+        return None, None
+    if chunk is not None:
+        loc = chunk.locate(q)
+        if loc is None:
+            notes.append(f"{what} not verbatim in section {chunk.chunk_id}; emptied")
+            return None, None
+        return q, loc
+    return (q, None) if quote_in_text(q, text) else (None, None)
+
+
+def build_records(out: dict, ctx: SourceContext, registry: Registry, run_id: str, *,
+                  funding: str | None = None, coi: str | None = None, chunk: Chunk | None = None,
+                  model: L.ModelSpec | None = None) -> tuple[list[ClaimRecord], list[dict]]:
     text = ctx.text.text
     global_notes: list[str] = []
-    funding = verbatim_or_none(out.get("funding_statement"), text, "funding_statement", global_notes)
-    coi = verbatim_or_none(out.get("author_coi"), text, "author_coi", global_notes)
-    sponsor = None
-    if coi:
-        sponsor = bool(re.search(r"\b(employee|employed by|holds? shares|stock)\b", coi, re.I)) or None
+    if funding is None and coi is None:  # single-document callers (e.g. the gold builder)
+        funding = verbatim_or_none(out.get("funding_statement"), text, "funding_statement", global_notes)
+        coi = verbatim_or_none(out.get("author_coi"), text, "author_coi", global_notes)
+    sponsor = sponsor_from_coi(coi)
 
     records, rejects = [], []
     for i, raw in enumerate(out.get("claims") or []):
         notes = list(global_notes)
         c = guard_claim(raw, ctx.text, notes)
+        q, loc = _chunk_quote(c.get("supporting_quote"), chunk, text, notes, "supporting_quote")
         species = c["species"]
         entities = [registry.resolve(e["type"], e["source_label"], species) for e in c["entities"]]
         provisional = [a for e in entities for a in registry.provisional_aliases_used(e)]
@@ -295,9 +334,11 @@ def build_records(out: dict, ctx: SourceContext, registry: Registry, run_id: str
             },
             "source": source,
             "source_access": ctx.source_access,
-            "supporting_quote": c.get("supporting_quote"),
+            "supporting_quote": q,
+            "supporting_quote_chunk": loc,
             "verification_status": "unverified",
             "extraction_run_id": run_id,
+            "extraction_model": model.ref() if model else None,
         }
         try:
             records.append(ClaimRecord.model_validate(rec))
@@ -308,20 +349,25 @@ def build_records(out: dict, ctx: SourceContext, registry: Registry, run_id: str
     return records, rejects
 
 
-def build_aliases(out: dict, ctx: SourceContext, registry: Registry, run_id: str
+def build_aliases(out: dict, ctx: SourceContext, registry: Registry, run_id: str, *,
+                  chunk: Chunk | None = None, model: L.ModelSpec | None = None
                   ) -> tuple[list[AliasAssertion], list[dict]]:
     text = ctx.text.text
     aliases, rejects = [], []
     source = {k: v for k, v in ctx.source.items() if v is not None}
     for raw in out.get("stated_aliases") or []:
-        name, alias, q = raw["name"].strip(), raw["alias"].strip(), raw.get("supporting_quote")
-        notes = []
-        if not q or len(q.split()) > MAX_QUOTE_WORDS or not quote_in_text(q, text):
-            notes.append("alias quote not verbatim in source (or too long); emptied")
+        name, alias = raw["name"].strip(), raw["alias"].strip()
+        notes: list[str] = []
+        q = raw.get("supporting_quote")
+        if q and len(q.split()) > MAX_QUOTE_WORDS:
+            notes.append("alias quote longer than limit; emptied")
             q = None
-        elif normalise(name) not in normalise(q) or normalise(alias) not in normalise(q):
+        q, loc = _chunk_quote(q, chunk, text, notes, "alias quote")
+        if q is None and not notes:
+            notes.append("alias quote not verbatim in source; emptied")
+        if q and (normalise(name) not in normalise(q) or normalise(alias) not in normalise(q)):
             notes.append("alias quote does not contain both names; emptied")
-            q = None
+            q, loc = None, None
         resolved = None
         for n in (name, alias):
             e = registry.resolve(raw["entity_type"], n, "human")
@@ -333,7 +379,8 @@ def build_aliases(out: dict, ctx: SourceContext, registry: Registry, run_id: str
             alias_id=f"{ctx.key}-alias-{pair}"[:120].strip("-"),
             entity_type=raw["entity_type"], name=name, alias=alias, resolved_entity_id=resolved,
             source=source, source_access=ctx.source_access, supporting_quote=q,
-            extraction_run_id=run_id,
+            supporting_quote_chunk=loc, extraction_run_id=run_id,
+            extraction_model=model.ref() if model else None,
         )
         aliases.append(rec)
         if notes:
@@ -341,58 +388,128 @@ def build_aliases(out: dict, ctx: SourceContext, registry: Registry, run_id: str
     return aliases, rejects
 
 
-def run(contexts: list[SourceContext], client: L.LLM, model: str | None = None,
-        registry: Registry | None = None, run_id: str | None = None, write: bool = True) -> dict:
-    model = model or L.extract_model()
+def _meta_line(ctx: SourceContext) -> str:
+    keep = {k: v for k, v in ctx.source.items() if k in ("pmid", "doi", "journal", "year", "first_author", "url",
+                                                         "publisher")}
+    return f"Source metadata (from API; do not repeat in claims): {json.dumps(keep, default=str)}"
+
+
+def _call(client: L.LLM, model: L.ModelSpec, task: str, user: str, calls: list, rejects: list,
+          base: dict) -> dict | None:
+    system, schema = TASKS[task]
+    entry = {**base, "task": task}
+    try:
+        res = client.complete_json(model=model, system=system, user=user, schema=schema)
+    except L.ParseFailure as e:
+        entry.update(error=str(e), error_kind="parse_failure", stats=e.stats.to_dict())
+        rejects.append({**base, "kind": "parse_failure", "task": task, "stats": e.stats.to_dict(),
+                        "raw_first": (e.raw_texts[0] if e.raw_texts else "")[:4000]})
+        calls.append(entry)
+        return None
+    except L.LLMRefusal as e:
+        entry.update(error=str(e), error_kind="refusal")
+        rejects.append({**base, "kind": "refusal", "task": task, "error": str(e)})
+        calls.append(entry)
+        return None
+    except L.LLMError as e:
+        entry.update(error=str(e), error_kind="llm_error")
+        rejects.append({**base, "kind": "llm_error", "task": task, "error": str(e)})
+        calls.append(entry)
+        return None
+    entry.update(served_model=res.served_model, stats=res.stats.to_dict(),
+                 input_tokens=res.input_tokens, output_tokens=res.output_tokens)
+    calls.append(entry)
+    return res.data
+
+
+def run(contexts: list[SourceContext], client: L.LLM, model: L.ModelSpec,
+        registry: Registry | None = None, run_id: str | None = None, write: bool = True,
+        startup_info: dict | None = None) -> dict:
+    """Resumable: re-running with the same run_id replays finished calls from the LLM cache
+    and re-writes the outputs; partial outputs are written after every source."""
     registry = registry or Registry.load()
     run_id = run_id or f"ext-{datetime.now(timezone.utc):%Y%m%dT%H%M%S}-{uuid.uuid4().hex[:6]}"
-    all_records, all_rejects, calls, all_aliases = [], [], [], []
-    for ctx in contexts:
-        user = (
-            "Source metadata (from API; do not repeat in claims): "
-            f"{json.dumps({k: v for k, v in ctx.source.items() if k != 'corroborated_by'}, default=str)}\n\n"
-            f"<document>\n{ctx.text.text}\n</document>"
-        )
-        try:
-            res = client.complete_json(model=model, system=SYSTEM, user=user, schema=OUTPUT_SCHEMA)
-        except L.LLMError as e:
-            all_rejects.append({"source": ctx.key, "kind": "llm_error", "error": str(e)})
-            calls.append({"source": ctx.key, "source_key": ctx.source_key, "error": str(e)})
-            continue
-        recs, rej = build_records(res.data, ctx, registry, run_id)
-        als, arej = build_aliases(res.data, ctx, registry, run_id)
-        all_aliases += als
-        rej = rej + arej
-        all_records += recs
-        all_rejects += [{"source": ctx.key, **r} for r in rej]
-        calls.append({"source": ctx.key, "source_key": ctx.source_key, "served_model": res.served_model, "request_id": res.request_id,
-                      "input_tokens": res.input_tokens, "output_tokens": res.output_tokens,
-                      "n_claims": len(recs), "n_aliases": len(als)})
+    records: dict[str, ClaimRecord] = {}
+    aliases: dict[str, AliasAssertion] = {}
+    rejects: list[dict] = []
+    calls: list[dict] = []
+    done_sources: list[str] = []
 
-    manifest = {
-        "run_id": run_id, "stage": "extract", "model": model,
-        "served_models": sorted({c["served_model"] for c in calls if c.get("served_model")}),
-        "prompt_sha256": hashlib.sha256((SYSTEM + json.dumps(OUTPUT_SCHEMA, sort_keys=True)).encode()).hexdigest(),
-        "source_keys": [c.source_key for c in contexts], "calls": calls,
-        "n_records": len(all_records), "n_aliases": len(all_aliases), "n_rejects": len(all_rejects),
-    }
-    if write:
-        DRAFTS.mkdir(parents=True, exist_ok=True)
-        RUNS.mkdir(parents=True, exist_ok=True)
-        (DRAFTS / f"{run_id}.jsonl").write_text("".join(r.model_dump_json() + "\n" for r in all_records))
-        (DRAFTS / f"{run_id}.aliases.jsonl").write_text("".join(a.model_dump_json() + "\n" for a in all_aliases))
-        (DRAFTS / f"{run_id}.rejects.jsonl").write_text("".join(json.dumps(r) + "\n" for r in all_rejects))
-        (RUNS / f"{run_id}.json").write_text(json.dumps(manifest, indent=2) + "\n")
-    return {"manifest": manifest, "records": all_records, "rejects": all_rejects, "aliases": all_aliases}
+    def flush(complete: bool) -> dict:
+        manifest = {
+            "run_id": run_id, "stage": "extract", "complete": complete,
+            "model": model.ref(), "startup": startup_info,
+            "served_models": sorted({c["served_model"] for c in calls if c.get("served_model")}),
+            "prompt_sha256": hashlib.sha256(json.dumps({k: [v[0], v[1]] for k, v in TASKS.items()},
+                                                       sort_keys=True).encode()).hexdigest(),
+            "source_keys": [c.source_key for c in contexts], "sources_done": done_sources,
+            "parse_metrics": L.summarise_calls(calls), "calls": calls,
+            "n_records": len(records), "n_aliases": len(aliases), "n_rejects": len(rejects),
+        }
+        if write:
+            DRAFTS.mkdir(parents=True, exist_ok=True)
+            RUNS.mkdir(parents=True, exist_ok=True)
+            (DRAFTS / f"{run_id}.jsonl").write_text("".join(r.model_dump_json() + "\n" for r in records.values()))
+            (DRAFTS / f"{run_id}.aliases.jsonl").write_text("".join(a.model_dump_json() + "\n" for a in aliases.values()))
+            (DRAFTS / f"{run_id}.rejects.jsonl").write_text("".join(json.dumps(r, default=str) + "\n" for r in rejects))
+            (RUNS / f"{run_id}.json").write_text(json.dumps(manifest, indent=2, default=str) + "\n")
+        return manifest
+
+    for ctx in contexts:
+        meta = _meta_line(ctx)
+        funding = coi = None
+        prov = [c for c in ctx.chunks if c.kind in PROVENANCE_KINDS]
+        if prov:
+            text = "\n\n".join(c.text for c in prov)
+            data = _call(client, model, "provenance", f"{meta}\n\n<section kind=\"funding_coi\">\n{text}\n</section>",
+                         calls, rejects, {"source": ctx.key, "source_key": ctx.source_key, "chunk_id": "funding_coi"})
+            if data:
+                notes: list[str] = []
+                funding = verbatim_or_none(data.get("funding_statement"), text, "funding_statement", notes)
+                coi = verbatim_or_none(data.get("author_coi"), text, "author_coi", notes)
+                if notes:
+                    rejects.append({"source": ctx.key, "kind": "guard_notes", "notes": notes})
+        for chunk in ctx.chunks:
+            task = "claims" if chunk.kind in CLAIM_KINDS else "aliases" if chunk.kind in ALIAS_ONLY_KINDS else None
+            if task is None:
+                continue
+            user = (f"{meta}\n\n<section id=\"{chunk.chunk_id}\" kind=\"{chunk.kind}\">\n{chunk.text}\n</section>")
+            base = {"source": ctx.key, "source_key": ctx.source_key, "chunk_id": chunk.chunk_id}
+            data = _call(client, model, task, user, calls, rejects, base)
+            if not data:
+                continue
+            recs, rej = build_records(data, ctx, registry, run_id, funding=funding, coi=coi, chunk=chunk, model=model) \
+                if task == "claims" else ([], [])
+            als, arej = build_aliases(data, ctx, registry, run_id, chunk=chunk, model=model)
+            for r in recs:
+                records.setdefault(r.claim_id, r)   # same statement from two sections: keep the first
+            for a in als:
+                if a.alias_id not in aliases or (a.supporting_quote and not aliases[a.alias_id].supporting_quote):
+                    aliases[a.alias_id] = a
+            rejects += [{**base, **r} for r in rej + arej]
+            calls[-1].update(n_claims=len(recs), n_aliases=len(als))
+        done_sources.append(ctx.source_key)
+        flush(complete=False)
+    manifest = flush(complete=True)
+    return {"manifest": manifest, "records": list(records.values()), "rejects": rejects,
+            "aliases": list(aliases.values())}
 
 
 def main(argv: list[str] | None = None) -> int:
+    from pipeline import model_config
+
     ap = argparse.ArgumentParser(prog="pipeline.extract")
+    ap.add_argument("--run-id", help="resume/redo this run id (finished calls replay from the LLM cache)")
     sub = ap.add_subparsers(dest="cmd", required=True)
     p = sub.add_parser("paper"); p.add_argument("pmids", nargs="+")
     u = sub.add_parser("url"); u.add_argument("urls", nargs="+"); u.add_argument("--publisher")
     sub.add_parser("beacon", help="the BEACON-IPF release, from its chosen primary copy")
     a = ap.parse_args(argv)
+    try:
+        provider, specs, info = model_config.startup(model_config.ROLES)
+    except L.LLMError as e:
+        print(f"FAILED at startup: {e}", file=sys.stderr)
+        return 1
     if a.cmd == "paper":
         ctxs = [paper_context(x) for x in a.pmids]
     elif a.cmd == "url":
@@ -403,9 +520,12 @@ def main(argv: list[str] | None = None) -> int:
         if b.pending_manual_capture:
             print("WARNING: Pliant IR manual capture not registered; using newswire reprint", file=sys.stderr)
         ctxs = [url_context(b.url, b.publisher, b.copies, sources.BEACON_PUBLISHED_ON)]
-    out = run(ctxs, L.AnthropicLLM())
+    out = run(ctxs, L.JsonLLM(provider), specs["extract"], run_id=a.run_id, startup_info=info)
     m = out["manifest"]
-    print(f"{m['run_id']}: {m['n_records']} draft claims, {m['n_rejects']} rejects/notes "
+    pm = m["parse_metrics"]
+    print(f"{m['run_id']}: {m['n_records']} draft claims, {m['n_aliases']} aliases, {m['n_rejects']} rejects/notes; "
+          f"calls={pm['calls']} parse-fail-calls={pm['calls_with_any_parse_or_schema_failure']} "
+          f"failed-after-retries={pm['calls_failed_after_retries']} refusals={pm['refusals']} "
           f"-> data/drafts/{m['run_id']}.jsonl")
     return 0
 
