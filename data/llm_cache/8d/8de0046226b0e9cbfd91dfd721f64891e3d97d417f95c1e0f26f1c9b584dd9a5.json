@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T01:43:38"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"supported\",\n  \"quotes\": [\n    \"PLN-74809 significantly reduced COL1A1 mRNA expression when tested alone (42%; P < 0.001) or in combination with ... pirfenidone (47%; P < 0.001)\",\n    \"PCLSs prepared from explanted lung tissue from patients with IPF ... were used to compare the antifibrotic effects of ... PLN-74809 ... with ... pirfenidone.\"\n  ],\n  \"location\": \"results/3\",\n  \"species_in_source\": \"human\",\n  \"direction_in_source\": \"down\",\n  \"is_own_data\": true,\n  \"reason\": \"The document reports that the combination of PLN-74809 and pirfenidone significantly reduced COL1A1 mRNA levels in human IPF precision‑cut lung slices.\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 498,
+   "prompt_tokens": 6838,
+   "total_tokens": 7336,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 1095
+ }
+}

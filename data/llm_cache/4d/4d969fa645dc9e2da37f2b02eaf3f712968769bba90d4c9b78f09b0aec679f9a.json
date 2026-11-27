@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T09:48:43"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"supported\",\n  \"quotes\": [\n    \"including ... tissue inhibitor of metalloproteinase 1 (TIMP1; 26% reduction, P < 0.05) (Fig. 6B).\"\n  ],\n  \"location\": \"results/3\",\n  \"species_in_source\": \"human\",\n  \"direction_in_source\": \"down\",\n  \"is_own_data\": true,\n  \"reason\": \"The document reports that PLN-74809 reduced TIMP1 mRNA expression by 26% in IPF precision-cut lung slices compared to vehicle, matching the claim.\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 928,
+   "prompt_tokens": 6888,
+   "total_tokens": 7816,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 2654
+ }
+}

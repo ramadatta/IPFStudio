@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T01:45:38"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"supported\",\n  \"quotes\": [\n    \"Effect of selective ... on Col1a1 expression in ... B PCLSs generated from acute bleomycin-challenged mouse lungs.\",\n    \"Data are mean (± SD) of a single slice from n = 5–6 mouse lungs. ... Treatment effects were normalized to DMSO control. **P < 0.01 vs DMSO.\",\n    \"Dual αvβ6/αvβ1 inhibition with PLN-74809 (200 nM) was also shown to inhibit collagen mRNA expression ... in PCLSs prepared from acutely injured mouse lungs.\"\n  ],\n  \"location\": \"Fig. 2B / results/2\",\n  \"species_in_source\": \"mouse\",\n  \"direction_in_source\": \"down\",\n  \"is_own_data\": true,\n  \"reason\": \"The document reports that PLN-74809 treatment of acute bleomycin-challenged mouse precision-cut lung slices reduced Col1a1 mRNA expression compared to DMSO control.\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 833,
+   "prompt_tokens": 6813,
+   "total_tokens": 7646,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 2127
+ }
+}

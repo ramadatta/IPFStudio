@@ -1,0 +1,759 @@
+{
+  "topic": "healthy-lung",
+  "title": "Cell types of the healthy human lung",
+  "intro": [
+    {
+      "text": "Single-cell RNA sequencing reads the active genes of thousands of individual cells, so cells can be grouped by what they express rather than only by how they look. The Travaglini atlas profiled about 75,000 cells from histologically normal lung tissue taken from the bronchi, bronchioles and alveolar regions, together with matched blood. It defined 58 cell populations (15 epithelial, 9 endothelial, 9 stromal and 25 immune), covering 41 of 45 previously known lung cell types plus 14 new ones.",
+      "evidence": [
+        {"pmid": "33208946", "quote": "Here we describe droplet- and plate-based single cell RNA sequencing (scRNAseq) applied to ~75,000 human cells across all lung tissue compartments and circulating blood"},
+        {"pmid": "33208946", "quote": "We acquired histologically normal lung tissue intraoperatively from bronchi (proximal), bronchiole (medial), and alveolar (distal) regions along with peripheral blood"},
+        {"pmid": "33208946", "quote": "which have allowed us to define the gene expression profiles and anatomical locations of 58 cell populations in the human lung, including 41 of 45 previously known cell types or subtypes and 14 new ones"},
+        {"pmid": "33208946", "quote": "The 58 populations included 15 epithelial, 9 endothelial, 9 stromal, and 25 immune populations"}
+      ]
+    },
+    {
+      "text": "Cells were first separated into tissue compartments using the marker genes EPCAM, CLDN5, COL1A2 and PTPRC, then clustered again and again within each compartment. Each cluster was named from known marker genes, markers taken from purified blood immune cells, its position in the tissue (checked by in situ staining of RNA) and the functions implied by its selectively expressed genes. About 200 marker genes are enough to tell virtually all the types apart.",
+      "evidence": [
+        {"pmid": "33208946", "quote": "Clusters were therefore grouped based on expression of tissue compartment markers (e.g. EPCAM, CLDN5, COL1A2, and PTPRC)"},
+        {"pmid": "33208946", "quote": "Cell cluster annotation was based on expression of canonical marker genes from the literature, markers found through RNA sequencing of purified cell populations (Bulk RNA markers), ascertained tissue location, and inferred molecular function from differentially-expressed genes."},
+        {"pmid": "33208946", "quote": "single molecule fluorescence in situ hybridization (smFISH)"},
+        {"pmid": "33208946", "quote": "A battery of ~200 markers can distinguish virtually all types"}
+      ]
+    },
+    {
+      "text": "Individual studies sample few donors and often disagree on how to define cell types. The Human Lung Cell Atlas (HLCA) addresses this by combining 49 datasets, more than 2.4 million cells from 486 people. Its core, 584,444 cells from 107 individuals, was re-annotated by consensus into 61 cell types with a shared set of marker genes, as a reference for healthy lung tissue; pooling the data also lets very rare cells be identified reliably. Because atlases name overlapping populations differently, each item below lists each atlas's own label.",
+      "evidence": [
+        {"pmid": "37291214", "quote": "studies typically capture only a limited number of donors and disagree on cell type definitions"},
+        {"pmid": "37291214", "quote": "combining 49 datasets of the human respiratory system into a single atlas spanning over 2.4 million cells from 486 individuals"},
+        {"pmid": "37291214", "quote": "We used the top-performing integration method, scANVI, to create an integrated embedding of all 584,444 cells of 107 individuals from the collected datasets: the HLCA core"},
+        {"pmid": "37291214", "quote": "Each of the 61 annotated cell types (Supplementary Table 5) was detected in at least four datasets out of 14"},
+        {"pmid": "37291214", "quote": "a carefully curated reference for cell type annotations and marker genes in healthy lung tissue"},
+        {"pmid": "37291214", "quote": "Yet, combining datasets in the HLCA core provides better power for identifying these rare cell types."}
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "epithelial",
+      "title": "Epithelial cells",
+      "intro": [
+        {
+          "text": "Epithelial cells are the largest compartment of the HLCA core, 48% of its cells. They change along the airway tree: goblet cells, ionocytes and neuroendocrine cells are enriched in samples from the proximal (large) airways, while AT1 and AT2 cells are enriched in distal, alveolar samples. Some airway types are very rare; ionocytes, tuft cells and neuroendocrine cells make up only 0.08%, 0.01% and 0.02% of HLCA core cells.",
+          "evidence": [
+            {"pmid": "37291214", "quote": "epithelial (48% of cells), immune (38%), endothelial (9%) and stromal (4%)"},
+            {"pmid": "33208946", "quote": "In addition to the expected proximal enrichment of some airway cell types (goblet, gob; ionocytes, ion, neuroendocrine, NE) and distal enrichment of alveolar cell types (AT1, AT2, AT2-s, myofibroblasts)"},
+            {"pmid": "37291214", "quote": "Ionocytes, tuft and neuroendocrine cells make up only 0.08, 0.01 and 0.02% of the cells in the HLCA core according to the original labels"}
+          ]
+        }
+      ],
+      "items": [
+        {
+          "id": "basal",
+          "name": "Basal cell",
+          "group": "Airway",
+          "species": "human",
+          "summary": "Basal cells are the progenitor cells of the airway lining: they self-renew, give rise to the main airway epithelial lineages, maintain the epithelium and support its repair after injury. The quiescent basal type is found in both large and small airways, and basal cells become fewer toward the distal end of the airway tree.",
+          "location": "Proximal (pseudostratified) and distal (simple) airways",
+          "markers": ["KRT5"],
+          "atlas_labels": [{"pmid": "33208946", "label": "Bas"}, {"pmid": "37291214", "label": "basal resting"}],
+          "evidence": [
+            {"pmid": "42897617", "quote": "Basal cells are normally proximal airway epithelial progenitors that maintain epithelial homeostasis and support repair after injury"},
+            {"pmid": "42897617", "quote": "This aligns with evidence that airway basal cells self-renew and generate major airway epithelial lineages"},
+            {"pmid": "33208946", "quote": "The other basal cell clusters were quiescent and localized to proximal (large, pseudostratified) airways (Bas-px), or both proximal and distal (small, simple) airways (Bas)"},
+            {"pmid": "33208946", "quote": "quantification for general basal marker KRT5 (red) and Bas-px marker SERPINB3 (white)"},
+            {"pmid": "37291214", "quote": "whereas basal cells decrease in number"}
+          ]
+        },
+        {
+          "id": "basal-proximal",
+          "name": "Proximal basal cell",
+          "group": "Airway",
+          "species": "human",
+          "summary": "A second quiescent basal cell type, restricted to the large pseudostratified airways and concentrated at their base. It differs from ordinary basal cells in hundreds of genes, including genes for hormone production and cell adhesion, and is marked by SERPINB3 alongside KRT5.",
+          "location": "Base of proximal, pseudostratified airways; absent from simple airways",
+          "markers": ["KRT5", "SERPINB3", "ALOX15", "POSTN"],
+          "atlas_labels": [{"pmid": "33208946", "label": "Bas-px"}],
+          "evidence": [
+            {"pmid": "33208946", "quote": "Bas-px and Bas are distinguished by hundreds of genes, suggesting they are molecularly distinct cell types differing in hormone production (ALOX15,ADH7,SNCA) and adhesion (POSTN,ISLR,PCDH7)"},
+            {"pmid": "33208946", "quote": "Note Bas-px cell (KRT5 SERPINB3 double positive, yellow arrowhead and box) enrichment at base of pseudostratified airways. SERPINB3 was not detected in simple airways"}
+          ]
+        },
+        {
+          "id": "basal-active",
+          "name": "Proliferating and differentiating basal cells",
+          "group": "Airway",
+          "species": "human",
+          "summary": "Two active basal cell states. Proliferating basal cells, marked by MKI67, are among the most proliferative cells in the lung; differentiating basal cells turn down KRT5 and turn up HES1, KRT7 and SCGB3A2 as they become other epithelial cell types. Both come mostly from the proximal airways, where about one-third of basal cells are active.",
+          "location": "Mostly proximal airways",
+          "markers": ["MKI67", "HES1", "KRT7", "SCGB3A2"],
+          "atlas_labels": [{"pmid": "33208946", "label": "Bas-p"}, {"pmid": "33208946", "label": "Bas-d"}],
+          "evidence": [
+            {"pmid": "33208946", "quote": "Three clusters (Bas-p, NK/T-p, MP-p) were enriched in expression of cell cycle genes, indicating they represent proliferative states of basal, Natural Killer, T cells, and macrophages, respectively, and are the most proliferative lung cell types"},
+            {"pmid": "33208946", "quote": "Another cluster (Bas-d) had reduced KRT5 and increased HES1, KRT7, and SCGB3A2 expression, indicating active differentiation to other epithelial fates"},
+            {"pmid": "33208946", "quote": "Proliferating and differentiating basal cells derived mostly from proximal lung samples (Fig. ED3d,e), suggesting one-third of proximal basal cells are active."},
+            {"pmid": "33208946", "quote": "proliferation marker MKI67"}
+          ]
+        },
+        {
+          "id": "club",
+          "name": "Club cell",
+          "group": "Airway",
+          "species": "human",
+          "summary": "Club cells are one of the bronchial epithelial cell types recognised in both atlases. Together with ciliated, goblet and differentiating basal cells they are enriched for NECTIN4, the measles virus receptor, suggesting measles infection could start in these cells.",
+          "markers": [],
+          "atlas_labels": [{"pmid": "33208946", "label": "club"}, {"pmid": "37291214", "label": "club"}],
+          "evidence": [
+            {"pmid": "33208946", "quote": "NECTIN4 (measles virus receptor) was enriched in club, ciliated, differentiating basal, and goblet cells, and CDHR3 (\"common cold\" Rhinovirus C) was enriched in ciliated and neuroendocrine cells, implying infections initiate in those bronchial types."}
+          ]
+        },
+        {
+          "id": "goblet",
+          "name": "Goblet cell",
+          "group": "Airway",
+          "species": "human",
+          "summary": "Goblet cells are airway epithelial cells marked by MUC5B and MUC5AC and by the transcription factor SPDEF. They are enriched in samples from the proximal airways.",
+          "location": "Proximal airways",
+          "markers": ["MUC5B", "MUC5AC", "SPDEF"],
+          "atlas_labels": [{"pmid": "33208946", "label": "goblet"}, {"pmid": "37291214", "label": "goblet"}],
+          "evidence": [
+            {"pmid": "33208946", "quote": "Dot plot of expression of canonical goblet cell markers MUC5B and MUC5AC and transcription factor SPDEF in mouse (left) and human (right) goblet cells."},
+            {"pmid": "33208946", "quote": "In addition to the expected proximal enrichment of some airway cell types (goblet, gob; ionocytes, ion, neuroendocrine, NE)"}
+          ]
+        },
+        {
+          "id": "ciliated",
+          "name": "Ciliated cell",
+          "group": "Airway",
+          "species": "human",
+          "summary": "Ciliated cells form distinct clusters along the airways, from the large to the small airways. They express the oxytocin receptor OXTR, making them a predicted direct target of that hormone, and toward the terminal airways they increase expression of developmental genes such as NKX2-1, NFIB, GATA6, BMP4 and SOX9.",
+          "markers": ["C20orf85", "OXTR"],
+          "atlas_labels": [{"pmid": "33208946", "label": "Cil"}, {"pmid": "37291214", "label": "multiciliated lineage"}],
+          "evidence": [
+            {"pmid": "33208946", "quote": "There were also distinct clusters of ciliated cells along the proximal-distal axis (Fig. ED3g,h)."},
+            {"pmid": "33208946", "quote": "general ciliated marker C20orf85 (white) and proximal (Cil-px) marker DHRS9 (red)"},
+            {"pmid": "33208946", "quote": "Other hormones have specific and unexpected targets, such as somatostatin (SSTR1, arteries), melanocortin (MC1R, ionocytes), and oxytocin (OXTR, ciliated cells)."},
+            {"pmid": "37291214", "quote": "increased expression of developmental pathway genes such as NKX2-1, NFIB, GATA6, BMP4 and SOX9 in multiciliated cells along the proximal-to-distal axis"}
+          ]
+        },
+        {
+          "id": "ciliated-proximal",
+          "name": "Proximal ciliated cell",
+          "group": "Airway",
+          "species": "human",
+          "summary": "A ciliated cell type restricted to the large pseudostratified airways. It carries the general ciliated marker C20orf85 plus its own marker, DHRS9.",
+          "location": "Proximal, pseudostratified airways",
+          "markers": ["DHRS9", "C20orf85"],
+          "atlas_labels": [{"pmid": "33208946", "label": "Cil-px"}],
+          "evidence": [
+            {"pmid": "33208946", "quote": "general ciliated marker C20orf85 (white) and proximal (Cil-px) marker DHRS9 (red)"},
+            {"pmid": "33208946", "quote": "Note Cil-px cell restriction to pseudostratified airways."}
+          ]
+        },
+        {
+          "id": "serous",
+          "name": "Serous cell",
+          "group": "Airway",
+          "species": "human",
+          "summary": "Serous cells concentrate the expression of anti-bacterial enzymes such as LTF, LYZ and BPIFB1. They also produce the chemokine CCL28, which is predicted to attract plasma cells to the epithelial mucosa.",
+          "markers": ["LTF", "LYZ", "BPIFB1", "HP", "CCL28"],
+          "atlas_labels": [{"pmid": "33208946", "label": "serous cells"}],
+          "evidence": [
+            {"pmid": "33208946", "quote": "consolidation in expression of anti-bacterial enzymes (LTF,LYZ,BPIFB1) from multiple mouse airway cells into human-specific serous cells"},
+            {"pmid": "33208946", "quote": "serous cell markers LTF, LYZ, BPIFBP1, and HP"},
+            {"pmid": "33208946", "quote": "provides specificity for others such as plasma cell homing to epithelial mucosa through CCL28 from serous cells"}
+          ]
+        },
+        {
+          "id": "ionocyte",
+          "name": "Ionocyte",
+          "group": "Airway",
+          "species": "human",
+          "summary": "Ionocytes are among the rarest lung cells (0.01% of lung cells in the Travaglini atlas, 0.08% of HLCA core cells by original labels), marked by FOXI1. They occur at similar proportions from the larger airways down to the small lobular airways but are largely absent from the alveolar tissue. They express the melanocortin receptor MC1R and are the only non-immune lung cells with appreciable levels of a chemokine receptor, CXCR4.",
+          "location": "Airway epithelium, large to distal lobular airways",
+          "markers": ["FOXI1", "CXCR4", "MC1R"],
+          "atlas_labels": [{"pmid": "33208946", "label": "ionocytes"}, {"pmid": "37291214", "label": "ionocytes"}],
+          "evidence": [
+            {"pmid": "33208946", "quote": "from most abundant (capillaries, ~23% of lung cells) to exceedingly rare (ionocytes, 0.01%)"},
+            {"pmid": "37291214", "quote": "the expression of ionocyte marker FOXI1, tuft cell marker LRMP and neuroendocrine marker CALCA (bottom)"},
+            {"pmid": "37291214", "quote": "ionocytes are present at comparable proportions in the airway epithelium, from the larger lower airways (CCF score = 0.36) down to the distal lobular airways (CCF score = 0.81), while being largely absent in the lung parenchyma"},
+            {"pmid": "33208946", "quote": "melanocortin (MC1R, ionocytes)"},
+            {"pmid": "33208946", "quote": "Ionocytes are the only non-immune cell to express appreciable levels of any chemokine receptor (CXCR4)."},
+            {"pmid": "37291214", "quote": "Ionocytes, tuft and neuroendocrine cells make up only 0.08, 0.01 and 0.02% of the cells in the HLCA core according to the original labels"}
+          ]
+        },
+        {
+          "id": "neuroendocrine",
+          "name": "Neuroendocrine cell",
+          "group": "Airway",
+          "species": "human",
+          "summary": "Neuroendocrine cells are rare airway cells (0.02% of HLCA core cells by original labels), marked by CALCA. They are found mainly in the larger airways and are absent from the more distal airway tree. Along with ciliated cells they are enriched for CDHR3, the receptor for rhinovirus C.",
+          "location": "Larger airways",
+          "markers": ["CALCA", "CDHR3"],
+          "atlas_labels": [{"pmid": "33208946", "label": "neuroendocrine"}, {"pmid": "37291214", "label": "neuroendocrine cells"}],
+          "evidence": [
+            {"pmid": "37291214", "quote": "the expression of ionocyte marker FOXI1, tuft cell marker LRMP and neuroendocrine marker CALCA (bottom)"},
+            {"pmid": "37291214", "quote": "In contrast, neuroendocrine cells are predominantly observed in the larger lower airways but are absent from more distal parts of the bronchial tree"},
+            {"pmid": "37291214", "quote": "Ionocytes, tuft and neuroendocrine cells make up only 0.08, 0.01 and 0.02% of the cells in the HLCA core according to the original labels"},
+            {"pmid": "33208946", "quote": "CDHR3 (\"common cold\" Rhinovirus C) was enriched in ciliated and neuroendocrine cells"}
+          ]
+        },
+        {
+          "id": "tuft",
+          "name": "Tuft cell",
+          "group": "Airway",
+          "species": "human",
+          "summary": "Tuft cells are extremely rare epithelial cells (0.01% of HLCA core cells by original labels), marked by LRMP. Pooling datasets in the HLCA let them form their own cluster. The Travaglini atlas did not capture them, describing them as found primarily in disease.",
+          "markers": ["LRMP"],
+          "atlas_labels": [{"pmid": "37291214", "label": "tuft cells"}],
+          "evidence": [
+            {"pmid": "37291214", "quote": "the expression of ionocyte marker FOXI1, tuft cell marker LRMP and neuroendocrine marker CALCA (bottom)"},
+            {"pmid": "37291214", "quote": "Ionocytes, tuft and neuroendocrine cells make up only 0.08, 0.01 and 0.02% of the cells in the HLCA core according to the original labels"},
+            {"pmid": "37291214", "quote": "Despite their low abundance, these cells formed three separate clusters of the HLCA core (Fig. 3f)."},
+            {"pmid": "33208946", "quote": "The only classical types not captured are extremely rare (neurons, glia), primarily found in disease (tuft cells)22, or require special isolation methods (eosinophils)."}
+          ]
+        },
+        {
+          "id": "hillock-like",
+          "name": "Hillock-like cell",
+          "group": "Airway",
+          "species": "human",
+          "summary": "Highly proliferative epithelial cells that had not been reported in the adult human lung before the HLCA, found in 9 of its 11 studies. They express KRT6A, KRT13 and KRT14.",
+          "markers": ["KRT6A", "KRT13", "KRT14"],
+          "atlas_labels": [{"pmid": "37291214", "label": "hillock-like"}],
+          "evidence": [
+            {"pmid": "37291214", "quote": "highly proliferative hillock-like epithelial cells not previously reported in adult human lung (n = 4,600, expressing KRT6A, KRT13 and KRT14)"},
+            {"pmid": "37291214", "quote": "Expression of markers for three novel epithelial cell types (hillock-like, AT0, and pre-TB secretory cells, found in 9, 9, and 11 out of 11 studies, respectively)"}
+          ]
+        },
+        {
+          "id": "pre-tb-secretory",
+          "name": "Preterminal bronchiole secretory cell",
+          "group": "Airway",
+          "species": "human",
+          "summary": "Secretory cells of the preterminal bronchioles, closely related to AT0 cells. They express SFTPB and SCGB3A2, with high SCGB3A1 and low SFTPC. The HLCA groups them with AT0 cells under the name transitional club-AT2 cells.",
+          "location": "Preterminal bronchioles",
+          "markers": ["SFTPB", "SCGB3A2"],
+          "atlas_labels": [{"pmid": "37291214", "label": "preterminal bronchiole secretory cells"}, {"pmid": "37291214", "label": "transitional club-AT2"}],
+          "evidence": [
+            {"pmid": "37291214", "quote": "the closely related preterminal bronchiole secretory cells (n = 4,393, expressing SFTPB+, SCGB3A2+, SFTPClow and SCGB3A1high, together with alveolar type 0 cells called transitional club-AT2 cells)"}
+          ]
+        },
+        {
+          "id": "at0",
+          "name": "Alveolar type 0 (AT0) cell",
+          "group": "Alveolar",
+          "species": "human",
+          "summary": "A recently described epithelial cell type, closely related to preterminal bronchiole secretory cells. AT0 cells express SCGB3A2 together with high SFTPC and low SCGB3A1, and were found in 9 of the 11 HLCA studies.",
+          "markers": ["SCGB3A2"],
+          "atlas_labels": [{"pmid": "37291214", "label": "alveolar type 0 cells"}, {"pmid": "37291214", "label": "transitional club-AT2"}],
+          "evidence": [
+            {"pmid": "37291214", "quote": "the recently described alveolar type 0 cells (n = 1,440, expressing STFPB+, SCGB3A2+, SFTPChigh and SCGB3A1low)"},
+            {"pmid": "37291214", "quote": "Expression of markers for three novel epithelial cell types (hillock-like, AT0, and pre-TB secretory cells, found in 9, 9, and 11 out of 11 studies, respectively)"}
+          ]
+        },
+        {
+          "id": "at1",
+          "name": "Alveolar type 1 (AT1) cell",
+          "group": "Alveolar",
+          "species": "human",
+          "summary": "AT1 cells make up the gas-exchange surface of the alveoli. They are marked by AGER, and the transcription factor MYRF is selectively expressed in them, making it a candidate master regulator of AT1 identity.",
+          "location": "Alveoli",
+          "markers": ["AGER", "MYRF"],
+          "atlas_labels": [{"pmid": "33208946", "label": "AT1"}, {"pmid": "37291214", "label": "AT1"}],
+          "evidence": [
+            {"pmid": "33208946", "quote": "These include what may be long-sought master regulators of AT1 cells (e.g. MYRF), which comprise the gas exchange surface, and of pericytes (TBX5)"},
+            {"pmid": "33208946", "quote": "Alveolar section of human lung probed by smFISH for AT1 marker AGER and transcription factor MYRF. MYRF is selectively expressed in AT1 cells (arrowheads; 97% of MYRF+ cells were AGER+, n=250 scored cells)."}
+          ]
+        },
+        {
+          "id": "at2",
+          "name": "Alveolar type 2 (AT2) cell",
+          "group": "Alveolar",
+          "species": "human",
+          "summary": "AT2 cells produce surfactant, which keeps the alveoli from collapsing, and are the principal stem/progenitor population of the distal lung. The main AT2 cluster expresses high levels of SFTPC, SFTPA1 and ETV5 and inhibitors of Wnt and Hedgehog signalling (WIF1, HHIP), consistent with a quiescent state. AT2 cells also express SERPINA1 and the coronavirus receptors ACE2 and DPP4.",
+          "location": "Alveolar epithelium",
+          "markers": ["SFTPC", "SFTPA1", "ETV5", "WIF1", "HHIP", "SERPINA1"],
+          "atlas_labels": [{"pmid": "33208946", "label": "AT2"}, {"pmid": "37291214", "label": "AT2"}],
+          "evidence": [
+            {"pmid": "33208946", "quote": "We uncovered two clusters of alveolar type 2 (AT2) cells (Fig. 1c), which produce surfactant that prevents alveolar collapse."},
+            {"pmid": "42897617", "quote": "alveolar type 2 (AT2) cells, the principal stem/progenitor population of the distal lung"},
+            {"pmid": "33208946", "quote": "One (WIF1+HHIP+CA2+) expressed higher levels of some canonical AT2 markers (SFTPA1,SFTPC,ETV5) and selectively expressed inhibitors of Wnt (WIF1) and Hedgehog (HHIP) signaling and the cell cycle (CDKN1A), implying they are quiescent"},
+            {"pmid": "33208946", "quote": "Note AT2-specific expression (arrowheads; 93% of AT2 cells were SERPINA1+, n=176)."},
+            {"pmid": "33208946", "quote": "By contrast, ACE2 (SARS, COVID-19 coronaviruses) and DPP4 (MERS coronavirus) were both detected in AT2 cells"}
+          ]
+        },
+        {
+          "id": "at2-signaling",
+          "name": "Signaling AT2 cell",
+          "group": "Alveolar",
+          "species": "human",
+          "summary": "A second AT2 cluster, about ten times less abundant than the main one and intermingled with it. It shares SFTPC but lacks WIF1, and selectively expresses Wnt signalling genes (WNT5A, LRP5, TCF7L2) and detoxification genes (CP, GSTA1, CYP4B1). The authors propose these cells could be alveolar stem cells.",
+          "location": "Alveolar epithelium, among AT2 cells",
+          "markers": ["SFTPC", "WNT5A", "LRP5", "TCF7L2", "GSTA1", "CYP4B1"],
+          "atlas_labels": [{"pmid": "33208946", "label": "AT2-signaling"}, {"pmid": "33208946", "label": "AT2-s"}],
+          "evidence": [
+            {"pmid": "33208946", "quote": "The other, 10-fold less abundant cluster (AT2-signaling, AT2-s) selectively expressed Wnt signaling (WNT5A,LRP5,CTNNBIP,TCF4/TCF7L2) and detoxification (CP, GSTA1, CYP4B1) genes"},
+            {"pmid": "33208946", "quote": "for common AT2/AT2-s marker SFTPC (white) and specific AT2 marker WIF1"},
+            {"pmid": "33208946", "quote": "WIF1neg; box, enlarged at right, yellow arrowhead) is intermingled among AT2 cells"},
+            {"pmid": "33208946", "quote": "AT2-s could be alveolar stem cells"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "endothelial",
+      "title": "Endothelial cells",
+      "intro": [
+        {
+          "text": "Endothelial cells make up 9% of HLCA core cells. Travaglini found unexpected diversity: besides arteries, veins and lymphatics, the pulmonary capillaries split into two intermingled cell types plus rare intermediates, and the bronchial vessels have endothelial cells of their own. CLDN5 serves as a general endothelial marker.",
+          "evidence": [
+            {"pmid": "37291214", "quote": "epithelial (48% of cells), immune (38%), endothelial (9%) and stromal (4%)"},
+            {"pmid": "33208946", "quote": "We found unexpected molecular diversity in the endothelial compartment (Fig. ED3j)."},
+            {"pmid": "33208946", "quote": "showing vein marker ACKR1 (red, panel l), artery marker GJA5 (red, m), lymphatic marker CCL21 (red, n), and general endothelial marker CLDN5"},
+            {"pmid": "33208946", "quote": "Four clusters of endothelial cells in the pulmonary circulation expressed capillary markers."}
+          ]
+        }
+      ],
+      "items": [
+        {
+          "id": "aerocyte",
+          "name": "Aerocyte (alveolar capillary cell)",
+          "group": "Capillary",
+          "species": "human",
+          "summary": "Aerocytes are one of the two capillary endothelial cell types of the alveoli, intermingled with general capillary cells. They are associated with gas exchange and are characterised by EDNRB in both healthy tissue and tumours.",
+          "location": "Alveolar capillaries",
+          "markers": ["EDNRB"],
+          "atlas_labels": [{"pmid": "33208946", "label": "Cap-a"}, {"pmid": "37291214", "label": "endothelial cell aerocyte capillary"}],
+          "evidence": [
+            {"pmid": "33208946", "quote": "Two (Cap-a, Cap) are intermingled alveolar capillary cell types (Gillich et al, accompanying paper)"},
+            {"pmid": "33208946", "quote": "show expression in Cap-a cells (aerocytes)"},
+            {"pmid": "37291214", "quote": "Similarly, the reported normal endothelial cell marker EDNRB characterizes aerocyte capillary endothelial cells, both in tumor and in healthy tissue"},
+            {"pmid": "42897617", "quote": "loss of gas-exchange-associated aerocytes"}
+          ]
+        },
+        {
+          "id": "general-capillary",
+          "name": "General capillary cell",
+          "group": "Capillary",
+          "species": "human",
+          "summary": "The other alveolar capillary cell type. Capillary endothelial cells are the most abundant cells in the lung, about 23% of all cells. Compared with aerocytes, general capillary cells express more of the signals predicted to regulate the contraction of pericytes.",
+          "location": "Alveolar capillaries",
+          "markers": [],
+          "atlas_labels": [{"pmid": "33208946", "label": "Cap"}, {"pmid": "37291214", "label": "endothelial cell general capillary"}],
+          "evidence": [
+            {"pmid": "33208946", "quote": "Two (Cap-a, Cap) are intermingled alveolar capillary cell types (Gillich et al, accompanying paper)"},
+            {"pmid": "33208946", "quote": "from most abundant (capillaries, ~23% of lung cells)"},
+            {"pmid": "33208946", "quote": "Schematic of inferred pericyte cell contractility pathway and its regulation by circulating hormones (AGT, PTH) and capillary-expressed signals (EDN, NO)."},
+            {"pmid": "33208946", "quote": "Note most signal genes are preferentially expressed in Cap relative to Cap-a cells."}
+          ]
+        },
+        {
+          "id": "capillary-intermediate",
+          "name": "Capillary intermediate cell",
+          "group": "Capillary",
+          "species": "human",
+          "summary": "Rare capillary cells with mixed aerocyte and general capillary features, in two types. In the atlas's predicted cell-cell signalling, the largest number of interactions between any two cell types (136) was from adventitial fibroblasts to Cap-i1 cells.",
+          "markers": [],
+          "atlas_labels": [{"pmid": "33208946", "label": "Cap-i1"}, {"pmid": "33208946", "label": "Cap-i2"}],
+          "evidence": [
+            {"pmid": "33208946", "quote": "the others are rare capillary types showing mixed Cap-a and Cap features (capillary \"intermediates\" Cap-i1, Cap-i2)"},
+            {"pmid": "33208946", "quote": "Predicted interactions between cell types range from 0 (lymphocyte signaling to neutrophils) to 136 (AdvF signaling to Cap-i1)."}
+          ]
+        },
+        {
+          "id": "artery",
+          "name": "Arterial endothelial cell",
+          "group": "Blood vessel",
+          "species": "human",
+          "summary": "Endothelial cells lining the arteries, marked by GJA5. They express the somatostatin receptor SSTR1, making them a predicted target of that hormone.",
+          "location": "Arteries",
+          "markers": ["GJA5", "CLDN5", "SSTR1"],
+          "atlas_labels": [{"pmid": "37291214", "label": "endothelial cell arterial"}],
+          "evidence": [
+            {"pmid": "33208946", "quote": "showing vein marker ACKR1 (red, panel l), artery marker GJA5 (red, m), lymphatic marker CCL21 (red, n), and general endothelial marker CLDN5"},
+            {"pmid": "33208946", "quote": "Other hormones have specific and unexpected targets, such as somatostatin (SSTR1, arteries)"}
+          ]
+        },
+        {
+          "id": "vein",
+          "name": "Venous endothelial cell",
+          "group": "Blood vessel",
+          "species": "human",
+          "summary": "Endothelial cells lining the veins, marked by ACKR1; the HLCA confirms ACKR1 as a general venous marker in both pulmonary and systemic veins. Veins express CCL23, a predicted attractant for the newly identified dendritic cell types.",
+          "location": "Veins",
+          "markers": ["ACKR1", "CLDN5", "CCL23"],
+          "atlas_labels": [{"pmid": "37291214", "label": "endothelial cell venous pulmonary"}, {"pmid": "37291214", "label": "endothelial cell venous systemic"}],
+          "evidence": [
+            {"pmid": "33208946", "quote": "showing vein marker ACKR1 (red, panel l), artery marker GJA5 (red, m), lymphatic marker CCL21 (red, n), and general endothelial marker CLDN5"},
+            {"pmid": "37291214", "quote": "specifically in venous endothelial cells (both pulmonary and systemic, Fig. 5c"},
+            {"pmid": "37291214", "quote": "This suggests that ACKR1 is a general marker of venous endothelial cells rather than a tumor-specific endothelial cell marker."},
+            {"pmid": "33208946", "quote": "All three novel dendritic populations express CCR1, which could mediate their attraction to veins (CCL23)"}
+          ]
+        },
+        {
+          "id": "bronchial-vessel",
+          "name": "Bronchial vessel endothelial cell",
+          "group": "Blood vessel",
+          "species": "human",
+          "summary": "Endothelial cells of the bronchial vessels, which sit around the bronchi. They form two types and are distinct from endothelial cells of the pulmonary circulation, differing in matrix genes (VWA1, HSPG2), PLVAP (linked to their fenestrated morphology) and cell-cycle-associated genes such as MYC. Type 1 also expresses ACKR1.",
+          "location": "Around bronchi",
+          "markers": ["VWA1", "HSPG2", "PLVAP", "MYC", "ACKR1"],
+          "atlas_labels": [{"pmid": "33208946", "label": "Bro1"}, {"pmid": "33208946", "label": "Bro2"}, {"pmid": "37291214", "label": "bronchial vessel 1"}, {"pmid": "37291214", "label": "bronchial vessel 2"}],
+          "evidence": [
+            {"pmid": "33208946", "quote": "Two populations were identified as bronchial (Bro1, Bro2) by their localization around bronchi (Fig. ED3k)."},
+            {"pmid": "33208946", "quote": "Thus bronchial endothelial cells are distinct from their counterparts in the pulmonary circulation, distinguished by matrix (VWA1,HSPG2), fenestrated morphology27 (PLVAP) and cell cycle associated (MYC,HBEGF) genes."},
+            {"pmid": "33208946", "quote": "bronchial vessel-specific markers MYC (green) and Bro1-specific marker ACKR1 (red, right panel)"}
+          ]
+        },
+        {
+          "id": "lymphatic",
+          "name": "Lymphatic endothelial cell",
+          "group": "Lymphatic",
+          "species": "human",
+          "summary": "Endothelial cells of the lymphatic vessels, marked by CCL21. The atlas confirms the known homing of CD4+ T cells to lymphatic vessels. In the HLCA, sex is more strongly associated with gene-expression variation in these cells than in any other type, mostly through genes on the X and Y chromosomes.",
+          "location": "Lymphatic vessels",
+          "markers": ["CCL21"],
+          "atlas_labels": [{"pmid": "37291214", "label": "lymphatic endothelial cell"}],
+          "evidence": [
+            {"pmid": "33208946", "quote": "showing vein marker ACKR1 (red, panel l), artery marker GJA5 (red, m), lymphatic marker CCL21 (red, n), and general endothelial marker CLDN5"},
+            {"pmid": "33208946", "quote": "Our data confirmed canonical homing interactions such as CD4+ T cells to lymphatic vessels"},
+            {"pmid": "37291214", "quote": "sex is most associated with transcriptomic variation in lymphatic endothelial cells"},
+            {"pmid": "37291214", "quote": "Sex-related differences in lymphatic endothelial cells are dominated by differential expression of genes located on the X and Y chromosomes"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stromal",
+      "title": "Stromal cells",
+      "intro": [
+        {
+          "text": "Stromal cells make up 4% of HLCA core cells and were, in Travaglini's words, the least characterized compartment. That atlas split them into alveolar and adventitial fibroblasts, lipofibroblasts, myofibroblasts, fibromyocytes, airway smooth muscle and pericytes, using COL1A2 as a general stromal marker. In the predicted cell-cell signalling, fibroblasts express the majority of growth factors.",
+          "evidence": [
+            {"pmid": "37291214", "quote": "epithelial (48% of cells), immune (38%), endothelial (9%) and stromal (4%)"},
+            {"pmid": "33208946", "quote": "We identified new types in the stroma, the least characterized compartment."},
+            {"pmid": "33208946", "quote": "smFISH of human alveolar sections probed for general stromal marker COL1A2 (white), pericyte (Peri) marker COX4I2 (red, panel h), lipofibroblast (LipF) marker APOE (red, panel i)."},
+            {"pmid": "33208946", "quote": "unexpected relationships, such as fibroblasts expressing majority of growth factors and lack of Notch signaling originating from immune cells"}
+          ]
+        }
+      ],
+      "items": [
+        {
+          "id": "alveolar-fibroblast",
+          "name": "Alveolar fibroblast",
+          "group": "Fibroblast",
+          "species": "human",
+          "summary": "Fibroblasts of the alveoli. Like other fibroblasts they express matrix-building genes and COL1A2, but they are distinguished by SPINT2, FGFR4 and GPC3. Their expression of the sodium channel SCN7A and the glutamate receptor GRIA1 suggests they may be electrically excitable and receive glutamate signals. With adventitial fibroblasts they share genes for immune cell recruitment and the complement system.",
+          "location": "Alveoli",
+          "markers": ["COL1A2", "SPINT2", "FGFR4", "GPC3", "SCN7A", "GRIA1"],
+          "atlas_labels": [{"pmid": "33208946", "label": "alveolar fibroblasts"}, {"pmid": "33208946", "label": "AlvF"}, {"pmid": "37291214", "label": "alveolar fibroblasts"}],
+          "evidence": [
+            {"pmid": "33208946", "quote": "Two clusters expressed classical fibroblast markers (BSG,COL1A2) (Fig. 1e) but one (SPINT2+FGFR4+GPC3+) localized to alveoli (\"alveolar fibroblasts\")"},
+            {"pmid": "33208946", "quote": "Both expressed genes involved in canonical fibroblast functions (matrix biosynthesis, adhesion, signaling regulators) but the specific genes often differed"},
+            {"pmid": "33208946", "quote": "Each cluster also has distinct functions: expression of voltage-gated sodium channel SCN7A and glutamate receptor GRIA1 suggest alveolar fibroblasts are excitable cells with glutamatergic input"},
+            {"pmid": "33208946", "quote": "Their profiles also suggest novel, shared functions including immune cell recruitment (IL1RL1,IL32,CXCL2,MHCII) and the complement system (C2,C3,C7,CFI,CFD,CFH,CFB)."}
+          ]
+        },
+        {
+          "id": "adventitial-fibroblast",
+          "name": "Adventitial fibroblast",
+          "group": "Fibroblast",
+          "species": "human",
+          "summary": "Fibroblasts located around blood vessels (in the vascular adventitia) and nearby airways. They are marked by SFRP2, PI16 and SERPINF1 and specialize in growth factor genes such as PDGFRL and IGFBP4.",
+          "location": "Vascular adventitia and nearby airways",
+          "markers": ["SFRP2", "PI16", "SERPINF1", "PDGFRL", "IGFBP4"],
+          "atlas_labels": [{"pmid": "33208946", "label": "adventitial fibroblasts"}, {"pmid": "33208946", "label": "AdvF"}],
+          "evidence": [
+            {"pmid": "33208946", "quote": "and the other (SFRP2+PI16+SERPINF1+) to vascular adventitia and nearby airways (\"adventitial fibroblasts\")"},
+            {"pmid": "33208946", "quote": "Adventitial fibroblasts (arrowheads, right) localize around vessels (ECM)."},
+            {"pmid": "33208946", "quote": "Note specialization (highlighted red) in growth factors (AdvF: PDGFRL, IGFBP4; AlvF: FGFR4, VEGFD)"}
+          ]
+        },
+        {
+          "id": "lipofibroblast",
+          "name": "Lipofibroblast",
+          "group": "Fibroblast",
+          "species": "human",
+          "summary": "Stromal cells of the alveolar region that express lipid-handling genes such as APOE, PLIN2 and FST. They are identified as cells positive for both COL1A2 and APOE and lie intermingled among other stromal cells and macrophages.",
+          "location": "Alveolar region",
+          "markers": ["APOE", "PLIN2", "FST", "COL1A2"],
+          "atlas_labels": [{"pmid": "33208946", "label": "lipofibroblasts"}, {"pmid": "33208946", "label": "LipF"}],
+          "evidence": [
+            {"pmid": "33208946", "quote": "smFISH of human alveolar sections probed for general stromal marker COL1A2 (white), pericyte (Peri) marker COX4I2 (red, panel h), lipofibroblast (LipF) marker APOE (red, panel i)."},
+            {"pmid": "33208946", "quote": "Inset (i), boxed region showing close-up of COL1A2 APOE double-positive LipF. LipF cells are intermingled among other stromal cells (single-positive COL1A2) and macrophages (single-positive APOE)."},
+            {"pmid": "33208946", "quote": "Dot plots of expression of lipid handling genes APOE, PLIN2, and FST show switched expression (Type 3 change) from mouse alveolar stromal cells to human lipofibroblasts (LipF)"}
+          ]
+        },
+        {
+          "id": "myofibroblast",
+          "name": "Myofibroblast",
+          "group": "Fibroblast",
+          "species": "human",
+          "summary": "Myofibroblasts express ACTA2 and help form alveoli, but can act inappropriately in disease. The classical myofibroblasts of the normal lung sit at the alveolar ducts and are marked by WIF1, FGF18 and ASPN. In the HLCA, genetic variants linked to COPD are significantly associated with this cell type.",
+          "location": "Alveolar ducts",
+          "markers": ["ACTA2", "WIF1", "FGF18", "ASPN"],
+          "atlas_labels": [{"pmid": "33208946", "label": "MyoF"}, {"pmid": "37291214", "label": "myofibroblasts"}],
+          "evidence": [
+            {"pmid": "33208946", "quote": "Two stromal clusters were enriched for ACTA2, a canonical marker of myofibroblasts (Fig. 1e), which help form alveoli and can act inappropriately in disease."},
+            {"pmid": "33208946", "quote": "One (WIF1+FGF18+ASPN+) is classical myofibroblasts and localized to alveolar ducts (Fig. ED4f)."},
+            {"pmid": "37291214", "quote": "myofibroblasts are significantly associated with chronic obstructive pulmonary disease (COPD) GWAS SNPs (Padj = 0.04)"}
+          ]
+        },
+        {
+          "id": "fibromyocyte",
+          "name": "Fibromyocyte",
+          "group": "Fibroblast",
+          "species": "human",
+          "summary": "A newly identified ACTA2-rich stromal cell type with stronger expression of contractile genes (MYH11, CNN1, TAGLN) than myofibroblasts. Fibromyocytes come mostly from proximal lung samples and are found both mixed in with airway smooth muscle and in the alveoli.",
+          "location": "Airway smooth muscle layer and alveoli",
+          "markers": ["MYH11", "CNN1", "TAGLN", "ASPN", "ACTG2"],
+          "atlas_labels": [{"pmid": "33208946", "label": "fibromyocytes"}, {"pmid": "33208946", "label": "FibM"}],
+          "evidence": [
+            {"pmid": "33208946", "quote": "Two stromal clusters were enriched for ACTA2, a canonical marker of myofibroblasts (Fig. 1e), which help form alveoli and can act inappropriately in disease."},
+            {"pmid": "33208946", "quote": "The other (named \"fibromyocytes\") showed higher expression of contractile genes (MYH11,CNN1,TAGLN), was preferentially isolated from proximal lung samples, and was found both intermingled with airway smooth muscle and in alveoli"},
+            {"pmid": "33208946", "quote": "probed for myofibroblast (MyoF) and fibromyocyte marker ASPN (red), and for fibromyocyte (FibM) and airway smooth muscle (ASM) markers COX4I2 (white, f) and ACTG2 (white, g)"}
+          ]
+        },
+        {
+          "id": "airway-smooth-muscle",
+          "name": "Airway smooth muscle cell",
+          "group": "Smooth muscle",
+          "species": "human",
+          "summary": "Smooth muscle cells of the airway wall. They share the markers COX4I2 and ACTG2 with fibromyocytes, which are intermingled with them in the walls of the large airways.",
+          "location": "Wall of pseudostratified airways",
+          "markers": ["COX4I2", "ACTG2"],
+          "atlas_labels": [{"pmid": "33208946", "label": "ASM"}],
+          "evidence": [
+            {"pmid": "33208946", "quote": "probed for myofibroblast (MyoF) and fibromyocyte marker ASPN (red), and for fibromyocyte (FibM) and airway smooth muscle (ASM) markers COX4I2 (white, f) and ACTG2 (white, g)"},
+            {"pmid": "33208946", "quote": "FibM (white arrowheads) and ASM (yellow arrowheads) are intermingled in wall of pseudostratified airway (dotted outline)."}
+          ]
+        },
+        {
+          "id": "smooth-muscle-fam83d",
+          "name": "FAM83D+ smooth muscle cell",
+          "group": "Smooth muscle",
+          "species": "human",
+          "summary": "A previously undescribed subset of smooth muscle cells found mainly in the airways. They express the standard smooth muscle markers CNN1 and MYH11 and, uniquely and consistently across datasets, FAM83D.",
+          "location": "Mainly airways",
+          "markers": ["FAM83D", "CNN1", "MYH11"],
+          "atlas_labels": [{"pmid": "37291214", "label": "smooth muscle FAM83D+"}],
+          "evidence": [
+            {"pmid": "37291214", "quote": "a subset of smooth muscle cells (n = 335) that to our knowledge have not previously been described"},
+            {"pmid": "37291214", "quote": "These smooth muscle cells, predominantly found in the airways, express canonical smooth muscle markers (CNN1 and MYH11) and also uniquely and consistently express FAM83D across datasets"}
+          ]
+        },
+        {
+          "id": "pericyte",
+          "name": "Pericyte",
+          "group": "Pericyte",
+          "species": "human",
+          "summary": "Pericytes are stromal cells of the alveolar region, marked by COX4I2, with the transcription factor TBX5 as a candidate master regulator. They are predicted targets of several circulating hormones that could act on their contractile machinery to regulate blood flow through the alveoli. They selectively express KCNK3, a pulmonary hypertension gene, pointing to them as a possible cell of origin in that disease.",
+          "location": "Alveolar region",
+          "markers": ["COX4I2", "TBX5", "KCNK3"],
+          "atlas_labels": [{"pmid": "33208946", "label": "Peri"}],
+          "evidence": [
+            {"pmid": "33208946", "quote": "Alveolar section of human lung probed by smFISH for pericyte marker COX4I2 and transcription factor TBX5. TBX5 is enriched in pericytes (arrowheads, 92% of TBX5+ cells were COX4I2+, n=250)."},
+            {"pmid": "33208946", "quote": "Pericytes are predicted targets of multiple hormones, which could impact their contractile machinery to regulate alveolar perfusion (Fig. ED6b)."},
+            {"pmid": "33208946", "quote": "smFISH of alveolar section of adult human lung probed for PH disease gene KCNK3 (red) and pericyte marker COX4I2"},
+            {"pmid": "33208946", "quote": "Note pericyte-specific expression (arrowheads, 91% of COX4I2+ pericytes were KCNK3+, n=77)."},
+            {"pmid": "33208946", "quote": "identified potential novel culprits for 21 genes implicated in 15 diseases including pericytes in pulmonary hypertension"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "immune",
+      "title": "Immune cells",
+      "intro": [
+        {
+          "text": "Immune cells make up 38% of HLCA core cells and are the most heterogeneous compartment, mixing circulating cells, cells that have left the blood for the lung, and lung-resident cells. Comparing lung with matched blood, Travaglini found 11 clusters made almost only of lung cells, including alveolar macrophages. Lung-resident lymphocytes share a core residency gene signature, which overlaps a separate one for myeloid cells.",
+          "evidence": [
+            {"pmid": "37291214", "quote": "epithelial (48% of cells), immune (38%), endothelial (9%) and stromal (4%)"},
+            {"pmid": "33208946", "quote": "Immune cells were the most heterogeneous and included circulating, egressed, and lung resident cells."},
+            {"pmid": "33208946", "quote": "Eleven clusters (including alveolar macrophages, as expected28) were comprised of cells only from lung samples, with no or rare exception, indicating they are lung resident or greatly enriched."},
+            {"pmid": "33208946", "quote": "We identified a core transcriptional signature for all human lung resident lymphocytes (Fig. 2c)"},
+            {"pmid": "33208946", "quote": "We also found a residency signature for lung myeloid cells that overlaps the lymphocyte signature"}
+          ]
+        }
+      ],
+      "items": [
+        {
+          "id": "alveolar-macrophage",
+          "name": "Alveolar macrophage",
+          "group": "Myeloid",
+          "species": "human",
+          "summary": "Alveolar macrophages are lung-resident immune cells that are essential for tissue homeostasis; in the Travaglini atlas they came only from lung, not blood. A proliferating macrophage state is among the most proliferative cells in the lung. The HLCA distinguishes them from interstitial macrophages, and their inflammatory JAK/STAT responses are associated with higher body mass index.",
+          "location": "Alveoli",
+          "markers": [],
+          "atlas_labels": [{"pmid": "33208946", "label": "alveolar macrophages"}, {"pmid": "37291214", "label": "alveolar macrophages"}],
+          "evidence": [
+            {"pmid": "42897617", "quote": "Although alveolar macrophages are essential for tissue homeostasis"},
+            {"pmid": "33208946", "quote": "Eleven clusters (including alveolar macrophages, as expected28) were comprised of cells only from lung samples, with no or rare exception, indicating they are lung resident or greatly enriched."},
+            {"pmid": "33208946", "quote": "Three clusters (Bas-p, NK/T-p, MP-p) were enriched in expression of cell cycle genes, indicating they represent proliferative states of basal, Natural Killer, T cells, and macrophages, respectively, and are the most proliferative lung cell types"},
+            {"pmid": "37291214", "quote": "dendritic cells, alveolar macrophages, interstitial macrophages, mast cells"},
+            {"pmid": "37291214", "quote": "In alveolar macrophages, inflammatory responses involving JAK/STAT signaling (previously associated with obesity-induced chronic systemic inflammation38) are associated with higher BMI."}
+          ]
+        },
+        {
+          "id": "monocyte",
+          "name": "Monocytes (classical and nonclassical)",
+          "group": "Myeloid",
+          "species": "human",
+          "summary": "Monocytes are found in both blood and lung, and lung monocytes form clusters separate from blood monocytes. Classical monocytes were sorted from blood as CD14-positive cells. Nonclassical monocytes express CX3CR1 and are predicted to home to endothelial and airway epithelial cells that make its ligand, CX3CL1.",
+          "markers": ["CX3CR1"],
+          "atlas_labels": [{"pmid": "33208946", "label": "classical monocytes"}, {"pmid": "33208946", "label": "nonclassical monocytes"}, {"pmid": "37291214", "label": "monocytes"}],
+          "evidence": [
+            {"pmid": "33208946", "quote": "classical monocytes (CD19− CD3−CD56−CD14+)"},
+            {"pmid": "33208946", "quote": "It also predicts new interactions such as CX3CR1-mediated homing of nonclassical monocytes to CX3CL1-expressing endothelial and airway epithelial cells."},
+            {"pmid": "33208946", "quote": "tSNE of expression profile clusters of monocytes and B, T, and NK cells (10x dataset, subject 1, 2,622 cells). Note separate cell clusters of each immune cell type isolated from lung (no outline) and blood (dashed outline)."}
+          ]
+        },
+        {
+          "id": "myeloid-dc",
+          "name": "Myeloid dendritic cells (mDC1, mDC2)",
+          "group": "Myeloid",
+          "species": "human",
+          "summary": "Dendritic cells express antigen-presenting genes. The classical myeloid dendritic cells come in two types, mDC1 and mDC2, and share general dendritic markers such as GPR183 with the newer dendritic types below. Type 2 dendritic cells are easy to mislabel: in the HLCA, many cells originally called monocytes or macrophages turned out to be type 2 dendritic cells.",
+          "markers": ["GPR183"],
+          "atlas_labels": [{"pmid": "33208946", "label": "mDC1"}, {"pmid": "33208946", "label": "mDC2"}, {"pmid": "37291214", "label": "type 2 dendritic cells"}],
+          "evidence": [
+            {"pmid": "33208946", "quote": "two canonical dendritic markers, four myeloid dendritic (mDC1, mDC2) markers, and six markers for three novel dendritic populations (IGSF21+, EREG+, and TREM2+)"},
+            {"pmid": "33208946", "quote": "Cells in all clusters express general dendritic markers including antigen presenting genes but each cluster also has its own selective markers."},
+            {"pmid": "33208946", "quote": "EREG+ DC marker EREG (red) and general DC marker GPR183 (white)"},
+            {"pmid": "37291214", "quote": "the immune cluster with the highest label entropy contained many cells that were originally mislabeled as monocytes and macrophages but were actually type 2 dendritic cells"}
+          ]
+        },
+        {
+          "id": "igsf21-dc",
+          "name": "IGSF21+ dendritic cell",
+          "group": "Myeloid",
+          "species": "human",
+          "summary": "A newly identified, lung-resident dendritic cell type found near proximal blood vessels. It expresses asthma-associated genes (CCL2, CCL13, IGSF21). Like the other new dendritic types it expresses CCR1, which could draw it toward veins, bronchial vessels, ciliated cells and lymphocytes.",
+          "location": "Proximal vessels",
+          "markers": ["IGSF21", "GPR34", "CCL2", "CCL13", "CCR1"],
+          "atlas_labels": [{"pmid": "33208946", "label": "IGSF21+ Dendritic"}],
+          "evidence": [
+            {"pmid": "33208946", "quote": "This included three novel lung dendritic populations: IGSF21+ and rare EREG+ dendritic cells express asthma genes (CCL2,CCL13,IGSF21) and developmental signals (EREG,VEGFA,AREG), respectively, and both localize to proximal vessels"},
+            {"pmid": "33208946", "quote": "IGSF21+ DC markers IGSF21 (red) and GPR34 (white)"},
+            {"pmid": "33208946", "quote": "All three novel dendritic populations express CCR1, which could mediate their attraction to veins (CCL23), bronchial vessels (CCL14), ciliated cells (CCL15), and lymphocytes (CCL5)."}
+          ]
+        },
+        {
+          "id": "ereg-dc",
+          "name": "EREG+ dendritic cell",
+          "group": "Myeloid",
+          "species": "human",
+          "summary": "A rare, newly identified, lung-resident dendritic cell type found near proximal blood vessels. It expresses developmental signals (EREG, VEGFA, AREG), suggesting a role in growth factor regulation, and also expresses CCR1.",
+          "location": "Proximal vessels",
+          "markers": ["EREG", "VEGFA", "AREG", "CCR1"],
+          "atlas_labels": [{"pmid": "33208946", "label": "EREG+ Dendritic"}],
+          "evidence": [
+            {"pmid": "33208946", "quote": "This included three novel lung dendritic populations: IGSF21+ and rare EREG+ dendritic cells express asthma genes (CCL2,CCL13,IGSF21) and developmental signals (EREG,VEGFA,AREG), respectively, and both localize to proximal vessels"},
+            {"pmid": "33208946", "quote": "suggest different roles in asthma (IGSF21+), growth factor regulation (EREG+), and lipid handling (TREM2+)"},
+            {"pmid": "33208946", "quote": "All three novel dendritic populations express CCR1, which could mediate their attraction to veins (CCL23), bronchial vessels (CCL14), ciliated cells (CCL15), and lymphocytes (CCL5)."}
+          ]
+        },
+        {
+          "id": "trem2-dc",
+          "name": "TREM2+ dendritic cell",
+          "group": "Myeloid",
+          "species": "human",
+          "summary": "A newly identified, lung-resident dendritic cell type found around vessels and in the alveoli. It expresses lipid-handling genes (APOC1, APOE, CYP27A1), and also expresses CCR1.",
+          "location": "Vessels and alveoli",
+          "markers": ["TREM2", "CHI3L1", "APOC1", "APOE", "CYP27A1", "CCR1"],
+          "atlas_labels": [{"pmid": "33208946", "label": "TREM2+ Dendritic"}],
+          "evidence": [
+            {"pmid": "33208946", "quote": "TREM2+ dendritic cells localize to vessels and alveoli and express lipid machinery (APOC1,APOE,CYP27A1)"},
+            {"pmid": "33208946", "quote": "TREM2+ DC markers TREM2 (red) and CHI3L1 (white)"},
+            {"pmid": "33208946", "quote": "All three novel dendritic populations express CCR1, which could mediate their attraction to veins (CCL23), bronchial vessels (CCL14), ciliated cells (CCL15), and lymphocytes (CCL5)."}
+          ]
+        },
+        {
+          "id": "migratory-dc",
+          "name": "Migratory dendritic cell",
+          "group": "Myeloid",
+          "species": "human",
+          "summary": "One of six cell identities the HLCA newly detected or confirmed in the human lung, marked by CCR7, LAD1 and CCL19. Mapping further datasets onto the atlas found 2,048 of them across 28 datasets, whereas they had originally been labelled in only two datasets.",
+          "markers": ["CCR7", "LAD1", "CCL19"],
+          "atlas_labels": [{"pmid": "37291214", "label": "migratory dendritic cells"}],
+          "evidence": [
+            {"pmid": "37291214", "quote": "We were further able to detect six cell identities that were not previously found in the human lung or were only recently described in individual studies."},
+            {"pmid": "37291214", "quote": "three migratory DC marker genes (right, CCR7, LAD1, and CCL19)"},
+            {"pmid": "37291214", "quote": "including 2,048 migratory dendritic cells identified across 28 datasets with label transfer, whereas this cell type was originally labeled in only two of 12 labeled datasets"}
+          ]
+        },
+        {
+          "id": "hsc",
+          "name": "Hematopoietic stem cell",
+          "group": "Progenitor",
+          "species": "human",
+          "summary": "A small population of hematopoietic (blood-forming) stem cells detected in the HLCA, found in 9 of its 11 studies and marked by SPINK2, PRSS57 and CD34.",
+          "markers": ["SPINK2", "PRSS57", "CD34"],
+          "atlas_labels": [{"pmid": "37291214", "label": "hematopoietic stem cells"}],
+          "evidence": [
+            {"pmid": "37291214", "quote": "hematopoietic stem cells (n = 60, expressing SPINK2, STMN, PRSS57 and CD34)"},
+            {"pmid": "37291214", "quote": "Expression of markers for two novel immune cell types (hematopoietic stem cells and migratory DCs, found in 9 and 10 out of 11 studies, respectively)"}
+          ]
+        },
+        {
+          "id": "t-cell",
+          "name": "T cells (CD4+ and CD8+)",
+          "group": "Lymphoid",
+          "species": "human",
+          "summary": "T cells include CD4+ and CD8+ subsets and are found in both lung and blood; in lung cells the residency gene CD69 is upregulated, likely induced after the cells leave the circulation. CD4+ T cells home to lymphatic vessels. A proliferating NK/T state is among the most proliferative cell types in the lung, and in the HLCA lung T cells are significantly associated with asthma risk variants.",
+          "markers": ["CD4", "CD8", "CD69"],
+          "atlas_labels": [{"pmid": "33208946", "label": "CD4+ T cells"}, {"pmid": "33208946", "label": "CD8+ T cells"}, {"pmid": "37291214", "label": "CD4 T cells"}, {"pmid": "37291214", "label": "CD8 T cells"}],
+          "evidence": [
+            {"pmid": "33208946", "quote": "B cells (CD19+CD3−), CD8+ T cells (CD8+), CD4+ T cells (CD4+), NK cells (CD19−CD3−CD56+CD14−)"},
+            {"pmid": "33208946", "quote": "but others such as upregulation in lung cells of lymphocyte-residence gene CD69 likely represent genes induced following egression"},
+            {"pmid": "33208946", "quote": "Our data confirmed canonical homing interactions such as CD4+ T cells to lymphatic vessels"},
+            {"pmid": "33208946", "quote": "Three clusters (Bas-p, NK/T-p, MP-p) were enriched in expression of cell cycle genes, indicating they represent proliferative states of basal, Natural Killer, T cells, and macrophages, respectively, and are the most proliferative lung cell types"},
+            {"pmid": "37291214", "quote": "We further find a significant association of lung T cells with asthma-associated single-nucleotide polymorphisms (SNPs) (Padj = 0.005)."}
+          ]
+        },
+        {
+          "id": "nk-cell",
+          "name": "Natural killer (NK) cell",
+          "group": "Lymphoid",
+          "species": "human",
+          "summary": "NK cells were sorted from blood as CD56-positive cells lacking CD19, CD3 and CD14. A proliferating NK/T state is among the most proliferative cell types in the lung. In the HLCA, smoking status is the variable most associated with variation in innate lymphoid/NK cells.",
+          "markers": [],
+          "atlas_labels": [{"pmid": "37291214", "label": "natural killer cells"}],
+          "evidence": [
+            {"pmid": "33208946", "quote": "B cells (CD19+CD3−), CD8+ T cells (CD8+), CD4+ T cells (CD4+), NK cells (CD19−CD3−CD56+CD14−)"},
+            {"pmid": "33208946", "quote": "Three clusters (Bas-p, NK/T-p, MP-p) were enriched in expression of cell cycle genes, indicating they represent proliferative states of basal, Natural Killer, T cells, and macrophages, respectively, and are the most proliferative lung cell types"},
+            {"pmid": "37291214", "quote": "whereas BMI is most associated with variation in B and T cells, harmonized ethnicity in transitional club-AT2 cells and smoking status in innate lymphoid/natural killer cells"}
+          ]
+        },
+        {
+          "id": "b-cell",
+          "name": "B cell",
+          "group": "Lymphoid",
+          "species": "human",
+          "summary": "B cells were sorted as CD19-positive, CD3-negative cells. Only a small number came from lung tissue, and these clustered next to blood B cells. In the HLCA, body mass index is the variable most associated with variation in B and T cells.",
+          "markers": ["CD19"],
+          "atlas_labels": [{"pmid": "37291214", "label": "B cell lineage"}],
+          "evidence": [
+            {"pmid": "33208946", "quote": "B cells (CD19+CD3−), CD8+ T cells (CD8+), CD4+ T cells (CD4+), NK cells (CD19−CD3−CD56+CD14−)"},
+            {"pmid": "33208946", "quote": "Asterisk, small number of B cells isolated from the lung that cluster next to blood B cells."},
+            {"pmid": "37291214", "quote": "whereas BMI is most associated with variation in B and T cells"}
+          ]
+        },
+        {
+          "id": "plasma-cell",
+          "name": "Plasma cell",
+          "group": "Lymphoid",
+          "species": "human",
+          "summary": "Plasma cells are predicted to home to the epithelial mucosa, drawn by the chemokine CCL28 made by serous cells. In the HLCA, higher body mass index is associated with lower activity of immune-response genes and higher activity of cell-cycle and DNA-repair genes in plasma cells.",
+          "markers": [],
+          "atlas_labels": [{"pmid": "37291214", "label": "plasma cells"}],
+          "evidence": [
+            {"pmid": "33208946", "quote": "provides specificity for others such as plasma cell homing to epithelial mucosa through CCL28 from serous cells"},
+            {"pmid": "37291214", "quote": "In contrast, in plasma cells, high BMI is associated with downregulation of gene sets associated with immune response and upregulation of gene sets associated with cellular respiration, the cell cycle and DNA repair."}
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": ["33208946", "37291214", "42897617"]
+}

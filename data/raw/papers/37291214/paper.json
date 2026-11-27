@@ -1,0 +1,185 @@
+{
+  "pmid": "37291214",
+  "pmcid": "PMC10287567",
+  "doi": "10.1038/s41591-023-02327-2",
+  "title": "An integrated cell atlas of the lung in health and disease.",
+  "first_author": "Sikkema L",
+  "author_string": "Sikkema L, Ram\u00edrez-Su\u00e1stegui C, Strobl DC, Gillett TE, Zappia L, Madissoon E, Markov NS, Zaragosi LE, Ji Y, Ansari M, Arguel MJ, Apperloo L, Banchero M, B\u00e9cavin C, Berg M, Chichelnitskiy E, Chung MI, Collin A, Gay ACA, Gote-Schniering J, Hooshiar Kashani B, Inecik K, Jain M, Kapellos TS, Kole TM, Leroy S, Mayr CH, Oliver AJ, von Papen M, Peter L, Taylor CJ, Walzthoeni T, Xu C, Bui LT, De Donno C, Dony L, Faiz A, Guo M, Gutierrez AJ, Heumos L, Huang N, Ibarra IL, Jackson ND, Kadur Lakshminarasimha Murthy P, Lotfollahi M, Tabib T, Talavera-L\u00f3pez C, Travaglini KJ, Wilbrey-Clark A, Worlock KB, Yoshida M, Lung Biological Network Consortium, van den Berge M, Boss\u00e9 Y, Desai TJ, Eickelberg O, Kaminski N, Krasnow MA, Lafyatis R, Nikolic MZ, Powell JE, Rajagopal J, Rojas M, Rozenblatt-Rosen O, Seibold MA, Sheppard D, Shepherd DP, Sin DD, Timens W, Tsankov AM, Whitsett J, Xu Y, Banovich NE, Barbry P, Duong TE, Falk CS, Meyer KB, Kropski JA, Pe'er D, Schiller HB, Tata PR, Schultze JL, Teichmann SA, Misharin AV, Nawijn MC, Luecken MD, Theis FJ.",
+  "journal": "Nat Med",
+  "year": 2023,
+  "is_open_access": true,
+  "license": "cc by",
+  "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+  ],
+  "retracted": false,
+  "grants": [
+    {
+      "agency": "NIA NIH HHS",
+      "acronym": "AG",
+      "grantId": "U54 AG075931",
+      "orderIn": 0
+    },
+    {
+      "agency": "NHLBI NIH HHS",
+      "acronym": "HL",
+      "grantId": "R01 HL153375",
+      "orderIn": 0
+    },
+    {
+      "agency": "NCI NIH HHS",
+      "acronym": "CA",
+      "grantId": "P30 CA008748",
+      "orderIn": 0
+    },
+    {
+      "agency": "NHLBI NIH HHS",
+      "acronym": "HL",
+      "grantId": "R01 HL146519",
+      "orderIn": 0
+    },
+    {
+      "agency": "NHLBI NIH HHS",
+      "acronym": "HL",
+      "grantId": "R21 HL161760",
+      "orderIn": 0
+    },
+    {
+      "agency": "NHLBI NIH HHS",
+      "acronym": "HL",
+      "grantId": "U54 HL165443",
+      "orderIn": 0
+    },
+    {
+      "agency": "NHLBI NIH HHS",
+      "acronym": "HL",
+      "grantId": "R01 HL153045",
+      "orderIn": 0
+    },
+    {
+      "agency": "NHLBI NIH HHS",
+      "acronym": "HL",
+      "grantId": "R01 HL153312",
+      "orderIn": 0
+    },
+    {
+      "agency": "NHLBI NIH HHS",
+      "acronym": "HL",
+      "grantId": "U01 HL148856",
+      "orderIn": 0
+    },
+    {
+      "agency": "NCATS NIH HHS",
+      "acronym": "TR",
+      "grantId": "UL1 TR001863",
+      "orderIn": 0
+    },
+    {
+      "agency": "NICHD NIH HHS",
+      "acronym": "HD",
+      "grantId": "K12 HD105271",
+      "orderIn": 0
+    },
+    {
+      "agency": "Medical Research Council",
+      "acronym": "MRC_",
+      "grantId": "MR/R015635/1",
+      "orderIn": 0
+    },
+    {
+      "agency": "NHLBI NIH HHS",
+      "acronym": "HL",
+      "grantId": "R01 HL146557",
+      "orderIn": 0
+    },
+    {
+      "agency": "NHLBI NIH HHS",
+      "acronym": "HL",
+      "grantId": "R56 HL157632",
+      "orderIn": 0
+    },
+    {
+      "agency": "Cancer Foundation Finland sr",
+      "grantId": "220015",
+      "orderIn": 0
+    },
+    {
+      "agency": "NHLBI NIH HHS",
+      "acronym": "HL",
+      "grantId": "R01 HL126176",
+      "orderIn": 0
+    },
+    {
+      "agency": "NHLBI NIH HHS",
+      "acronym": "HL",
+      "grantId": "R01 HL141380",
+      "orderIn": 0
+    },
+    {
+      "agency": "NIAMS NIH HHS",
+      "acronym": "AR",
+      "grantId": "P50 AR080612",
+      "orderIn": 0
+    },
+    {
+      "agency": "NHLBI NIH HHS",
+      "acronym": "HL",
+      "grantId": "R21 HL156124",
+      "orderIn": 0
+    },
+    {
+      "agency": "NHLBI NIH HHS",
+      "acronym": "HL",
+      "grantId": "U01 HL148861",
+      "orderIn": 0
+    },
+    {
+      "agency": "NIAID NIH HHS",
+      "acronym": "AI",
+      "grantId": "U19 AI135964",
+      "orderIn": 0
+    }
+  ],
+  "source_access": "full_text_oa",
+  "metadata": {
+    "path": "data/raw/papers/37291214/epmc_core.json",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A37291214+AND+SRC%3AMED&format=json&resultType=core",
+    "sha256": "9498f1d7fe8e4ad864bbe1efbd8d1bb79142b4c98dcce15ccc8e3e56bb3c0ee9",
+    "fetched_at": "2026-11-27T11:27:28+00:00",
+    "status": 200,
+    "content_type": "application/json;charset=UTF-8",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "fulltext": {
+    "path": "data/raw/papers/37291214/fulltext.xml",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10287567/fullTextXML",
+    "sha256": "5e7dab5ad02d472521b80b6dc3d8d1a2e64314902e1205c4482b0fffefa51b87",
+    "fetched_at": "2026-11-27T11:27:37+00:00",
+    "status": 200,
+    "content_type": "application/xml",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "ncbi_summary": {
+    "path": "data/raw/papers/37291214/ncbi_esummary.json",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?tool=ipfstudio&db=pubmed&id=37291214&retmode=json",
+    "sha256": "d5da78cc1590a3d6b932430f8d25f157a38211f870c8f969d335e7045260c916",
+    "fetched_at": "2026-11-27T11:27:38+00:00",
+    "status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "ncbi_doi": "10.1038/s41591-023-02327-2",
+  "warnings": []
+}

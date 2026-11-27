@@ -1,0 +1,49 @@
+{
+ "topic": "pathways",
+ "title": "Signalling pathways",
+ "require_species_basis": true,
+ "intro": [
+  {
+   "text": "IPF is now thought of as a disease that starts in the epithelium. After repeated injury, alveolar type 2 cells are damaged and then multiply as a repair response; activated epithelial cells release growth factors that draw in immune cells and fibroblasts with a profibrotic character. Signals from the epithelium push fibroblasts to become myofibroblasts, the cells that lay down scar.",
+   "evidence": [
+    {
+     "pmid": "33208483",
+     "quote": "Although the precise cause of IPF is unknown, the disease is now considered to be epithelium-driven."
+    },
+    {
+     "pmid": "33208483",
+     "quote": "leads to injury of type 2 pneumocytes with activation of endoplasmic reticulum stress and unfolded protein cellular response, and early apoptosis, followed by reactive AE2C hyperplasia and hypertrophy as a repair response"
+    },
+    {
+     "pmid": "33208483",
+     "quote": "Activated epithelial cells secrete cytokines and growth factors which promote the recruitment of inflammatory and immune cells, and the accumulation of fibroblasts with a profibrotic phenotype"
+    },
+    {
+     "pmid": "33208483",
+     "quote": "Signals are then delivered to fibroblasts that undergo differentiation into myofibroblasts."
+    }
+   ]
+  },
+  {
+   "text": "Rebuilding lung tissue in this way switches on pathways that normally guide the lung as it develops before birth, controlling how cells change, grow and move. Abnormal activity of the WNT/β-catenin, TGF-β and Sonic hedgehog pathways has been reported in IPF fibroblasts. As in cancer, these embryonic programmes appear to be re-activated in the wrong place and at the wrong time. This page covers three of them: TGF-β, WNT and Notch. Each card is labelled with the kind of evidence it rests on: human tissue, human cells grown in culture, or mouse models.",
+   "evidence": [
+    {
+     "pmid": "33208483",
+     "quote": "These changes in lung architecture require the activation of developmental pathways that are important regulators of cell transformation, growth and migration."
+    },
+    {
+     "pmid": "33208483",
+     "quote": "Among others, aberrant expression of profibrotic Wnt-β-catenin, transforming growth factor-β and Sonic hedgehog pathways in IPF fibroblasts has been assessed."
+    },
+    {
+     "pmid": "33208483",
+     "quote": "Similarly to cancer, there is a body of evidence suggesting an aberrant re-activation of embryonic and developmental pathways in IPF that participate in remodelling and fibrosis"
+    }
+   ]
+  }
+ ],
+ "sections": [],
+ "sources": [
+  "33208483"
+ ]
+}

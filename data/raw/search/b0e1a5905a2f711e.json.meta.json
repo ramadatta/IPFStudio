@@ -1,0 +1,12 @@
+{
+  "path": "data/raw/search/b0e1a5905a2f711e.json",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%28%22cell-cell+communication%22+OR+%22ligand-receptor%22+OR+%22ligand%E2%80%93receptor%22+OR+crosstalk+OR+%22cross-talk%22%29+AND+TITLE%3A%28%22pulmonary+fibrosis%22%29+PUB_TYPE%3A%22review%22%29+AND+OPEN_ACCESS%3Ay+AND+IN_EPMC%3Ay+AND+SRC%3AMED&format=json&resultType=lite&pageSize=15",
+  "sha256": "97dc3fd01d2a02bb4f2a7ab3215131c02e846fb09703d668df9b1663c3fc5474",
+  "fetched_at": "2026-11-27T15:30:15+00:00",
+  "status": 200,
+  "content_type": "application/json;charset=UTF-8",
+  "capture_method": "api",
+  "captured_on": null,
+  "label": null,
+  "note": null
+}

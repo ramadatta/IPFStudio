@@ -1,0 +1,31 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "15 - DeepSeek-V4.1-Flash on JUWELS Booster",
+  "extra_body": {
+   "chat_template_kwargs": {
+    "thinking": false
+   }
+  },
+  "created": "2026-11-27T00:57:56"
+ },
+ "response": {
+  "text": "{\"claims\":[{\"statement\":\"Inhibition of integrins αvβ6 and αvβ1 was additive in reducing type I collagen gene expression in explanted lung tissue slices from patients with idiopathic pulmonary fibrosis.\",\"entities\":[{\"type\":\"protein_complex\",\"source_label\":\"αvβ6\"},{\"type\":\"protein_complex\",\"source_label\":\"αvβ1\"},{\"type\":\"gene\",\"source_label\":\"type I collagen\"}],\"relation\":\"reduces\",\"direction\":\"down\",\"evidence_class\":\"perturbation_ex_vivo\",\"species\":\"human\",\"system\":\"precision-cut lung slices from IPF lung explants\",\"cohort_arms\":[{\"label\":\"idiopathic pulmonary fibrosis lung explants\",\"role\":\"disease\",\"n_subjects\":null,\"n_samples\":null}],\"n_cells\":null,\"dataset_accession\":[],\"assay\":\"fibrotic gene expression in precision-cut lung slices\",\"comparator\":\"integrin inhibition\",\"result\":null,\"limitation\":\"explanted tissue slices, gene expression not protein\",\"figure\":null,\"supporting_quote\":\"Inhibition of integrins αvβ6 and αvβ1 was additive in reducing type I collagen gene expression in explanted lung tissue slices\"},{\"statement\":\"In fibrotic mouse lung tissue slices, inhibition of integrins αvβ6 and αvβ1 reduced type I collagen gene expression, with no added benefit from inhibiting additional αv integrins.\",\"entities\":[{\"type\":\"protein_complex\",\"source_label\":\"αvβ6\"},{\"type\":\"protein_complex\",\"source_label\":\"αvβ1\"},{\"type\":\"gene\",\"source_label\":\"type I collagen\"}],\"relation\":\"reduces\",\"direction\":\"down\",\"evidence_class\":\"perturbation_ex_vivo\",\"species\":\"mouse\",\"system\":\"precision-cut lung slices from bleomycin-challenged mouse lungs\",\"cohort_arms\":[{\"label\":\"bleomycin-challenged mouse lungs\",\"role\":\"disease\",\"n_subjects\":null,\"n_samples\":null}],\"n_cells\":null,\"dataset_accession\":[],\"assay\":\"fibrotic gene expression in precision-cut lung slices\",\"comparator\":\"inhibition of additional αv integrins\",\"result\":null,\"limitation\":\"ex vivo lung slices, gene expression not protein\",\"figure\":null,\"supporting_quote\":\"These data were replicated in fibrotic mouse lung tissue, with no added benefit observed from inhibition of additional αv integrins.\"},{\"statement\":\"Treatment with dual αvβ6/αvβ1 integrin inhibitor PLN-74809 dose-dependently inhibited pulmonary Smad3 phosphorylation in bleomycin-challenged mice.\",\"entities\":[{\"type\":\"drug\",\"source_label\":\"PLN-74809\"},{\"type\":\"protein_complex\",\"source_label\":\"αvβ6/αvβ1\"},{\"type\":\"gene\",\"source_label\":\"Smad3\"}],\"relation\":\"inhibits\",\"direction\":\"down\",\"evidence_class\":\"perturbation_in_vivo\",\"species\":\"mouse\",\"system\":\"bleomycin-challenged mice\",\"cohort_arms\":[{\"label\":\"bleomycin-challenged mice treated with PLN-74809\",\"role\":\"disease\",\"n_subjects\":null,\"n_samples\":null}],\"n_cells\":null,\"dataset_accession\":[],\"assay\":\"Smad3 phosphorylation\",\"comparator\":null,\"result\":null,\"limitation\":\"animal model, not human\",\"figure\":null,\"supporting_quote\":\"dose-dependent inhibition of pulmonary Smad3 phosphorylation and collagen deposition was observed\"},{\"statement\":\"Treatment with dual αvβ6/αvβ1 integrin inhibitor PLN-74809 dose-dependently inhibited pulmonary collagen deposition in bleomycin-challenged mice.\",\"entities\":[{\"type\":\"drug\",\"source_label\":\"PLN-74809\"},{\"type\":\"protein_complex\",\"source_label\":\"αvβ6/αvβ1\"},{\"type\":\"gene\",\"source_label\":\"collagen\"}],\"relation\":\"reduces\",\"direction\":\"down\",\"evidence_class\":\"perturbation_in_vivo\",\"species\":\"mouse\",\"system\":\"bleomycin-challenged mice\",\"cohort_arms\":[{\"label\":\"bleomycin-challenged mice treated with PLN-74809\",\"role\":\"disease\",\"n_subjects\":null,\"n_samples\":null}],\"n_cells\":null,\"dataset_accession\":[],\"assay\":\"pulmonary collagen deposition\",\"comparator\":null,\"result\":null,\"limitation\":\"animal model, not human\",\"figure\":null,\"supporting_quote\":\"dose-dependent inhibition of pulmonary Smad3 phosphorylation and collagen deposition was observed\"},{\"statement\":\"PLN-74809 reduced collagen gene expression more potently than clinically relevant concentrations of nintedanib or pirfenidone in fibrotic human and mouse lung slices.\",\"entities\":[{\"type\":\"drug\",\"source_label\":\"PLN-74809\"},{\"type\":\"drug\",\"source_label\":\"nintedanib\"},{\"type\":\"drug\",\"source_label\":\"pirfenidone\"},{\"type\":\"gene\",\"source_label\":\"collagen\"}],\"relation\":\"reduces\",\"direction\":\"down\",\"evidence_class\":\"perturbation_ex_vivo\",\"species\":\"human\",\"system\":\"fibrotic human and mouse lung slices\",\"cohort_arms\":[{\"label\":\"fibrotic human lung slices\",\"role\":\"disease\",\"n_subjects\":null,\"n_samples\":null}],\"n_cells\":null,\"dataset_accession\":[],\"assay\":\"collagen gene expression in lung slices\",\"comparator\":\"nintedanib or pirfenidone\",\"result\":null,\"limitation\":\"ex vivo slices; potency comparison at clinically relevant concentrations\",\"figure\":null,\"supporting_quote\":\"PLN-74809 also, more potently, reduced collagen gene expression in fibrotic human and mouse lung slices than clinically relevant concentrations of nintedanib or pirfenidone.\"}],\"stated_aliases\":[]}",
+  "finish_reason": "stop",
+  "served_model": "15 - DeepSeek-V4.1-Flash on JUWELS Booster",
+  "usage": {
+   "completion_tokens": 1201,
+   "prompt_tokens": 2078,
+   "total_tokens": 3279,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 0
+ }
+}

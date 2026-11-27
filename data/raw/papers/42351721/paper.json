@@ -1,0 +1,64 @@
+{
+  "pmid": "42351721",
+  "pmcid": "PMC13297233",
+  "doi": "10.3390/biomedicines14061293",
+  "title": "A Scoping Review of Emerging Treatments in the Pipeline for Idiopathic Pulmonary Fibrosis: Future Perspectives.",
+  "first_author": "Novara ME",
+  "author_string": "Novara ME, Chirulli M, Vitulo P, Carollo A, Carollo A, Provenzani A.",
+  "journal": "Biomedicines",
+  "year": 2026,
+  "is_open_access": true,
+  "license": "cc by",
+  "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+  ],
+  "retracted": false,
+  "grants": [
+    {
+      "agency": "Italian Ministry of Health, Rome, Italy (Ricerca Corrente)",
+      "grantId": "NA",
+      "orderIn": 0
+    }
+  ],
+  "source_access": "full_text_oa",
+  "metadata": {
+    "path": "data/raw/papers/42351721/epmc_core.json",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A42351721+AND+SRC%3AMED&format=json&resultType=core",
+    "sha256": "0deba16d467101002cca5645342d8d71079c052e1840c4adaa2c1735b3fea8ff",
+    "fetched_at": "2026-11-27T12:16:19+00:00",
+    "status": 200,
+    "content_type": "application/json;charset=UTF-8",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "fulltext": {
+    "path": "data/raw/papers/42351721/fulltext.xml",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13297233/fullTextXML",
+    "sha256": "5137a7065a51c04f1a79be40d01b05964c69cfb1ebc370f0cda71161e01e6154",
+    "fetched_at": "2026-11-27T12:16:40+00:00",
+    "status": 200,
+    "content_type": "application/xml",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "ncbi_summary": {
+    "path": "data/raw/papers/42351721/ncbi_esummary.json",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?tool=ipfstudio&db=pubmed&id=42351721&retmode=json",
+    "sha256": "d89df01d144b4c5392721c39459142b78981bd97bd73a8c4c16aaa8849327301",
+    "fetched_at": "2026-11-27T12:16:41+00:00",
+    "status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "ncbi_doi": "10.3390/biomedicines14061293",
+  "warnings": []
+}

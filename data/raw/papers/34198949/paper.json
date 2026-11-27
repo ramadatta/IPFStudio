@@ -1,0 +1,58 @@
+{
+  "pmid": "34198949",
+  "pmcid": "PMC8201174",
+  "doi": "10.3390/ijms22116107",
+  "title": "Molecular Pathogenesis of Pulmonary Fibrosis, with Focus on Pathways Related to TGF-\u03b2 and the Ubiquitin-Proteasome Pathway.",
+  "first_author": "Inui N",
+  "author_string": "Inui N, Sakai S, Kitagawa M.",
+  "journal": "Int J Mol Sci",
+  "year": 2021,
+  "is_open_access": true,
+  "license": "cc by",
+  "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+  ],
+  "retracted": false,
+  "grants": [],
+  "source_access": "full_text_oa",
+  "metadata": {
+    "path": "data/raw/papers/34198949/epmc_core.json",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A34198949+AND+SRC%3AMED&format=json&resultType=core",
+    "sha256": "b637899d2186bc9399072df143b31ace9f0b52efa9e5d0446c33d5b5eff3b846",
+    "fetched_at": "2026-11-27T11:50:31+00:00",
+    "status": 200,
+    "content_type": "application/json;charset=UTF-8",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "fulltext": {
+    "path": "data/raw/papers/34198949/fulltext.xml",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8201174/fullTextXML",
+    "sha256": "aa6860a44abb1ef9b9ee15f251456b681a1a1450f1e09b77067d204d5c48ecec",
+    "fetched_at": "2026-11-27T11:50:55+00:00",
+    "status": 200,
+    "content_type": "application/xml",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "ncbi_summary": {
+    "path": "data/raw/papers/34198949/ncbi_esummary.json",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?tool=ipfstudio&db=pubmed&id=34198949&retmode=json",
+    "sha256": "4ff77e73ddf168dd15c61eb0f7c5692717c55fc8cce38b42c631bd08c35e371d",
+    "fetched_at": "2026-11-27T11:50:55+00:00",
+    "status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "ncbi_doi": "10.3390/ijms22116107",
+  "warnings": []
+}

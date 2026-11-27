@@ -30,7 +30,11 @@ REASON_BUCKETS = [
     ("source bytes changed (sha256)", r"sha256 mismatch"),
     ("source not available", r"source not available"),
     ("rate limited / API / connection error", r"rate limited|API error|connection error|max_tokens|invalid JSON|no text block"),
-    ("verifier quote not located in source", r"not found verbatim|no verifier quote contains both"),
+    ("verifier quote over word cap (verbatim)", r"quote check failed \(over_length\)"),
+    ("verifier quote stitched with '...'", r"quote check failed \(ellipsis_stitched\)"),
+    ("verifier quote not in source", r"quote check failed \((?:not_in_source|no_quotes)\)"),
+    ("verifier quote not located (legacy reason, cause not recorded)", r"quote\(s\) not found verbatim"),
+    ("no verifier quote contains both names", r"no verifier quote contains both"),
     ("source retracted", r"source is retracted"),
     ("cited from other work", r"cited from other work"),
     ("species mismatch", r"species: claim="),
@@ -92,9 +96,22 @@ def build(ext_run: str, ver_run: str | None) -> str:
         L.append(f"| {c.get('source_key') or c.get('source')} | {c.get('chunk_id', '')} | {c.get('task', '')} | "
                  f"{c.get('n_claims', '')} | {c.get('n_aliases', '')} | {st.get('attempts', '')} | "
                  f"{(c.get('error_kind') or '') + (': ' + c['error'][:120] if c.get('error') else '')} |")
+    def quote_table(title, qm):
+        if not qm:
+            return []
+        out = ["", f"### Quote check: {title}", "", "| metric | value |", "|---|---|"]
+        for k in ["calls", "claims_without_usable_quote_first_pass", "correction_retries", "resolved_by_retry",
+                  "retry_errors"]:
+            out.append(f"| {k} | {qm.get(k)} |")
+        for k in ["quotes_failed_first_pass_by_kind", "still_without_usable_quote_by_kind"]:
+            out.append(f"| {k} | {', '.join(f'{kk}: {vv}' for kk, vv in sorted((qm.get(k) or {}).items())) or 'none'} |")
+        return out
+
     L += parse_table("extraction", ext_m.get("parse_metrics"))
     L += parse_table("verification (claims)", vm.get("parse_metrics"))
     L += parse_table("verification (aliases)", vm.get("alias_parse_metrics"))
+    L += quote_table("verification (claims)", vm.get("quote_metrics"))
+    L += quote_table("verification (aliases)", vm.get("alias_quote_metrics"))
     if vm.get("audit"):
         au = vm["audit"]
         L += ["", "## Routine verifier audit", "",

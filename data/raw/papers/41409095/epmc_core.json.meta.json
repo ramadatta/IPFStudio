@@ -1,0 +1,12 @@
+{
+  "path": "data/raw/papers/41409095/epmc_core.json",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A41409095+AND+SRC%3AMED&format=json&resultType=core",
+  "sha256": "b69c7ecc7376cab8068d60cacc709b34b99ed2dbd20290dd219a39ca62aa59f3",
+  "fetched_at": "2026-11-27T15:30:40+00:00",
+  "status": 200,
+  "content_type": "application/json;charset=UTF-8",
+  "capture_method": "api",
+  "captured_on": null,
+  "label": null,
+  "note": null
+}

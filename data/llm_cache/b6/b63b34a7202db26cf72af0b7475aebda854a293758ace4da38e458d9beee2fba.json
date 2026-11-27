@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T01:49:11"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"stated\",\n  \"quotes\": [\n    \"ACTA2: α-smooth muscle actin 2\",\n    \"α-smooth muscle actin 2 (ACTA2; 33% decrease, P < 0.01)\"\n  ],\n  \"reason\": \"The document directly defines ACTA2 as α-smooth muscle actin 2, explicitly equating the two names.\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 361,
+   "prompt_tokens": 6239,
+   "total_tokens": 6600,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 853
+ }
+}

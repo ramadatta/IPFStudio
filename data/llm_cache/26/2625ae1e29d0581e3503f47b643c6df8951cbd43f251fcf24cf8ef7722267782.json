@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T09:48:33"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"supported\",\n  \"quotes\": [\n    \"relative to vehicle, than nintedanib and pirfenidone, including collagen type III alpha I (COL3A1; 30% reduction, P < 0.001), (SERPINE1; 39% reduction, P < 0.001)\",\n    \"(SERPINE1; 39% reduction, P < 0.001)\"\n  ],\n  \"location\": \"results/3\",\n  \"species_in_source\": \"human\",\n  \"direction_in_source\": \"down\",\n  \"is_own_data\": true,\n  \"reason\": \"The document reports that PLN-74809 significantly reduced SERPINE1 mRNA expression (~39% reduction, p<0.001) in IPF precision-cut lung slices compared with vehicle.\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 1856,
+   "prompt_tokens": 7242,
+   "total_tokens": 9098,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 5581
+ }
+}

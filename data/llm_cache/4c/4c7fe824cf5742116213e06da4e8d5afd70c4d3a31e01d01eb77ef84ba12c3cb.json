@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T01:49:14"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"stated\",\n  \"quotes\": [\n    \"plasminogen activator inhibitor 1 (serpin family E member 1 [SERPINE1])\"\n  ],\n  \"reason\": \"The document explicitly equates plasminogen activator inhibitor 1 with SERPINE1 by stating \\\"plasminogen activator inhibitor 1 (serpin family E member 1 [SERPINE1])\\\".\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 373,
+   "prompt_tokens": 7206,
+   "total_tokens": 7579,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 975
+ }
+}

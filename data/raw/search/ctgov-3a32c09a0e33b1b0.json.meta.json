@@ -1,0 +1,12 @@
+{
+  "path": "data/raw/search/ctgov-3a32c09a0e33b1b0.json",
+  "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=idiopathic+pulmonary+fibrosis&query.intr=yinfenidone&pageSize=100&format=json&fields=NCTId%2CBriefTitle%2COverallStatus%2CWhyStopped%2CPhase%2CStudyType%2CEnrollmentCount%2CStartDate%2CPrimaryCompletionDate%2CLeadSponsorName%2CHasResults%2CCondition%2CInterventionName%2CLastUpdatePostDate",
+  "sha256": "e5660ca1fb1bc482c0112c159084af7c325461ac1624b4de41dd67edef2981b9",
+  "fetched_at": "2026-11-27T12:31:05+00:00",
+  "status": 200,
+  "content_type": "application/json",
+  "capture_method": "api",
+  "captured_on": null,
+  "label": null,
+  "note": null
+}

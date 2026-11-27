@@ -1,0 +1,57 @@
+{
+  "pmid": "41560330",
+  "pmcid": "PMC13065391",
+  "doi": "10.4046/trd.2025.0186",
+  "title": "Fibroneer Trials: More than Meets the Eye.",
+  "first_author": "Teo FSW",
+  "author_string": "Teo FSW, Song JW.",
+  "journal": "Tuberc Respir Dis (Seoul)",
+  "year": 2026,
+  "is_open_access": true,
+  "license": "cc by-nc",
+  "pub_types": [
+    "letter",
+    "Journal Article"
+  ],
+  "retracted": false,
+  "grants": [],
+  "source_access": "full_text_oa",
+  "metadata": {
+    "path": "data/raw/papers/41560330/epmc_core.json",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A41560330+AND+SRC%3AMED&format=json&resultType=core",
+    "sha256": "10a9df53306f6dbc7837f8430146e53ce9c7e3963d854b470826dbd13bc57634",
+    "fetched_at": "2026-11-27T12:18:16+00:00",
+    "status": 200,
+    "content_type": "application/json;charset=UTF-8",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "fulltext": {
+    "path": "data/raw/papers/41560330/fulltext.xml",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13065391/fullTextXML",
+    "sha256": "4abb919964e950563a422fef765694584e11ed7101546ebd7cfc0e946d344059",
+    "fetched_at": "2026-11-27T12:18:41+00:00",
+    "status": 200,
+    "content_type": "application/xml",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "ncbi_summary": {
+    "path": "data/raw/papers/41560330/ncbi_esummary.json",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?tool=ipfstudio&db=pubmed&id=41560330&retmode=json",
+    "sha256": "a004d73fa37d0ec83730c778596c5a887b59e8cf0fa5282eab00009d7285764c",
+    "fetched_at": "2026-11-27T12:18:42+00:00",
+    "status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "ncbi_doi": "10.4046/trd.2025.0186",
+  "warnings": []
+}

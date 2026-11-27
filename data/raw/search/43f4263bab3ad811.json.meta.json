@@ -1,0 +1,12 @@
+{
+  "path": "data/raw/search/43f4263bab3ad811.json",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%28%22idiopathic+pulmonary+fibrosis%22%29+AND+TITLE%3A%28treatment+OR+therapies+OR+therapy+OR+pharmacotherapy+OR+pipeline+OR+%22clinical+trials%22%29+PUB_TYPE%3A%22review%22+PUB_YEAR%3A%5B2023+TO+2026%5D%29+AND+OPEN_ACCESS%3Ay+AND+IN_EPMC%3Ay+AND+SRC%3AMED&format=json&resultType=lite&pageSize=15",
+  "sha256": "453052a7677320d425761ae9d082b5ce4612a2f054e2d6dc4f645254fbada24f",
+  "fetched_at": "2026-11-27T12:15:10+00:00",
+  "status": 200,
+  "content_type": "application/json;charset=UTF-8",
+  "capture_method": "api",
+  "captured_on": null,
+  "label": null,
+  "note": null
+}

@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T01:47:55"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"partially_supported\",\n  \"quotes\": [\n    \"PLN-74809, a dual αvβ6/αvβ1 inhibitor, was roughly equipotent for inhibition of αvβ6 and αvβ1 (respective 50% inhibitory concentration [IC50] values of 5.7 nM and 3.4 nM)\",\n    \"αvβ1 3.4 0.6×\"\n  ],\n  \"location\": \"tables/1\",\n  \"species_in_source\": \"human\",\n  \"direction_in_source\": \"down\",\n  \"is_own_data\": true,\n  \"reason\": \"The document reports the IC50 and selectivity for PLN-74809 on human αvβ1 integrin, matching the claim's values, but the claim specifies species 'other' while the source data are from human assays.\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 1495,
+   "prompt_tokens": 7470,
+   "total_tokens": 8965,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 4106
+ }
+}

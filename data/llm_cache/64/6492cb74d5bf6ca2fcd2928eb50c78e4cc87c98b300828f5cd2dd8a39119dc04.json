@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T09:44:04"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"supported\",\n  \"quotes\": [\n    \"Compound A, a αvβ1-specific small-molecule inhibitor, was determined to have an IC50 of 2.3 nM for αvβ1\",\n    \"Compound A (αvβ1 inhibitor) ... αvβ1 2.3 1×\"\n  ],\n  \"location\": \"results/1\",\n  \"species_in_source\": \"in_vitro_human\",\n  \"direction_in_source\": \"down\",\n  \"is_own_data\": true,\n  \"reason\": \"The document reports the IC50 of Compound A against human αvβ1 in ligand‑binding assays as 2.3 nM, matching the claim.\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 576,
+   "prompt_tokens": 7461,
+   "total_tokens": 8037,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 1514
+ }
+}

@@ -1,0 +1,182 @@
+{
+  "pmid": "32832598",
+  "pmcid": "PMC7439444",
+  "doi": "10.1126/sciadv.aba1972",
+  "title": "Single-cell RNA sequencing reveals profibrotic roles of distinct epithelial and mesenchymal lineages in pulmonary fibrosis.",
+  "first_author": "Habermann AC",
+  "author_string": "Habermann AC, Gutierrez AJ, Bui LT, Yahn SL, Winters NI, Calvi CL, Peter L, Chung MI, Taylor CJ, Jetter C, Raju L, Roberson J, Ding G, Wood L, Sucre JMS, Richmond BW, Serezani AP, McDonnell WJ, Mallal SB, Bacchetta MJ, Loyd JE, Shaver CM, Ware LB, Bremner R, Walia R, Blackwell TS, Banovich NE, Kropski JA.",
+  "journal": "Sci Adv",
+  "year": 2020,
+  "is_open_access": true,
+  "license": "cc by-nc",
+  "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Research Support, U.S. Gov't, Non-P.H.S.",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+  ],
+  "retracted": false,
+  "grants": [
+    {
+      "agency": "National Heart, Lung, and Blood Institute",
+      "grantId": "K08HL130595",
+      "orderIn": 0
+    },
+    {
+      "agency": "NIDDK NIH HHS",
+      "acronym": "DK",
+      "grantId": "P30 DK020593",
+      "orderIn": 0
+    },
+    {
+      "agency": "NHLBI NIH HHS",
+      "acronym": "HL",
+      "grantId": "K08 HL143051",
+      "orderIn": 0
+    },
+    {
+      "agency": "NHLBI NIH HHS",
+      "acronym": "HL",
+      "grantId": "T32 HL094296",
+      "orderIn": 0
+    },
+    {
+      "agency": "NHLBI NIH HHS",
+      "acronym": "HL",
+      "grantId": "K08 HL136888",
+      "orderIn": 0
+    },
+    {
+      "agency": "NHLBI NIH HHS",
+      "acronym": "HL",
+      "grantId": "P01 HL092870",
+      "orderIn": 0
+    },
+    {
+      "agency": "National Heart, Lung, and Blood Institute",
+      "grantId": "P01HL92870",
+      "orderIn": 0
+    },
+    {
+      "agency": "NHLBI NIH HHS",
+      "acronym": "HL",
+      "grantId": "R01 HL151016",
+      "orderIn": 0
+    },
+    {
+      "agency": "NIDDK NIH HHS",
+      "acronym": "DK",
+      "grantId": "U24 DK059637",
+      "orderIn": 0
+    },
+    {
+      "agency": "NHLBI NIH HHS",
+      "acronym": "HL",
+      "grantId": "K08 HL130595",
+      "orderIn": 0
+    },
+    {
+      "agency": "NCI NIH HHS",
+      "acronym": "CA",
+      "grantId": "P30 CA068485",
+      "orderIn": 0
+    },
+    {
+      "agency": "NHLBI NIH HHS",
+      "acronym": "HL",
+      "grantId": "R01 HL126176",
+      "orderIn": 0
+    },
+    {
+      "agency": "NHLBI NIH HHS",
+      "acronym": "HL",
+      "grantId": "R01 HL145372",
+      "orderIn": 0
+    },
+    {
+      "agency": "National Heart, Lung, and Blood Institute",
+      "grantId": "R01HL145372",
+      "orderIn": 0
+    },
+    {
+      "agency": "BLRD VA",
+      "acronym": "BX",
+      "grantId": "I01 BX002378",
+      "orderIn": 0
+    },
+    {
+      "agency": "NIAID NIH HHS",
+      "acronym": "AI",
+      "grantId": "P30 AI110527",
+      "orderIn": 0
+    },
+    {
+      "agency": "NCATS NIH HHS",
+      "acronym": "TR",
+      "grantId": "UL1 TR000445",
+      "orderIn": 0
+    },
+    {
+      "agency": "Doris Duke Charitable Foundation",
+      "orderIn": 0
+    },
+    {
+      "agency": "BLRD VA",
+      "acronym": "BX",
+      "grantId": "IK2 BX003841",
+      "orderIn": 0
+    },
+    {
+      "agency": "NIDDK NIH HHS",
+      "acronym": "DK",
+      "grantId": "P30 DK058404",
+      "orderIn": 0
+    },
+    {
+      "agency": "NEI NIH HHS",
+      "acronym": "EY",
+      "grantId": "P30 EY008126",
+      "orderIn": 0
+    }
+  ],
+  "source_access": "full_text_oa",
+  "metadata": {
+    "path": "data/raw/papers/32832598/epmc_core.json",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A32832598+AND+SRC%3AMED&format=json&resultType=core",
+    "sha256": "99a7268b7a74ec4ca5f06f38453231a04f205040133a67f74fa128736b6f7f2b",
+    "fetched_at": "2026-11-27T11:28:01+00:00",
+    "status": 200,
+    "content_type": "application/json;charset=UTF-8",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "fulltext": {
+    "path": "data/raw/papers/32832598/fulltext.xml",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7439444/fullTextXML",
+    "sha256": "977f8cc7de82878dcb73e1e29dea9142dc3d08e44e523d36dcaf9e85bb07f2f3",
+    "fetched_at": "2026-11-27T11:28:19+00:00",
+    "status": 200,
+    "content_type": "application/xml",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "ncbi_summary": {
+    "path": "data/raw/papers/32832598/ncbi_esummary.json",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?tool=ipfstudio&db=pubmed&id=32832598&retmode=json",
+    "sha256": "9ee599b6e309dcee5ea662a59e9d0e43d3a2303a466a0cf18cef98420cf15945",
+    "fetched_at": "2026-11-27T11:28:20+00:00",
+    "status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "ncbi_doi": "10.1126/sciadv.aba1972",
+  "warnings": []
+}

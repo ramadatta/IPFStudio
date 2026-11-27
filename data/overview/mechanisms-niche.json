@@ -1,0 +1,924 @@
+{
+ "topic": "mechanisms-niche",
+ "title": "Inflammation, matrix and models",
+ "require_species_basis": true,
+ "intro": [
+  {
+   "text": "Fibrosis in IPF is not only something that happens to individual cells; it is kept going by the setting those cells sit in. Immune cells gather in the scarred lung and release signals that keep fibroblasts active, and spatial studies find niches where profibrotic macrophages, T-helper cells and inflammatory fibroblasts sit together inside a stiff, collagen-rich matrix. That matrix is no longer read as the wreckage left behind by the disease: it stiffens the lung and generates profibrotic signals of its own. Most of what is known about both came from mice, and no single mouse model reproduces human IPF, so these three topics are best read together.",
+   "evidence": [
+    {
+     "pmid": "41951242",
+     "quote": "revealing niches where profibrotic macrophages, T-helper cells and inflammatory fibroblasts colocalise within a stiff, collagen-rich matrix"
+    },
+    {
+     "pmid": "42660607",
+     "quote": "The fibrotic niche, marked by accumulation of specific cell types and excessive ECM deposition, not only stiffens the lung, but also generates additional pro-fibrotic signals."
+    },
+    {
+     "pmid": "41362624",
+     "quote": "there has been a growing appreciation that the ECM is not just a reflection of end-stage organ damage but also is a biologically active player in the inception and progression of fibrosis"
+    },
+    {
+     "pmid": "42613079",
+     "quote": "Although multiple murine models of pulmonary fibrosis are widely used, no single model fully recapitulates the clinical, pathological and temporal features of human IPF"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "42660607",
+  "41951242",
+  "41362624",
+  "39329703",
+  "42613079",
+  "39314887",
+  "32832599"
+ ],
+ "sections": [
+  {
+   "id": "inflammation",
+   "title": "Inflammation and immunity",
+   "intro": [
+    {
+     "text": "Inflammation and fibrosis are often described as separate stages, one leading to the other. The reviews here describe them as intertwined instead: immune activity can drive scarring, follow from it, and in some settings help limit it. IPF sits at the fibrosis-dominant end of that spectrum - progressive scarring with limited inflammation - which is why drugs that suppress the immune system broadly have caused harm in IPF rather than benefit.",
+     "evidence": [
+      {
+       "pmid": "42660607",
+       "quote": "Inflammation and fibrosis are not discrete, sequential events, but rather dynamically intertwined processes."
+      },
+      {
+       "pmid": "42660607",
+       "quote": "Inflammation can function as both a driver and a consequence of fibrotic remodelling, establishing self-perpetuating feed-forward loops, yet also playing a role in fibrosis resolution and control."
+      },
+      {
+       "pmid": "42660607",
+       "quote": "Idiopathic pulmonary fibrosis, the prototypical fILD, is characterised by progressive fibrosis, limited inflammation, and a high mortality rate."
+      },
+      {
+       "pmid": "41951242",
+       "quote": "At the opposite end, IPF is fibrosis-dominant, where broad immunosuppression has proven harmful and antifibrotics are the cornerstone of therapy."
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "id": "inflammation-changing-view",
+     "name": "From driver to disputed bystander",
+     "species": "human",
+     "species_basis": "human",
+     "summary": "Fibrosis was once explained as the end point of persistent inflammation, with immune activation seen as the thing that switched fibroblasts on. IPF is now placed at the other end of the spectrum, defined by progressive fibrosis with limited inflammation. Immune signals are still measurable: gene expression studies of explanted IPF lungs find immune-related genes turned up not only in fibrotic regions but also in tissue that looks normal. Whether that activity drives the disease or simply follows the scarring is openly disputed.",
+     "uncertainty": "The two reviews differ in emphasis. One opens by saying dysregulated innate and adaptive immunity orchestrates every stage of the fibrotic cascade; the other describes immune activation in IPF as subtle and possibly a secondary or modulatory process rather than a primary driver, and states plainly that whether inflammation is cause or consequence remains debated.",
+     "evidence": [
+      {
+       "pmid": "42660607",
+       "quote": "Historically, fibrogenesis was explained by persistent injury due to an inflammatory stimulus, specifically with immune activation as the driver of fibroblast activation and ECM accumulation"
+      },
+      {
+       "pmid": "42660607",
+       "quote": "Idiopathic pulmonary fibrosis, the prototypical fILD, is characterised by progressive fibrosis, limited inflammation, and a high mortality rate."
+      },
+      {
+       "pmid": "42660607",
+       "quote": "In contrast, inflammatory processes are generally less prominent in IPF."
+      },
+      {
+       "pmid": "42660607",
+       "quote": "Transcriptomic analyses of IPF lung explants reveal upregulation of immune-related genes, not only in fibrotic regions, but also in macroscopically normal-appearing tissue"
+      },
+      {
+       "pmid": "42660607",
+       "quote": "However, whether inflammation reflects a consequence of established fibrosis or contributes to disease progression in this particular setting remains debated."
+      },
+      {
+       "pmid": "42660607",
+       "quote": "immune activation in IPF is more subtle and may represent a secondary or modulatory process rather than a primary disease driver"
+      },
+      {
+       "pmid": "41951242",
+       "quote": "Converging evidence shows that dysregulated innate and adaptive immunity orchestrates every stage of the fibrotic cascade."
+      }
+     ]
+    },
+    {
+     "id": "immunosuppression-failure",
+     "name": "Why broad immunosuppression failed",
+     "species": "human",
+     "species_basis": "human",
+     "summary": "The PANTHER-IPF trial combined prednisone, azathioprine and N-acetylcysteine, and was stopped early because of more deaths and hospitalisations in the treatment arm. Later analyses suggested the harm clustered in people carrying a TOLLIP risk allele and in those with short telomeres, which turns the question from whether to modulate immunity into which pathway, in whom and when. Narrower attempts also failed: blocking IL-13 with lebrikizumab, alone or with pirfenidone, did not slow the fall in forced vital capacity. The conclusion drawn is that non-specific immunosuppression is ineffective in IPF and may be harmful.",
+     "key_genes": [
+      "TOLLIP"
+     ],
+     "drugs": [
+      "prednisone",
+      "azathioprine",
+      "N-acetylcysteine",
+      "lebrikizumab",
+      "pirfenidone"
+     ],
+     "uncertainty": "Reviewers caution against overgeneralising the PANTHER-IPF result: immunomodulation should not be categorically dismissed, only untargeted suppression.",
+     "evidence": [
+      {
+       "pmid": "42660607",
+       "quote": "The PANTHER-IPF trial evaluated prednisone, azathioprine, and N-acetylcysteine. It was terminated prematurely due to increased risks of death and hospitalisation in the treatment arm"
+      },
+      {
+       "pmid": "41951242",
+       "quote": "Post hoc analyses suggested harm clustered in TOLLIP risk-allele carriers and patients with short telomeres, reframing the question to which immune pathways to target, in whom and when"
+      },
+      {
+       "pmid": "42660607",
+       "quote": "A series of other targeted therapeutic trials have similarly failed to alter the disease course in IPF."
+      },
+      {
+       "pmid": "42660607",
+       "quote": "Anti-IL-13 therapies with lebrikizumab, either alone or in combination with pirfenidone, did not attenuate FVC decline"
+      },
+      {
+       "pmid": "42660607",
+       "quote": "Overall, these data indicate that nonspecific immunosuppressive therapies are not effective in IPF and may even be harmful, highlighting the need for targeted therapeutic strategies rather than broad anti-inflammatory approaches."
+      },
+      {
+       "pmid": "42660607",
+       "quote": "Importantly, subsequent analyses and reviews have cautioned against overgeneralising these results"
+      }
+     ]
+    },
+    {
+     "id": "macrophages",
+     "name": "Profibrotic and monocyte-derived macrophages",
+     "species": "human",
+     "species_basis": "human_and_mouse",
+     "summary": "Macrophages are the immune cell most consistently tied to scarring. In IPF lungs, subsets of profibrotic macrophages are enriched within fibrotic regions and sit at fibroblast foci. Single-cell work finds macrophages expressing SPP1 and MERTK increased compared with healthy lung, especially in the lower lobes, and a human IPF cell atlas describes a macrophage state in which SPP1 rises early and matrix-remodelling genes such as SPARC and MMP9 rise further along the trajectory. Many of these cells are recruited rather than resident: CCL2 from stressed epithelium and fibroblasts guides CCR2+ monocytes into the alveolar wall, where they become collagen-expressing, tissue-remodelling macrophages. In mice, monocyte-derived macrophages look like the main pathogenic subset, with a limited role for tissue-resident ones.",
+     "key_genes": [
+      "SPP1",
+      "MERTK",
+      "CCL2",
+      "SPARC",
+      "MMP9"
+     ],
+     "changes_in_ipf": "High circulating CCL18, above 150 ng per mL, independently predicts mortality in IPF and in systemic sclerosis-associated ILD.",
+     "evidence": [
+      {
+       "pmid": "42660607",
+       "quote": "Recent studies in IPF have identified subsets of pro-fibrotic macrophages enriched within fibrotic regions and localised to fibroblast foci"
+      },
+      {
+       "pmid": "41951242",
+       "quote": "a distinct subset of macrophages expressing SPP1 and MERTK was markedly increased in the lower lobes of IPF lungs, and increased compared to healthy lung tissue"
+      },
+      {
+       "pmid": "32832599",
+       "quote": "SPP1 and cholesterol esterases lipoprotein lipase and LIPA expression steadily increasing in expression relatively early along the trajectory, ECM remodeling genes SPARC, GPC4, PALLD, CTSK, and MMP9 ramping up in expression further along the manifold"
+      },
+      {
+       "pmid": "41951242",
+       "quote": "Chemokine CCL2 produced by stressed epithelium and fibroblasts guides CCR2+ classical monocytes into the alveolar wall, where they differentiate into collagen-expressing, tissue-remodelling macrophages"
+      },
+      {
+       "pmid": "41951242",
+       "quote": "CCR2+ macrophages accumulate in fibrotic lung tissue and studies in mice show that monocyte-derived macrophages may be the main pathogenic subset, with a limited role for tissue-resident subsets"
+      },
+      {
+       "pmid": "41951242",
+       "quote": "High circulating CCL18 levels (>150 ng·mL−1) independently predict mortality in IPF and systemic sclerosis-ILD (SSc-ILD), underscoring its pathogenic relevance"
+      }
+     ]
+    },
+    {
+     "id": "lymphocytes",
+     "name": "Lymphocytes and tertiary lymphoid structures",
+     "species": "human",
+     "species_basis": "human",
+     "summary": "Lymphocyte involvement in IPF is less overt than in the autoimmune interstitial lung diseases, but it does not disappear. T- and B-cells accumulate in tertiary lymphoid structures inside the fibrotic lung; those structures contain class-switched memory B-cells and plasmablasts, and a higher score for them goes with faster FVC decline. Higher CD8+ T-cell counts correlate with worse breathlessness and lower FVC, and raised CXCL13 in lung tissue and plasma predicts faster functional decline and poorer survival. The helper T-cell balance is described as shifting toward type 2 and Th17 responses, though not uniformly across disease subtypes.",
+     "key_genes": [
+      "CXCL13"
+     ],
+     "uncertainty": "Regulatory T-cells are hard to place. In one comparison, circulating Treg numbers were higher in progressive than in stable IPF, which leaves open whether they adopt a profibrotic phenotype or simply fail to restrain other cells.",
+     "evidence": [
+      {
+       "pmid": "42660607",
+       "quote": "In contrast, in IPF, lymphocyte involvement is less overt, but persists within tertiary lymphoid structures, where local accumulation of T- and B-cells sustains immune activation"
+      },
+      {
+       "pmid": "41951242",
+       "quote": "In IPF lungs, TLSs contain class switched memory B-cells and plasmablasts; a higher TLS score correlates with faster FVC decline"
+      },
+      {
+       "pmid": "41951242",
+       "quote": "In IPF, higher CD8+ T-cell counts correlate with worse dyspnoea and lower FVC"
+      },
+      {
+       "pmid": "41951242",
+       "quote": "Elevated CXCL13 in IPF lung tissue and plasma predicts faster functional decline and poorer survival, and expanded Tfh populations accumulate within fibrotic foci"
+      },
+      {
+       "pmid": "42660607",
+       "quote": "A shift toward T-helper (Th)2 and Th17 responses promotes fibroblast activation and ECM deposition, although these pathways are not uniformly dominant across all ILD subtypes."
+      },
+      {
+       "pmid": "41951242",
+       "quote": "In a study comparing stable with progressive IPF, Treg numbers in the circulation were increased in the progressive group."
+      }
+     ]
+    },
+    {
+     "id": "innate-immunity",
+     "name": "Innate alarm signals",
+     "species": "human",
+     "species_basis": "human_and_mouse",
+     "summary": "Injured epithelium starts the innate response by releasing danger signals - extracellular ATP, HMGB1, S100 alarmins and oxidised mitochondrial DNA - that are read by receptors on resident macrophages and dendritic cells. Internal stress also assembles the NLRP3 inflammasome in epithelial cells and macrophages, which matures IL-1-beta and IL-18. Neutrophils in IPF appear to be abnormally retained in lung tissue rather than returning to the circulation. NK cells, which clear damaged cells, are reduced in number and function in patients, particularly in the lower lobes. Levels of the epithelial alarmins IL-33 and TSLP and the number of type 2 innate lymphoid cells are raised in IPF lungs, where those cells sit beside fibroblast foci.",
+     "uncertainty": "Presence is not proof of causation: in mice, depleting neutrophils during the inflammatory phase of bleomycin injury did not change the amount of fibrosis.",
+     "evidence": [
+      {
+       "pmid": "41951242",
+       "quote": "Dying or stressed epithelial cells release a spectrum of DAMPs, including extracellular ATP, high mobility group box-1 protein, S100-alarmins and oxidised mitochondrial DNA."
+      },
+      {
+       "pmid": "41951242",
+       "quote": "Intracellular stress also provokes assembly of the NOD-like-receptor-family protein 3 (NLRP3) inflammasome in both epithelial cells and macrophages, resulting in caspase 1-dependent maturation of IL-1β and IL-18"
+      },
+      {
+       "pmid": "42660607",
+       "quote": "In IPF, neutrophils appear to be abnormally retained within lung tissue rather than undergoing reverse transmigration into the circulation, leading to their pathological accumulation"
+      },
+      {
+       "pmid": "41951242",
+       "quote": "Compromised NK cell numbers and function are observed in IPF patients, particularly in the lower lobes, correlating with severe pathology"
+      },
+      {
+       "pmid": "41951242",
+       "quote": "Both IL-33/TSLP levels and ILC2 numbers are elevated in IPF lungs, where ILC2s colocalise with fibroblast foci"
+      },
+      {
+       "pmid": "41951242",
+       "quote": "Interestingly, depleting neutrophils during the inflammatory phase of bleomycin injury does not alter fibrosis, suggesting their role is largely fibrotic rather than inflammatory"
+      }
+     ]
+    },
+    {
+     "id": "cytokines",
+     "name": "The cytokine milieu: TGF-β, IL-13 and IL-17",
+     "species": "human",
+     "species_basis": "human_and_mouse",
+     "summary": "The reviews describe an early type 1 response giving way to type 2-skewed wound healing, leaving a cytokine mix rich in TGF-β, IL-13, IL-6 and platelet-derived growth factor that reprogrammes fibroblasts into collagen-secreting myofibroblasts. IL-4 and IL-13 from Th2 cells act through STAT6 in fibroblasts and amplify TGF-β production; type 2 cytokines from CD4+ T cells promote fibrosis by enhancing fibroblast activity and collagen deposition. IL-17A from Th17 cells reinforces TGF-β signalling in fibroblasts and makes them produce IL-6. TNF recruits further inflammatory cells and may amplify TGF-β, while IL-1-beta sustains inflammation, induces epithelial cell death and activates fibroblasts. IFN-gamma works the other way, repressing TGF-β-driven fibroblast activation.",
+     "key_genes": [
+      "STAT6"
+     ],
+     "uncertainty": "Mapping a cytokine to a drug has been harder than mapping it to a mechanism: attempts to block IL-13 failed clinically despite convincing preclinical signals.",
+     "evidence": [
+      {
+       "pmid": "41951242",
+       "quote": "the resulting cytokine milieu rich in transforming growth factor-β, IL-13, IL-6 and platelet-derived growth factor reprogrammes fibroblasts into collagen-secreting myofibroblasts"
+      },
+      {
+       "pmid": "41951242",
+       "quote": "Th2-derived IL-4/IL-13 activates signal transducer and activator of transcription 6 (STAT6) in fibroblasts, amplifying TGF-β production and further recruiting CCR4+ Th2 cells"
+      },
+      {
+       "pmid": "39314887",
+       "quote": "T helper 2 cytokines, such as IL‐4, IL‐5, IL‐9, and IL‐13, produced by CD4+ T cells promote fibrosis by enhancing fibroblast activity and collagen deposition."
+      },
+      {
+       "pmid": "41951242",
+       "quote": "Th17-derived IL-17A reinforces fibrosis by enhancing TGF-β signalling in fibroblasts and inducing IL-6 production by fibroblasts and other resident cells"
+      },
+      {
+       "pmid": "42660607",
+       "quote": "TNF contributes by recruiting additional inflammatory cells and potentially amplifying TGF-β signalling, while IL-1β sustains the inflammatory milieu, induces AEC apoptosis, and activates fibroblasts"
+      },
+      {
+       "pmid": "41951242",
+       "quote": "Their key product, IFN-γ, represses TGF-β-driven fibroblast activation, inhibits type 2 macrophage polarisation and restricts Th2 expansion"
+      },
+      {
+       "pmid": "41951242",
+       "quote": "therapeutic attempts to block IL-13 have failed clinically despite convincing preclinical signals"
+      }
+     ]
+    },
+    {
+     "id": "targeted-immunomodulation",
+     "name": "Aiming narrower",
+     "species": "human",
+     "species_basis": "human_and_mouse",
+     "summary": "The response to the failure of blanket immunosuppression has been to target single circuits. Nerandomilast, a highly selective phosphodiesterase-4B inhibitor, completed two phase III studies in which it significantly slowed the annual decline in FVC, with a nominal reduction in all-cause mortality in the ILD cohort; in mouse bleomycin models it dampens neutrophil recruitment and type 2 macrophage activation and reduces collagen. The two established antifibrotics, pirfenidone and nintedanib, also temper innate and adaptive immune signalling beyond their direct effects on mesenchymal cells. The stated direction of travel is away from indiscriminate suppression and toward biomarker-guided targeting of the circuits that dominate in a given patient.",
+     "drugs": [
+      "nerandomilast",
+      "pirfenidone",
+      "nintedanib"
+     ],
+     "evidence": [
+      {
+       "pmid": "41951242",
+       "quote": "Nerandomilast is a next generation, highly selective phosphodiesterase-4B inhibitor that has completed two pivotal phase III studies."
+      },
+      {
+       "pmid": "41951242",
+       "quote": "the agent significantly slowed the annual decline in FVC, with the ILD cohort also showing a nominal reduction in all-cause mortality"
+      },
+      {
+       "pmid": "41951242",
+       "quote": "Nerandomilast also dampens neutrophil recruitment and type 2 macrophage activation, reducing collagen in bleomycin models"
+      },
+      {
+       "pmid": "41951242",
+       "quote": "Beyond their direct antimesenchymal actions, the current therapeutics pirfenidone and nintedanib also temper innate and adaptive immune signalling."
+      },
+      {
+       "pmid": "41951242",
+       "quote": "The common trajectory across current approaches is a shift from indiscriminate suppression toward precision strategies that target discrete immune circuits, guided by biomarkers able to identify the dominant drivers in each patient."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "matrix",
+   "title": "Matrix stiffness and mechanical feedback",
+   "intro": [
+    {
+     "text": "The extracellular matrix gives the lung both stability, mainly from collagens, and elastic recoil, mainly from elastic fibres, and that balance is what makes breathing and gas exchange possible. In fibrosis the matrix is no longer treated as the end product of the disease. It is an active participant in how fibrosis starts and progresses, because the cells sitting on it change their behaviour according to what they feel.",
+     "evidence": [
+      {
+       "pmid": "41362624",
+       "quote": "The extracellular matrix (ECM) is a crucial component of the lung, providing both tissue stability and elasticity."
+      },
+      {
+       "pmid": "41362624",
+       "quote": "In the lung, the composition and form of the ECM needs to strike a balance between stability (mainly provided by collagens) and elastic recoil (mainly provided by elastic fibers) to allow for the act of breathing and adequate gas exchange."
+      },
+      {
+       "pmid": "41362624",
+       "quote": "there has been a growing appreciation that the ECM is not just a reflection of end-stage organ damage but also is a biologically active player in the inception and progression of fibrosis"
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "id": "matrix-composition",
+     "name": "What fibrotic matrix is made of",
+     "species": "human",
+     "species_basis": "human",
+     "summary": "The matrix is a mixture of collagens, glycoproteins and proteoglycans. A systematic protein census, the core matrisome, counts 275 proteins for humans: 44 collagens, 195 glycoproteins such as elastin, fibronectin and the laminins, and 35 proteoglycans such as decorin, lumican and versican. IPF does not simply add more of everything. One profiling study found 56 differentially regulated matrix proteins, 19 up and 37 down. Compared with other end-stage lung disease, IPF matrix had less of the cell-adhesion laminins LAMB1 and LAMC1 and more collagen VI, and collagen XIV was reduced in IPF lung tissue. Inside a fibroblastic focus the core is alpha-SMA-positive myofibroblasts with collagen I, III, IV, V and VI, fibronectin, hyaluronan and versican.",
+     "key_genes": [
+      "LAMB1",
+      "LAMC1"
+     ],
+     "changes_in_ipf": "Loss matters as much as gain: some collagens are reduced, and higher levels of elastic fibres in the lung are associated with worse outcomes in IPF.",
+     "evidence": [
+      {
+       "pmid": "41362624",
+       "quote": "The ECM consists of a multitude of components, including, but not limited to, collagens, glycoproteins, and proteoglycans."
+      },
+      {
+       "pmid": "41362624",
+       "quote": "The core matrisome (Table 1) for Homo sapiens encompasses 275 proteins subdivided into 44 collagens, 195 glycoproteins (e.g., elastin, fibulins, fibrillins, fibronectin, and laminins), and 35 proteoglycans (e.g., decorin, lumican, and versican)."
+      },
+      {
+       "pmid": "41362624",
+       "quote": "A larger study generated a more detailed profile of the matrisomal phenotype of IPF, showing 56 differentially regulated proteins with both up- (19 proteins) and down- regulation (37 proteins) being observed."
+      },
+      {
+       "pmid": "41362624",
+       "quote": "which had decreased cell-adhesion mediating laminins (laminin subunit beta-1 [LAMB1] and laminin subunit gamma-1 [LAMC1]) and increased collagen VI"
+      },
+      {
+       "pmid": "41362624",
+       "quote": "Interestingly, collagen XIV has recently been found to be reduced in the lung tissue of patients with IPF."
+      },
+      {
+       "pmid": "41362624",
+       "quote": "The core of these structures consists of αSMA-positive myofibroblasts associated with collagen I, as well as collagen III, IV, V, VI, fibronectin, hyaluronan, and versican."
+      },
+      {
+       "pmid": "41362624",
+       "quote": "it has been shown that increased levels of elastic fibers in the lung are associated with worse outcomes in patients with IPF"
+      }
+     ]
+    },
+    {
+     "id": "stiffness-numbers",
+     "name": "How much stiffer an IPF lung is",
+     "species": "human",
+     "species_basis": "human",
+     "summary": "Stiffness is reported as Young's modulus, in kilopascals. Atomic force microscopy on lungs explanted at transplant put normal tissue at around 1.96 kPa and IPF tissue at around 16.52 kPa, with severely fibrotic areas reaching up to 50 kPa; healthy lung is not uniform either, ranging from 1-10 kPa across its structures. Removing the cells lowered IPF stiffness from 16.52 kPa to 7.34 kPa while normal tissue barely changed (1.96 kPa to 1.6 kPa), so the matrix carries most of the extra stiffness and contracting cells supply the rest. In living patients, magnetic resonance elastography measured 2.74 (+/-0.896) kPa in IPF against 1.33 (+/-0.195) kPa in healthy individuals.",
+     "changes_in_ipf": "Stiffness is focal, not uniform. The authors suggest the local increases around fibroblastic foci may act as catalysts for fibrosis starting and spreading.",
+     "evidence": [
+      {
+       "pmid": "41362624",
+       "quote": "While normal lung tissue had an elastic Young’s modulus of around 1.96 kPa (kPa), IPF tissue was measured at around 16.52 kPa."
+      },
+      {
+       "pmid": "41362624",
+       "quote": "fibrotic lungs are, on average, significantly stiffer than healthy lungs, with severely fibrotic areas reaching Young’s modulus values of up to 50 kPa"
+      },
+      {
+       "pmid": "41362624",
+       "quote": "AFM studies have shown that the range of Young’s modulus values measured in healthy lungs ranges from 1–10 kPa"
+      },
+      {
+       "pmid": "41362624",
+       "quote": "While normal lung tissue stiffness remained virtually unchanged (1.96 kPa vs. 1.6 kPa), stiffness of decellularized IPF lungs was relatively reduced, while still significantly elevated over control (16.52 kPa vs. 7.34 kPa)."
+      },
+      {
+       "pmid": "41362624",
+       "quote": "MRE could show an average stiffness of 2.74 (±0.896) kPa in IPF patients compared to 1.33 (±0.195) kPa in healthy individuals."
+      },
+      {
+       "pmid": "41362624",
+       "quote": "These findings not only suggest that profibrotic processes are focally increased in the lung (fibroblastic foci) but also that the observed increases in stiffness might be focal catalysts for fibrosis inception and progression."
+      }
+     ]
+    },
+    {
+     "id": "mechanotransduction",
+     "name": "How fibroblasts feel the matrix",
+     "species": "human",
+     "species_basis": "human_cells_in_vitro",
+     "summary": "Cells read matrix stiffness through integrins, the connectors that transmit the physical properties of the matrix into the cell; integrin binding is what starts mechanosensing and mechanotransduction. On stiff surfaces the signal runs through focal adhesion kinase and ends with YAP moving into the nucleus, which activates the myofibroblast programme. In cultured fibroblasts, increased matrix stiffness on its own was enough to drive YAP and TAZ into the nucleus, and knockdown showed both are required for mechanoactivation; one of their targets is SERPINE1, the gene for PAI-1. In IPF lung tissue YAP and TAZ are highly expressed, with TAZ clearly nuclear in spindle-shaped fibroblastic cells, unlike healthy tissue. The effect is reversible in culture: soft matrices of about 1 kPa deactivated IPF fibroblasts.",
+     "key_genes": [
+      "SERPINE1"
+     ],
+     "evidence": [
+      {
+       "pmid": "41362624",
+       "quote": "Integrins are some of these crucial connectors, transducing information about the physical properties of the matrix into the cell"
+      },
+      {
+       "pmid": "41362624",
+       "quote": "The binding of the respective integrin to the ECM initiates the process of mechanosensing and mechanotransduction"
+      },
+      {
+       "pmid": "41362624",
+       "quote": "Subsequent downstream signaling occurs mediated by other associated proteins such as FAK and triggers, on stiff surfaces, the nuclear translocation of YAP, which in turn leads to myofibroblast activation."
+      },
+      {
+       "pmid": "41362624",
+       "quote": "increased stiffness of the ECM was sufficient to induce nuclear translocation of YAP/TAZ in fibroblasts, leading to myofibroblast differentiation and activation, as well as increased matrix production"
+      },
+      {
+       "pmid": "41362624",
+       "quote": "Using knockdown studies, YAP and TAZ were found to be essential for the mechanoactivation of fibroblasts on stiff matrices."
+      },
+      {
+       "pmid": "39329703",
+       "quote": "fibroblast activation is regulated by YAP/TAZ in response to matrix stiffness by upregulating SERPINE1, encoding plasminogen activator inhibitor 1 (PAI-1)"
+      },
+      {
+       "pmid": "39329703",
+       "quote": "They were found to be highly expressed in fibrotic lung tissue, but not in healthy lung tissue, with TAZ showing prominent nuclear expression in spindle-shaped fibroblastic cells"
+      },
+      {
+       "pmid": "41362624",
+       "quote": "Importantly, soft matrices of physiological stiffness (∼1 kPa) conversely had the capability to deactivate IPF fibroblasts, reducing their increased contractility and proliferative rate compared to normal fibroblasts."
+      }
+     ]
+    },
+    {
+     "id": "feed-forward-loop",
+     "name": "The feed-forward loop",
+     "species": "human",
+     "species_basis": "human_cells_in_vitro",
+     "summary": "The loop is simple to state: fibroblasts sense stiff, altered matrix, turn into myofibroblasts, and make more and stiffer matrix. The evidence that the matrix itself does the driving comes from swapping cells and scaffolds. Putting normal human lung fibroblasts into decellularised IPF matrix increased myofibroblast differentiation and alpha-SMA expression independently of TGF-β, and healthy fibroblasts seeded on IPF-derived scaffolds were reprogrammed to produce a matrix resembling the one they had encountered - which implies the altered matrix perpetuates itself by reprogramming cell behaviour. Mechanical and chemical signals also multiply each other, with stiffness-driven activation acting synergistically with TGF-β. One molecular circuit for this is the CCN family: CCN1, CCN2 and CCN4 are regulated by YAP, linking mechanosensing back to profibrotic mediators.",
+     "evidence": [
+      {
+       "pmid": "41362624",
+       "quote": "Illustrates the vicious cycle of stiffness-induced matrix production. Fibroblasts directly sense the increased stiffness of pathologically altered extracellular matrix through mechanosensing and transdifferentiate into myofibroblasts (mechanoactivation). Activated fibroblasts then produce more and stiffer ECM, completing the vicious cycle."
+      },
+      {
+       "pmid": "41362624",
+       "quote": "recellularizing these IPF ECM scaffolds with normal human lung fibroblasts led to a transforming growth factor β (TGFβ)-independent increase of myofibroblast differentiation and alpha-smooth muscle actin (αSMA) expression"
+      },
+      {
+       "pmid": "41362624",
+       "quote": "Importantly, healthy fibroblasts seeded onto IPF-derived ECM scaffolds were reprogrammed and produced an altered matrix composition similar to what they encountered, with a particular focus on basement membrane proteins and periostin."
+      },
+      {
+       "pmid": "41362624",
+       "quote": "This suggests that the pathologically changed matrix in IPF perpetuates itself by reprogramming cell behavior."
+      },
+      {
+       "pmid": "41362624",
+       "quote": "This mechanoactivation acted synergistically with TGFβ-mediated myofibroblast activation and ECM production."
+      },
+      {
+       "pmid": "41362624",
+       "quote": "CCN1 (CYR61), CCN2 (CTGF), and CCN4 (WISP1) are regulated by YAP signaling, connecting the matrix mechanosensing of increased stiffness to the upregulation of pro-fibrotic mediators in the form of a feedforward loop."
+      }
+     ]
+    },
+    {
+     "id": "latent-tgfb-release",
+     "name": "TGF-β stored in the matrix, released by pulling",
+     "species": "human",
+     "species_basis": "mixed_species",
+     "summary": "Latent TGF-β is secreted into the matrix, where it binds to fibrillin microfibrils, so the matrix is also a reservoir of profibrotic signal. Integrins on the surface of myofibroblasts grip the latent complex and pull it open, and because the matrix acts as the counter-bearing in that tug of war, the matrix's own properties decide how much TGF-β is liberated: the stiffer the opposing matrix, the more is released. Fibrotic remodelling even creates a pre-strain that makes the tissue more likely to release TGF-β when it is strained. Integrin αvβ6 was the first shown to activate latent TGF-β1, which made it an obvious drug target.",
+     "drugs": [
+      "bexotegrast"
+     ],
+     "uncertainty": "The target has not yet delivered. Bexotegrast blocked latent TGF-β activation in the mouse bleomycin model and in human precision-cut lung slices, but in the BEACON-IPF phase 2b/3 trial it failed to show a favourable risk-benefit profile and IPF development was discontinued.",
+     "evidence": [
+      {
+       "pmid": "41362624",
+       "quote": "This complex is secreted into the ECM, where it binds to fibrillin microfibrils"
+      },
+      {
+       "pmid": "41362624",
+       "quote": "Integrin αvβ6 was the first integrin described to bind and activate latent TGFβ1"
+      },
+      {
+       "pmid": "41362624",
+       "quote": "to pull open the “straight-jacket” and liberate active TGFβ1. The ECM serves as a counter bearing in this process, making the ECM properties a major determinant of the extent of mechanically mediated TGFβ1 liberation."
+      },
+      {
+       "pmid": "41362624",
+       "quote": "the extent of this process is also determined by the stiffness of the opposing matrix, with the extent of release increasing with increasing stiffness of the ECM"
+      },
+      {
+       "pmid": "41362624",
+       "quote": "it has been shown that increased fibrotic remodeling of the lung ECM creates a pre-strain in the ECM that increases the susceptibility of the tissue to release TGFβ1 after a mechanical strain stimulus"
+      },
+      {
+       "pmid": "41362624",
+       "quote": "the dual αvβ6/αvβ1 integrin inhibitor PLN-74809/bexotegrast successfully blocks latent TGFβ activation in a bleomycin model of lung fibrosis in vivo and in human PCLS ex vivo, resulting in reduced TGFβ pathway activation"
+      },
+      {
+       "pmid": "41951242",
+       "quote": "the αvβ6/αvβ1 inhibitor bexotegrast (PLN-74809) failed to demonstrate a favourable risk–benefit profile in the BEACON-IPF phase 2b/3 trial, leading to discontinuation of IPF development"
+      }
+     ]
+    },
+    {
+     "id": "crosslinking-remodelling",
+     "name": "Cross-linking and remodelling enzymes",
+     "species": "human",
+     "species_basis": "mixed_species",
+     "summary": "What makes scar durable is partly enzymatic. The LOX and LOXL enzymes cross-link collagen and elastic fibres, making matrix components insoluble and the matrix stable. LOXL1 and LOXL2 activity is increased in IPF fibroblasts compared with controls, and in mice knocking out LOXL1 protected against TGF-β-driven fibrosis. Degradation is the other half of the balance, and it is not simply protective: knocking out most MMPs does not increase fibrosis, which points to dual roles and makes them awkward targets. Cells also clear collagen themselves, and fibroblasts sense their own collagen output through the endoplasmic reticulum protein SEL1L, which primes them to take collagen back up and degrade it.",
+     "key_genes": [
+      "LOXL1",
+      "LOXL2",
+      "LOXL4",
+      "SEL1L"
+     ],
+     "changes_in_ipf": "SEL1L levels are reduced in IPF, so the homeostatic shutdown of the fibrotic response is thought to be impaired. In animals, collagen uptake and degradation fall with old age, which has been offered as one reason age is a risk factor.",
+     "uncertainty": "Which cross-linking enzyme matters most is unsettled: serum LOXL2 has been linked to progression risk, but recent work suggests LOXL4, not LOXL2, is the essential isoform.",
+     "evidence": [
+      {
+       "pmid": "41362624",
+       "quote": "Prominent examples are the LOX and LOXL enzymes, which, by enzymatically contributing to the maturation of both collagen and elastic fibers, make compounds of the ECM insoluble and thereby contribute to the maturation and stability of the matrix."
+      },
+      {
+       "pmid": "41362624",
+       "quote": "the increased activity of LOXL1 and LOXL2 has been described in IPF fibroblasts compared to controls"
+      },
+      {
+       "pmid": "41362624",
+       "quote": "recent results have suggested that LOXL4, and not LOXL2, is the essential LOXL isoform regulating pulmonary fibrogenesis"
+      },
+      {
+       "pmid": "41362624",
+       "quote": "Knocking out LOXL1 was also a successful way of protecting mice from TGFβ-overexpression-induced pulmonary fibrosis in vivo."
+      },
+      {
+       "pmid": "41362624",
+       "quote": "knocking out most MMPs does not actually lead to increased fibrosis, pointing to relevant dual functions for most of these enzymes and making direct targeting less useful"
+      },
+      {
+       "pmid": "41362624",
+       "quote": "fibroblasts internally sense their own upregulation of collagen production via the endoplasmic reticulum-resident protein SEL1L (suppressor of Lin-12-like), which in turn primes the fibroblast for increased uptake and degradation of collagen"
+      },
+      {
+       "pmid": "41362624",
+       "quote": "This mechanism, ensuring a homeostatic shutdown of the fibrotic injury response, seems to be impaired in IPF due to reduced SEL1L levels."
+      },
+      {
+       "pmid": "41362624",
+       "quote": "it could be shown that cell-mediated collagen uptake and degradation are reduced in animals of old age, potentially due to impaired degradation of collagen as a consequence of downregulation of endocytosis receptors such as mannose receptor, C-type 2"
+      }
+     ]
+    },
+    {
+     "id": "stiffness-gradients",
+     "name": "Stiffness gradients and epithelial unjamming",
+     "species": "human",
+     "species_basis": "human_cells_in_vitro",
+     "summary": "Stiffness is not only a level, it is a landscape. Cells migrate up a stiffness gradient in a process called durotaxis, driven by the same adhesion machinery. The epithelium contributes mechanically too: bronchial epithelial cells from IPF patients are pathologically unjammed and hypermobile, and blocking YAP translocation with verteporfin restored normal jamming. In co-culture, exposure to unjammed epithelial cells activated human lung fibroblasts that had deliberately been kept on soft gels, so the mechanical state of the epithelium can activate fibroblasts without any stiffness cue of their own.",
+     "uncertainty": "Whether durotaxis actually recruits fibroblasts into fibrotic foci in human disease in vivo is still an open question; the review expects a mixture of durotaxis, haptotaxis and chemotaxis.",
+     "evidence": [
+      {
+       "pmid": "41362624",
+       "quote": "This mechanism was instrumental for the velocity of cells migrating along a stiffness differential in a process termed durotaxis"
+      },
+      {
+       "pmid": "41362624",
+       "quote": "a recent study found that bronchial epithelial cells from patients with IPF are pathologically unjammed and hypermobile"
+      },
+      {
+       "pmid": "41362624",
+       "quote": "they successfully induced physiological jamming in these epithelial cells by blocking YAP translocation with verteporfin, a drug that inhibits YAP function by upregulating protein 14-3-3σ to sequester YAP in the cytosol, preventing its nuclear translocation."
+      },
+      {
+       "pmid": "41362624",
+       "quote": "In co-culture experiments, exposure to unjammed epithelial cells (either naturally unjammed cells or pharmacologically unjammed control cells) led to the activation of human lung fibroblasts, which had been placed on soft gels to prevent direct mechanoactivation."
+      },
+      {
+       "pmid": "41362624",
+       "quote": "While it is compelling to speculate that fibroblasts are recruited to areas of increased stiffness (fibrotic foci) by durotaxis in IPF, whether durotaxis plays a decisive role in human fibrotic diseases in vivo is still an open question."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "models",
+   "title": "What mouse models can and cannot tell us",
+   "intro": [
+    {
+     "text": "Most of the mechanisms above were worked out, at least partly, in mice. Animal models are needed to study how fibrosis develops and to test treatments, but each captures only part of the human disease, and the reviews are explicit that no single model reproduces the clinical, pathological and temporal features of IPF, including its persistence and spatial heterogeneity. Which model was used therefore decides what a result can mean, and the cards below are about mice by design.",
+     "evidence": [
+      {
+       "pmid": "42613079",
+       "quote": "Robust and appropriate animal models are essential for investigating disease pathogenesis and therapeutic response."
+      },
+      {
+       "pmid": "42613079",
+       "quote": "Although multiple murine models of pulmonary fibrosis are widely used, no single model fully recapitulates the clinical, pathological and temporal features of human IPF"
+      },
+      {
+       "pmid": "42613079",
+       "quote": "Each model captures distinct aspects of pulmonary fibrosis pathogenesis, yet no single model fully recapitulates the complete spectrum of pathological features observed in patients, including disease persistence and spatial heterogeneity."
+      },
+      {
+       "pmid": "42613079",
+       "quote": "Consequently, careful alignment between the scientific question and model selection is essential"
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "id": "bleomycin",
+     "name": "The bleomycin model",
+     "species": "mouse",
+     "species_basis": "mouse",
+     "summary": "Bleomycin is the standard model and the most widely used. It is a chemotherapy drug whose lung toxicity in patients is the reason it is considered clinically relevant, and it is usually given to mice straight into the trachea; a single dose is enough, though severity varies by strain, with C57BL/6 mice more susceptible than DBA/2, Swiss or BALB/c. It injures the pulmonary endothelium and kills type I alveolar epithelial cells, and it reproduces a recognisable sequence: injury and inflammation over days 0-7, then a fibroproliferative phase over days 14-28. Its central mismatch with IPF is that fibrosis from a single dose largely resolves by about 6 weeks.",
+     "uncertainty": "The listed limitations are substantial variability between animals given identical doses, patchy distribution of lesions across lobes, and reversibility, which contrasts with the progressive course in patients.",
+     "evidence": [
+      {
+       "pmid": "42613079",
+       "quote": "The bleomycin-induced model is one of the most widely used and clinically relevant experimental models for pulmonary fibrosis."
+      },
+      {
+       "pmid": "42613079",
+       "quote": "A single i.t. dose is sufficient to induce fibrosis, although disease severity varies substantially by strain. C57BL/6 mice are more susceptible than DBA/2, Swiss or BALB/c strains"
+      },
+      {
+       "pmid": "42613079",
+       "quote": "Mechanistically, bleomycin injures the pulmonary endothelium and induces type I alveolar epithelial cell (AT1) death"
+      },
+      {
+       "pmid": "42613079",
+       "quote": "The bleomycin model reproduces key temporal phases of fibrotic lung disease, including an early injury and inflammation phase (days 0–7) characterised by injured alveolar epithelial cells (AECs) and immune cell recruitment, followed by a fibroproliferative phase (days 14–28) characterised by progressive accumulation of fibrotic lesions"
+      },
+      {
+       "pmid": "42613079",
+       "quote": "However, single-dose bleomycin does not fully capture the progressive, irreversible nature of IPF, as fibrosis largely resolves by ∼6 weeks post-instillation"
+      },
+      {
+       "pmid": "42613079",
+       "quote": "Nevertheless, significant limitations remain, including 1) substantial inter-animal variability in fibrosis severity at identical doses, 2) nonuniform distribution of fibrotic lesions across lung lobes and 3) reversibility in single-dose bleomycin protocols"
+      }
+     ]
+    },
+    {
+     "id": "repetitive-bleomycin",
+     "name": "Making the scar stay: repeated dosing",
+     "species": "mouse",
+     "species_basis": "mouse",
+     "summary": "Because single-dose fibrosis heals, repeated dosing regimens were developed to model persistence. With repeated instillations, fibrosis becomes evident about 2 weeks after the final dose, with increased lung collagen, reduced lung compliance and higher bronchoalveolar lavage cell counts, and lesions remain detectable until week 24 after the first dose. The review describes this as a closer match to the aberrant epithelial repair and persistent injury of human IPF, and classifies multidose bleomycin as irreversible where the single dose is not.",
+     "evidence": [
+      {
+       "pmid": "42613079",
+       "quote": "To better model the persistent and progressive features of IPF, repetitive bleomycin dosing regimens have been developed"
+      },
+      {
+       "pmid": "42613079",
+       "quote": "In these repetitive-dose models, fibrosis becomes evident ∼2 weeks after the final dose, with increased lung collagen content, reduced lung compliance and elevated bronchoalveolar lavage (BAL) cell counts compared with controls."
+      },
+      {
+       "pmid": "42613079",
+       "quote": "Importantly, repetitive dosing also prolongs fibrosis remodelling, with fibrotic lesions remaining detectable until week 24 after the initial dose, and more closely recapitulates the aberrant epithelial repair and persistent injury responses characteristic of human IPF"
+      },
+      {
+       "pmid": "42613079",
+       "quote": "However, single-dose bleomycin does not fully capture the progressive, irreversible nature of IPF, as fibrosis largely resolves by ∼6 weeks post-instillation"
+      }
+     ]
+    },
+    {
+     "id": "exposure-models",
+     "name": "Exposure and radiation models",
+     "species": "mouse",
+     "species_basis": "mouse",
+     "summary": "Other insults produce scar that does not heal. Asbestos gives collagen accumulation by about 4 weeks and the resulting fibrosis is irreversible; it also differs immunologically, since macrophage recruitment in single-dose bleomycin is largely restricted to the first week and resolves by about day 21, whereas macrophages keep accumulating after asbestos. Silica-induced fibrosis in mice is likewise progressive and irreversible, mirroring silicosis in patients. Thoracic irradiation produces detectable collagen deposition by 4 weeks that can persist up to 24 weeks. Cigarette smoke on its own mostly causes COPD-type airway fibrosis rather than the alveolar fibrosis of IPF.",
+     "evidence": [
+      {
+       "pmid": "42613079",
+       "quote": "Lung collagen accumulation becomes evident by ∼4 weeks after asbestos administration"
+      },
+      {
+       "pmid": "42613079",
+       "quote": "the resulting fibrosis is irreversible."
+      },
+      {
+       "pmid": "42613079",
+       "quote": "Unlike the single-dose bleomycin model, in which macrophage recruitment is largely restricted to the first 7 days and resolves by day ∼21, macrophages continue to accumulate after asbestos exposure"
+      },
+      {
+       "pmid": "42613079",
+       "quote": "Importantly, silica-induced fibrosis in mice is progressive and irreversible, closely mirroring the pathological course observed in patients with silicosis"
+      },
+      {
+       "pmid": "42613079",
+       "quote": "Increased lung collagen deposition is detectable as early as 4 weeks after irradiation"
+      },
+      {
+       "pmid": "42613079",
+       "quote": "can persist for up to 24 weeks following radiation exposure"
+      },
+      {
+       "pmid": "42613079",
+       "quote": "However, cigarette smoke alone typically causes COPD-related airway fibrosis rather than alveolar fibrosis and therefore does not fully recapitulate the pathology of IPF."
+      },
+      {
+       "pmid": "42613079",
+       "quote": "Conversely, models characterised by rapid and sustained fibrosis, including multidose bleomycin-, asbestos- and silica-induced models, are better suited for evaluating therapeutic efficacy"
+      }
+     ]
+    },
+    {
+     "id": "genetic-viral-models",
+     "name": "Genetic and viral models",
+     "species": "mouse",
+     "species_basis": "mouse",
+     "summary": "A second family of models skips the external injury. Switching on TGF-β1 in the epithelium causes epithelial apoptosis and inflammation, then rising total lung collagen from day 10 for up to two months - useful for late effects, but by design it activates one pathway and may overlook other drivers. Mice carrying mutations found in familial pulmonary fibrosis develop disease on their own: mice with the Sftpa1 mutation were normal at 20 weeks, with normal Col1a1 expression and blood oxygen, and clearly abnormal by 35 weeks, while deleting Trf1 in AT2 cells produced fibrosis by week 16. Virus models show that fibrosis can persist long after the virus has been cleared.",
+     "key_genes": [
+      "Col1a1",
+      "Trf1"
+     ],
+     "uncertainty": "Such mutations account for only a small proportion of pulmonary fibrosis cases, which limits how far these models generalise to the disease as a whole.",
+     "evidence": [
+      {
+       "pmid": "42613079",
+       "quote": "Induction of epithelial-specific TGF-β1 overexpression triggered epithelial apoptosis and lung inflammation, followed by increased total lung collagen by day 10, which continued to rise for up to 2 months"
+      },
+      {
+       "pmid": "42613079",
+       "quote": "exclusive activation of TGF-β signalling, which may overlook other critical drivers of pulmonary fibrosis pathogenesis"
+      },
+      {
+       "pmid": "42613079",
+       "quote": "mice developed spontaneous, age-dependent pulmonary fibrosis; histological abnormalities, hydroxyproline levels, Col1a1 expression, and arterial oxygen tension were normal at 20 weeks but became significantly abnormal by 35 weeks"
+      },
+      {
+       "pmid": "42613079",
+       "quote": "AT2 cell-specific Trf1-deficient mice developed significant lung fibrosis by week 16 post-induction"
+      },
+      {
+       "pmid": "42613079",
+       "quote": "However, because these mutations account for only a small proportion of pulmonary fibrosis cases, their generalisability to broader disease mechanisms is limited."
+      },
+      {
+       "pmid": "42613079",
+       "quote": "Collectively, virus-induced fibrosis models demonstrate that pulmonary fibrosis can persist long after the infectious virus has been cleared"
+      }
+     ]
+    },
+    {
+     "id": "human-mismatch",
+     "name": "Where mice and patients part company",
+     "species": "mouse",
+     "species_basis": "mouse",
+     "summary": "Three mismatches matter most. Resolution: single-dose bleomycin fibrosis largely resolves, and the transient, partly reversible nature of such models is said to limit direct translation to human disease. Measurement: DLCO, the standard clinical readout of gas exchange, is rarely measured in mice, because their lungs are small and they breathe too fast for the breath-hold the test needs, so histological fibrosis in a mouse may not correspond to a meaningful functional burden. Coverage: no single model reproduces the persistence and spatial heterogeneity of patient disease, and none reproduces cough.",
+     "evidence": [
+      {
+       "pmid": "42613079",
+       "quote": "However, single-dose bleomycin does not fully capture the progressive, irreversible nature of IPF, as fibrosis largely resolves by ∼6 weeks post-instillation"
+      },
+      {
+       "pmid": "42660607",
+       "quote": "Experimental models such as bleomycin-induced lung injury have shaped current understanding of inflammation-driven fibrogenesis, although their transient and partially reversible nature limits direct translation to human disease"
+      },
+      {
+       "pmid": "42613079",
+       "quote": "DLCO, a standard clinical indicator of gas exchange in humans, is rarely measured in mice because of technical limitations."
+      },
+      {
+       "pmid": "42613079",
+       "quote": "The small lung volume of mice leads to a low signal-to-noise ratio and their rapid respiratory rate precludes the controlled breath-hold manoeuvre required for conventional DLCO measurement."
+      },
+      {
+       "pmid": "42613079",
+       "quote": "As a result, murine models may not fully capture the functional burden of disease observed in patients, limiting translational interpretation."
+      },
+      {
+       "pmid": "42613079",
+       "quote": "Each model captures distinct aspects of pulmonary fibrosis pathogenesis, yet no single model fully recapitulates the complete spectrum of pathological features observed in patients, including disease persistence and spatial heterogeneity."
+      },
+      {
+       "pmid": "42613079",
+       "quote": "no currently available murine model reproduces this clinical feature"
+      },
+      {
+       "pmid": "42613079",
+       "quote": "together with the diverse genetic and environmental backgrounds of affected patients, underscores the limitations of existing murine models."
+      }
+     ]
+    },
+    {
+     "id": "age-sex-strain",
+     "name": "Age, sex and strain change the answer",
+     "species": "mouse",
+     "species_basis": "mouse",
+     "summary": "Results depend on the animals as much as on the insult. C57BL/6 mice are more susceptible than DBA/2, Swiss or BALB/c strains. Male C57BL/6 mice develop greater lung function impairment than females after bleomycin, and male mice show a greater increase in lung stiffness than females in the same model. Age matters most: aged mice of 18-24 months develop more severe fibrosis and resolve it more slowly than young adults of 3-5 months, and aged models develop more persistent fibrotic remodelling. Because IPF rarely starts before 50, the review argues that using mice over a year old makes a model more clinically relevant.",
+     "evidence": [
+      {
+       "pmid": "42613079",
+       "quote": "C57BL/6 mice are more susceptible than DBA/2, Swiss or BALB/c strains"
+      },
+      {
+       "pmid": "42613079",
+       "quote": "Sex-dependent differences have also been observed; male C57BL/6 mice develop greater lung function impairment than females after bleomycin treatment"
+      },
+      {
+       "pmid": "41362624",
+       "quote": "male mice develop a greater increase in lung stiffness compared to female mice in the bleomycin model of lung fibrosis."
+      },
+      {
+       "pmid": "42613079",
+       "quote": "Studies have shown that aged mice (18–24 months old) developed more severe pulmonary fibrosis and delayed resolution following bleomycin or asbestos exposure compared with young adult mice (3–5 months old)"
+      },
+      {
+       "pmid": "42660607",
+       "quote": "In contrast, aged murine models develop more persistent fibrotic remodelling, suggesting that an initial inflammation-mediated injury in the appropriate context has the potential to trigger irreversible fibrosis"
+      },
+      {
+       "pmid": "42613079",
+       "quote": "Given the strong associations between IPF and ageing (disease onset is rare before age 50 years in humans), the use of aged mice (>1 year old) further enhances clinical relevance."
+      }
+     ]
+    },
+    {
+     "id": "translation",
+     "name": "What has and has not translated",
+     "species": "human",
+     "species_basis": "human_and_mouse",
+     "summary": "Mouse models are vital for studying mechanisms and testing therapies, but preclinical outcomes often did not translate. Several agents with robust efficacy in murine fibrosis models missed their phase III endpoints in IPF, among them the anti-CTGF antibody pamrevlumab, whose phase 3 trial showed no improvement in the primary outcome, absolute change in FVC, after 48 weeks. Blocking IL-13 failed clinically too, despite convincing preclinical signals. The reasons offered are the limits of acute injury models plus differences in disease stage, pharmacokinetics and endpoint selection between mice and patients. For reading the rest of this site, the practical rule is that a mouse result is a hypothesis about patients rather than a finding in them; the proposed fixes are chronic remodelling models, biomarker-guided enrolment, endpoints aligned to human disease trajectories, and complementary systems such as organoids.",
+     "drugs": [
+      "pamrevlumab"
+     ],
+     "evidence": [
+      {
+       "pmid": "41951242",
+       "quote": "Mouse models are vital for studying disease mechanisms and evaluating therapies"
+      },
+      {
+       "pmid": "41951242",
+       "quote": "but preclinical study outcomes often did not translate well to clinical trials"
+      },
+      {
+       "pmid": "41951242",
+       "quote": "Several agents that showed robust efficacy in murine fibrosis models failed to meet phase III end-points in IPF"
+      },
+      {
+       "pmid": "41951242",
+       "quote": "including the anti-CTGF antibody pamrevlumab"
+      },
+      {
+       "pmid": "41362624",
+       "quote": "Unfortunately, a phase 3 clinical trial in IPF patients failed, showing no improvement in the primary outcome (absolute change in forced vital capacity [FVC]) after 48 weeks."
+      },
+      {
+       "pmid": "41951242",
+       "quote": "therapeutic attempts to block IL-13 have failed clinically despite convincing preclinical signals"
+      },
+      {
+       "pmid": "41951242",
+       "quote": "These setbacks underscore the limitations of acute injury models, as well as differences in disease stage, pharmacokinetics, and endpoint selection between mice and patients."
+      },
+      {
+       "pmid": "41951242",
+       "quote": "Better chronic/remodelling models, biomarker-guided enrolment and end-points aligned to human disease trajectories will likely improve translatability."
+      },
+      {
+       "pmid": "42613079",
+       "quote": "In parallel, organoid systems represent an important complementary platform for mechanistic studies."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

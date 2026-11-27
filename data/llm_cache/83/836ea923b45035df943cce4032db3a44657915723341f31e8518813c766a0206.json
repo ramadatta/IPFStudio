@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T01:44:46"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"not_found\",\n  \"quotes\": [\n    \"ALK5i was used as a positive control to confirm TGF-β-driven collagen expression within lung slices.\"\n  ],\n  \"location\": \"Fig. 1 legend\",\n  \"species_in_source\": \"human\",\n  \"direction_in_source\": null,\n  \"is_own_data\": false,\n  \"reason\": \"The excerpts mention ALK5i was included as a positive control but do not provide data showing that ALK5 inhibition reduced COL1A1 mRNA versus DMSO in IPF patient lung slices.\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 537,
+   "prompt_tokens": 7206,
+   "total_tokens": 7743,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 1648
+ }
+}

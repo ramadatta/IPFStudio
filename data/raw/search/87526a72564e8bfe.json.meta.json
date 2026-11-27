@@ -1,0 +1,12 @@
+{
+  "path": "data/raw/search/87526a72564e8bfe.json",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%28stiffness+OR+mechanotransduction+OR+%22extracellular+matrix%22+OR+YAP%29+AND+TITLE%3A%28%22pulmonary+fibrosis%22+OR+%22lung+fibrosis%22%29+PUB_TYPE%3A%22review%22%29+AND+OPEN_ACCESS%3Ay+AND+IN_EPMC%3Ay+AND+SRC%3AMED&format=json&resultType=lite&pageSize=12",
+  "sha256": "33e90d25384b65854a0ccf15fa055810cb3374dd3f4fa42f13226b936f682af5",
+  "fetched_at": "2026-11-27T12:42:13+00:00",
+  "status": 200,
+  "content_type": "application/json;charset=UTF-8",
+  "capture_method": "api",
+  "captured_on": null,
+  "label": null,
+  "note": null
+}

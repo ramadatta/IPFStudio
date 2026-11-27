@@ -1,0 +1,1120 @@
+{
+ "topic": "drugs-pipeline",
+ "title": "Drugs in development",
+ "require_species_basis": true,
+ "intro": [
+  {
+   "text": "Only two drugs, pirfenidone and nintedanib, were approved for IPF until recently. They slow the loss of lung function but do not stop or reverse it, and their side effects can force dose reductions or stopping treatment, so many new drugs are being tested. A 2026 scoping review of ClinicalTrials.gov, searched up to 31 December 2025, found 19 Phase II and III trials of new drugs in adults with IPF that had not yet published results: fifteen in Phase II, three in Phase III and one in Phase II/III. Because none had published results, the review could only describe what each drug targets and how its trial is designed.",
+   "evidence": [
+    {
+     "pmid": "42351721",
+     "quote": "Nintedanib and pirfenidone are the only pharmacological agents currently approved for the treatment of IPF."
+    },
+    {
+     "pmid": "40226606",
+     "quote": "While pirfenidone and nintedanib reduce disease progression, they do not stop or reverse the decline in lung function."
+    },
+    {
+     "pmid": "42351721",
+     "quote": "However, they do not cure the disease, and their use may be limited by side effects requiring dose reduction or treatment discontinuation, including nausea, diarrhea, loss of appetite, and liver function abnormalities [5]."
+    },
+    {
+     "pmid": "42351721",
+     "quote": "included studies conducted on adults with IPF retrieved from the registered ClinicalTrials.gov database up to 31 December 2025. Results: Nineteen studies were included."
+    },
+    {
+     "pmid": "42351721",
+     "quote": "In addition, fifteen are in phase II [56,57,58,59,60,61,62,63,64,65,67,68,69,70,72], three in phase III [55,66,71] and one in phase II/III [54]."
+    },
+    {
+     "pmid": "42351721",
+     "quote": "A systematic review or meta-analysis could not be performed because the included RCTs are still ongoing and have not yet published their results."
+    }
+   ]
+  },
+  {
+   "text": "The drugs in testing aim at many different targets: signalling routes inside scar-forming cells, immune signals, and receptors on the lung lining. The reviews are cautious about them. Several drugs that looked promising in Phase 2 (ziritaxestat, pentraxin-2 and pamrevlumab) went on to fail in Phase 3, and the 2026 review concludes that none of the drugs now in testing looks able to replace current antifibrotic treatment or lung transplantation in advanced disease. Nerandomilast was the exception at the time of these sources: its Phase 3 trial in IPF met its primary endpoint, the first IPF study to do so in almost a decade according to a 2025 review, and a 2026 trial paper reports that the US FDA approved it for IPF in October 2025.",
+   "evidence": [
+    {
+     "pmid": "42351721",
+     "quote": "Ongoing clinical research in IPF reflects a broad diversification of molecular targets; however, translational success remains limited."
+    },
+    {
+     "pmid": "38963152",
+     "quote": "Despite promising phase 2 data, ziritaxestat, an autotaxin inhibitor, pentraxin-2, an endogenous protein that regulates wound healing and fibrosis, and pamrevlumab, a human monoclonal antibody against connective tissue growth factor, failed to show efficacy in phase 3 trials."
+    },
+    {
+     "pmid": "42351721",
+     "quote": "At present, none of the investigational therapies appear capable of replacing existing antifibrotic treatments or lung transplantation in patients with advanced disease."
+    },
+    {
+     "pmid": "40226606",
+     "quote": "This is the first IPF study which meets its primary endpoint in almost one decade."
+    },
+    {
+     "pmid": "43062734",
+     "quote": "In October 2025, nerandomilast was approved as a treatment for IPF by the FDA, with 18 mg bid as the recommended dose [17]."
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "pipeline",
+   "title": "In development",
+   "intro": [
+    {
+     "text": "One card per drug that the sources describe in clinical testing for IPF, grouped by the reviews' own mechanism categories. The trial stage on each card is what the sources said at the time they were written, with the year; trial registries are updated late and the 2026 review warns that ClinicalTrials.gov entries can lag, so check the live registry status shown on the site. Most of these trials measure success by the change in forced vital capacity (FVC, how much air a person can blow out) over weeks to a year, a short-term stand-in for long-term outcomes.",
+     "evidence": [
+      {
+       "pmid": "42351721",
+       "quote": "Additionally, reliance on ClinicalTrials.gov introduces constraints such as delayed updates, undocumented protocol modifications, and incomplete methodological details."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "Most primary endpoints are short-term surrogate measures, which have limited sensitivity and specificity for true disease progression, preventing assessment of long-term efficacy or safety."
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "id": "sufenidone",
+     "name": "Sufenidone",
+     "aliases": [
+      "SC1011"
+     ],
+     "group": "Pirfenidone derivatives",
+     "species_basis": "mixed_species",
+     "drug_class": "Pyridone derivative designed to improve on pirfenidone (oral tablet)",
+     "target": "TGF-β1 signalling, partly (preclinical); the 2026 review's table lists TGF-β/MAPK/TNF-α",
+     "pathways": [
+      "TGF-β"
+     ],
+     "summary": "Sufenidone is a new relative of the approved drug pirfenidone, designed to work better against scarring. In preclinical studies it reduced scarring and inflammation, partly by inhibiting TGF-β1 signalling. Two Phase I studies in healthy people found it generally safe. A Phase II/III trial in IPF is comparing two active-treatment groups with placebo in 210 people. The trial and Phase I data are human; the review does not say which species the preclinical studies used.",
+     "outcome": "No results in people with IPF reported in these sources. In two Phase I studies in healthy subjects, sufenidone was generally safe and well tolerated, with mostly mild to moderate adverse events, mainly nausea and vomiting.",
+     "status_in_sources": "Phase II/III trial NCT06125327, recruiting (2026 review)",
+     "registry_search": [
+      "sufenidone",
+      "SC1011"
+     ],
+     "drugs": [
+      "Sufenidone"
+     ],
+     "uncertainty": "The 2026 review suggests that sufenidone and HEC585, which act on the same TGF-β axis as pirfenidone, may share its limitations.",
+     "evidence": [
+      {
+       "pmid": "42351721",
+       "quote": "Sufenidone (SC1011) is a new pyridone derivative designed to improve the antifibrotic activity of pirfenidone [13]. In preclinical studies, it has demonstrated antifibrotic and anti-inflammatory effects, partly through inhibition of the TGF-β1 signaling pathway,"
+      },
+      {
+       "pmid": "42351721",
+       "quote": "Overall, the studies showed that sufenidone was generally safe and well tolerated, with mostly mild to moderate adverse events, primarily gastrointestinal symptoms such as nausea and vomiting [13]."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "Two Phase I studies evaluated the safety, tolerability, and pharmacokinetic profile of the immediate-release and modified-release formulations of SC1011 in healthy subjects."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "The ongoing Phase II/III study of SC1011 (NCT06125327) is a randomized, double-blind study. A total of 210 participants will be divided into three groups—two receiving active treatment and one receiving placebo"
+      },
+      {
+       "pmid": "42351721",
+       "quote": "Twelve studies are in recruiting status [54,"
+      },
+      {
+       "pmid": "42351721",
+       "quote": "Similar considerations may also apply to investigational agents targeting the same axis, including sufenidone and HEC585, which may share class-related limitations associated with TGF-β modulation"
+      }
+     ],
+     "species": "human"
+    },
+    {
+     "id": "hec585",
+     "name": "HEC585",
+     "aliases": [
+      "yinfenidone"
+     ],
+     "group": "Pirfenidone derivatives",
+     "species_basis": "mixed_species",
+     "drug_class": "Pyrimidone analogue derived from pirfenidone (oral tablet)",
+     "target": "Appears to inhibit transforming growth factors, including TGF-α and TGF-β",
+     "pathways": [
+      "TGF-β"
+     ],
+     "summary": "HEC585 is derived from pirfenidone and, in preclinical work, was more stable in the body, lasted longer and was more active. Like pirfenidone it appears to inhibit transforming growth factors, including TGF-β. A Phase IIb trial in progressive fibrosing lung disease, which includes IPF, is recruiting, and a Phase III trial in IPF plans to compare it with both placebo and pirfenidone in 472 patients. The trial descriptions concern people; the review does not say which species the preclinical work used.",
+     "outcome": "No results reported in these sources.",
+     "status_in_sources": "Phase IIb trial NCT05139719 in progressive fibrosing ILD, recruiting; Phase III trial NCT07082842 in IPF, not yet recruiting (2026 review)",
+     "registry_search": [
+      "HEC585",
+      "yinfenidone"
+     ],
+     "drugs": [
+      "HEC585"
+     ],
+     "uncertainty": "The Phase IIb trial enrolled a broader population than IPF alone. The 2026 review suggests drugs acting on the same TGF-β axis as pirfenidone may share its limitations.",
+     "evidence": [
+      {
+       "pmid": "42351721",
+       "quote": "HEC585 is a pyrimidone analog derived from pirfenidone with preclinically improved metabolic stability, longer half-life and higher activity [75]. Similarly to pirfenidone, it appears to inhibit the activity of transforming growth factors, including TGF-α and TGF-β."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "This was followed by a recruiting phase IIb trial in patients with progressive fibrosing interstitial lung disease (NCT05139719), which included a broader population encompassing IPF and other fibrosing ILDs."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "In a phase III trial that is not currently recruiting (NCT07082842), the efficacy and safety of HEC585 will be evaluated in patients with IPF, compared with placebo and pirfenidone. In total, 472 patients will be enrolled"
+      },
+      {
+       "pmid": "42351721",
+       "quote": "Change in FVC from baseline at 52 weeks HEC585 (yinfenidone)"
+      },
+      {
+       "pmid": "42351721",
+       "quote": "Similar considerations may also apply to investigational agents targeting the same axis, including sufenidone and HEC585"
+      }
+     ],
+     "species": "human"
+    },
+    {
+     "id": "hsk44459",
+     "name": "HSK44459",
+     "group": "PDE4B inhibition",
+     "species_basis": "human",
+     "drug_class": "Selective PDE4B inhibitor (oral tablet)",
+     "target": "PDE4B",
+     "pathways": [
+      "PDE4B/cAMP"
+     ],
+     "key_genes": [
+      "PDE4B"
+     ],
+     "summary": "Like nerandomilast, HSK44459 selectively blocks PDE4B and is meant to reduce inflammation and scarring with fewer side effects than non-selective PDE4 inhibitors. A Phase II trial will measure the change in FVC after 12 weeks in 120 patients given one of two doses or placebo, and a separate long-term trial will follow patients from earlier trials.",
+     "outcome": "No results reported in these sources.",
+     "status_in_sources": "Phase II trial NCT06764862, not yet recruiting; long-term Phase II trial NCT07019090, not yet recruiting (2026 review)",
+     "registry_search": [
+      "HSK44459",
+      "HSK4459"
+     ],
+     "drugs": [
+      "HSK44459"
+     ],
+     "uncertainty": "The 2026 review spells the code both HSK44459 and HSK4459, including for the long-term trial.",
+     "evidence": [
+      {
+       "pmid": "42351721",
+       "quote": "Similarly to nerandomilast, HSK44459 is a selective PDE4B inhibitor developed to provide anti-inflammatory and antifibrotic effects with fewer adverse effects than non-selective PDE4 inhibitors [39]."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "In this not-yet-recruiting study, the change from baseline in FVC at week 12 will be assessed in 120 patients."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "NCT06764862 is a randomized, double-blind, placebo-controlled, parallel-group phase II clinical trial"
+      },
+      {
+       "pmid": "42351721",
+       "quote": "Another phase II trial that is not yet recruiting, NCT07019090, will enroll approximately 120 patients with IPF who have previously completed treatment in earlier clinical trials. The aim will be to evaluate the long-term efficacy and safety of HSK4459 [70]."
+      }
+     ],
+     "species": "human"
+    },
+    {
+     "id": "bi-1819479",
+     "name": "BI 1819479",
+     "group": "Autotaxin / LPA pathway",
+     "species_basis": "human",
+     "drug_class": "Autotaxin inhibitor (oral)",
+     "target": "Autotaxin, the enzyme that makes lysophosphatidic acid (LPA)",
+     "pathways": [
+      "Autotaxin/LPA"
+     ],
+     "summary": "BI 1819479 appears to work by blocking autotaxin, which lowers production of LPA, a lipid signal that activates scar-forming fibroblasts. A Phase II trial tested three doses, in patients with or without standard treatment, for at least a year. The 2026 review lists the trial as completed but without results.",
+     "outcome": "No results reported in these sources.",
+     "status_in_sources": "Phase II trial NCT06335303, completed without results (2026 review)",
+     "registry_search": [
+      "BI 1819479"
+     ],
+     "drugs": [
+      "BI 1819479"
+     ],
+     "uncertainty": "Another autotaxin inhibitor, ziritaxestat, failed in Phase 3; the 2026 review cites its negative results as an example of the limits of single-pathway drugs.",
+     "evidence": [
+      {
+       "pmid": "42351721",
+       "quote": "The mechanism of action of BI 1819479 in IPF appears to be based on inhibition of the enzyme autotaxin, leading to reduced production of LPA."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "NCT06335303 is a randomized, double-blind, Phase II study testing three different doses of BI 1819479 in patients receiving or not receiving standard-of-care therapy. Participants will be treated for at least one year,"
+      },
+      {
+       "pmid": "42351721",
+       "quote": "four in not yet recruiting status [68,69,70,71] and one completed without results [72]."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "the negative or inconclusive results reported with agents such as ziritaxestat or BMS-986020 may reflect not only pharmacological limitations,"
+      }
+     ],
+     "species": "human"
+    },
+    {
+     "id": "hrs-9813",
+     "name": "HRS-9813",
+     "group": "Autotaxin / LPA pathway",
+     "species_basis": "human",
+     "drug_class": "Autotaxin (ATX) inhibitor (oral capsule)",
+     "target": "Autotaxin",
+     "pathways": [
+      "Autotaxin/LPA"
+     ],
+     "summary": "HRS-9813 is another autotaxin inhibitor. A Phase II trial in people with IPF or progressive pulmonary fibrosis is comparing a high dose, a low dose and placebo in 270 patients, with FVC as the main outcome.",
+     "outcome": "No results reported in these sources.",
+     "status_in_sources": "Phase II trial NCT07192939, recruiting (2026 review)",
+     "registry_search": [
+      "HRS-9813"
+     ],
+     "drugs": [
+      "HRS-9813"
+     ],
+     "uncertainty": "The trial mixes IPF with progressive pulmonary fibrosis.",
+     "evidence": [
+      {
+       "pmid": "42351721",
+       "quote": "HRS-9813 is another inhibitor of ATX. NCT07192939 is a recruiting, multicenter, double-blind Phase II trial designed to evaluate the efficacy and safety of HRS-9813 in subjects with Progressive Pulmonary Fibrosis (PPF) and IPF. A total of 270 patients will be randomly divided into three groups depending on the intervention: high-dose HRS-9813 capsules, low-dose HRS-9813 capsules, and placebo capsules."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "The primary outcome is FVC. The baseline period lasts until 26 weeks after administration [59]."
+      }
+     ],
+     "species": "human"
+    },
+    {
+     "id": "admilparant",
+     "name": "Admilparant",
+     "aliases": [
+      "BMS-986278"
+     ],
+     "group": "LPA1 antagonism",
+     "species_basis": "human",
+     "drug_class": "Second-generation oral LPA1 receptor antagonist",
+     "target": "Lysophosphatidic acid receptor 1 (LPA1)",
+     "pathways": [
+      "Autotaxin/LPA"
+     ],
+     "summary": "Admilparant blocks LPA1, the receptor through which LPA activates fibroblasts. It was developed to avoid the serious liver side effects of an earlier drug of the same kind, BMS-986020. In Phase 2 it slowed the decline in lung function and was well tolerated; its main side effect was diarrhoea, and it can lower blood pressure. A Phase III trial in IPF is under way.",
+     "outcome": "Phase 2: at week 26, 60 mg twice daily reduced the rate of decline in percent-predicted FVC by 1.4 % compared with placebo; the 2026 review says the trial concluded that admilparant improves lung function and has a good safety profile. Main adverse event diarrhoea; others included reduced blood pressure, cough, breathlessness and nausea.",
+     "status_in_sources": "Phase 3 trial recruiting, expected to complete in 2026 (2025 review); Phase III trial NCT06003426, active, not recruiting (2026 review)",
+     "registry_search": [
+      "admilparant",
+      "BMS-986278"
+     ],
+     "drugs": [
+      "admilparant"
+     ],
+     "evidence": [
+      {
+       "pmid": "42351721",
+       "quote": "Admilparant is a second-generation LPA antagonist that was developed to avoid the serious hepatic side effects associated with the first-generation BMS-986020 [81]."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "Oral LPA1 antagonist → inhibits LPA-mediated fibroblast activation and ECM deposition"
+      },
+      {
+       "pmid": "40226606",
+       "quote": "A similar compound, BMS 986278 (admilparant), has been shown to be well tolerated and is able to slow the decline of lung function.87 At week 26, 60 mg twice daily admilparant reduced the rate of decline of predicted FVC by 1.4 % in IPF patients, compared to placebo."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "The main adverse event was diarrhea; others were reduced blood pressure, cough, dyspnea and nausea. The trial concluded that admilparant improves lung function and has a good safety profile, thus supporting its evaluation in Phase III studies [82]."
+      },
+      {
+       "pmid": "40226606",
+       "quote": "A new phase 3 study using BMS 986278 is recruiting and is expected to be completed in 2026."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "NCT06003426 [66] III 1185"
+      },
+      {
+       "pmid": "42351721",
+       "quote": "two in active not recruiting status [66,67]"
+      }
+     ],
+     "species": "human"
+    },
+    {
+     "id": "trk-250",
+     "name": "TRK-250",
+     "group": "Direct TGF-β inhibition",
+     "species_basis": "human",
+     "drug_class": "Antisense oligonucleotide",
+     "target": "TGF-β mRNA (reduces TGF-β production)",
+     "pathways": [
+      "TGF-β"
+     ],
+     "summary": "TRK-250 is a short strand of genetic material designed to bind the messenger RNA for TGF-β and so reduce how much TGF-β cells make. A 2026 review lists it in Phase I for IPF.",
+     "outcome": "No results reported in these sources.",
+     "status_in_sources": "Phase I, early clinical development (2026 TGF-β review)",
+     "registry_search": [
+      "TRK-250"
+     ],
+     "drugs": [
+      "TRK-250"
+     ],
+     "evidence": [
+      {
+       "pmid": "41827913",
+       "quote": "TRK-250, an antisense oligonucleotide that targets TGF-β mRNA, aims to directly reduce TGF-β production at the transcriptional and translational levels and is currently in early clinical development [115]."
+      },
+      {
+       "pmid": "41827913",
+       "quote": "TRK-250 Antisense oligonucleotide targeting TGF-β mRNA IPF Phase I"
+      }
+     ],
+     "species": "human"
+    },
+    {
+     "id": "galunisertib",
+     "name": "Galunisertib",
+     "aliases": [
+      "LY2157299"
+     ],
+     "group": "Direct TGF-β inhibition",
+     "species_basis": "human",
+     "drug_class": "Small-molecule kinase inhibitor",
+     "target": "ALK5 (TGF-β receptor I kinase)",
+     "pathways": [
+      "TGF-β"
+     ],
+     "summary": "Galunisertib blocks the type I TGF-β receptor (ALK5), which stops the SMAD2/3 signalling proteins being switched on downstream. The aim is to damp down excess TGF-β signalling while keeping some normal activity. A 2026 review says clinical evaluation in IPF is ongoing.",
+     "outcome": "No results reported in these sources.",
+     "status_in_sources": "Clinical evaluation in IPF ongoing; 'Phase II/early clinical' (2026 TGF-β review)",
+     "registry_search": [
+      "galunisertib",
+      "LY2157299"
+     ],
+     "drugs": [
+      "galunisertib"
+     ],
+     "evidence": [
+      {
+       "pmid": "41827913",
+       "quote": "With respect to receptor blockades, galunisertib (LY2157299) is a small-molecule inhibitor of ALK5 (TGF-β receptor I kinase) that suppresses downstream SMAD2/3 phosphorylation"
+      },
+      {
+       "pmid": "41827913",
+       "quote": "galunisertib aims to reduce sustained pathological signaling while preserving basal physiological TGF-β activity,"
+      },
+      {
+       "pmid": "41827913",
+       "quote": "Clinical evaluation in IPF is ongoing, and studies in selected tumors have demonstrated favorable safety and early biomarker modulation."
+      },
+      {
+       "pmid": "41827913",
+       "quote": "Galunisertib (LY2157299) TGF-βR1 (ALK5) kinase inhibitor IPF/fibrosis Phase II/early clinical"
+      }
+     ],
+     "species": "human"
+    },
+    {
+     "id": "rentosertib",
+     "name": "Rentosertib",
+     "aliases": [
+      "INS018_055",
+      "ISM001-055"
+     ],
+     "group": "WNT and Hedgehog pathways",
+     "species_basis": "human",
+     "drug_class": "Oral small-molecule TNIK inhibitor, designed with artificial intelligence",
+     "target": "TNIK, a kinase that acts as a cofactor of WNT/β-catenin signalling",
+     "pathways": [
+      "WNT"
+     ],
+     "key_genes": [
+      "TNIK"
+     ],
+     "summary": "Rentosertib blocks TNIK, a kinase that boosts WNT/β-catenin signalling and helps fibroblasts become scar-forming myofibroblasts. The molecule was designed with an artificial-intelligence system. A completed Phase IIa study in China (71 patients, 12 weeks) found it safe and tolerable, and a second Phase IIa study of 60 patients is recruiting in the USA.",
+     "outcome": "Completed Phase IIa in China (NCT05938920; 71 adults, 12 weeks, 30 mg once daily, 30 mg twice daily or 60 mg once daily vs placebo): 'The drug demonstrated safety and tolerability'; rare adverse events related to liver toxicity, diarrhoea and low potassium. No efficacy figures in these sources.",
+     "status_in_sources": "Phase IIa NCT05938920 completed (China); Phase IIa NCT05975983 recruiting (USA) (2026 review)",
+     "registry_search": [
+      "rentosertib",
+      "INS018_055",
+      "ISM001-055"
+     ],
+     "drugs": [
+      "Rentosertib"
+     ],
+     "uncertainty": "The 2026 review gives two code names: INS018_055 in its text and ISM001-055 in its summary table.",
+     "evidence": [
+      {
+       "pmid": "42351721",
+       "quote": "INS018_055 blocks TNIK, thereby preventing the fibrotic activity induced by pro-fibrotic mediators."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "The kinase TNIK, a cofactor of Wnt/β-catenin, amplifies these effects by facilitating β-catenin-mediated transcription and activating the non-canonical JNK/c-Jun pathway, which contributes to myofibroblast differentiation and ECM deposition [22]."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "The molecule was designed using artificial intelligence, an innovative approach to the development of targeted therapies."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "A completed Phase IIa study (NCT05938920) conducted in China evaluated the safety and tolerability of INS018_055 orally administered for up to 12 weeks in 71 adult subjects with IPF compared to placebo."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "The drug demonstrated safety and tolerability. Rare adverse events were related to hepatic toxicity, diarrhea and hypokalemia [78]."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "NCT05975983, a Phase IIa study, will be conducted in the USA to evaluate the safety and tolerability of INS018_055"
+      },
+      {
+       "pmid": "42351721",
+       "quote": "Percentage of patients who have at least 1 treatment emergent adverse event (TEAE) Rentosertib"
+      },
+      {
+       "pmid": "42351721",
+       "quote": "Rentosertib (ISM001-055) TNIK (Wnt/β-catenin pathway)"
+      }
+     ],
+     "species": "human"
+    },
+    {
+     "id": "mtx-463",
+     "name": "MTX-463",
+     "group": "WNT and Hedgehog pathways",
+     "species_basis": "human",
+     "drug_class": "Human IgG1 monoclonal antibody (intravenous)",
+     "target": "WISP1 (CCN4), a secreted protein downstream of WNT/β-catenin",
+     "pathways": [
+      "WNT"
+     ],
+     "key_genes": [
+      "WISP1"
+     ],
+     "summary": "MTX-463 is an antibody that neutralises WISP1, a protein made downstream of WNT/β-catenin signalling that promotes fibroblast activation and scar matrix build-up and is raised in IPF lungs. In a Phase IIa trial, 164 people with IPF will receive an infusion every 4 weeks alongside their usual treatment, with the change in FVC at 24 weeks as the main outcome.",
+     "outcome": "No results reported in these sources.",
+     "status_in_sources": "Phase IIa trial (WISPer, NCT06967805), recruiting (2026 review)",
+     "registry_search": [
+      "MTX-463"
+     ],
+     "drugs": [
+      "MTX-463"
+     ],
+     "evidence": [
+      {
+       "pmid": "42351721",
+       "quote": "MTX-463 is an Human IgG1 monoclonal antibody acting on WISP1, an effector of Wnt/β-catenin that promotes fibroblast activation,"
+      },
+      {
+       "pmid": "42351721",
+       "quote": "WISP1 expression is upregulated in lungs from IPF patients"
+      },
+      {
+       "pmid": "42351721",
+       "quote": "In a phase IIa recruiting trial, 164 participants with IPF will receive an IV infusion every 4 weeks while continuing standard-of-care therapies. The primary outcome is the change in FVC at 24 weeks,"
+      },
+      {
+       "pmid": "42351721",
+       "quote": "WISPer: Evaluation of MTX-463 in Participants With Idiopathic Pulmonary Fibrosis (IPF). NCT06967805 [61]"
+      }
+     ],
+     "species": "human"
+    },
+    {
+     "id": "env-101",
+     "name": "ENV-101",
+     "aliases": [
+      "taladegib"
+     ],
+     "group": "WNT and Hedgehog pathways",
+     "species_basis": "human",
+     "drug_class": "Hedgehog pathway inhibitor (small molecule)",
+     "target": "Smoothened (SMO)",
+     "pathways": [
+      "Hedgehog"
+     ],
+     "key_genes": [
+      "SMO"
+     ],
+     "summary": "ENV-101 blocks Smoothened (SMO), a key relay in the Hedgehog pathway, which the 2026 review describes as switched back on in fibrotic lung tissue. In a completed placebo-controlled trial in 41 patients, 12 weeks of treatment improved percent-predicted FVC and reduced imaging markers of fibrosis. A larger 6-month Phase 2b dose-ranging trial is under way to pick a dose for Phase 3.",
+     "outcome": "Completed trial (NCT04968574; 41 patients, 12 weeks): improvement in percent-predicted FVC and reductions in imaging markers of fibrosis compared with placebo, with an acceptable safety profile. No numbers given in these sources.",
+     "status_in_sources": "Phase 2b trial (WHISTLE-PF, NCT06422884), active, not recruiting (2026 review)",
+     "registry_search": [
+      "ENV-101",
+      "taladegib"
+     ],
+     "drugs": [
+      "ENV-101"
+     ],
+     "uncertainty": "The earlier trial was small (41 patients) and short (12 weeks), and the review gives no effect sizes.",
+     "evidence": [
+      {
+       "pmid": "42351721",
+       "quote": "ENV-101 is an inhibitor of the Hedgehog signaling pathway. By blocking SMO,"
+      },
+      {
+       "pmid": "42351721",
+       "quote": "In parallel, the Hedgehog signaling pathway, acting primarily through Smoothened (SMO), is aberrantly reactivated in fibrotic lung tissue"
+      },
+      {
+       "pmid": "42351721",
+       "quote": "In a completed multicenter, randomized, double-blind, placebo-controlled trial (NCT04968574), the tolerability of the drug was evaluated in 41 patients with IPF. Treatment for 12 weeks resulted in an improvement in percent predicted FVC and reductions in imaging markers of fibrosis compared with placebo, with an acceptable safety profile."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "These findings supported further investigation in a larger phase 2b trial: NCT06422884."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "to identify the optimal dosing regimen for subsequent Phase 3 studies [67]."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "A Phase 2 Trial of ENV-101 in Patients With Lung Fibrosis (WHISTLE-PF Trial). NCT06422884 [67]"
+      },
+      {
+       "pmid": "42351721",
+       "quote": "Active, not recruiting Change in percent predicted forced vital capacity (ppFVC) compared to placebo ENV-101 (taladegib)"
+      }
+     ],
+     "species": "human"
+    },
+    {
+     "id": "bi765423",
+     "name": "BI765423",
+     "group": "Cytokines, alarmins and immune cells",
+     "species_basis": "human",
+     "drug_class": "Human monoclonal antibody (intravenous infusion every four weeks)",
+     "target": "Interleukin-11 (IL-11)",
+     "pathways": [
+      "IL-11/STAT3"
+     ],
+     "key_genes": [
+      "IL11"
+     ],
+     "summary": "BI765423 is an antibody that blocks IL-11, a signal made mainly by fibroblasts in response to TGF-β that drives them to become scar-forming myofibroblasts. A Phase II trial in 71 people with IPF compares infusions every four weeks with placebo, looking at lung function after 3 months; participants may keep taking their usual IPF treatment.",
+     "outcome": "No results reported in these sources.",
+     "status_in_sources": "Phase II trial NCT07036523, recruiting (2026 review)",
+     "registry_search": [
+      "BI 765423",
+      "BI765423"
+     ],
+     "drugs": [
+      "BI765423"
+     ],
+     "evidence": [
+      {
+       "pmid": "42351721",
+       "quote": "BI765423 is a human monoclonal antibody that blocks IL11, reducing fibroblast activation and their differentiation into myofibroblasts."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "IL-11 is produced mainly by stromal cells and fibroblasts in response to profibrotic stimuli such as TGF-β"
+      },
+      {
+       "pmid": "42351721",
+       "quote": "The study will compare the drug with placebo to evaluate differences in lung function after 3 months of treatment,"
+      },
+      {
+       "pmid": "42351721",
+       "quote": "A total of 71 participants will be randomly assigned to receive either placebo or BI765423 as an infusion every four weeks,"
+      },
+      {
+       "pmid": "42351721",
+       "quote": "Absolute change from baseline in FVC at 12 weeks BI765423"
+      },
+      {
+       "pmid": "42351721",
+       "quote": "NCT07036523 [62] II 71"
+      }
+     ],
+     "species": "human"
+    },
+    {
+     "id": "axatilimab",
+     "name": "Axatilimab",
+     "group": "Cytokines, alarmins and immune cells",
+     "species_basis": "human",
+     "drug_class": "Humanised IgG4 monoclonal antibody (intravenous)",
+     "target": "CSF-1R, the receptor for colony stimulating factor 1 on macrophages",
+     "pathways": [
+      "CSF-1/CSF-1R"
+     ],
+     "key_genes": [
+      "CSF1R"
+     ],
+     "summary": "Axatilimab is an antibody against CSF-1R, a receptor that controls the growth and behaviour of macrophages; the 2026 review describes it as targeting the scar-promoting M2 macrophages that produce TGF-β. It was approved in August 2024 for chronic graft-versus-host disease. A 26-week Phase II trial in about 135 people with IPF compares it with placebo.",
+     "outcome": "No results reported in these sources.",
+     "status_in_sources": "Phase II trial NCT06132256, recruiting (2026 review)",
+     "registry_search": [
+      "axatilimab"
+     ],
+     "drugs": [
+      "Axatilimab"
+     ],
+     "evidence": [
+      {
+       "pmid": "42351721",
+       "quote": "CSF-1 is a cytokine that regulates macrophage migration, proliferation, survival, and polarization."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "Axatilimab, a humanized IgG4 monoclonal antibody targeting CSF-1R—a cell surface protein implicated in the development of fibrotic diseases—was approved in August 2024 for the treatment of chronic graft-versus-host disease (cGVHD) [79]."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "An ongoing Phase II study (NCT06132256) is evaluating the effects of intravenous administration of axatilimab in patients with IPF. This randomized, double-blind, placebo-controlled, multicenter study will enroll approximately 135 participants"
+      },
+      {
+       "pmid": "42351721",
+       "quote": "Axatilimab CSF1R → macrophage M2 pathway Anti-CSF1R antibody → inhibits profibrotic M2 macrophages that produce TGF-β"
+      },
+      {
+       "pmid": "42351721",
+       "quote": "Annualized rate of decline in morning pre-dose trough FVC Axatilimab"
+      }
+     ],
+     "species": "human"
+    },
+    {
+     "id": "sb17170",
+     "name": "SB17170",
+     "group": "Cytokines, alarmins and immune cells",
+     "species_basis": "human",
+     "drug_class": "HMGB1 inhibitor (oral capsule)",
+     "target": "HMGB1, a danger signal released by damaged cells",
+     "pathways": [
+      "HMGB1"
+     ],
+     "key_genes": [
+      "HMGB1"
+     ],
+     "summary": "SB17170 blocks HMGB1, a protein released from stressed or injured cells that acts as an alarm signal and promotes fibroblast activation and scar matrix production. A small Phase II trial is giving 30 patients with moderate to severe IPF one of two doses or placebo for 12 weeks and measuring the change in FVC.",
+     "outcome": "No results reported in these sources.",
+     "status_in_sources": "Phase II trial NCT06747923, recruiting (2026 review)",
+     "registry_search": [
+      "SB17170"
+     ],
+     "drugs": [
+      "SB17170"
+     ],
+     "uncertainty": "Very small trial (30 subjects).",
+     "evidence": [
+      {
+       "pmid": "42351721",
+       "quote": "Under conditions of cellular stress or tissue injury, HMGB1 is released into the extracellular space,"
+      },
+      {
+       "pmid": "42351721",
+       "quote": "SB17170 is an inhibitor of HMGB1, a key damage-associated molecular pattern that drives fibroblast activation and extracellular matrix deposition in idiopathic pulmonary fibrosis."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "NCT06747923 is a recruiting phase II trial in which the change in FVC will be compared to placebo by administering SB17170 to moderate to severe patients with IPF. Thirty subjects will be randomized"
+      },
+      {
+       "pmid": "42351721",
+       "quote": "take two capsules once daily for 12 weeks."
+      }
+     ],
+     "species": "human"
+    },
+    {
+     "id": "cal101",
+     "name": "CAL101",
+     "group": "Cytokines, alarmins and immune cells",
+     "species_basis": "human",
+     "drug_class": "Humanised IgG4 monoclonal antibody (intravenous)",
+     "target": "Extracellular S100A4, a calcium-binding protein that acts as an alarm signal",
+     "pathways": [
+      "TGF-β",
+      "TLR4"
+     ],
+     "key_genes": [
+      "S100A4"
+     ],
+     "summary": "CAL101 is an antibody that neutralises S100A4 outside cells. There, S100A4 acts as an alarm signal that triggers inflammation through the TLR4 receptor and boosts TGF-β signalling. The antibody is meant to block both effects while leaving baseline TGF-β activity alone. A Phase II trial in 150 people with IPF compares infusions every 4 weeks for 24 weeks with placebo, measuring the change in FVC.",
+     "outcome": "No results reported in these sources.",
+     "status_in_sources": "Phase II trial (AURORA, NCT06736990), recruiting (2026 review)",
+     "registry_search": [
+      "CAL101"
+     ],
+     "drugs": [
+      "CAL101"
+     ],
+     "uncertainty": "The 2026 review's section heading reads 'CAL 101 (Idelalisib)', but its text describes CAL101 as a humanised antibody against S100A4; the name in brackets is not treated as an alias here.",
+     "evidence": [
+      {
+       "pmid": "42351721",
+       "quote": "CAL101 is a humanized IgG4 monoclonal antibody that binds S100A4, a calcium-binding protein of the S100 family that acts as an extracellular alarmin."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "By neutralizing extracellular S100A4, CAL101 inhibits S100A4-mediated TLR4 activation and the enhancement of canonical TGF-β signaling while preserving baseline TGF-β activity"
+      },
+      {
+       "pmid": "42351721",
+       "quote": "In this recruiting phase II trial, 150 participants with IPF will be enrolled to compare CAL101 with placebo with regard to the change from baseline in FVC."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "IV infusions of CAL101 or placebo will be administered once every 4 weeks for a total of 24 weeks [64]."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "3.17. CAL 101 (Idelalisib)"
+      }
+     ],
+     "species": "human"
+    },
+    {
+     "id": "tti-101",
+     "name": "TTI-101",
+     "group": "Cytokines, alarmins and immune cells",
+     "species_basis": "human",
+     "drug_class": "STAT3 inhibitor",
+     "target": "STAT3, a signalling protein activated in lung fibroblasts and alveolar type II cells in IPF",
+     "pathways": [
+      "IL-11/STAT3"
+     ],
+     "key_genes": [
+      "STAT3"
+     ],
+     "summary": "TTI-101 blocks STAT3, a signalling protein that is switched on in lung fibroblasts and alveolar type II cells in IPF and contributes to scarring. A Phase 2 placebo-controlled trial plans to test its safety and efficacy in IPF patients with or without nintedanib.",
+     "outcome": "No results reported in these sources.",
+     "status_in_sources": "Phase 2 trial (REVERT-IPF, NCT05671835) planned (2025 review)",
+     "registry_search": [
+      "TTI-101"
+     ],
+     "drugs": [
+      "TTI-101"
+     ],
+     "evidence": [
+      {
+       "pmid": "40226606",
+       "quote": "Signal transducer and activator of transcription 3 (STAT3) inhibitor (TTI-101): The STAT3 protein is activated in lung fibroblasts and alveolar type II cells (ATII), thereby contributing to lung fibrosis in IPF.116"
+      },
+      {
+       "pmid": "40226606",
+       "quote": "A phase 2 randomized, double-blind, placebo-controlled study plans to evaluate the safety and efficacy of TTI-101 in IPF patients with or without nintedanib (REVERT-IPF) (NCT 05671835)."
+      }
+     ],
+     "species": "human"
+    },
+    {
+     "id": "venetoclax",
+     "name": "Venetoclax",
+     "aliases": [
+      "ABT-199"
+     ],
+     "group": "Cytokines, alarmins and immune cells",
+     "species_basis": "human_and_mouse",
+     "drug_class": "Bcl-2 inhibitor, used in chronic lymphocytic leukaemia",
+     "target": "Bcl-2 in macrophage mitochondria",
+     "summary": "Macrophages from IPF patients carry more of the survival protein Bcl-2 in their mitochondria. In bleomycin-treated mice, deleting Bcl-2 in macrophages reversed established fibrosis by making the macrophages die. Venetoclax, a Bcl-2 inhibitor used in chronic lymphocytic leukaemia, is in a Phase 1 safety trial in IPF. The raised Bcl-2 is a human observation; the reversal of fibrosis was shown in mice.",
+     "outcome": "No results reported in these sources.",
+     "status_in_sources": "Phase 1 trial NCT05976217 ongoing (2025 review)",
+     "registry_search": [
+      "venetoclax",
+      "ABT-199"
+     ],
+     "drugs": [
+      "venetoclax"
+     ],
+     "uncertainty": "The rationale for reversing fibrosis comes from a mouse model; the human trial is a Phase 1 safety study.",
+     "evidence": [
+      {
+       "pmid": "40226606",
+       "quote": "ABT-199 (venetoclax): Macrophages from IPF patients have increased expression of B-cell lymphoma-2 (Bcl-2) in mitochondria. In mice exposed to bleomycin, a conditional deletion of Bcl-2 in macrophages reversed established fibrosis by inducing macrophage apoptosis.114"
+      },
+      {
+       "pmid": "40226606",
+       "quote": "ABT-199 has shown therapeutic efficacy and good safety and tolerability in patients with chronic lymphocytic leukemia. In an ongoing phase 1 trial, investigators plan to evaluate the safety of venetoclax in IPF patients (NCT 05976217)."
+      }
+     ],
+     "species": "human"
+    },
+    {
+     "id": "atezolizumab",
+     "name": "Atezolizumab",
+     "group": "Cytokines, alarmins and immune cells",
+     "species_basis": "human_and_mouse",
+     "drug_class": "PD-L1 antibody (immune checkpoint)",
+     "target": "PD-L1 on invasive lung fibroblasts",
+     "summary": "PD-L1, a protein known for its role in immune checkpoints, is raised in invasive lung fibroblasts and drives fibrosis in a humanised IPF model in mice; antibodies that neutralise PD-L1 reduced fibrosis in living animals. A Phase 1 trial is testing the safety of the PD-L1 antibody atezolizumab in IPF patients with or without standard treatment. The rationale comes from the mouse model; the trial is in people.",
+     "outcome": "No results reported in these sources.",
+     "status_in_sources": "Phase 1 trial NCT05515627 ongoing (2025 review)",
+     "registry_search": [
+      "atezolizumab"
+     ],
+     "drugs": [
+      "atezolizumab"
+     ],
+     "uncertainty": "Rationale from an animal model; the review also spells the name 'atezoluzumab'.",
+     "evidence": [
+      {
+       "pmid": "40226606",
+       "quote": "Programmed death ligand 1 (PD-L1) antibody (atezolizumab): Immune checkpoint ligand PD-L1 has been found to increase in invasive lung fibroblasts and drives lung fibrosis in a humanized IPF model in mice."
+      },
+      {
+       "pmid": "40226606",
+       "quote": "PD-L1-neutralizing antibodies attenuated fibrosis in vivo,"
+      },
+      {
+       "pmid": "40226606",
+       "quote": "In an ongoing phase 1 trial, investigators plan to evaluate the safety of atezoluzumab in IPF patients with or without standard of care therapy (NCT 05515627)."
+      }
+     ],
+     "species": "human"
+    },
+    {
+     "id": "tdi01",
+     "name": "TDI01",
+     "group": "Receptors and kinases on fibroblasts and lung lining",
+     "species_basis": "human_and_mouse",
+     "drug_class": "Selective ROCK2 inhibitor (oral suspension)",
+     "target": "ROCK2 (Rho-kinase 2), in the RhoA/ROCK pathway",
+     "pathways": [
+      "RhoA/ROCK"
+     ],
+     "key_genes": [
+      "ROCK2"
+     ],
+     "summary": "TDI01 selectively blocks ROCK2, an enzyme involved in cell movement, the cell skeleton, inflammation and leaky blood vessels. In mice it reduced inflammation and fluid in the lungs and improved blood-vessel function. A Phase II trial plans to give 120 people with IPF one of different doses or a control for 24 weeks, followed by an extension. The mouse results are preclinical; the trial is in people.",
+     "outcome": "No results reported in these sources.",
+     "status_in_sources": "Phase II trial NCT06102083, not yet recruiting (2026 review)",
+     "registry_search": [
+      "TDI01"
+     ],
+     "drugs": [
+      "TDI01"
+     ],
+     "evidence": [
+      {
+       "pmid": "42351721",
+       "quote": "TDI01 suspension selectively inhibits downstream ROCK2, an enzyme essential for cell movement and cytoskeleton formation."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "Normally, ROCK2 mediates inflammation and vascular permeability, which are critical in lung injury."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "Treating mice with TDI01 resulted in a reduction in the inflammatory response, a reduction in pulmonary edema, and improved vascular function."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "TDI01 is currently being evaluated in a Phase II trial assessing the efficacy and safety of different doses compared with control in patients with IPF (NCT06102083)."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "during which a total of 120 patients will be enrolled."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "Not yet recruiting Change From Baseline in FVC (mL) at Week 24 TDI01"
+      }
+     ],
+     "species": "human"
+    },
+    {
+     "id": "ifetroban",
+     "name": "Ifetroban",
+     "group": "Receptors and kinases on fibroblasts and lung lining",
+     "species_basis": "human",
+     "drug_class": "Selective thromboxane A2 receptor antagonist (oral)",
+     "target": "Thromboxane A2 receptor (TBXA2R), raised on fibroblasts in IPF lungs",
+     "pathways": [
+      "TBXA2R"
+     ],
+     "key_genes": [
+      "TBXA2R"
+     ],
+     "summary": "Ifetroban blocks the thromboxane A2 receptor (TBXA2R), which is raised on fibroblasts in IPF lungs and drives fibroblasts to multiply and turn into myofibroblasts. A Phase II placebo-controlled trial is treating 128 people with IPF once daily for twelve months, measuring FVC, other biomarkers and CT-based imaging.",
+     "outcome": "No results reported in these sources.",
+     "status_in_sources": "Phase II trial NCT05571059, recruiting (2026 review)",
+     "registry_search": [
+      "ifetroban"
+     ],
+     "drugs": [
+      "Ifetroban"
+     ],
+     "evidence": [
+      {
+       "pmid": "42351721",
+       "quote": "promoting the proliferation, migration, and differentiation of fibroblasts into myofibroblasts, thereby inducing ECM deposition."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "Ifetroban is a selective antagonist of TBXA2R, which is expressed in various cell types, including fibroblasts [83]."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "Thromboxane A2 receptor (TBXA2R) expression is upregulated in fibroblasts in the lungs of patients with IPF"
+      },
+      {
+       "pmid": "42351721",
+       "quote": "The aim of the trial is to determine the safety and efficacy of the drug in 128 patients with IPF, treated once daily for twelve months,"
+      },
+      {
+       "pmid": "42351721",
+       "quote": "The drug is currently under investigation in a Phase II, randomized, double-blind, placebo-controlled study (NCT05571059)."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "Annual rate of decline in FVC in mL Ifetroban"
+      }
+     ],
+     "species": "human"
+    },
+    {
+     "id": "buloxibutid",
+     "name": "Buloxibutid",
+     "group": "Receptors and kinases on fibroblasts and lung lining",
+     "species_basis": "human",
+     "drug_class": "Oral angiotensin II type 2 receptor (AT2R) agonist",
+     "target": "AT2R on alveolar type 2 epithelial cells",
+     "pathways": [
+      "Angiotensin II type 2 receptor"
+     ],
+     "summary": "Buloxibutid switches on AT2R, a receptor in the renin-angiotensin system that the 2026 review describes as protective against fibrosis. It targets alveolar type 2 cells, the lung's repair cells, aiming to drive repair of the lung lining and reduce scar-promoting signals. The ASPIRE Phase II trial plans to enrol 360 people, with or without approved IPF therapy, on 100 mg or 50 mg twice daily or placebo for 52 weeks, measuring FVC.",
+     "outcome": "No results reported in these sources.",
+     "status_in_sources": "Phase II trial (ASPIRE, NCT06588686), recruiting (2026 review)",
+     "registry_search": [
+      "buloxibutid"
+     ],
+     "drugs": [
+      "Buloxibutid"
+     ],
+     "evidence": [
+      {
+       "pmid": "42351721",
+       "quote": "Buloxibutid is described as an oral AT2R agonist, targeting alveolar epithelial type 2 cells to drive epithelial repair and reduce pro-fibrotic signaling in idiopathic pulmonary fibrosis."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "The angiotensin II type 2 receptor (AT2R) is part of the renin-angiotensin system and has a protective and anti-fibrotic role in the lung."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "The trial is planned to enroll 360 participants who are on stable licensed IPF therapy or who are currently not treated with a licensed IPF therapy."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "a portion will receive on oral buloxibutid 100 mg BID, a portion participants on oral buloxibutid 50 mg BID, and a portion on oral placebo BID for 52 weeks."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "A Trial to Evaluate Efficacy and Safety of Buloxibutid in People With Idiopathic Pulmonary Fibrosis. (ASPIRE)NCT06588686 [63] II"
+      }
+     ],
+     "species": "human"
+    },
+    {
+     "id": "treprostinil",
+     "name": "Inhaled treprostinil",
+     "group": "Inhaled formulations",
+     "species_basis": "human",
+     "drug_class": "Inhaled prostacyclin analogue, approved for pulmonary arterial hypertension",
+     "target": "Prostacyclin pathway (prostacyclin analogue)",
+     "summary": "Treprostinil is an inhaled drug already approved for pulmonary arterial hypertension. In the INCREASE trial in people with pulmonary hypertension due to interstitial lung disease, it improved the 6-minute walk distance, and a later re-analysis found better FVC, most clearly in the IPF group. On that basis two Phase 3 trials in IPF, TETON and TETON-2, were started, with change in FVC as the main outcome.",
+     "outcome": "INCREASE (pulmonary hypertension with ILD, not IPF alone): least-squares mean difference in 6-minute walk distance of 31.12 m. Post hoc analysis: percent-predicted FVC improvement of 1.8 %, and in the IPF group a difference of 168.5 mL at week 16. No TETON results in these sources.",
+     "status_in_sources": "Phase 3 TETON and TETON-2 trials in IPF ongoing; TETON-PPF recruiting (2025 review)",
+     "registry_search": [
+      "treprostinil",
+      "TETON"
+     ],
+     "drugs": [
+      "treprostinil"
+     ],
+     "uncertainty": "The IPF signal comes from a post hoc analysis of a trial in pulmonary hypertension with ILD. The 2025 review lists treprostinil under the heading 'Phosphodiesterase 5 inhibitor' while describing it as an inhaled prostacyclin analogue.",
+     "evidence": [
+      {
+       "pmid": "40226606",
+       "quote": "Phosphodiesterase 5 inhibitor: Treprostinil is an inhaled prostacyclin analog approved to treat pulmonary arterial hypertension."
+      },
+      {
+       "pmid": "40226606",
+       "quote": "Patients using inhaled treprostinil had higher change from baseline in their 6-min walk test with the least-squares mean difference of 31.12 m.88"
+      },
+      {
+       "pmid": "40226606",
+       "quote": "A post hoc analysis of the INCREASE trial found that inhaled treprostinil was associated with an improvement in the percentage of the predicted FVC of 1.8 %. Additionally, the beneficial effect of treprostinil is more pronounced in the IPF group compared with other PH-ILD groups, with a difference of 168.5 mL at week 16.89"
+      },
+      {
+       "pmid": "40226606",
+       "quote": "two phase 3 randomized, double-blind, placebo-controlled studies (TETON and TETON-2) were initiated to evaluate the safety and efficacy of inhaled treprostinil in patients with IPF, with change in FVC as the primary outcome measure."
+      },
+      {
+       "pmid": "40226606",
+       "quote": "A separate study focusing on treprostinil in patients with progressive pulmonary fibrosis (TETON-PPF) is also recruiting."
+      }
+     ],
+     "species": "human"
+    },
+    {
+     "id": "dasatinib-quercetin",
+     "name": "Dasatinib plus quercetin",
+     "group": "Senolytics",
+     "species_basis": "human",
+     "drug_class": "Senolytic combination: a tyrosine kinase inhibitor (dasatinib) plus a flavonoid (quercetin)",
+     "target": "Senescent (aged, non-dividing) cells",
+     "summary": "IPF is linked to ageing, and this combination is meant to clear senescent cells, which had worked in the lab. The first open-label pilot study in people with IPF gave the two drugs by mouth for three days a week over three weeks. Walking distance improved, but FVC did not.",
+     "outcome": "Open-label pilot (dasatinib 100 mg/day plus quercetin 1250 mg/day): significant improvement in 6-minute walk distance; no improvement in FVC.",
+     "status_in_sources": "Listed among agents at the phase 1/2a stage; first open-label pilot study in humans reported (2025 review)",
+     "registry_search": [
+      "dasatinib quercetin"
+     ],
+     "drugs": [
+      "dasatinib",
+      "quercetin"
+     ],
+     "uncertainty": "Open-label pilot with no placebo group.",
+     "evidence": [
+      {
+       "pmid": "40226606",
+       "quote": "Senolytics (dasatinib plus quercetin): IPF is an aging-related disease, so it is tempting to target senescent cells as a therapeutic strategy."
+      },
+      {
+       "pmid": "40226606",
+       "quote": "Dasatinib, a tyrosine kinase inhibitor, and quercetin, a flavonoid, were previously shown to be an effective senolytic agent in vitro.111"
+      },
+      {
+       "pmid": "40226606",
+       "quote": "The first human open-label, pilot study examined this combination by administering intermittent dasatinib (100 mg/day) plus quercetin (1250 mg/day) orally over three consecutive days in three consecutive weeks in patients with IPF.112,113"
+      },
+      {
+       "pmid": "40226606",
+       "quote": "While there was significant improvement in the 6-min walk distance, there were no improvements in the FVC.112"
+      },
+      {
+       "pmid": "40226606",
+       "quote": "Novel agents in the phase 1/2a stage of clinical trials"
+      }
+     ],
+     "species": "human"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "38843105",
+  "38963152",
+  "39499805",
+  "40226606",
+  "41560330",
+  "41827913",
+  "42351721",
+  "43062734"
+ ]
+}

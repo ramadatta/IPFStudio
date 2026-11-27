@@ -1,0 +1,1880 @@
+{
+ "topic": "ipf-cell-states",
+ "title": "Disease cell states in IPF",
+ "intro": [
+  {
+   "text": "Single-cell RNA sequencing measures RNA in thousands of individual cells, so the cell types and cell states in a tissue can be catalogued one cell at a time. In IPF, the main atlases dissociated pieces of the outer (distal) lung from explanted lungs removed at transplant and compared them with lungs from organ donors that were not used for transplant. One atlas profiled 312,928 cells from 32 IPF lungs, 18 lungs with COPD and 28 control lungs. Another profiled 114,396 cells from 20 lungs with pulmonary fibrosis, 12 of them IPF and the rest other fibrotic lung diseases, and 10 non-fibrotic control lungs. A third study pooled many datasets into a reference atlas of the healthy lung and then mapped IPF datasets onto it to see which cells looked most changed. Key findings were checked in tissue by staining for proteins (immunohistochemistry) or by detecting RNA in tissue sections (in situ hybridisation).",
+   "evidence": [
+    {
+     "pmid": "42897617",
+     "quote": "Single-cell RNA sequencing enables transcriptome-wide profiling at single-cell resolution and reveals cellular heterogeneity, dynamic cell states, rare subpopulations, and microenvironment-associated interaction programs"
+    },
+    {
+     "pmid": "32832599",
+     "quote": "We profiled 312,928 cells from distal lung parenchyma samples obtained from 32 IPF lungs (45 libraries yielding 147,169 cells), 18 chronic obstructive pulmonary disease (COPD) lungs (24 libraries yielding 69,456 cells), and 28 control donor lungs"
+    },
+    {
+     "pmid": "32832599",
+     "quote": "(i) Disease lung explants and unused donor lungs collected. (ii) Lungs dissociated to single-cell suspension."
+    },
+    {
+     "pmid": "32832598",
+     "quote": "we performed single-cell RNA sequencing of single-cell suspensions from 10 nonfibrotic control and 20 PF lungs. Analysis of 114,396 cells"
+    },
+    {
+     "pmid": "32832598",
+     "quote": "we generated single-cell suspensions from peripheral lung tissue of explanted lungs from patients with IPF (n = 12), chronic hypersensitivity pneumonitis (n = 3), nonspecific interstitial pneumonia (NSIP; n = 2), sarcoidosis (n = 2), unclassifiable ILD (n = 1), and nonfibrotic controls (declined donors; n = 10; tobacco users, 8 of 10)"
+    },
+    {
+     "pmid": "37291214",
+     "quote": "we determined which cell types are consistently affected by IPF across datasets, extending the previous IPF analysis to five independent datasets."
+    },
+    {
+     "pmid": "37291214",
+     "quote": "The core of this atlas consists of a fully integrated healthy reference of 14 datasets"
+    },
+    {
+     "pmid": "37291214",
+     "quote": "To uncover the cell identities affected in IPF, label transfer uncertainty was analyzed for three mapped datasets from the extended HLCA58,62,64 that included both IPF and healthy samples."
+    },
+    {
+     "pmid": "32832598",
+     "quote": "to confirm these states exist in vivo, we performed RNA-ISH using tissue sections from sequenced lungs"
+    },
+    {
+     "pmid": "32832599",
+     "quote": "We confirm the presence of both populations by immunohistochemistry and independent datasets."
+    }
+   ]
+  },
+  {
+   "text": "Across the epithelium, IPF lungs showed a shift away from the alveolar cells that line the air sacs and towards cell types normally found in the airways. New, disease-specific epithelial states appeared, most notably aberrant basaloid cells, which line the fibroblastic foci where scar is actively forming. Among immune cells, the clearest change was a profibrotic, monocyte-derived macrophage state high in SPP1. Among blood-vessel cells, an endothelial population normally restricted to vessels around the large airways was expanded in the scarred distal lung. Spatial studies describe these states as organised into recurring neighbourhoods in IPF tissue: a fibrotic niche with myofibroblasts and aberrant basaloid cells, an airway macrophage niche containing SPP1+ macrophages, and a lymphocyte-rich immune niche.",
+   "evidence": [
+    {
+     "pmid": "32832599",
+     "quote": "we discover a shift in epithelial cell population composition in the distal lung, from alveolar epithelial cells toward enrichment in cell populations that typically reside in the airway."
+    },
+    {
+     "pmid": "32832599",
+     "quote": "Our results provide a comprehensive portrait of the fibrotic niche in IPF, where aberrant basaloid cells interface with myofibroblast foci, forming a lesion vascularized by ectopic bronchial vessels in the presence of profibrotic monocyte-derived macrophage."
+    },
+    {
+     "pmid": "32832599",
+     "quote": "Among epithelial cells enriched in IPF, we identify a previously unidentified population of aberrant basaloid cells that coexpress basal epithelial, mesenchymal, senescence, and developmental markers and are located at the edge of myofibroblast foci in the IPF lung."
+    },
+    {
+     "pmid": "42897617",
+     "quote": "Together, single-cell studies identify SPP1hi profibrotic macrophages as a key component of the IPF immune microenvironment."
+    },
+    {
+     "pmid": "32832599",
+     "quote": "Analysis of VE cells reveals an expanded VE population expressing markers usually characteristic of VE cells restricted to the bronchial circulation."
+    },
+    {
+     "pmid": "42897617",
+     "quote": "Three major niche configurations have been described, including a fibrotic niche enriched for activated mesenchymal populations such as myofibroblasts and aberrant basaloid cells, an airway macrophage niche containing SPP1 + macrophages, and a lymphocytic immune niche"
+    }
+   ]
+  },
+  {
+   "text": "These atlases have limits that the authors state. Explanted lungs represent advanced disease, so it is not known whether the same changes are present early on. Donor lungs declined for transplant are not truly healthy; in one atlas most control donors were current or former smokers. Single-cell data cannot always tell a passing, transitional state from a stable cell population. Different studies also give different names to overlapping populations, so this page records each study's own label rather than merging them.",
+   "evidence": [
+    {
+     "pmid": "32832598",
+     "quote": "PF samples were collected from lungs at the time of organ transplantation, reflecting advanced disease; whether similar changes in cell types present and gene expression programs would be found at early disease stages is not known."
+    },
+    {
+     "pmid": "32832598",
+     "quote": "First, most control lungs (8 of 10) were current or former smokers"
+    },
+    {
+     "pmid": "32832598",
+     "quote": "nonfibrotic control lungs declined for organ donation are unlikely to be"
+    },
+    {
+     "pmid": "32832599",
+     "quote": "Another important limitation is again common to studies similar to ours, which is the difficulty in distinguishing transient cellular states from distinct populations."
+    },
+    {
+     "pmid": "42897617",
+     "quote": "One persistent limitation is inconsistency in cell-state annotation, as overlapping populations may receive different names whereas distinct states may be grouped under the same label."
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "epithelial",
+   "title": "Epithelial states",
+   "intro": [
+    {
+     "text": "The epithelium of the IPF lung changes more than any other compartment described in these atlases. Airway cell types (basal, ciliated and goblet cells) made up a larger share of epithelial cells, and alveolar type 1 and type 2 cells a much smaller share. Almost every epithelial cell type also showed large changes in gene activity compared with control lungs. The reviews summarise this as failed alveolar repair: injured alveolar cells do not finish regenerating, transitional states persist, and the distal lung takes on airway-like (basal-like) features, a change pathologists call bronchiolisation.",
+     "evidence": [
+      {
+       "pmid": "32832599",
+       "quote": "The epithelial cell repertoire of IPF lungs is characterized by an increased proportion of airway epithelial cells (IPF versus control Wilcoxon false discovery rate (FDR) adjusted P < 0.05 for basal, ciliated, and goblet cells; data S7 and S12) and substantial decline in alveolar epithelial cells"
+      },
+      {
+       "pmid": "32832599",
+       "quote": "Impressively, nearly every epithelial cell type we identified exhibited profound changes in gene expression in the IPF lung compared to control or COPD"
+      },
+      {
+       "pmid": "42897617",
+       "quote": "Single-cell analyses support a higher-resolution model of IPF epithelial pathogenesis in which repetitive alveolar injury is coupled to failed regeneration, persistence of transitional epithelial states, and progressive basal-like reprogramming."
+      },
+      {
+       "pmid": "32832599",
+       "quote": "This profile allows us to provide cellular detail to “bronchiolization,” a term often used by pathologists with regard to the IPF lung"
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "id": "aberrant-basaloid",
+     "name": "Aberrant basaloid cells (KRT5−/KRT17+ epithelial cells)",
+     "species": "human",
+     "summary": "A disease-specific epithelial cell state that sits on the surface of fibroblastic foci, the sites of active scarring in IPF. It carries some airway basal cell genes but lacks others, and also switches on genes typical of connective-tissue cells, senescence (permanent cell-cycle arrest) and known IPF molecules such as MMP7.",
+     "changes_in_ipf": "New in IPF: not detected in control lungs in one atlas (448 of 483 such cells came from IPF lungs, 3.5% of IPF epithelial cells versus 1.1% in COPD), and found almost only in fibrotic lungs in the other. In stained tissue and RNA-labelled sections these cells form the epithelial layer covering myofibroblast foci and areas of high collagen RNA, and a review adds the edges of honeycomb cysts. In single cells they express the basal genes TP63 and KRT17 but not KRT5 or KRT15; the connective-tissue genes VIM, CDH2, FN1 and COL1A1; the senescence genes CDKN1A and CDKN2A; distal epithelial genes such as SOX9; and the highest levels of MMP7 and integrin αVβ6 subunits of any profiled cell. Unlike fibroblasts they lack ACTA2, PDGFRA and S100A4. They were also seen in a biopsy from a person without symptoms who had a family history of IPF.",
+     "related_healthy": [
+      "airway basal cells",
+      "transitional AT2 cells",
+      "AT2 cells"
+     ],
+     "markers": [
+      "TP63",
+      "KRT17",
+      "SOX9",
+      "MMP7",
+      "COL1A1",
+      "CDKN2A"
+     ],
+     "atlas_labels": [
+      {
+       "pmid": "32832599",
+       "label": "aberrant basaloid cells"
+      },
+      {
+       "pmid": "32832598",
+       "label": "KRT5−/KRT17+"
+      },
+      {
+       "pmid": "42613076",
+       "label": "aberrant basaloid"
+      },
+      {
+       "pmid": "42897617",
+       "label": "KRT5 −/KRT17 + pathological epithelial cells"
+      }
+     ],
+     "naming_note": "The two primary atlases each name their own population and neither uses the other's name. Two reviews treat them as one population: one says the IPF-enriched population is variably described as KRT5−/KRT17+ pathological epithelial cells or aberrant basaloid cells, and the other lists 'aberrant basaloid cells' with both atlases as sources. That equivalence is the reviews' statement, not the atlases'.",
+     "uncertainty": "Their origin is unresolved. The atlas that named them says the origin cannot be fully established and that they seem distinct from resident alveolar cells, perhaps arising from a rare progenitor niche. The other atlas's trajectory analysis suggests they may derive from transitional AT2 cells, while noting that further studies are needed. A review favours an AT2-derived, arrested transitional state reached via alveolar–basal intermediates, and also describes a separate route through airway basal cells.",
+     "evidence": [
+      {
+       "pmid": "32832599",
+       "quote": "In addition to epithelial markers, these cells express the basal cell markers TP63, KRT17, LAMB3, and LAMC2 but do not express other established basal markers such as KRT5 and KRT15"
+      },
+      {
+       "pmid": "32832599",
+       "quote": "These cells express markers of epithelial-mesenchymal transition (EMT) such as VIM, CDH2, FN1, COL1A1, TNC, and HMGA2 (10), senescence-related genes including CDKN1A, CDKN2A, CCND1, CCND2, MDM2, and GDF15"
+      },
+      {
+       "pmid": "32832599",
+       "quote": "the highest normalized expression levels across all profiled cell types of established IPF-related molecules, such as matrix metallopeptidase 7 (MMP7) (13), combined with αVβ6 integrin subunits (14) and EPHB2 (15)"
+      },
+      {
+       "pmid": "32832599",
+       "quote": "No aberrant basaloid cells could be detected in control lungs (Fig. 2, A and B). Of the 483 aberrant basaloid cells identified, 448 were from IPF lungs compared to just 33 cells from COPD lungs, representing 3.5% of all epithelial cells in IPF compared with 1.1% in COPD"
+      },
+      {
+       "pmid": "32832599",
+       "quote": "We confirmed the presence and localized these cells in the IPF lung by immunohistochemistry (IHC) using p63, KRT17, HMGA2, COX2, and p21 as markers (Fig. 2D; control stains can be found in fig. S5). In IPF lungs, these cells consistently localize to the epithelial layer covering myofibroblast foci."
+      },
+      {
+       "pmid": "32832599",
+       "quote": "While it is impossible to fully ascertain the origin of this population, it seems that it is distinct from resident alveolar epithelial cell populations and perhaps derived from a rare progenitor niche"
+      },
+      {
+       "pmid": "32832598",
+       "quote": "Using RNA-ISH, we found that KRT5−/KRT17+ cells intimately overlay foci of high collagen expression in the distal PF lung and coexpressed COL1A1"
+      },
+      {
+       "pmid": "32832598",
+       "quote": "These KRT5−/KRT17+ cells expressed multiple collagens, other ECM components, and CDH2 (encoding for N-cadherin) (Figs. 1, E and F, and 4, A and H) but lacked ACTA2, PDGFRA, S100A4, or other canonical fibroblast markers."
+      },
+      {
+       "pmid": "32832598",
+       "quote": "Unexpectedly, these cells expressed genes typical of a distal epithelial program including SOX9, NAPSA, and ITGB6"
+      },
+      {
+       "pmid": "32832598",
+       "quote": "highly expressed CDKN2A (encoding for p16), suggesting cell cycle arrest and/or a senescent phenotype"
+      },
+      {
+       "pmid": "32832598",
+       "quote": "Notably, KRT17+/COL1A1+ cells could be identified in a lung biopsy specimen from an asymptomatic individual with a family history of IPF"
+      },
+      {
+       "pmid": "32832598",
+       "quote": "The pseudo-time analysis suggested that the KRT5−/KRT17+ cells may be derived from transitional AT2 cells"
+      },
+      {
+       "pmid": "32832598",
+       "quote": "Further studies will be required to determine the origin and function of KRT5−/KRT17+ cells."
+      },
+      {
+       "pmid": "42613076",
+       "quote": "Histologically, these cells line fibroblastic foci and cystic edges, replacing functional alveolar epithelium"
+      },
+      {
+       "pmid": "42613076",
+       "quote": "This cell type appears to represent an AT2-derived transitional progenitor that has become arrested and pathologically reprogrammed"
+      },
+      {
+       "pmid": "42613076",
+       "quote": "These findings suggest that IPF contains at least two epithelial remodelling routes. One is an AT2-to-ABI-to-aberrant basaloid/basal-like trajectory associated with severe alveolar injury and an abnormal fibrogenic mesenchymal niche. The other is an airway basal cell trajectory associated with bronchiolisation and honeycomb remodelling"
+      },
+      {
+       "pmid": "42897617",
+       "quote": "Consistent with this view, large-scale single-cell studies identified an IPF-enriched population of aberrant basaloid cells, variably described as KRT5 −/KRT17 + pathological epithelial cells or aberrant basaloid cells"
+      },
+      {
+       "pmid": "42613076",
+       "quote": "Aberrant basaloid cells Human (IPF) KRT17, KRT5−, TP63, SOX9, GPR87, CDKN1A/p21 Lining fibrotic foci and honeycomb cysts in IPF TGF-β, IL-1β, SOX9, senescence, ECM-remodelling programmes Aberrantly differentiated AT2-derived cells; contribute to epithelial–mesenchymal crosstalk Habermann, 2020 [26]Adams, 2020 [27]"
+      }
+     ],
+     "links": [
+      {
+       "kind": "cell",
+       "page": "healthy-lung",
+       "id": "basal",
+       "label": "Basal cell"
+      },
+      {
+       "kind": "cell",
+       "page": "healthy-lung",
+       "id": "at2",
+       "label": "Alveolar type 2 (AT2) cell"
+      }
+     ],
+     "mentioned_on": [
+      {
+       "page": "pathways",
+       "id": "tgfb-epithelium",
+       "label": "Effects on epithelial cells",
+       "section": "TGF-β"
+      },
+      {
+       "page": "pathways",
+       "id": "tgfb-cells-atlas",
+       "label": "Which human IPF cells carry TGF-β pathway programmes",
+       "section": "TGF-β"
+      },
+      {
+       "page": "mechanisms",
+       "id": "aberrant-basaloid",
+       "label": "Aberrant basaloid cells over the fibroblastic foci",
+       "section": "Epithelial injury and failed repair"
+      },
+      {
+       "page": "mechanisms",
+       "id": "epithelial-signals",
+       "label": "Signals from damaged epithelium to fibroblasts",
+       "section": "Epithelial injury and failed repair"
+      },
+      {
+       "page": "mechanisms",
+       "id": "at2-senescence",
+       "label": "Senescence of AT2 cells",
+       "section": "Ageing, telomeres and senescence"
+      },
+      {
+       "page": "communication",
+       "id": "avb6-tgfb",
+       "label": "TGF-β activation by αvβ6 integrin",
+       "section": "Epithelium and fibroblasts"
+      },
+      {
+       "page": "communication",
+       "id": "ectopic-pve-niche",
+       "label": "Bronchial-type vessels in the fibrotic niche",
+       "section": "Blood vessels and pericytes"
+      },
+      {
+       "page": "communication",
+       "id": "fibrotic-niche",
+       "label": "Fibrotic niche: myofibroblasts and aberrant basaloid cells",
+       "section": "Signalling neighbourhoods in IPF tissue"
+      },
+      {
+       "page": "communication",
+       "id": "detachment-front",
+       "label": "Basaloid cells and activated fibroblasts at the fibrotic front",
+       "section": "Signalling neighbourhoods in IPF tissue"
+      },
+      {
+       "page": "communication",
+       "id": "regenerating-alveolar-niche",
+       "label": "Regenerating alveolar niche: CD206-high macrophages beside aberrant basaloid cells",
+       "section": "Signalling neighbourhoods in IPF tissue"
+      },
+      {
+       "page": "communication",
+       "id": "mif-cd74-abi-macrophage",
+       "label": "MIF from aberrant basaloid cells to CD206-high macrophages",
+       "section": "Signalling neighbourhoods in IPF tissue"
+      },
+      {
+       "page": "communication",
+       "id": "fn-integrin-macrophage-abi",
+       "label": "Fibronectin from CD206-high macrophages to aberrant basaloid cells",
+       "section": "Signalling neighbourhoods in IPF tissue"
+      }
+     ]
+    },
+    {
+     "id": "alveolar-basal-intermediates",
+     "name": "Alveolar–basal intermediates and other transitional alveolar states",
+     "species": "human",
+     "summary": "Epithelial cells caught between an alveolar type 2 identity and a basal-like identity. The reviews describe them as steps on a path from AT2 cells towards aberrant basaloid or basal-like cells, instead of the normal path to alveolar type 1 cells.",
+     "changes_in_ipf": "Reviews describe early intermediates that keep AT2 features (SFTPC+, KRT8+, low KRT17) and later ones that lose SFTPC and gain high KRT17, without KRT5. Intermediate cells that carry CPA6 RNA together with SFTPC or AGER are seen in fibrotic regions of IPF lungs but not in normal lung. A review also notes that KRT8+ transitional cells and KRT5+ basal-like cells accumulate in IPF lungs, while SOX9+ distal progenitor cells are rare. The evidence summarised in one review comes from human AT2 cells grown together with fibrotic fibroblasts and from IPF lungs. In stained IPF tissue, CD206-high macrophages sit close to these intermediates in regenerating alveolar areas.",
+     "related_healthy": [
+      "AT2 cells"
+     ],
+     "markers": [
+      "SFTPC",
+      "KRT8",
+      "KRT17",
+      "CPA6",
+      "AGER"
+     ],
+     "atlas_labels": [
+      {
+       "pmid": "42613076",
+       "label": "alveolar–basal intermediate (ABI)"
+      },
+      {
+       "pmid": "42897617",
+       "label": "alveolar-basal intermediate states (ABIs)"
+      }
+     ],
+     "evidence": [
+      {
+       "pmid": "42613076",
+       "quote": "ABIs Human ABI1 (early):SFTPC+, KRT8+, KRT17low, KRT5−ABI2 (late):SFTPC−, KRT8+, KRT17high, KRT5− In vitro co-culture of human AT2+ fibrotic fibroblasts; IPF lungs"
+      },
+      {
+       "pmid": "42897617",
+       "quote": "ABIs Transitional cell KRT8, KRT17 Intermediates in hAEC2 to basal transdifferentiation"
+      },
+      {
+       "pmid": "42613076",
+       "quote": "Early alveolar–basal intermediate (ABI) states retain residual alveolar features, whereas later intermediate states acquire basal-like genes as AT2 identity is progressively lost, suggesting that aberrant basaloid cells arise along an AT2-to-ABI trajectory rather than directly from mature airway basal cells"
+      },
+      {
+       "pmid": "42613076",
+       "quote": "intermediate epithelial cells such as SFTPC+/CPA6+ or AGER+/CPA6+ cells are observed in fibrotic regions of IPF lungs, but are not detected in normal lung"
+      },
+      {
+       "pmid": "42613076",
+       "quote": "However, in IPF lungs, analogous SOX9+ distal tip progenitors are rarely observed. Instead, KRT8+ transitional cells and KRT5+ basal-like cells accumulate, suggesting that developmental reprogramming is incomplete or misdirected in fibrosis."
+      },
+      {
+       "pmid": "42897617",
+       "quote": "human AT2 cells have been shown to undergo alveolar-to-basal reprogramming under profibrotic mesenchymal signaling, either directly or through alveolar-basal intermediate states (ABIs)"
+      },
+      {
+       "pmid": "42897617",
+       "quote": "high-dimensional imaging of human IPF tissues across different stages of fibrotic remodeling identified a persistent spatial association between CD206hi macrophages and alveolar-basal intermediate (ABIs) epithelial cells within the regenerating alveolar niche."
+      }
+     ],
+     "links": [
+      {
+       "kind": "cell",
+       "page": "healthy-lung",
+       "id": "at1",
+       "label": "Alveolar type 1 (AT1) cell"
+      },
+      {
+       "kind": "cell",
+       "page": "healthy-lung",
+       "id": "at2",
+       "label": "Alveolar type 2 (AT2) cell"
+      }
+     ],
+     "mentioned_on": []
+    },
+    {
+     "id": "transitional-at2",
+     "name": "Transitional AT2 cells",
+     "species": "human",
+     "summary": "Cells with features of both alveolar type 2 and type 1 cells, thought to be a step in the normal conversion of AT2 into AT1 cells. They are present in control and fibrotic lungs, but make up a smaller share of epithelial cells in fibrotic lungs.",
+     "changes_in_ipf": "Decreased as a proportion of epithelial cells in fibrotic lungs (single-cell RNA data from a mixed pulmonary fibrosis cohort). They express lower levels of AT2 genes plus some AT1 genes such as CAV1 and AGER; cells containing both SFTPC and AGER RNA were seen in tissue sections from control and fibrotic lungs. In fibrotic lungs a subset of these double-positive cells also had low levels of SCGB3A2 RNA, which was rare in controls. The gene NR1D1 was active in AT2 and transitional AT2 cells from control lungs but near undetectable in fibrotic lungs.",
+     "related_healthy": [
+      "AT2 cells",
+      "AT1 cells",
+      "SCGB3A2+ secretory cells"
+     ],
+     "markers": [
+      "SFTPC",
+      "AGER",
+      "CAV1",
+      "SCGB3A2",
+      "NR1D1"
+     ],
+     "atlas_labels": [
+      {
+       "pmid": "32832598",
+       "label": "transitional AT2"
+      }
+     ],
+     "uncertainty": "The authors say it is not yet known whether this is an intermediate on the AT2-to-AT1 path, a stable cell niche, or a state any AT2 cell can adopt.",
+     "evidence": [
+      {
+       "pmid": "32832598",
+       "quote": "Quantification of cell types from transcriptomic data demonstrated significantly increased proportions of basal cells, SCGB3A2+ secretory cells, and KRT5−/KRT17+ cells and significantly decreased proportions of AT1 cells and transitional AT2 cells"
+      },
+      {
+       "pmid": "32832598",
+       "quote": "suggested that this transitional AT2 cell population represents a state during the differentiation trajectory from AT2 to AT1"
+      },
+      {
+       "pmid": "32832598",
+       "quote": "In both control and PF lungs, we identified a transitional AT2 cell state characterized by simultaneous expression of lower levels of canonical AT2 programs compared to AT2 cells in addition to a subset of AT1 markers, including CAV1 and AGER."
+      },
+      {
+       "pmid": "32832598",
+       "quote": "Consistent with transcriptomic data, a subset of these SFTPC+/AGER+ dual-positive cells expressed low levels of SCGB3A2 in PF samples and were rarely observed in control lungs"
+      },
+      {
+       "pmid": "32832598",
+       "quote": "We also observed a significant up-regulation of NR1D1 in AT2 and transitional AT2 cells from control lungs, while it was near undetectable in PF samples"
+      },
+      {
+       "pmid": "32832598",
+       "quote": "Further studies will be required to determine whether this reflects an intermediate state along the AT2 → AT1 differentiation axis, a stable and discrete epithelial niche, or a facultative state adopted by any AT2 cell in the proper context."
+      }
+     ],
+     "links": [
+      {
+       "kind": "cell",
+       "page": "healthy-lung",
+       "id": "at1",
+       "label": "Alveolar type 1 (AT1) cell"
+      },
+      {
+       "kind": "cell",
+       "page": "healthy-lung",
+       "id": "at2",
+       "label": "Alveolar type 2 (AT2) cell"
+      }
+     ],
+     "mentioned_on": [
+      {
+       "page": "mechanisms",
+       "id": "transitional-arrest",
+       "label": "Transitional cells that stall on the way to AT1",
+       "section": "Epithelial injury and failed repair"
+      },
+      {
+       "page": "mechanisms",
+       "id": "aberrant-basaloid",
+       "label": "Aberrant basaloid cells over the fibroblastic foci",
+       "section": "Epithelial injury and failed repair"
+      },
+      {
+       "page": "communication",
+       "id": "detachment-front",
+       "label": "Basaloid cells and activated fibroblasts at the fibrotic front",
+       "section": "Signalling neighbourhoods in IPF tissue"
+      }
+     ]
+    },
+    {
+     "id": "at2-at1-loss",
+     "name": "Loss and dysfunction of alveolar type 1 and type 2 cells",
+     "species": "human",
+     "summary": "The cells that normally line the air sacs, flat AT1 cells and surfactant-making AT2 cells, are depleted in IPF lungs, and AT2 cells show signs of premature ageing and senescence.",
+     "changes_in_ipf": "AT1 and AT2 cells made up a much smaller share of epithelial cells in IPF lungs, and appear to be replaced by cells normally restricted to the airways. In tissue sections, cells with SFTPC RNA (AT2) and AGER RNA (AT1) were significantly less frequent in fibrotic lungs. Reviews report that AT2 cells in IPF show altered stress responses, impaired ability to differentiate, loss of progenitor function and raised senescence markers.",
+     "markers": [
+      "SFTPC",
+      "AGER"
+     ],
+     "atlas_labels": [
+      {
+       "pmid": "32832599",
+       "label": "AT2"
+      },
+      {
+       "pmid": "32832598",
+       "label": "AT2 cells"
+      }
+     ],
+     "evidence": [
+      {
+       "pmid": "32832599",
+       "quote": "AT1 and AT2 that constitute a substantial fraction of epithelial cells in the distal normal lung seem to be replaced with cells usually restricted to the proximal lung and to the airways."
+      },
+      {
+       "pmid": "32832598",
+       "quote": "In contrast, AT2 cells (quantified by SFTPC expression) (Fig. 2J) and AT1 cells (quantified by AGER expression) (Fig. 2K) were significantly less frequently found in PF lungs."
+      },
+      {
+       "pmid": "42897617",
+       "quote": "alveolar type 2 (AT2) cells, the principal stem/progenitor population of the distal lung, display marked abnormalities in IPF, including altered stress responses, impaired differentiation capacity, and the depletion of normal reparative programs"
+      },
+      {
+       "pmid": "42613076",
+       "quote": "In IPF, there is evidence of accelerated ageing in AT2 cells, including loss of progenitor function and increased senescence marker expression"
+      }
+     ],
+     "links": [
+      {
+       "kind": "cell",
+       "page": "healthy-lung",
+       "id": "at1",
+       "label": "Alveolar type 1 (AT1) cell"
+      },
+      {
+       "kind": "cell",
+       "page": "healthy-lung",
+       "id": "at2",
+       "label": "Alveolar type 2 (AT2) cell"
+      }
+     ],
+     "mentioned_on": []
+    },
+    {
+     "id": "airway-basal-cells",
+     "name": "Airway basal cells in the distal lung",
+     "species": "human",
+     "summary": "Basal cells are the stem cells of the airway lining. In IPF they become more numerous in the outer lung, part of the airway-like remodelling (bronchiolisation) of scarred regions.",
+     "changes_in_ipf": "Increased as a share of epithelial cells in both atlases. Classic basal cells express TP63, KRT5 and KRT15; in control lungs, KRT17+ basal cells in the airways did not carry COL1A1 RNA, and in stained IPF tissue the basal cells in bronchi lacked the markers seen on the cells covering fibroblastic foci. The atlas authors caution that aberrant basaloid cells could be mistaken for airway basal cells if only a few markers are used. A review adds that single-cell cloning has found profibrotic basal stem-cell variants in IPF that activate myofibroblasts.",
+     "related_healthy": [
+      "airway basal cells"
+     ],
+     "markers": [
+      "TP63",
+      "KRT5",
+      "KRT15",
+      "KRT17"
+     ],
+     "atlas_labels": [
+      {
+       "pmid": "32832599",
+       "label": "basal cells"
+      },
+      {
+       "pmid": "32832598",
+       "label": "basal cells"
+      }
+     ],
+     "evidence": [
+      {
+       "pmid": "32832599",
+       "quote": "Of particular interest is the increase in airway basal cells, a population of airway epithelium progenitor cells critically important in lung development and capable of differentiating into any type of airway cells"
+      },
+      {
+       "pmid": "32832598",
+       "quote": "Quantification of cell types from transcriptomic data demonstrated significantly increased proportions of basal cells"
+      },
+      {
+       "pmid": "32832599",
+       "quote": "In addition to epithelial markers, these cells express the basal cell markers TP63, KRT17, LAMB3, and LAMC2 but do not express other established basal markers such as KRT5 and KRT15"
+      },
+      {
+       "pmid": "32832598",
+       "quote": "KRT17+ basal cells were observed in airways of control lungs but lacked coexpression of COL1A1"
+      },
+      {
+       "pmid": "32832599",
+       "quote": "epithelial cells covering fibroblast foci are p63+ KRT17+ basaloid cells staining COX2-, p21-, and HMGA2-positive, while basal cells in bronchi do not."
+      },
+      {
+       "pmid": "32832599",
+       "quote": "Our results support these findings but point to a population of cells that could potentially be confused with airway basal cells if a limited combination of markers is used."
+      },
+      {
+       "pmid": "42897617",
+       "quote": "In IPF, expansion of basal or basal-like epithelial populations, together with bronchiolization of distal fibrotic regions"
+      },
+      {
+       "pmid": "42897617",
+       "quote": "Additional single-cell cloning studies have identified profibrotic basal stem cell variants in IPF that activate myofibroblasts"
+      }
+     ],
+     "links": [
+      {
+       "kind": "cell",
+       "page": "healthy-lung",
+       "id": "basal",
+       "label": "Basal cell"
+      }
+     ],
+     "mentioned_on": []
+    },
+    {
+     "id": "secretory-primed-basal",
+     "name": "Secretory-primed basal cells",
+     "species": "human",
+     "summary": "A subset of basal cells that appear primed to become secretory cells, one of several basal cell sub-states resolved in normal and IPF lungs.",
+     "changes_in_ipf": "Particularly enriched in end-stage honeycomb lesions of IPF lungs, according to a review of single-cell studies. They express KRT5, KRT17 and CEACAM6.",
+     "related_healthy": [
+      "airway basal cells"
+     ],
+     "markers": [
+      "KRT5",
+      "KRT17",
+      "CEACAM6"
+     ],
+     "atlas_labels": [
+      {
+       "pmid": "42897617",
+       "label": "secretory-primed basal cells (SPBs)"
+      }
+     ],
+     "evidence": [
+      {
+       "pmid": "42897617",
+       "quote": "Further single-cell analyses resolved basal cell heterogeneity in normal and IPF lungs, identifying multipotent progenitor basal cells (MPBs), proliferating basal cells (PBs), secretory-primed basal cells (SPBs), and activated basal cells (ABs), with SPBs particularly enriched in end-stage honeycomb lesions"
+      },
+      {
+       "pmid": "42897617",
+       "quote": "Basal cells primed for secretory differentiation KRT5, KRT17, CEACAM6, SERPINs"
+      }
+     ],
+     "links": [
+      {
+       "kind": "cell",
+       "page": "healthy-lung",
+       "id": "basal",
+       "label": "Basal cell"
+      }
+     ],
+     "mentioned_on": [
+      {
+       "page": "mechanisms",
+       "id": "bronchiolisation",
+       "label": "Bronchiolisation: airway-type cells in the alveolar region",
+       "section": "Epithelial injury and failed repair"
+      }
+     ]
+    },
+    {
+     "id": "muc5b-secretory",
+     "name": "MUC5B+ secretory cells",
+     "species": "human",
+     "summary": "Airway secretory cells that make the mucin MUC5B. In IPF lungs they become relatively more common among secretory cells and dominate patches of remodelled epithelium.",
+     "changes_in_ipf": "In tissue sections analysed by RNA in situ hybridisation, MUC5B+ cells were significantly increased in fibrotic lungs, and the mix of secretory cells shifted towards MUC5B+ cells and away from SCGB1A1+/SCGB3A2+ cells. In areas of cystic and fibrotic remodelling, discrete stretches of epithelium were populated almost entirely by a single secretory type. In single-cell data, MUC5B was mainly expressed in a SCGB1A1+ secretory population rather than only in MUC5AC+ goblet-like cells.",
+     "related_healthy": [
+      "SCGB1A1+ secretory cells",
+      "goblet-like cells"
+     ],
+     "markers": [
+      "MUC5B",
+      "SCGB1A1",
+      "MUC5AC"
+     ],
+     "atlas_labels": [
+      {
+       "pmid": "32832598",
+       "label": "MUC5B+"
+      }
+     ],
+     "evidence": [
+      {
+       "pmid": "32832598",
+       "quote": "Among these four secretory cell types, two expressed classical secretory lineage marker SCGB1A1 and airways mucins (MUC5AC and/or MUC5B)"
+      },
+      {
+       "pmid": "32832598",
+       "quote": "Quantification of secretory cell subsets in matched formalin-fixed, paraffin-embedded tissue by RNA-ISH and automated image analysis revealed a significant increase in MUC5B+ cells"
+      },
+      {
+       "pmid": "32832598",
+       "quote": "The proportions of secretory cell subtypes differed significantly between PF and control lungs, with a relative increase in MUC5B+ cells and a decrease in SCGB1A1+/SCGB3A2+ secretory cells"
+      },
+      {
+       "pmid": "32832598",
+       "quote": "In areas of cystic and fibrotic remodeling in PF lungs, we observed a notable pattern characterized by discrete regions of remodeled epithelium with a near-exclusive population by a single secretory phenotype"
+      },
+      {
+       "pmid": "32832598",
+       "quote": "these data reveal that the expression of the airway mucin MUC5B is not restricted to a SPDEFhi, “Goblet”-like cell (MUC5AC+ cells), but rather is predominantly expressed in a distinct SCGB1A1+ secretory population"
+      }
+     ],
+     "links": [],
+     "mentioned_on": []
+    },
+    {
+     "id": "scgb3a2-secretory",
+     "name": "SCGB3A2+ secretory cells",
+     "species": "human",
+     "summary": "Secretory cells defined by SCGB3A2 that also switch on some alveolar genes. They were more common in fibrotic lungs, and trajectory analysis suggests they can feed into the transitional AT2 state.",
+     "changes_in_ipf": "Increased as a share of epithelial cells in single-cell data from fibrotic lungs, although in tissue sections SCGB3A2+ cells were patchy and highly variable in density. They express alveolar genes including NKX2-1, HOPX and CAV1. In tissue, a larger share of SCGB3A2+ secretory cells also carried SFTPC RNA in fibrotic lungs (13.7%) than in controls (5.4%).",
+     "related_healthy": [
+      "transitional AT2 cells"
+     ],
+     "markers": [
+      "SCGB3A2",
+      "SFTPC",
+      "NKX2-1",
+      "HOPX"
+     ],
+     "atlas_labels": [
+      {
+       "pmid": "32832598",
+       "label": "SCGB3A2+ secretory cells"
+      }
+     ],
+     "uncertainty": "The authors raise the possibility that rare SCGB3A2+/SFTPC+/AGER+ cells reflect a multipotent progenitor in the human lung, and state that this needs experimental validation.",
+     "evidence": [
+      {
+       "pmid": "32832598",
+       "quote": "Quantification of cell types from transcriptomic data demonstrated significantly increased proportions of basal cells, SCGB3A2+ secretory cells"
+      },
+      {
+       "pmid": "32832598",
+       "quote": "SCGB1A1+ and SCGB3A2+ cells were observed in a patchy distribution and were found in highly variable density across different analyzed regions."
+      },
+      {
+       "pmid": "32832598",
+       "quote": "the SCGB3A2+ cells expressed a subset of alveolar programs including NKX2-1, HOPX, CAV1"
+      },
+      {
+       "pmid": "32832598",
+       "quote": "leading us to hypothesize that SCGB3A2+ cells are capable of generating AT1 cells by differentiating to transitional AT2 cells"
+      },
+      {
+       "pmid": "32832598",
+       "quote": "Histologic quantification identified that a proportion of SCGB3A2+ secretory cells coexpressed SFTPC (5.4% on control versus 13.7% in PF lungs)."
+      },
+      {
+       "pmid": "32832598",
+       "quote": "Rare identification of SCGB3A2+/SFTPC+/AGER+ cells raises the possibility that an analogous multipotent progenitor exists in the human lung; experimental validation of this hypothesis will be required."
+      }
+     ],
+     "links": [
+      {
+       "kind": "cell",
+       "page": "healthy-lung",
+       "id": "at2",
+       "label": "Alveolar type 2 (AT2) cell"
+      }
+     ],
+     "mentioned_on": []
+    }
+   ]
+  },
+  {
+   "id": "immune",
+   "title": "Immune states",
+   "intro": [
+    {
+     "text": "Single-cell studies shifted the view of immune cells in IPF away from general chronic inflammation and towards specific macrophage states that look profibrotic. One atlas found 18 kinds of immune cells in all disease groups. Langerhans dendritic cells and regulatory T cells were about twice as common in IPF as in controls, but these differences were not statistically significant after correction for multiple comparisons. Spatial studies describe a lymphocyte-rich immune niche in IPF tissue alongside the macrophage niche. One atlas notes that, because it sampled only the peripheral lung, it cannot address a possible role of inflammatory cells.",
+     "evidence": [
+      {
+       "pmid": "42897617",
+       "quote": "Single-cell transcriptomic profiling has refined the understanding of the immune landscape in IPF, shifting attention from nonspecific chronic inflammation toward organized, disease-associated macrophage programs"
+      },
+      {
+       "pmid": "32832599",
+       "quote": "We identify 18 distinct varieties of immune cells (Fig. 5A) represented in samples from multiple subjects across all disease conditions."
+      },
+      {
+       "pmid": "32832599",
+       "quote": "The proportion of Langerhans dendritic cell and regulatory T cells is elevated in IPF compared to control (2.3- and 1.9-fold change, respectively; Fig. 5B); however, these differences do not reach significance at the multicomparison adjusted P value threshold (FDR P = 0.078 and 0.054, respectively)."
+      },
+      {
+       "pmid": "42897617",
+       "quote": "Three major niche configurations have been described, including a fibrotic niche enriched for activated mesenchymal populations such as myofibroblasts and aberrant basaloid cells, an airway macrophage niche containing SPP1 + macrophages, and a lymphocytic immune niche"
+      },
+      {
+       "pmid": "32832598",
+       "quote": "Third, these samples were collected exclusively from peripheral regions of the lung and cannot address a potential role of the more proximal airway epithelium, inflammatory cells, and resident stromal populations."
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "id": "ipf-macrophage-archetype",
+     "name": "Profibrotic IPF macrophage archetype (monocyte-derived)",
+     "species": "human",
+     "summary": "A macrophage state enriched in IPF lungs, found at one end of a continuum running from classical monocytes. Along that path, cells progressively switch on SPP1, lipid-handling genes and matrix-remodelling genes.",
+     "changes_in_ipf": "Enriched in IPF. In single-cell RNA data, SPP1 and the lipid-handling genes LPL and LIPA rise early along the path from monocytes; the matrix-remodelling genes SPARC, GPC4, PALLD, CTSK and MMP9 rise further along. At the far end the cells express CSF1, which the authors suggest could form a self-reinforcing loop that recruits and activates more macrophages. The atlas places these macrophages in the fibrotic niche with aberrant basaloid cells and myofibroblast foci.",
+     "related_healthy": [
+      "classical monocytes"
+     ],
+     "markers": [
+      "SPP1",
+      "LIPA",
+      "SPARC",
+      "CTSK",
+      "MMP9",
+      "CSF1"
+     ],
+     "atlas_labels": [
+      {
+       "pmid": "32832599",
+       "label": "profibrotic IPF macrophage archetype"
+      },
+      {
+       "pmid": "32832599",
+       "label": "IPF-enriched macrophage"
+      }
+     ],
+     "naming_note": "This atlas describes it as similar to IPF macrophages in two earlier reports, but does not equate it with the labels used in the other studies on this page.",
+     "evidence": [
+      {
+       "pmid": "32832599",
+       "quote": "We observed IPF-specific macrophages similar to those observed by two previous reports (3, 7)."
+      },
+      {
+       "pmid": "32832599",
+       "quote": "we applied archetype analysis in a ternary fashion to classical monocytes, the profibrotic IPF macrophage archetype, and a control-enriched, largely subject-specific, inflammatory macrophage archetype"
+      },
+      {
+       "pmid": "32832599",
+       "quote": "SPP1 and cholesterol esterases lipoprotein lipase and LIPA expression steadily increasing in expression relatively early along the trajectory, ECM remodeling genes SPARC, GPC4, PALLD, CTSK, and MMP9 ramping up in expression further along the manifold."
+      },
+      {
+       "pmid": "32832599",
+       "quote": "At the terminus of the IPF archetype, macrophage start expressing CSF1, suggesting the possibility of an autocrine feedback loop for recruitment and activation."
+      },
+      {
+       "pmid": "32832599",
+       "quote": "Our results provide a comprehensive portrait of the fibrotic niche in IPF, where aberrant basaloid cells interface with myofibroblast foci, forming a lesion vascularized by ectopic bronchial vessels in the presence of profibrotic monocyte-derived macrophage."
+      }
+     ],
+     "links": [
+      {
+       "kind": "cell",
+       "page": "healthy-lung",
+       "id": "monocyte",
+       "label": "Monocytes (classical and nonclassical)"
+      }
+     ],
+     "mentioned_on": []
+    },
+    {
+     "id": "spp1-mdm-cluster",
+     "name": "SPP1+ LPL+ CHIT1+ monocyte-derived macrophages (cross-disease)",
+     "species": "human",
+     "summary": "In a reference atlas that pooled many datasets, one of four monocyte-derived macrophage subsets was dominated by cells from IPF lungs and marked by high SPP1, LPL and CHIT1.",
+     "changes_in_ipf": "Dominated by IPF samples. The same subset was also enriched in cells from patients who died late in COVID-19 and developed post-COVID lung fibrosis, and from patients with lung cancer, suggesting that in those diseases too some monocyte-derived macrophages adopt a fibrosis-associated state. Its marker expression was consistent across diseases and studies.",
+     "related_healthy": [
+      "monocyte-derived macrophages"
+     ],
+     "markers": [
+      "SPP1",
+      "LPL",
+      "CHIT1"
+     ],
+     "atlas_labels": [
+      {
+       "pmid": "37291214",
+       "label": "monocyte-derived macrophages (MDMs)"
+      },
+      {
+       "pmid": "37291214",
+       "label": "cluster 0"
+      }
+     ],
+     "naming_note": "The atlas calls this MDM 'cluster 0' (its alveolar fibroblast analysis also has a 'cluster 0'). It cites earlier reports of profibrotic SPP1+ monocyte-derived macrophages in IPF but does not equate its cluster with any other study's label.",
+     "evidence": [
+      {
+       "pmid": "37291214",
+       "quote": "profibrotic SPP1+ monocyte-derived macrophages (MDMs) have previously been reported in COVID-19, IPF and cancer"
+      },
+      {
+       "pmid": "37291214",
+       "quote": "We identified four main MDM subtypes"
+      },
+      {
+       "pmid": "37291214",
+       "quote": "The final MDM subset was dominated by IPF samples. Interestingly, this cluster was also enriched for cells from patients who died late in the course of COVID-19 and developed post-COVID-19 lung fibrosis, as well as cells from patients with lung carcinoma"
+      },
+      {
+       "pmid": "37291214",
+       "quote": "This multidisease cluster is marked by high expression of SPP1, LPL and CHIT1"
+      },
+      {
+       "pmid": "37291214",
+       "quote": "suggesting that also in cancer and late-stage COVID-19 samples a subset of MDMs adopt a fibrosis-associated phenotype."
+      }
+     ],
+     "links": [
+      {
+       "kind": "cell",
+       "page": "healthy-lung",
+       "id": "alveolar-fibroblast",
+       "label": "Alveolar fibroblast"
+      }
+     ],
+     "mentioned_on": []
+    },
+    {
+     "id": "alveolar-macrophages-ipf",
+     "name": "Altered alveolar macrophages",
+     "species": "human",
+     "summary": "Alveolar macrophages from IPF lungs matched the healthy reference atlas less well than those from controls, flagging them as disease-affected. The most affected cells lose homeostatic and lipid-metabolism genes and gain fibrosis-linked genes.",
+     "changes_in_ipf": "When IPF single-cell data were mapped onto a healthy reference, alveolar macrophage labels were assigned with higher uncertainty in IPF samples than in controls from the same dataset. In the most uncertain IPF macrophages, genes linked to normal alveolar macrophage function and lipid metabolism (PPARG, FABP4) were lower, and genes linked to matrix remodelling and scarring (SPP1, PLA2G7, CCL2) were higher. A review notes that FABP4-high macrophages predominate in healthy alveolar spaces.",
+     "related_healthy": [
+      "tissue-resident alveolar macrophages"
+     ],
+     "markers": [
+      "PPARG",
+      "FABP4",
+      "SPP1",
+      "PLA2G7",
+      "CCL2"
+     ],
+     "atlas_labels": [
+      {
+       "pmid": "37291214",
+       "label": "alveolar macrophages"
+      },
+      {
+       "pmid": "37291214",
+       "label": "high-uncertainty IPF macrophages"
+      }
+     ],
+     "evidence": [
+      {
+       "pmid": "37291214",
+       "quote": "labels of alveolar fibroblasts and alveolar macrophages, which interact to form a dysregulated cellular circuit in idiopathic pulmonary fibrosis (IPFs)21,22,24, are transferred with higher uncertainty in IPF samples than in samples from healthy controls from the same dataset64"
+      },
+      {
+       "pmid": "37291214",
+       "quote": "Genes downregulated in high-uncertainty IPF macrophages are associated with homeostatic functions of tissue-resident alveolar macrophages and lipid metabolism (PPARG, FABP4 and others)22,24,58, while upregulated genes are associated with extracellular matrix remodeling and scar formation in the context of lung fibrosis (SPP1, PLA2G7 and CCL2"
+      },
+      {
+       "pmid": "42897617",
+       "quote": "in contrast to the FABP4hi macrophages that predominate in healthy alveolar spaces"
+      }
+     ],
+     "links": [
+      {
+       "kind": "cell",
+       "page": "healthy-lung",
+       "id": "alveolar-macrophage",
+       "label": "Alveolar macrophage"
+      }
+     ],
+     "mentioned_on": []
+    },
+    {
+     "id": "spp1hi-macrophages-reviewed",
+     "name": "SPP1-high profibrotic macrophages (as reviewed)",
+     "species": "human",
+     "summary": "Reviews of single-cell work describe SPP1-high macrophages as a key profibrotic immune population in IPF, reported under different names by different studies.",
+     "changes_in_ipf": "One study cited by a review found an IPF-enriched macrophage subset with IL1RN, MMP9, CHI3L1 and SPP1; another found a similar SPP1-high MERTK+ population markedly expanded in the lower lobes of fibrotic lungs. Spatial studies place SPP1-high macrophages close to CTHRC1+ fibroblasts and aberrant epithelial cells, and describe an airway macrophage niche rich in SPP1+ macrophages next to a fibrotic niche of aberrant basaloid cells and myofibroblasts around airways.",
+     "markers": [
+      "SPP1",
+      "MERTK",
+      "IL1RN",
+      "MMP9",
+      "CHI3L1"
+     ],
+     "atlas_labels": [
+      {
+       "pmid": "42897617",
+       "label": "SPP1hi Macrophages"
+      },
+      {
+       "pmid": "42613076",
+       "label": "SPP1+ macrophages"
+      }
+     ],
+     "naming_note": "The review states that the initial reports used different nomenclature. None of the texts used here explicitly equates these SPP1-high macrophages with the atlas labels in the two items above, so they are kept separate.",
+     "evidence": [
+      {
+       "pmid": "42897617",
+       "quote": "One study identified an IPF-enriched macrophage subset characterized by profibrotic mediators including IL1RN, MMP9, CHI3L1, and SPP1"
+      },
+      {
+       "pmid": "42897617",
+       "quote": "Another identified a similar SPP1hi MERTK + population that markedly expanded in the lower lobes of fibrotic lungs"
+      },
+      {
+       "pmid": "42897617",
+       "quote": "Although these initial reports used different nomenclature, they collectively suggested that the IPF microenvironment is characterized by the accumulation of macrophages with a distinct profibrotic transcriptional signature."
+      },
+      {
+       "pmid": "42897617",
+       "quote": "Spatial transcriptomic analyses further support the close proximity of SPP1hi macrophages to CTHRC1 + fibroblasts and aberrant epithelial populations within fibrotic regions"
+      },
+      {
+       "pmid": "42613076",
+       "quote": "aberrant basaloid cells colocalise with CTHRC1+ myofibroblasts in a fibrotic niche around airways that lies adjacent to an airway macrophage niche enriched for SPP1+ macrophages"
+      }
+     ],
+     "links": [],
+     "mentioned_on": [
+      {
+       "page": "mechanisms",
+       "id": "epithelial-signals",
+       "label": "Signals from damaged epithelium to fibroblasts",
+       "section": "Epithelial injury and failed repair"
+      },
+      {
+       "page": "communication",
+       "id": "airway-macrophage-niche",
+       "label": "Airway and airspace macrophage niche",
+       "section": "Signalling neighbourhoods in IPF tissue"
+      },
+      {
+       "page": "communication",
+       "id": "niche-sequence",
+       "label": "How neighbourhoods change from less to more remodelled tissue",
+       "section": "Signalling neighbourhoods in IPF tissue"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "endothelial",
+   "title": "Endothelial states",
+   "intro": [
+    {
+     "text": "Vascular changes in IPF have long been noted, but little was known about the endothelial cells involved. In the single-cell atlas, blood-vessel (vascular endothelial) cells fell into capillary, arterial and venous groups plus a fifth group marked by COL15A1, which was strongly expanded in IPF. A review also links IPF to reduced FOXF1 in endothelial cells. The same review reports venous remodelling and capillary loss in fibrotic foci, attributing them to this atlas; the atlas text used here does not report either as a finding, so they are not listed as separate states on this page.",
+     "evidence": [
+      {
+       "pmid": "32832599",
+       "quote": "While changes in vascular endothelium have been long noted in the IPF lung (18), little is known about their cellular and molecular characteristics."
+      },
+      {
+       "pmid": "32832599",
+       "quote": "Among vascular endothelial cells, we identify an ectopically expanded cell population"
+      },
+      {
+       "pmid": "32832599",
+       "quote": "Cluster analysis of vascular endothelial (VE) cells reveal four populations readily characterized as capillary, arterial, or venous VE cells"
+      },
+      {
+       "pmid": "42897617",
+       "quote": "At the molecular level, FOXF1 downregulation in IPF endothelial cells has been linked to fibrosis through the FOXF1-R-RAS axis"
+      },
+      {
+       "pmid": "42897617",
+       "quote": "The same study also associated IPF with venous remodeling near collagen-rich lesions and capillary loss in fibrotic foci"
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "id": "col15a1-peribronchial-ve",
+     "name": "COL15A1+ peribronchial endothelial cells",
+     "species": "human",
+     "summary": "Blood-vessel cells that in healthy lungs line only the vessels around the large airways (the bronchial circulation). In IPF they make up about half of all vascular endothelial cells in the distal lung and sit in scarred, airway-like regions.",
+     "changes_in_ipf": "Expanded and ectopic: median share of all vascular endothelial cells was 54% in IPF versus 8.9% in controls and 7.1% in COPD (single-cell RNA data). In stained tissue, cells positive for COL15A1 and the endothelial marker CD31 (PECAM1) were confined to vessels around large airways in control lungs but were abundant in areas of bronchiolisation and fibrosis in IPF lungs. Their RNA profile is indistinguishable from bronchial endothelial cells in control lungs.",
+     "related_healthy": [
+      "bronchial (peribronchial, systemically supplied) vascular endothelial cells"
+     ],
+     "markers": [
+      "COL15A1",
+      "PECAM1"
+     ],
+     "atlas_labels": [
+      {
+       "pmid": "32832599",
+       "label": "peribronchial VE (pVE)"
+      },
+      {
+       "pmid": "42897617",
+       "label": "COL15A1 + VE cells"
+      }
+     ],
+     "uncertainty": "The atlas authors say it cannot yet be told whether these ectopic cells contribute to disease.",
+     "evidence": [
+      {
+       "pmid": "32832599",
+       "quote": "A fifth VE population is best distinguished by its expression of COL15A1. IHC assessment of COL15A1 in healthy lungs obtained from the Human Protein Atlas (19) suggests that COL15A1+ VE cells are restricted to vasculature adjacent to major airways (fig. S7); we consequently refer to these cells as peribronchial VE (pVE)."
+      },
+      {
+       "pmid": "32832599",
+       "quote": "While pVE cells are found in subjects from all disease states, they compose a substantially higher portion of the overall VE makeup within IPF samples compared to controls or COPD (IPF versus control Wilcoxon FDR P = 8.06 × 10−5, data S12; median percentage among all VE: 54, 8.9, and 7.1%, respectively"
+      },
+      {
+       "pmid": "32832599",
+       "quote": "Localization of pVE cells using the pan-endothelial marker CD31 alongside COL15A1 confirms that, within control lungs, they are confined to bronchial vasculature surrounding large proximal airways (Fig. 3D). In IPF lungs, COL15A1+ CD31+ VE cells are observed abundantly in areas of bronchiolization and fibrosis"
+      },
+      {
+       "pmid": "32832599",
+       "quote": "IHC staining for CD31 (PECAM1) and COL15A1 in control distal lung"
+      },
+      {
+       "pmid": "32832599",
+       "quote": "We identified an expanded VE cell population that expresses COL15A1 in the IPF lung, which are transcriptomically indistinguishable from systemically supplied bronchial VE cells detected in control lungs."
+      },
+      {
+       "pmid": "32832599",
+       "quote": "While it is impossible at this stage to tell whether the ectopic presence of pVE cells is involved in the pathogenesis of clinical manifestations of IPF"
+      },
+      {
+       "pmid": "42897617",
+       "quote": "identified ectopic COL15A1 + peribronchial endothelial cells, normally enriched around proximal airways, within fibrotic distal parenchyma and regions of pathological angiogenesis in IPF"
+      }
+     ],
+     "links": [],
+     "mentioned_on": [
+      {
+       "page": "communication",
+       "id": "ectopic-pve-niche",
+       "label": "Bronchial-type vessels in the fibrotic niche",
+       "section": "Blood vessels and pericytes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mesenchymal",
+   "title": "Fibroblasts and mesenchymal cells",
+   "intro": [
+    {
+     "text": "Collagen-making cells keep the lung's architecture in shape, and in pulmonary fibrosis they also drive scarring. Single-cell studies show that the lung's mesenchymal compartment is much more varied than the classic split into 'fibroblasts' and 'myofibroblasts' suggests. In IPF, fibroblast activation follows a regional pattern, and no single conventional marker captures it.",
+     "evidence": [
+      {
+       "pmid": "32317643",
+       "quote": "Collagen-producing cells maintain the complex architecture of the lung and drive pathologic scarring in pulmonary fibrosis."
+      },
+      {
+       "pmid": "42897617",
+       "quote": "Fibroblasts are central effectors of tissue remodeling in IPF, but single-cell studies have shown that the mesenchymal compartment is far more heterogeneous than suggested by traditional histologic definitions of"
+      },
+      {
+       "pmid": "42897617",
+       "quote": "These findings indicate that fibroblast activation in IPF is regionally patterned and cannot be captured by any single conventional marker."
+      }
+     ]
+    },
+    {
+     "text": "Each atlas named its fibroblast populations in its own way, so this page keeps every paper's own label and does not merge populations that the papers themselves do not equate. All the human atlases here studied lungs removed at transplant, which reflect end-stage disease and not early IPF. The authors also warn that cell proportions from dissociated tissue are estimates, and that it is hard to tell a passing cell state from a distinct population.",
+     "evidence": [
+      {
+       "pmid": "32832599",
+       "quote": "Naturally, these tissues represent the end stage of the disease and not early stages."
+      },
+      {
+       "pmid": "32832598",
+       "quote": "PF samples were collected from lungs at the time of organ transplantation, reflecting advanced disease; whether similar changes in cell types present and gene expression programs would be found at early disease stages is not known."
+      },
+      {
+       "pmid": "32832599",
+       "quote": "we believe that the changes in cellular proportions reported by us need to be taken as estimates and not as accurate numeric estimations."
+      },
+      {
+       "pmid": "32832599",
+       "quote": "Another important limitation is again common to studies similar to ours, which is the difficulty in distinguishing transient cellular states from distinct populations."
+      }
+     ]
+    },
+    {
+     "text": "Fibrotic lungs contain more fibroblasts overall, including a clear expansion of cells carrying the pan-fibroblast marker LUM. On top of this general rise, particular fibroblast subtypes expand in separate parts of the lung: airway-lining myofibroblasts, subpleural HAS1-high cells, and lipofibroblast-like cells spread through the interstitium. One study describes this as a global disturbance of fibroblasts combined with the growth of specific disease-associated subtypes. Smooth muscle cells and pericytes, by contrast, make little collagen.",
+     "evidence": [
+      {
+       "pmid": "32832598",
+       "quote": "While the overall proportion of fibroblasts was higher in PF lungs compared to controls as anticipated (table S4), there was also a specific enrichment in fibrotic lungs of ACTA2+ myofibroblasts, a PLIN2+ lipofibroblast-like group, and a previously undescribed HAS1hi fibroblast population (fig. S18 and table S4)."
+      },
+      {
+       "pmid": "32832598",
+       "quote": "As anticipated, there was notable expansion of LUM+ cells (a pan-fibroblast marker) in PF lungs compared to control (Fig. 6, D to F)."
+      },
+      {
+       "pmid": "32832598",
+       "quote": "Together, these data suggest that a global dysregulation of fibroblasts occurs in PF along with the expansion of specific pathogenic subtypes in spatially distinct niches driving pathologic ECM deposition and expansion (Fig. 6L)."
+      },
+      {
+       "pmid": "32317643",
+       "quote": "Our results confirm that smooth muscle cells and pericytes express low levels of collagen in both mice and humans"
+      }
+     ]
+    },
+    {
+     "text": "The classic myofibroblast marker, alpha-smooth muscle actin (gene ACTA2), does not reliably pick out the fibroblasts that drive disease. It is expressed most strongly by smooth muscle cells and pericytes, and single-cell work points to CTHRC1 as a more specific marker of disease-associated, scar-forming fibroblasts.",
+     "evidence": [
+      {
+       "pmid": "32317643",
+       "quote": "Taken together with our scRNA-seq data showing the higher ACTA2 expression in smooth muscle cells and pericytes, these data suggest that α-SMA is not a specific marker of pathologic fibroblasts producing the highest levels of ECM."
+      },
+      {
+       "pmid": "42897617",
+       "quote": "Accordingly, ACTA2, although widely used to define myofibroblasts, does not reliably distinguish pathological fibrosis-associated fibroblasts from other activated stromal cells [40, 74–76]. Single-cell analyses instead identify CTHRC1 as a relatively more specific marker of disease-associated profibrotic fibroblasts [40, 41]."
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "id": "alveolar-fibroblast",
+     "name": "Alveolar fibroblasts",
+     "species": "human",
+     "summary": "A fibroblast population of the healthy lung, marked by NPNT and CES1 and expressing PDGFRA. It was found in a small human atlas and again when larger datasets of normal and IPF lungs were reanalysed.",
+     "changes_in_ipf": "In the human atlas, this cluster was made up mostly of cells from normal lungs. The texts give no human measurement of where these cells sit or what they become in IPF.",
+     "markers": [
+      "NPNT",
+      "CES1",
+      "PDGFRA"
+     ],
+     "atlas_labels": [
+      {
+       "pmid": "32317643",
+       "label": "alveolar fibroblasts"
+      }
+     ],
+     "uncertainty": "A review proposes that disease fibroblast states arise from resident alveolar fibroblasts. The trajectory work it cites for this idea comes from a mouse fibrosis study, so the human data here do not establish it.",
+     "evidence": [
+      {
+       "pmid": "32317643",
+       "quote": "Cluster 1, which was enriched with cells from normal lungs, expressed alveolar fibroblast markers such as NPNT and CES1 (Fig. 5e, Supplementary Fig. 5b)."
+      },
+      {
+       "pmid": "32317643",
+       "quote": "Clusters 1, 3, 4 expressed PDGFRA, and clusters 0, 2, 6 expressed PDGFRB (Fig. 5e)."
+      },
+      {
+       "pmid": "32317643",
+       "quote": "After focusing on COL1A1+ cells, we found similar heterogeneous populations including RGS5+ CSPG4+ pericytes, MYH11+ MYL9+ smooth muscle cells, NPNT+ CES1+ alveolar fibroblasts, and PI16+ DCN+ adventitial fibroblasts (Supplementary Fig. 6a, b)."
+      },
+      {
+       "pmid": "42897617",
+       "quote": "In a murine fibrosis study, Tsukui et al. mapped collagen-producing mesenchymal cells and identified a distinct Cthrc1 + fibroblast population in alveolar regions with high ECM-producing activity [40]."
+      },
+      {
+       "pmid": "42897617",
+       "quote": "Trajectory analyses further suggest that these pathological states arise from resident alveolar fibroblasts, consistent with a transition from a homeostatic mesenchymal compartment to fibrosis-driving cell states [40]."
+      }
+     ],
+     "links": [
+      {
+       "kind": "cell",
+       "page": "healthy-lung",
+       "id": "alveolar-fibroblast",
+       "label": "Alveolar fibroblast"
+      }
+     ],
+     "mentioned_on": []
+    },
+    {
+     "id": "adventitial-fibroblast",
+     "name": "Adventitial fibroblasts",
+     "species": "human",
+     "summary": "A fibroblast population marked by PI16 and DCN and expressing PDGFRA. It was found in the human collagen-producing cell atlas and again in a larger reanalysed dataset of normal and IPF lungs.",
+     "changes_in_ipf": "The human texts do not describe a specific change in this population in IPF.",
+     "markers": [
+      "PI16",
+      "DCN",
+      "PDGFRA"
+     ],
+     "atlas_labels": [
+      {
+       "pmid": "32317643",
+       "label": "adventitial fibroblasts"
+      }
+     ],
+     "evidence": [
+      {
+       "pmid": "32317643",
+       "quote": "Cluster 4 expressed the markers of adventitial fibroblasts such as PI16 and DCN (Fig. 5e)."
+      },
+      {
+       "pmid": "32317643",
+       "quote": "Clusters 1, 3, 4 expressed PDGFRA, and clusters 0, 2, 6 expressed PDGFRB (Fig. 5e)."
+      },
+      {
+       "pmid": "32317643",
+       "quote": "After focusing on COL1A1+ cells, we found similar heterogeneous populations including RGS5+ CSPG4+ pericytes, MYH11+ MYL9+ smooth muscle cells, NPNT+ CES1+ alveolar fibroblasts, and PI16+ DCN+ adventitial fibroblasts (Supplementary Fig. 6a, b)."
+      }
+     ],
+     "links": [
+      {
+       "kind": "cell",
+       "page": "healthy-lung",
+       "id": "adventitial-fibroblast",
+       "label": "Adventitial fibroblast"
+      }
+     ],
+     "mentioned_on": []
+    },
+    {
+     "id": "cthrc1-fibroblast",
+     "name": "CTHRC1+ pathologic fibroblasts",
+     "species": "human",
+     "summary": "The collagen-producing cells with the highest COL1A1 expression. They are marked by CTHRC1 and also make other scar-matrix genes such as COL3A1, TNC and POSTN. Their CTHRC1 level tracks their collagen level, while ACTA2 tracks collagen poorly.",
+     "changes_in_ipf": "Largely restricted to fibrotic lungs, in both IPF and scleroderma. Seen in the authors' own samples and in reanalysed larger IPF datasets. In IPF tissue, CTHRC1 RNA and protein are highest inside fibroblastic foci, the active sites of collagen production. These foci are also alpha-SMA positive, but alpha-SMA-positive cells are also found outside the foci.",
+     "markers": [
+      "CTHRC1",
+      "COL1A1",
+      "COL3A1",
+      "TNC",
+      "POSTN"
+     ],
+     "atlas_labels": [
+      {
+       "pmid": "32317643",
+       "label": "CTHRC1+ pathologic fibroblasts"
+      },
+      {
+       "pmid": "42897617",
+       "label": "CTHRC1 + fibroblasts"
+      }
+     ],
+     "naming_note": "None of the texts equates this population with Habermann's 'ACTA2+ myofibroblasts' or Adams' 'IPF myofibroblasts'. The review notes that one CTHRC1+ subset has been described as a WNT5A+ CTHRC1+ myofibroblast population, so the boundary between 'pathologic fibroblast' and 'myofibroblast' labels is not settled.",
+     "uncertainty": "The review describes CTHRC1+ pathological fibroblast states as heterogeneous, not a single population. Where these cells come from in the human lung is not shown by these texts.",
+     "evidence": [
+      {
+       "pmid": "32317643",
+       "quote": "Cluster 3 showed the highest COL1A1 expression and was enriched with cells from fibrosis patients (Fig. 5c, f, Supplementary Fig. 5b). As seen in mice, CTHRC1 expression correlated with COL1A1 expression and was largely restricted to cells from fibrotic lungs, and ACTA2 expression was poorly correlated with COL1A1 (Fig. 5f)."
+      },
+      {
+       "pmid": "32317643",
+       "quote": "As we found in mice, CTHRC1+ cells also expressed other ECM genes such as TNC, POSTN, and COL3A1 (Fig. 5g)."
+      },
+      {
+       "pmid": "32317643",
+       "quote": "A fraction of cells, which were mainly from IPF lungs, highly expressed CTHRC1 and other ECM-related genes such as COL1A1, COL3A1, TNC, and POSTN (Supplementary Fig. 6c)."
+      },
+      {
+       "pmid": "32317643",
+       "quote": "The highest CTHRC1 RNA and protein expression was observed within fibroblastic foci, which are known as active sites of collagen production and leading edges of fibrogenesis (Fig. 6a)26,27."
+      },
+      {
+       "pmid": "32317643",
+       "quote": "Although fibroblastic foci populated with CTHRC1+ pathologic fibroblasts were also positive for α-SMA, α-SMA+ cells were also evident outside fibroblastic foci (Fig. 6b)."
+      },
+      {
+       "pmid": "32317643",
+       "quote": "In humans with pulmonary fibrosis we and others have analyzed, CTHRC1+ fibroblasts emerged in pulmonary fibrosis associated with IPF and scleroderma, suggesting that there might be common mechanisms of fibrosis associated with CTHRC1+ fibroblasts in both diseases."
+      },
+      {
+       "pmid": "42897617",
+       "quote": "More recent integrated single-cell and spatial analyses further suggest that CTHRC1 + pathological fibroblast states are heterogeneous, including a WNT5A + CTHRC1 + myofibroblast population enriched in IPF and positioned near the terminal end of a pathological fibroblast differentiation trajectory [77]."
+      }
+     ],
+     "links": [],
+     "mentioned_on": []
+    },
+    {
+     "id": "acta2-myofibroblast-habermann",
+     "name": "ACTA2+ myofibroblasts (subepithelial)",
+     "species": "human",
+     "summary": "Myofibroblasts that carry alpha-smooth muscle actin together with the pan-fibroblast marker LUM and make COL1A1. Activated myofibroblasts produce large amounts of collagen and other matrix.",
+     "changes_in_ipf": "Specifically enriched in lungs with pulmonary fibrosis. They sit beneath the epithelium around large airways and in areas of cystic remodelling, and are rarely found around airways in control lungs.",
+     "markers": [
+      "ACTA2",
+      "LUM",
+      "COL1A1"
+     ],
+     "atlas_labels": [
+      {
+       "pmid": "32832598",
+       "label": "ACTA2+ myofibroblasts"
+      },
+      {
+       "pmid": "42897617",
+       "label": "ACTA2 + Myofibroblasts"
+      }
+     ],
+     "naming_note": "Adams also uses the label 'myofibroblasts', but defines it by a muscle-like gene programme that includes ACTA2-negative cells in control lungs. Neither paper equates its myofibroblasts with the other's, so they are listed separately here.",
+     "uncertainty": "The authors note that fibroblast groups other than myofibroblasts may also contribute significantly to scar matrix. The study cannot assess how stable these phenotypes are over time.",
+     "evidence": [
+      {
+       "pmid": "32832598",
+       "quote": "While the overall proportion of fibroblasts was higher in PF lungs compared to controls as anticipated (table S4), there was also a specific enrichment in fibrotic lungs of ACTA2+ myofibroblasts, a PLIN2+ lipofibroblast-like group, and a previously undescribed HAS1hi fibroblast population (fig. S18 and table S4)."
+      },
+      {
+       "pmid": "32832598",
+       "quote": "α–Smooth muscle actin (αSMA)+/LUM+ myofibroblasts were found coexpressing COL1A1 in subepithelial regions around large airways (Fig. 6, D and E) in PF and rarely around airways in control lungs (Fig. 6F)."
+      },
+      {
+       "pmid": "32832598",
+       "quote": "These data suggest that while activated myofibroblasts produce high levels of collagen and other ECM components, other transcriptionally distinct fibroblast groups may also play a significant role. These distinct fibroblast subtypes localize to distinct regions of the lung; myofibroblasts in subepithelial regions around airways and areas of cystic remodeling"
+      },
+      {
+       "pmid": "32832598",
+       "quote": "The stability of these distinct phenotypes over time in vivo cannot be assessed by this study"
+      }
+     ],
+     "links": [],
+     "mentioned_on": [
+      {
+       "page": "pathways",
+       "id": "tgfb-cells-atlas",
+       "label": "Which human IPF cells carry TGF-β pathway programmes",
+       "section": "TGF-β"
+      }
+     ]
+    },
+    {
+     "id": "myofibroblast-adams",
+     "name": "Myofibroblasts and the IPF myofibroblast archetype",
+     "species": "human",
+     "summary": "A stromal population defined by a muscle-like gene programme (MYLK, NEBL, MYO10, MYO1D, RYR2, ITGA8), found in both IPF and control lungs. In IPF it reaches an extreme state rich in fibrillar collagens and ACTA2.",
+     "changes_in_ipf": "IPF cells gather at one end of a continuum. This IPF enrichment was highly significant. The analysis suggests that ACTA2-expressing IPF myofibroblasts are not a separate cell type but one end of a continuum that links to quiescent ACTA2-negative cells in control lungs. In the IPF lung, aberrant basaloid epithelial cells lie at the edge of myofibroblast foci.",
+     "markers": [
+      "MYLK",
+      "NEBL",
+      "MYO10",
+      "ITGA8",
+      "ACTA2"
+     ],
+     "atlas_labels": [
+      {
+       "pmid": "32832599",
+       "label": "myofibroblasts"
+      },
+      {
+       "pmid": "32832599",
+       "label": "IPF myofibroblasts"
+      }
+     ],
+     "naming_note": "Habermann reports 'ACTA2+ myofibroblasts' and Tsukui reports 'CTHRC1+ pathologic fibroblasts'. None of the texts states that either matches the Adams myofibroblast population.",
+     "uncertainty": "The authors call the cellular source of IPF myofibroblasts a matter of considerable debate. Their own computational analysis found no evidence that resident or activated fibroblasts give rise to them. Similar cells were also present in control and COPD lungs.",
+     "evidence": [
+      {
+       "pmid": "32832599",
+       "quote": "This strategy allowed us to identify two stromal populations: fibroblasts, characterized by expression of CD34, FBN1, FBLN2, and VIT and myofibroblasts that consistently express MYLK, NEBL, MYO10, MYO1D, RYR2, and ITGA8, as described in the murine lung (Fig. 4A) (21)."
+      },
+      {
+       "pmid": "32832599",
+       "quote": "While these features are consistent across both cell populations in IPF and control lungs (Fig. 4, A and B), the IPF lung contains a myofibroblast phenotype enriched with fibrillar collagens, and ACTA2 (Fig. 4, B to D)"
+      },
+      {
+       "pmid": "32832599",
+       "quote": "Cross-subject IPF enrichment analysis of these archetypes demonstrates a high level of significance in myofibroblasts (Wilcoxon rank-sum, P = 9.45 × 10−9; linear mixed model, P < 1 × 10−4)"
+      },
+      {
+       "pmid": "32832599",
+       "quote": "Our analysis suggests that pathological, ACTA2-expressing IPF myofibroblasts are not a discrete cell type, but rather one extreme pole of a continuum connected to a quiescent ACTA2-negative stromal population represented in control lungs."
+      },
+      {
+       "pmid": "32832599",
+       "quote": "The cellular source of this pathological cell population remains a matter of considerable debate."
+      },
+      {
+       "pmid": "32832599",
+       "quote": "we did not observe any evidence suggesting that resident lung fibroblasts or activated fibroblasts were the source for IPF myofibroblasts."
+      },
+      {
+       "pmid": "32832599",
+       "quote": "Among stromal cells, we identify IPF myofibroblasts and invasive fibroblasts with partially overlapping cells in control and COPD lungs."
+      },
+      {
+       "pmid": "32832599",
+       "quote": "aberrant basaloid cells that coexpress basal epithelial, mesenchymal, senescence, and developmental markers and are located at the edge of myofibroblast foci in the IPF lung."
+      }
+     ],
+     "links": [],
+     "mentioned_on": []
+    },
+    {
+     "id": "fibroblast-invasive-adams",
+     "name": "Fibroblasts and the invasive fibroblast archetype",
+     "species": "human",
+     "summary": "A stromal fibroblast population marked by CD34, FBN1, FBLN2 and VIT, found in both IPF and control lungs.",
+     "changes_in_ipf": "In IPF, part of this population shows higher expression of HAS1, HAS2, FBN1 and the chemokine CXCL14, with genes associated with invasive fibroblasts increasing at the IPF end of the continuum. The paper describes these cells as invasive fibroblasts.",
+     "markers": [
+      "CD34",
+      "FBN1",
+      "FBLN2",
+      "VIT",
+      "HAS1",
+      "CXCL14"
+     ],
+     "atlas_labels": [
+      {
+       "pmid": "32832599",
+       "label": "fibroblasts"
+      },
+      {
+       "pmid": "32832599",
+       "label": "invasive fibroblasts"
+      }
+     ],
+     "naming_note": "Both this archetype and Habermann's 'HAS1hi fibroblasts' show raised HAS1. Neither text says they are the same population.",
+     "uncertainty": "IPF enrichment of the fibroblast archetype was only marginally significant, and the linear mixed model did not reach P < 0.05. The paths toward the IPF state ran within fibroblasts and within myofibroblasts, but not necessarily from one to the other.",
+     "evidence": [
+      {
+       "pmid": "32832599",
+       "quote": "This strategy allowed us to identify two stromal populations: fibroblasts, characterized by expression of CD34, FBN1, FBLN2, and VIT and myofibroblasts that consistently express MYLK, NEBL, MYO10, MYO1D, RYR2, and ITGA8, as described in the murine lung (Fig. 4A) (21)."
+      },
+      {
+       "pmid": "32832599",
+       "quote": "and a fibroblast phenotype that exhibits increased expression of HAS1, HAS2, FBN1, and the SHH-induced chemokine, CXCL14 (Fig. 4, B to D) (22)."
+      },
+      {
+       "pmid": "32832599",
+       "quote": "Spearman correlations between diffusion pseudotime (DPT) distances and gene expression reveal both gradual and stepwise increases in expression of genes commonly associated with activated myofibroblasts (Fig. 4D) or invasive fibroblasts (Fig. 4E) at the IPF edge of each manifold."
+      },
+      {
+       "pmid": "32832599",
+       "quote": "but only a marginal level of significance among fibroblasts (Wilcoxon rank-sum, P = 0.0153; linear mixed model, P = 0.0645)."
+      },
+      {
+       "pmid": "32832599",
+       "quote": "Together, these results suggest a continuous trajectory toward IPF archetypes co-occurring within fibroblasts and myofibroblasts, but not necessarily across them."
+      },
+      {
+       "pmid": "32832599",
+       "quote": "Among stromal cells, we identify IPF myofibroblasts and invasive fibroblasts with partially overlapping cells in control and COPD lungs."
+      }
+     ],
+     "links": [],
+     "mentioned_on": []
+    },
+    {
+     "id": "has1hi-fibroblast",
+     "name": "HAS1-high fibroblasts",
+     "species": "human",
+     "summary": "A matrix-producing fibroblast population with high expression of HAS1 (hyaluronan synthase 1). Its upregulated genes point to cellular stress, IL-4/IL-13 signalling, and programmes (TWIST and SNAI1) previously linked to epithelial-mesenchymal transition in other systems.",
+     "changes_in_ipf": "First described in this atlas. The population consisted entirely of cells from IPF lungs. In tissue, HAS1+ cells sit almost only in the region just beneath the pleura, where they co-express COL1A1. In fibrotic lungs they were found deeper below the pleural surface than in controls, which the authors read as a possible invasive behaviour. Spatial analysis has linked HAS1hi fibroblasts to ECM- and fibrosis-related programmes aligned with fibroblastic foci in human IPF tissue.",
+     "markers": [
+      "HAS1",
+      "HAS2",
+      "COL1A1",
+      "LUM"
+     ],
+     "atlas_labels": [
+      {
+       "pmid": "32832598",
+       "label": "HAS1hi fibroblasts"
+      },
+      {
+       "pmid": "32832598",
+       "label": "HAS1 high"
+      },
+      {
+       "pmid": "42897617",
+       "label": "HAS1hi fibroblasts"
+      }
+     ],
+     "naming_note": "The Adams IPF fibroblast archetype also shows increased HAS1 and HAS2, but neither paper equates the two populations.",
+     "uncertainty": "The invasive behaviour is offered as a possibility, based on depth measurements in 6 fibrotic and 2 control lungs. A label-transfer method could not detect this cell type in two other published IPF datasets.",
+     "evidence": [
+      {
+       "pmid": "32832598",
+       "quote": "In addition to myofibroblasts, we identified a unique HAS1hi ECM-producing population, which is markedly enriched in lungs from patients with IPF and localizes to peripheral and subpleural regions."
+      },
+      {
+       "pmid": "32832598",
+       "quote": "Further investigation revealed that the HAS1hi population was composed entirely of cells from IPF lungs. Analysis of genes that were up-regulated in HAS1hi cells indicated enrichment for pathways associated with cellular stress, interleukin-4 (IL4)/IL13 signaling (fig. S19), and programs previously implicated in epithelial-mesenchymal transition in other systems (TWIST and SNAI1) (Fig. 6C and table S5)."
+      },
+      {
+       "pmid": "32832598",
+       "quote": "HAS1+ cells were found near exclusively in subpleural regions, where they colocalized with COL1A1 in IPF lungs (Fig. 6, G and H). In PF lungs, HAS1+ cells were found at increased depth from the pleural surface compared to control lungs, suggesting a possible invasive phenotype (Fig. 6I)."
+      },
+      {
+       "pmid": "32832598",
+       "quote": "Quantification of maximal depth of invasion from the pleural surface of HAS1+ cells in control (n = 2) and PF lungs (n = 6)."
+      },
+      {
+       "pmid": "32832598",
+       "quote": "Cell type proportion (table S11) was calculated per cell type per study, excluding HAS1 high cell type since TransferAnchor was unable to detect this cell type in Morse et al. (21) and Reyfman et al. (24) dataset."
+      },
+      {
+       "pmid": "42897617",
+       "quote": "HAS1 + fibroblasts Subpleural ECM-producing fibroblasts LUM, PDGFRA, COL1A1, HAS1, HAS2, TWIST"
+      },
+      {
+       "pmid": "42897617",
+       "quote": "Consistently, spatial factor analysis identified ECM- and fibrosis-related programs aligned with fibroblastic foci and associated with KRT5 −/KRT17 + aberrant basaloid cells, myofibroblasts, and HAS1hi fibroblasts in human IPF tissue [103]."
+      },
+      {
+       "pmid": "32832599",
+       "quote": "and a fibroblast phenotype that exhibits increased expression of HAS1, HAS2, FBN1, and the SHH-induced chemokine, CXCL14 (Fig. 4, B to D) (22)."
+      }
+     ],
+     "links": [],
+     "mentioned_on": [
+      {
+       "page": "communication",
+       "id": "italk-network",
+       "label": "Predicted epithelial–fibroblast ligand–receptor network",
+       "section": "Epithelium and fibroblasts"
+      }
+     ]
+    },
+    {
+     "id": "plin2-lipofibroblast-like",
+     "name": "PLIN2+ lipofibroblast-like fibroblasts",
+     "species": "human",
+     "summary": "A fibroblast group marked by PLIN2 (perilipin 2), described as lipofibroblast-like.",
+     "changes_in_ipf": "Specifically enriched in fibrotic lungs. In tissue, PLIN2+ fibroblasts are spread through the interstitium and around alveoli. The group had too few control cells for formal disease-versus-control expression testing.",
+     "markers": [
+      "PLIN2",
+      "LUM",
+      "PDGFRA"
+     ],
+     "atlas_labels": [
+      {
+       "pmid": "32832598",
+       "label": "PLIN2+ lipofibroblast-like"
+      },
+      {
+       "pmid": "32832598",
+       "label": "Perilipin 2 (PLIN2+) fibroblasts"
+      },
+      {
+       "pmid": "42897617",
+       "label": "PLIN2 + lipofibroblast-like"
+      }
+     ],
+     "uncertainty": "The review states that lipofibroblast markers vary between datasets. It also says that homeostatic lipogenic (fat-handling) programmes, including PLIN2-marked ones, are reduced in fibrosis, whereas this atlas found PLIN2+ fibroblasts enriched in fibrotic lungs. The review's sentence draws on both mouse and human studies and does not say which species the reduction was seen in.",
+     "evidence": [
+      {
+       "pmid": "32832598",
+       "quote": "While the overall proportion of fibroblasts was higher in PF lungs compared to controls as anticipated (table S4), there was also a specific enrichment in fibrotic lungs of ACTA2+ myofibroblasts, a PLIN2+ lipofibroblast-like group, and a previously undescribed HAS1hi fibroblast population (fig. S18 and table S4)."
+      },
+      {
+       "pmid": "32832598",
+       "quote": "PLIN2+ fibroblasts were found diffusely within interstitial regions and around alveoli (Fig. 6, J and K)."
+      },
+      {
+       "pmid": "32832598",
+       "quote": "excluding Perilipin 2 (PLIN2+) fibroblasts and KRT5−/KRT17+ epithelial cells, which did not contain sufficient numbers of control cells for differential expression testing"
+      },
+      {
+       "pmid": "42897617",
+       "quote": "PLIN2 + lipofibroblast-like Lipid-associated fibroblasts in interstitial regions PLIN2, LUM, PDGFRA"
+      },
+      {
+       "pmid": "42897617",
+       "quote": "Mouse and human single-cell studies have identified lipofibroblast-associated programs marked by TCF21, PLIN2, FGF10, and additional lipogenic signatures, although marker definitions vary across datasets [71, 82]. In fibrosis, these homeostatic lipogenic programs are reduced or attenuated, whereas inflammatory and ECM-producing fibroblast states become more prominent, suggesting a shift from epithelial-supportive mesenchyme toward pathological remodeling [81]."
+      }
+     ],
+     "links": [],
+     "mentioned_on": []
+    },
+    {
+     "id": "pericyte",
+     "name": "Pericytes",
+     "species": "human",
+     "summary": "Mesenchymal cells marked by RGS5 together with MCAM, CSPG4 or COX4I2, and by PDGFRB. Pericytes make little collagen but express more ACTA2 than the main collagen-producing fibroblasts.",
+     "changes_in_ipf": "In the human collagen-producing cell atlas, pericyte numbers were higher in both IPF and scleroderma lungs.",
+     "markers": [
+      "RGS5",
+      "MCAM",
+      "CSPG4",
+      "COX4I2",
+      "PDGFRB"
+     ],
+     "atlas_labels": [
+      {
+       "pmid": "32317643",
+       "label": "pericytes"
+      },
+      {
+       "pmid": "32832599",
+       "label": "pericytes"
+      }
+     ],
+     "uncertainty": "The increase comes from a small cohort of three IPF and two scleroderma lungs. Cell proportions from dissociated tissue are regarded as estimates.",
+     "evidence": [
+      {
+       "pmid": "32317643",
+       "quote": "Cluster 0 expressed pericyte markers including RGS5 and MCAM, and clusters 2, 6 expressed the highest levels of smooth muscle markers including MYH11 and MYL9 (Fig. 5e). We observed increased number of pericytes (cluster 0) both in IPF and scleroderma lungs (Supplementary Fig. 5b)."
+      },
+      {
+       "pmid": "32317643",
+       "quote": "Clusters 1, 3, 4 expressed PDGFRA, and clusters 0, 2, 6 expressed PDGFRB (Fig. 5e)."
+      },
+      {
+       "pmid": "32317643",
+       "quote": "After focusing on COL1A1+ cells, we found similar heterogeneous populations including RGS5+ CSPG4+ pericytes, MYH11+ MYL9+ smooth muscle cells, NPNT+ CES1+ alveolar fibroblasts, and PI16+ DCN+ adventitial fibroblasts (Supplementary Fig. 6a, b)."
+      },
+      {
+       "pmid": "32832599",
+       "quote": "To characterize myofibroblasts and fibroblasts in the IPF lung, we first focused on cell populations characterized by PDGFRB expression and then removed cells characterized as smooth muscle cells (DES, ACTG2, and PLN) or pericytes (RGS5 and COX4I2)."
+      },
+      {
+       "pmid": "32317643",
+       "quote": "Taken together with our scRNA-seq data showing the higher ACTA2 expression in smooth muscle cells and pericytes, these data suggest that α-SMA is not a specific marker of pathologic fibroblasts producing the highest levels of ECM."
+      },
+      {
+       "pmid": "32317643",
+       "quote": "Our results confirm that smooth muscle cells and pericytes express low levels of collagen in both mice and humans"
+      },
+      {
+       "pmid": "32317643",
+       "quote": "We collected samples from explanted lungs of three IPF patients and two scleroderma patients"
+      },
+      {
+       "pmid": "32832599",
+       "quote": "we believe that the changes in cellular proportions reported by us need to be taken as estimates and not as accurate numeric estimations."
+      }
+     ],
+     "links": [],
+     "mentioned_on": []
+    },
+    {
+     "id": "smooth-muscle",
+     "name": "Smooth muscle cells",
+     "species": "human",
+     "summary": "Contractile mesenchymal cells marked by MYH11 and MYL9, or by DES, ACTG2 and PLN. All three atlases identify them alongside fibroblasts. They express high ACTA2 but little collagen.",
+     "changes_in_ipf": "The texts do not describe a change in smooth muscle cells in IPF. Their high ACTA2 expression is one reason alpha-smooth muscle actin does not specifically mark scar-forming fibroblasts.",
+     "markers": [
+      "MYH11",
+      "MYL9",
+      "DES",
+      "ACTG2",
+      "ACTA2"
+     ],
+     "atlas_labels": [
+      {
+       "pmid": "32317643",
+       "label": "smooth muscle cells"
+      },
+      {
+       "pmid": "32832598",
+       "label": "smooth muscle cells"
+      },
+      {
+       "pmid": "32832599",
+       "label": "smooth muscle cells"
+      }
+     ],
+     "evidence": [
+      {
+       "pmid": "32317643",
+       "quote": "Cluster 0 expressed pericyte markers including RGS5 and MCAM, and clusters 2, 6 expressed the highest levels of smooth muscle markers including MYH11 and MYL9 (Fig. 5e). We observed increased number of pericytes (cluster 0) both in IPF and scleroderma lungs (Supplementary Fig. 5b)."
+      },
+      {
+       "pmid": "32832599",
+       "quote": "To characterize myofibroblasts and fibroblasts in the IPF lung, we first focused on cell populations characterized by PDGFRB expression and then removed cells characterized as smooth muscle cells (DES, ACTG2, and PLN) or pericytes (RGS5 and COX4I2)."
+      },
+      {
+       "pmid": "32832598",
+       "quote": "we identified four discrete populations of fibroblasts in addition to smooth muscle cells and mesothelial cells (Fig. 6A)."
+      },
+      {
+       "pmid": "32317643",
+       "quote": "Taken together with our scRNA-seq data showing the higher ACTA2 expression in smooth muscle cells and pericytes, these data suggest that α-SMA is not a specific marker of pathologic fibroblasts producing the highest levels of ECM."
+      },
+      {
+       "pmid": "32317643",
+       "quote": "Our results confirm that smooth muscle cells and pericytes express low levels of collagen in both mice and humans"
+      }
+     ],
+     "links": [],
+     "mentioned_on": [
+      {
+       "page": "healthy-lung",
+       "id": "airway-smooth-muscle",
+       "label": "Airway smooth muscle cell",
+       "section": "Stromal cells"
+      },
+      {
+       "page": "healthy-lung",
+       "id": "smooth-muscle-fam83d",
+       "label": "FAM83D+ smooth muscle cell",
+       "section": "Stromal cells"
+      },
+      {
+       "page": "mechanisms",
+       "id": "familial",
+       "label": "Familial pulmonary fibrosis",
+       "section": "Genetic risk"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "pmid": "32832599",
+   "pmcid": "PMC7439502",
+   "doi": "10.1126/sciadv.aba1983",
+   "title": "Single-cell RNA-seq reveals ectopic and aberrant lung-resident cell populations in idiopathic pulmonary fibrosis.",
+   "first_author": "Adams TS",
+   "journal": "Sci Adv",
+   "year": 2020,
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "pmid": "32832598",
+   "pmcid": "PMC7439444",
+   "doi": "10.1126/sciadv.aba1972",
+   "title": "Single-cell RNA sequencing reveals profibrotic roles of distinct epithelial and mesenchymal lineages in pulmonary fibrosis.",
+   "first_author": "Habermann AC",
+   "journal": "Sci Adv",
+   "year": 2020,
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Research Support, U.S. Gov't, Non-P.H.S.",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "pmid": "37291214",
+   "pmcid": "PMC10287567",
+   "doi": "10.1038/s41591-023-02327-2",
+   "title": "An integrated cell atlas of the lung in health and disease.",
+   "first_author": "Sikkema L",
+   "journal": "Nat Med",
+   "year": 2023,
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "pmid": "42613076",
+   "pmcid": "PMC13482673",
+   "doi": "10.1183/16000617.0278-2025",
+   "title": "Ageing-associated regenerative failure in the lung: stem cell senescence and transitional cell persistence in idiopathic pulmonary fibrosis.",
+   "first_author": "Yoshida M",
+   "journal": "Eur Respir Rev",
+   "year": 2026,
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "pmid": "42897617",
+   "pmcid": "PMC13681763",
+   "doi": "10.1186/s12931-026-03836-7",
+   "title": "Single‑cell and spatial transcriptomics in chronic lung disease: cellular heterogeneity and molecular mechanisms in IPF and COPD.",
+   "first_author": "Huang X",
+   "journal": "Respir Res",
+   "year": 2026,
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "pmid": "32317643",
+   "pmcid": "PMC7174390",
+   "doi": "10.1038/s41467-020-15647-5",
+   "title": "Collagen-producing lung cell atlas identifies multiple subsets with distinct localization and relevance to fibrosis.",
+   "first_author": "Tsukui T",
+   "journal": "Nat Commun",
+   "year": 2020,
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  }
+ ],
+ "id": "ipf-cell-states",
+ "generated_on": "2026-11-27"
+}

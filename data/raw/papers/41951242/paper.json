@@ -1,0 +1,58 @@
+{
+  "pmid": "41951242",
+  "pmcid": "PMC13058739",
+  "doi": "10.1183/16000617.0227-2025",
+  "title": "Immunological mechanisms and therapeutic approaches in pulmonary fibrosis.",
+  "first_author": "Nell LM",
+  "author_string": "Nell LM, Hendriks RW, Wijsenbeek MS, Corneth OBJ, Koudstaal T.",
+  "journal": "Eur Respir Rev",
+  "year": 2026,
+  "is_open_access": true,
+  "license": "cc by-nc",
+  "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+  ],
+  "retracted": false,
+  "grants": [],
+  "source_access": "full_text_oa",
+  "metadata": {
+    "path": "data/raw/papers/41951242/epmc_core.json",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A41951242+AND+SRC%3AMED&format=json&resultType=core",
+    "sha256": "479c7dab8427f6595485ec58e5eec3ca1c6b7560fd675a083a29e910c178a228",
+    "fetched_at": "2026-11-27T12:46:27+00:00",
+    "status": 200,
+    "content_type": "application/json;charset=UTF-8",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "fulltext": {
+    "path": "data/raw/papers/41951242/fulltext.xml",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13058739/fullTextXML",
+    "sha256": "b987dab04604d3be9bf4682bd2c790466f17e26801db53c83a856f3e512e3111",
+    "fetched_at": "2026-11-27T12:46:58+00:00",
+    "status": 200,
+    "content_type": "application/xml",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "ncbi_summary": {
+    "path": "data/raw/papers/41951242/ncbi_esummary.json",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?tool=ipfstudio&db=pubmed&id=41951242&retmode=json",
+    "sha256": "1a1cb4dc889b550e6cc70e9f90863f9225f2ed86fca75bd045ca3a79e0f8b784",
+    "fetched_at": "2026-11-27T12:46:59+00:00",
+    "status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "ncbi_doi": "10.1183/16000617.0227-2025",
+  "warnings": []
+}

@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T09:51:28"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"supported\",\n  \"quotes\": [\n    \"inhibit collagen mRNA expression to virtually the same degree as less selective multi-αv integrin inhibitors, GSK3008348 (1000 nM) and CWHM-12 (1000 nM)\",\n    \"following 3 days of treatment in PCLSs prepared from acutely injured mouse lungs\"\n  ],\n  \"location\": \"Fig. 2B / results/2\",\n  \"species_in_source\": \"mouse\",\n  \"direction_in_source\": \"down\",\n  \"is_own_data\": true,\n  \"reason\": \"The source reports that CWHM-12 (1000 nM) inhibited collagen (Col1a1) mRNA expression in acute bleomycin‑challenged mouse lung slices compared with DMSO.\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 1083,
+   "prompt_tokens": 7637,
+   "total_tokens": 8720,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 3437
+ }
+}

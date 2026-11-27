@@ -1,0 +1,147 @@
+{
+  "pmid": "32832599",
+  "pmcid": "PMC7439502",
+  "doi": "10.1126/sciadv.aba1983",
+  "title": "Single-cell RNA-seq reveals ectopic and aberrant lung-resident cell populations in idiopathic pulmonary fibrosis.",
+  "first_author": "Adams TS",
+  "author_string": "Adams TS, Schupp JC, Poli S, Ayaub EA, Neumark N, Ahangari F, Chu SG, Raby BA, DeIuliis G, Januszyk M, Duan Q, Arnett HA, Siddiqui A, Washko GR, Homer R, Yan X, Rosas IO, Kaminski N.",
+  "journal": "Sci Adv",
+  "year": 2020,
+  "is_open_access": true,
+  "license": "cc by-nc",
+  "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+  ],
+  "retracted": false,
+  "grants": [
+    {
+      "agency": "NHGRI NIH HHS",
+      "acronym": "HG",
+      "grantId": "U54 HG008540 ",
+      "orderIn": 0
+    },
+    {
+      "agency": "National Institutes of Health",
+      "grantId": "U54HG008540",
+      "orderIn": 0
+    },
+    {
+      "agency": "NCATS NIH HHS",
+      "acronym": "TR",
+      "grantId": "UL1 TR001863",
+      "orderIn": 0
+    },
+    {
+      "agency": "NHLBI NIH HHS",
+      "acronym": "HL",
+      "grantId": "U01 HL122626",
+      "orderIn": 0
+    },
+    {
+      "agency": "NHLBI NIH HHS",
+      "acronym": "HL",
+      "grantId": "U01 HL145567",
+      "orderIn": 0
+    },
+    {
+      "agency": "National Institutes of Health",
+      "grantId": "U01HL145567",
+      "orderIn": 0
+    },
+    {
+      "agency": "Pulmonary Fibrosis Fund",
+      "orderIn": 0
+    },
+    {
+      "agency": "NHLBI NIH HHS",
+      "acronym": "HL",
+      "grantId": "P01 HL114501",
+      "orderIn": 0
+    },
+    {
+      "agency": "NLM NIH HHS",
+      "acronym": "LM",
+      "grantId": "R21 LM012884",
+      "orderIn": 0
+    },
+    {
+      "agency": "NHGRI NIH HHS",
+      "acronym": "HG",
+      "grantId": "U54 HG008540",
+      "orderIn": 0
+    },
+    {
+      "agency": "National Heart, Lung, and Blood Institute",
+      "grantId": "P01 HL114501",
+      "orderIn": 0
+    },
+    {
+      "agency": "National Institutes of Health",
+      "grantId": "R01HL127349",
+      "orderIn": 0
+    },
+    {
+      "agency": "Deutsche Forschungsgemeinschaft",
+      "grantId": "SCHU 3147/1",
+      "orderIn": 0
+    },
+    {
+      "agency": "National Institutes of Health",
+      "grantId": "U01HL122626",
+      "orderIn": 0
+    },
+    {
+      "agency": "NHLBI NIH HHS",
+      "acronym": "HL",
+      "grantId": "R01 HL127349",
+      "orderIn": 0
+    },
+    {
+      "agency": "Three Lake Partners",
+      "grantId": "Unrestricted Gift",
+      "orderIn": 0
+    }
+  ],
+  "source_access": "full_text_oa",
+  "metadata": {
+    "path": "data/raw/papers/32832599/epmc_core.json",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A32832599+AND+SRC%3AMED&format=json&resultType=core",
+    "sha256": "879b6384ecc70f70434cc868b3388a845cb140ceca99d15a9f3e230b82529aea",
+    "fetched_at": "2026-11-27T11:28:30+00:00",
+    "status": 200,
+    "content_type": "application/json;charset=UTF-8",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "fulltext": {
+    "path": "data/raw/papers/32832599/fulltext.xml",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7439502/fullTextXML",
+    "sha256": "30cb6b70d02c1fcf78aab8ccbc35468786d942fe63cbeb3f76455deaeff84c9b",
+    "fetched_at": "2026-11-27T11:28:59+00:00",
+    "status": 200,
+    "content_type": "application/xml",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "ncbi_summary": {
+    "path": "data/raw/papers/32832599/ncbi_esummary.json",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?tool=ipfstudio&db=pubmed&id=32832599&retmode=json",
+    "sha256": "5b54cba954ddcd241b630c8eaab2421b1b0cc3457861b11518566674fc9db3df",
+    "fetched_at": "2026-11-27T11:28:59+00:00",
+    "status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "ncbi_doi": "10.1126/sciadv.aba1983",
+  "warnings": []
+}

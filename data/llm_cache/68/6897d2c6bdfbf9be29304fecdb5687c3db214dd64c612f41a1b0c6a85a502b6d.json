@@ -1,0 +1,31 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "15 - DeepSeek-V4.1-Flash on JUWELS Booster",
+  "extra_body": {
+   "chat_template_kwargs": {
+    "thinking": false
+   }
+  },
+  "created": "2026-11-27T01:39:59"
+ },
+ "response": {
+  "text": "{\"stated_aliases\": []}",
+  "finish_reason": "stop",
+  "served_model": "15 - DeepSeek-V4.1-Flash on JUWELS Booster",
+  "usage": {
+   "completion_tokens": 9,
+   "prompt_tokens": 1597,
+   "total_tokens": 1606,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 0
+ }
+}

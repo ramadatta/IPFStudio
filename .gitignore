@@ -5,3 +5,4 @@ __pycache__/
 .env
 data/runs/*.log
 data/evidence.duckdb
+.DS_Store

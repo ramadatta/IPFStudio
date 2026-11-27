@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T09:53:08"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"partially_supported\",\n  \"quotes\": [\n    \"Compound A (αvβ1 inhibitor) ... αvβ1 2.3 nM 1× ... αvβ6 49.8 nM 22×\",\n    \"Compound A ... IC50 of 2.3 nM for αvβ1 with 22-fold selectivity over αvβ6\"\n  ],\n  \"location\": \"Table 1\",\n  \"species_in_source\": \"human\",\n  \"direction_in_source\": \"down\",\n  \"is_own_data\": true,\n  \"reason\": \"The document reports that Compound A inhibits αvβ6 ligand binding with an IC50 of 49.8 nM, which is 22‑fold less potent than its inhibition of αvβ1, matching the claim's quantitative details. However, the assay was performed with human integrins, whereas the claim specifies species \\\"other\\\", leading to a species mismatch.\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 814,
+   "prompt_tokens": 7540,
+   "total_tokens": 8354,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 2021
+ }
+}

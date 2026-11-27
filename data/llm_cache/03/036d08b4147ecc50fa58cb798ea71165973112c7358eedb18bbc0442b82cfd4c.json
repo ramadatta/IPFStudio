@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T09:51:35"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"supported\",\n  \"quotes\": [\n    \"Mean αvβ1 protein levels were elevated by 2.7-fold (Fig. 3A; P < 0.001) in lung tissue from patients with IPF (n = 21) compared with healthy subjects (n = 10).\"\n  ],\n  \"location\": \"results/2\",\n  \"species_in_source\": \"human\",\n  \"direction_in_source\": \"up\",\n  \"is_own_data\": true,\n  \"reason\": \"The document directly reports that αvβ1 protein levels are higher in IPF lung tissue than in healthy lung tissue, based on their own measurements.\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 626,
+   "prompt_tokens": 6947,
+   "total_tokens": 7573,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 1392
+ }
+}

@@ -1,0 +1,1104 @@
+{
+ "topic": "drugs-established",
+ "title": "Drugs and trials",
+ "require_species_basis": true,
+ "intro": [
+  {
+   "text": "According to the sources, current drugs can slow IPF down but cannot stop or undo it. Pirfenidone and nintedanib, the two drugs approved after two decades of failed trials, slow the loss of lung function, but neither halts or reverses the scarring, neither improves symptoms or quality of life, and both have side effects that often lead patients to reduce the dose or stop. No treatment cures IPF. For people with advanced disease, lung transplantation is described as the only intervention that can significantly improve survival and quality of life, at the price of serious risks and lifelong immune suppression.",
+   "evidence": [
+    {
+     "pmid": "38963152",
+     "quote": "Following two decades of negative clinical trials, pirfenidone and nintedanib, two drugs with pleiotropic antifibrotic effects, were approved worldwide based on their ability to slow disease progression, although neither drug halts nor reverses lung fibrosis [4,5]. In addition, neither drug improves symptoms or quality of life, and both are associated with significant tolerability issues."
+    },
+    {
+     "pmid": "26557253",
+     "quote": "At present, no curative treatment is available for IPF."
+    },
+    {
+     "pmid": "43062734",
+     "quote": "These drugs slow decline in lung function, but have side-effects that often lead to treatment discontinuation [6–9]."
+    },
+    {
+     "pmid": "39314887",
+     "quote": "Lung transplantation is considered for eligible patients with IPF and advanced disease refractory to medical therapy. This remains the only intervention that can significantly improve the survival and quality of life of selected patients. However, this procedure is associated with significant risks and requires lifelong immunosuppression to prevent organ rejection."
+    }
+   ]
+  },
+  {
+   "text": "Most drugs tested in IPF have failed. Promising results in animal studies and early (phase 1) trials prompted many trials in the 1990s and 2000s, most of which were disappointing once they reached large randomised phase 3 studies. The pattern has continued: newer drugs aimed at specific targets, such as integrins, phosphodiesterases and autotaxin, have reached clinical trials, but many missed their main goal or were stopped for safety reasons. A third drug, nerandomilast, was approved by the US Food and Drug Administration (FDA) in October 2025, according to a 2026 trial report.",
+   "evidence": [
+    {
+     "pmid": "26557253",
+     "quote": "The positive results emerging from animal studies and phase I trials stimulated the initiation of several clinical trials in idiopathic pulmonary fibrosis (IPF) in 1990s and 2000s; however, most of them produced only disappointing results when they reached the randomized phase III studies (1)."
+    },
+    {
+     "pmid": "40226606",
+     "quote": "several novel compounds, including integrin inhibitors, phosphodiesterase inhibitors, and autotaxin inhibitors, have entered clinical trials, but many have failed to meet primary endpoints or have been halted due to safety concerns."
+    },
+    {
+     "pmid": "43062734",
+     "quote": "In October 2025, nerandomilast was approved as a treatment for IPF by the FDA, with 18 mg bid as the recommended dose [17]."
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "approved",
+   "title": "Approved treatments",
+   "intro": [
+    {
+     "text": "Pirfenidone and nintedanib were both approved by the FDA for IPF in 2014 and are now the standard antifibrotic treatment. A 2026 trial report adds a third drug, nerandomilast, approved by the FDA in October 2025, while a 2026 review still describes pirfenidone and nintedanib as the only approved drugs.",
+     "evidence": [
+      {
+       "pmid": "43062734",
+       "quote": "Two antifibrotic therapies, nintedanib and pirfenidone, were approved by the Food and Drug Administration (FDA) for treatment of IPF in 2014."
+      },
+      {
+       "pmid": "41560330",
+       "quote": "have led to their use as standard of care anti-fibrotic therapy in the treatment of idiopathic pulmonary fibrosis (IPF) and progressive pulmonary fibrosis (PPF) [1]."
+      },
+      {
+       "pmid": "43062734",
+       "quote": "In October 2025, nerandomilast was approved as a treatment for IPF by the FDA, with 18 mg bid as the recommended dose [17]."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "Nintedanib and pirfenidone are the only pharmacological agents currently approved for the treatment of IPF."
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "id": "pirfenidone",
+     "name": "Pirfenidone",
+     "aliases": [],
+     "species": "human",
+     "species_basis": "human",
+     "drug_class": "oral antifibrotic agent; exact mechanism unknown",
+     "target": "No single target known; described as reducing production of TGF-β, TNF-α and collagen and reducing fibroblast proliferation.",
+     "pathways": [
+      "TGF-β"
+     ],
+     "summary": "Pirfenidone is an oral antifibrotic drug that was discovered in 1976; its exact mechanism of action is still unknown. The reviews describe it as reducing production of TGF-β, TNF-α and collagen and slowing fibroblast growth. It was accepted first in Japan, then approved in Europe, and approved by the FDA in 2014 after an additional US trial (ASCEND) confirmed its effect. Common side effects include stomach and gut upset, rashes triggered by sunlight and raised liver enzymes.",
+     "outcome": "In the first Japanese trial, acute worsening (exacerbation) of IPF occurred in 14% of the placebo group (5/35) and in no patients taking pirfenidone during the first 9 months. The CAPACITY studies showed a 30% reduction in FVC decline at 52 weeks in one of the two trials, and ASCEND confirmed that pirfenidone slows FVC decline. A pooled analysis of CAPACITY and ASCEND (N=1,247) reported a 48% reduction in the risk of death.",
+     "status_in_sources": "Approved for IPF by the FDA in 2014 (2025 review; 2026 trial report); approved worldwide (2024 review); approved by the European drug authority after CAPACITY (2015 review).",
+     "registry_search": [
+      "pirfenidone"
+     ],
+     "drugs": [
+      "pirfenidone"
+     ],
+     "key_genes": [],
+     "uncertainty": "The 2015 review reports a mortality benefit in a pooled analysis of trials, whereas a 2026 commentary says no survival advantage was seen within the 52-week observation period of the landmark trials, with real-world data only suggesting a trend towards benefit. The 2015 review also notes that the ASCEND (pirfenidone) and INPULSIS (nintedanib) trials handled missing data differently, so their results cannot be compared directly.",
+     "evidence": [
+      {
+       "pmid": "26557253",
+       "quote": "Pirfenidone was discovered in 1976 but only recently received approval in most countries, and even now its exact mechanism of action is unknown."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "Pirfenidone inhibits the production of TNF-α, TGF-β, collagen, and fibroblast proliferation [49]."
+      },
+      {
+       "pmid": "26557253",
+       "quote": "Acute exacerbation of IPF was manifested in 14% of the placebo group (5/35) compared to zero patients in the pirfenidone group during the first 9 months."
+      },
+      {
+       "pmid": "26557253",
+       "quote": "It was not until another randomized Japanese (5) study and the Capacity studies (6) published in 2011 demonstrating 30% reduction in FVC decline at 52 weeks in one of the two trials that the European Drug Authority (EMEA) approved the drug."
+      },
+      {
+       "pmid": "26557253",
+       "quote": "That particular study – Ascend – performed in collaboration with the FDA, finally confirmed the effect of pirfenidone to prevent the FVC decline (7). Furthermore, a pooled analysis of the Capacity and the Ascend studies revealed a positive outcome in terms of mortality."
+      },
+      {
+       "pmid": "26557253",
+       "quote": "Pooled (N=1,247) risk of death reduction 48%"
+      },
+      {
+       "pmid": "40226606",
+       "quote": "The exact target of pirfenidone remains unclear."
+      },
+      {
+       "pmid": "40226606",
+       "quote": "Food and Drug Administration (FDA) approved both medications for treating IPF in 2014, and both medicines received conditional recommendations from ATS/ERS practice guidelines in 2015."
+      },
+      {
+       "pmid": "43062734",
+       "quote": "Two antifibrotic therapies, nintedanib and pirfenidone, were approved by the Food and Drug Administration (FDA) for treatment of IPF in 2014."
+      },
+      {
+       "pmid": "39314887",
+       "quote": "Common side effects include gastrointestinal disturbances, photosensitive rashes, and elevated liver enzyme levels, which necessitate regular monitoring."
+      },
+      {
+       "pmid": "41560330",
+       "quote": "Although no survival advantage was observed within the observation period of 52 weeks, recent data using real world IPF cohorts have suggested a trend to survival benefit [2]."
+      },
+      {
+       "pmid": "26557253",
+       "quote": "It is unfortunate that the endpoints cannot be directly compared, as the missing data (dropouts or deaths) have been computed differently in the two trials (Table 5)."
+      }
+     ]
+    },
+    {
+     "id": "nintedanib",
+     "name": "Nintedanib",
+     "aliases": [
+      "BIBF1120"
+     ],
+     "species": "human",
+     "species_basis": "human",
+     "drug_class": "antifibrotic, oral tyrosine kinase inhibitor (originally developed as an angiogenesis inhibitor)",
+     "target": "Receptor tyrosine kinases: platelet-derived growth factor receptor (PDGFR), vascular endothelial growth factor receptors 1-3 (VEGFR-1, -2, -3) and fibroblast growth factor receptor 1 (FGFR-1).",
+     "pathways": [
+      "PDGF",
+      "VEGF",
+      "FGF"
+     ],
+     "summary": "Nintedanib (code name BIBF1120) was found in large drug-screening tests and developed by Boehringer Ingelheim as an inhibitor of blood-vessel growth. It blocks several growth-factor receptors (PDGF, VEGF and FGF receptors) and so slows the growth, movement and transformation of lung fibroblasts. It was approved by the FDA for IPF in 2014. Its main side effects are gut symptoms, especially diarrhoea, and raised liver enzymes.",
+     "outcome": "Two phase 3 trials in 1066 patients, INPULSIS-1 and INPULSIS-2, showed slower decline in lung function; INPULSIS-2 also showed fewer acute exacerbations. Overall, acute exacerbations occurred in 7.6% of the placebo group and 4.9% of the nintedanib group, and no effect on mortality was seen, although trends favoured nintedanib.",
+     "status_in_sources": "Approved for IPF by the FDA in 2014 (2025 review; 2026 trial report); approved worldwide (2024 review).",
+     "registry_search": [
+      "nintedanib",
+      "BIBF1120"
+     ],
+     "drugs": [
+      "nintedanib"
+     ],
+     "key_genes": [],
+     "uncertainty": "The 2015 review notes that the INPULSIS trials did not account for missing data while the pirfenidone ASCEND trial assigned the worst outcome, so the two drugs' results cannot be compared directly, and that the INPULSIS trials were probably not powerful enough to detect effects on acute exacerbations.",
+     "evidence": [
+      {
+       "pmid": "26557253",
+       "quote": "nintedanib (BIBF1120) was identified in large drug screening tests as a very specific inhibitor of certain tyrosine kinases"
+      },
+      {
+       "pmid": "26557253",
+       "quote": "Nintedanib was systematically developed by a pharmaceutical company (Boehringer Ingelheim) as a potent angiogenesis inhibitor."
+      },
+      {
+       "pmid": "26557253",
+       "quote": "it was found to have a specific inhibitory profile against three tyrosine kinase receptors, namely platelet-derived growth factor receptor alpha (PDGFRα), several vascular endothelial growth factor receptors (VEGFR-1, -2, and -3), and fibroblast growth factor receptor 1 (FGFR-1) but not CDK4 (10)."
+      },
+      {
+       "pmid": "39314887",
+       "quote": "Nintedanib is a tyrosine kinase inhibitor that targets multiple pathways involved in fibrosis, including VEGF, PDGF, and FGF receptors."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "Consequently, nintedanib blocks the proliferation, migration and transformation of lung fibroblasts [7]."
+      },
+      {
+       "pmid": "39314887",
+       "quote": "It significantly slows the decline in FVC in patients with IPF by inhibiting fibroblast proliferation, migration, and transformation into myofibroblasts"
+      },
+      {
+       "pmid": "26557253",
+       "quote": "these were met with the completion of the two phase III studies on 1066 IPF patients, Inpulsis-1 and Inpulsis-2 (8). In the Inpulsis-2 trial, there was a decrease in the incidence of acute exacerbations."
+      },
+      {
+       "pmid": "26557253",
+       "quote": "Overall, the incidence of acute exacerbations was low, 7.6% in the placebo group and 4.9% in the nintedanib group, suggesting that the study was not powerful enough to detect effects on acute exacerbations. Similarly, no effect on mortality was observed, even though trends to favor nintedanib were seen."
+      },
+      {
+       "pmid": "43062734",
+       "quote": "Two antifibrotic therapies, nintedanib and pirfenidone, were approved by the Food and Drug Administration (FDA) for treatment of IPF in 2014."
+      },
+      {
+       "pmid": "39314887",
+       "quote": "The side effects of nintedanib primarily include gastrointestinal symptoms, particularly diarrhea, and elevated liver enzyme levels, requiring dose adjustments and monitoring."
+      },
+      {
+       "pmid": "26557253",
+       "quote": "The Ascend trials assigned the worst rank or outcome (i.e. FVC 0, when data are missing), but the Inpulsis and Panther trials have simply not accounted for missing data."
+      }
+     ]
+    },
+    {
+     "id": "nerandomilast",
+     "name": "Nerandomilast",
+     "aliases": [
+      "BI 1015550"
+     ],
+     "species": "human",
+     "species_basis": "human",
+     "drug_class": "oral phosphodiesterase 4B (PDE4B) inhibitor, described as antifibrotic, immunomodulatory and vasoprotective",
+     "target": "Phosphodiesterase 4B (PDE4B), preferentially over other PDE4 subtypes.",
+     "pathways": [
+      "PDE4B/cAMP"
+     ],
+     "summary": "Nerandomilast (code name BI 1015550) is a tablet that selectively blocks the enzyme phosphodiesterase 4B. In the phase 3 FIBRONEER-IPF trial in 1,177 patients it slowed the decline in lung function over 52 weeks, the first IPF trial in almost a decade to meet its main goal, according to a 2025 review. A 2026 trial report states that the FDA approved it for IPF in October 2025 at 18 mg twice daily. Diarrhoea was the most common side effect.",
+     "outcome": "FIBRONEER-IPF met its primary endpoint, the absolute change in FVC at week 52: in the overall population, adjusted mean changes were minus 183.5 mL with placebo, minus 138.6 mL with nerandomilast 9 mg twice daily and minus 114.7 mL with 18 mg twice daily. The combined secondary endpoints (acute exacerbation, hospitalisation for respiratory cause, or death) were not met. Only the 18 mg dose worked in patients taking pirfenidone, because of a drug interaction that reduced nerandomilast blood levels by about 50%.",
+     "status_in_sources": "Approved for IPF by the FDA in October 2025 (2026 trial report); phase 3 met its primary endpoint (2025 review; 2026 commentary); described as an investigational drug in phase 3, with only pirfenidone and nintedanib approved (2026 scoping review).",
+     "registry_search": [
+      "nerandomilast",
+      "BI 1015550"
+     ],
+     "drugs": [
+      "nerandomilast"
+     ],
+     "key_genes": [
+      "PDE4B"
+     ],
+     "uncertainty": "The sources disagree on status: a 2026 trial report states FDA approval in October 2025, while a 2026 scoping review (literature search to March 2026) still says pirfenidone and nintedanib are the only approved drugs and lists nerandomilast among investigational agents. The FIBRONEER-IPF trial was supported by Boehringer Ingelheim; three authors of the 2026 trial report are Boehringer Ingelheim employees, and its writing assistance was funded by Boehringer Ingelheim. The diarrhoea figures quoted are from the US subgroup only.",
+     "evidence": [
+      {
+       "pmid": "43062734",
+       "quote": "In October 2025, nerandomilast was approved as a treatment for IPF by the FDA, with 18 mg bid as the recommended dose [17]."
+      },
+      {
+       "pmid": "43062734",
+       "quote": "Nerandomilast is a selective inhibitor of phosphodiesterase 4B with antifibrotic, immunomodulatory and vasoprotective effects [11–13]."
+      },
+      {
+       "pmid": "41560330",
+       "quote": "the preferential phosphodiesterase 4B (PDE4B) inhibitor (nerandomilast)"
+      },
+      {
+       "pmid": "40226606",
+       "quote": "BI 1015550 (nerandomilast) is a novel phosphodiesterase type 4 (PDE4) inhibitor"
+      },
+      {
+       "pmid": "41560330",
+       "quote": "Fibroneer-IPF trial is a phase 3, double-blind trial, involving 1,177 patients with IPF randomized in a 1:1:1 ratio to receive nerandomilast at a dose of 18 mg twice daily, 9 mg twice daily, or placebo respectively"
+      },
+      {
+       "pmid": "40226606",
+       "quote": "met its primary endpoint, the absolute change from baseline in FVC at week 52. This is the first IPF study which meets its primary endpoint in almost one decade."
+      },
+      {
+       "pmid": "43062734",
+       "quote": "In the overall population, adjusted mean changes were minus 183.5 mL with placebo, minus 138.6 mL with nerandomilast 9 mg twice daily, and minus 114.7 mL with nerandomilast 18 mg twice daily."
+      },
+      {
+       "pmid": "41560330",
+       "quote": "Both trials met the primary endpoint for efficacy. Although secondary endpoints were not met as a composite, signals for reduction in secondary endpoint events (death, acute exacerbation or death, absolute FVC decline >10% or death) were observed, more evidently in Fibroneer-ILD."
+      },
+      {
+       "pmid": "43062734",
+       "quote": "Both doses of nerandomilast were effective at reducing FVC decline in patients taking nintedanib or no background therapy, but only the 18 mg bid dose was effective in patients taking pirfenidone, due to a drug–drug interaction that reduced blood levels of nerandomilast by about 50% [14]."
+      },
+      {
+       "pmid": "43062734",
+       "quote": "The most frequent adverse event was diarrhea, which was reported in 13 (18.6%), 24 (34.3%) and 27 (48.2%) patients in the placebo, nerandomilast 9 mg bid and nerandomilast 18 mg bid groups, respectively."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "Nintedanib and pirfenidone are the only pharmacological agents currently approved for the treatment of IPF."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "The last literature search was conducted on March 2026."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "3.14. BI 1015550 Nerandomilast"
+      },
+      {
+       "pmid": "43062734",
+       "quote": "The FIBRONEER-IPF trial was supported by Boehringer Ingelheim International GmbH."
+      },
+      {
+       "pmid": "43062734",
+       "quote": "Amy L Olson, Hui Gu and Donald F Zoz are employees of Boehringer Ingelheim Pharmaceuticals, Inc."
+      },
+      {
+       "pmid": "43062734",
+       "quote": "Writing assistance was provided by Julie Fleming and Wendy Morris of Fleishman-Hillard, London, UK, which was contracted and funded by Boehringer Ingelheim."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "failed",
+   "title": "Tried and failed",
+   "intro": [
+    {
+     "text": "Many drugs have been tested in people with IPF and failed. The oldest failures are anti-inflammatory and immunosuppressive treatments. More recent failures include drugs that looked promising in smaller phase 2 trials: ziritaxestat, zinpentraxin alfa (pentraxin-2) and pamrevlumab all failed in phase 3, while others were stopped because of side effects or worsening disease.",
+     "evidence": [
+      {
+       "pmid": "38963152",
+       "quote": "three promising potential IPF therapies, ziritaxestat, pentraxin-2 and pamrevlumab, all recently failed, leading to considerable disappointment and frustration [6]."
+      },
+      {
+       "pmid": "39314887",
+       "quote": "Traditional treatments for IPF include immunosuppressants and glucocorticoids. These therapies aim to reduce inflammation and immune system activity, which are hypothesized to mitigate fibrosis progression. However, extensive clinical studies have shown their limited efficacy and potential adverse effects, leading to a decline in their routine use."
+      },
+      {
+       "pmid": "40226606",
+       "quote": "several novel compounds, including integrin inhibitors, phosphodiesterase inhibitors, and autotaxin inhibitors, have entered clinical trials, but many have failed to meet primary endpoints or have been halted due to safety concerns."
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "id": "triple-therapy",
+     "name": "Prednisone, azathioprine and N-acetylcysteine (triple therapy)",
+     "aliases": [],
+     "species": "human",
+     "species_basis": "human",
+     "drug_class": "combination of a corticosteroid (prednisone), an immunosuppressant (azathioprine) and an antioxidant (N-acetylcysteine)",
+     "target": "Inflammation and the immune system (corticosteroid and immunosuppressant); oxidative stress (N-acetylcysteine).",
+     "pathways": [],
+     "summary": "Combining prednisone, azathioprine and N-acetylcysteine was once a common treatment for IPF, supported by an earlier trial (IFIGENIA) that found the three-drug regimen better than prednisone and azathioprine alone. The placebo-controlled PANTHER-IPF trial, sponsored by the US National Institutes of Health, stopped the three-drug arm early because it was harmful.",
+     "outcome": "At an interim analysis halfway through PANTHER-IPF (30 weeks), the three-drug regimen had more deaths (8 vs. 1) and more serious adverse events (24 vs. 8) than placebo, and the arm was stopped immediately. A 2025 review also reports a higher rate of acute exacerbations in the treatment group.",
+     "status_in_sources": "Stopped early for harm in the PANTHER-IPF trial; described as harmful or at least ineffective (2015 review; 2025 review).",
+     "registry_search": [
+      "prednisone azathioprine acetylcysteine",
+      "PANTHER-IPF"
+     ],
+     "drugs": [
+      "prednisone",
+      "azathioprine"
+     ],
+     "key_genes": [],
+     "uncertainty": "The 2015 review names the steroid in the PANTHER-IPF three-drug arm as prednisolone in one place and prednisone elsewhere.",
+     "evidence": [
+      {
+       "pmid": "26557253",
+       "quote": "Two recent trials have proved that the previously commonly used triple drug regimen, that is, the combination treatment of prednisone, azathioprine, and N-acetylcysteine (NAC) is harmful or at least ineffective in patients with IPF (2)"
+      },
+      {
+       "pmid": "26557253",
+       "quote": "Initial clinical reports on the efficacy of NAC were based on the Ifigenia study, where a three-drug regimen (prednisone, azathioprine, and NAC) was reported to be more efficient than the two-drug therapy (prednisone and azathioprine) that was being used conventionally to treat IPF (60)."
+      },
+      {
+       "pmid": "26557253",
+       "quote": "An interim analysis of this study (2) performed at midpoint (30 weeks) of the study led to a recommendation to discontinue the three-drug regimen immediately as it had increased mortality (8 vs. 1) and serious adverse events (24 vs. 8), respectively, compared to the placebo group."
+      },
+      {
+       "pmid": "40226606",
+       "quote": "the National Institute of Health (NIH)-sponsored double-blinded, randomized, placebo-controlled PANTHER trial, which evaluated the benefits of the combined triple therapy of prednisone, N-acetylcysteine (NAC), and azathioprine (Imuran), was terminated earlier due to increasing mortality and rate of acute exacerbation in the experimental group."
+      },
+      {
+       "pmid": "26557253",
+       "quote": "1) three-drug regimen (NAC, prednisolone, and azathioprine)"
+      }
+     ]
+    },
+    {
+     "id": "immunosuppressants-corticosteroids",
+     "name": "Immunosuppressants and corticosteroids",
+     "aliases": [],
+     "species": "human",
+     "species_basis": "human",
+     "drug_class": "immunosuppressants (e.g. azathioprine, cyclophosphamide) and glucocorticoids (e.g. prednisone)",
+     "target": "Inflammation and immune-system activity.",
+     "pathways": [],
+     "summary": "Immunosuppressants such as azathioprine and cyclophosphamide, and corticosteroids such as prednisone, were the traditional treatments for IPF, used on the belief that the disease had an autoimmune or inflammatory cause. Clinical studies showed limited benefit and possible harm, so their routine use declined.",
+     "outcome": "A 2024 review states that extensive clinical studies showed limited efficacy and potential adverse effects; it gives no trial numbers.",
+     "status_in_sources": "Use has declined; current guidelines generally recommend against them in IPF, except in specific situations such as managing acute exacerbations (2024 review).",
+     "registry_search": [
+      "azathioprine",
+      "cyclophosphamide",
+      "prednisone"
+     ],
+     "drugs": [
+      "azathioprine",
+      "cyclophosphamide",
+      "prednisone"
+     ],
+     "key_genes": [],
+     "evidence": [
+      {
+       "pmid": "39314887",
+       "quote": "Traditional treatments for IPF include immunosuppressants and glucocorticoids. These therapies aim to reduce inflammation and immune system activity, which are hypothesized to mitigate fibrosis progression. However, extensive clinical studies have shown their limited efficacy and potential adverse effects, leading to a decline in their routine use."
+      },
+      {
+       "pmid": "39314887",
+       "quote": "Immunosuppressants, such as azathioprine and cyclophosphamide, were initially used based on the belief that IPF has an autoimmune component. Similarly, glucocorticoids, such as prednisone, have been employed to suppress inflammation."
+      },
+      {
+       "pmid": "39314887",
+       "quote": "However, current guidelines generally recommend against their use in IPF, except in specific situations, such as managing acute exacerbations."
+      }
+     ]
+    },
+    {
+     "id": "n-acetylcysteine",
+     "name": "N-acetylcysteine (NAC)",
+     "aliases": [],
+     "species": "human",
+     "species_basis": "human",
+     "drug_class": "mucolytic with an antioxidant mechanism",
+     "target": "Oxidative stress (raises glutathione).",
+     "pathways": [],
+     "summary": "N-acetylcysteine is an antioxidant that was reported to have antifibrotic properties in several experimental models, but the placebo-controlled PANTHER-IPF trial found no benefit as a single drug. Combined with pirfenidone it may even be worse. A later reanalysis suggested that patients with one variant of the TOLLIP gene might benefit, and this is being tested in a new phase 3 trial (PRECISIONS).",
+     "outcome": "In PANTHER-IPF (NAC vs. placebo, altogether 264 patients) there were no positive effects on the study endpoints. Two small trials combining NAC with pirfenidone found a greater decline in FVC in patients receiving NAC. In a post hoc analysis, NAC was associated with a lower risk of disease progression, hospital admission, transplantation or death in patients with the TOLLIP TT genotype (hazard ratio 0.14), and a non-significant increase in risk with the TOLLIP CC genotype (hazard ratio 3.23).",
+     "status_in_sources": "Ineffective as monotherapy in unselected IPF (2015 review; 2025 review); being tested in the phase 3 PRECISIONS trial only in patients with the TOLLIP TT genotype (2024 review; 2025 review).",
+     "registry_search": [
+      "N-acetylcysteine",
+      "acetylcysteine",
+      "PRECISIONS"
+     ],
+     "drugs": [
+      "NAC",
+      "N-acetylcysteine"
+     ],
+     "key_genes": [
+      "TOLLIP",
+      "MUC5B"
+     ],
+     "uncertainty": "The 2015 review suggests the small sample size and the 3-month interruption of PANTHER-IPF may have affected its outcome. The 2025 review lists NAC under compounds currently in phase 3 (for the TOLLIP TT subgroup) and says the genetic approach needs further validation; the TOLLIP finding comes from a post hoc analysis.",
+     "evidence": [
+      {
+       "pmid": "26557253",
+       "quote": "NAC, a mucolytic drug with an antioxidant mechanism of action was claimed to possess distinct antifibrotic properties in several experimental models but proved to be ineffective in a recent randomized placebo-controlled trial."
+      },
+      {
+       "pmid": "26557253",
+       "quote": "However, the placebo-controlled Panther-IPF study revealed no positive effects on the study endpoints (3)."
+      },
+      {
+       "pmid": "26557253",
+       "quote": "For this reason, the entire study was interrupted for 3 months but later continued enrolling more patients into the two remaining arms (NAC vs. placebo, altogether 264 patients). It is possible that the relatively small sample size and the interruption of the study affected the study outcome."
+      },
+      {
+       "pmid": "40226606",
+       "quote": "Several randomized, placebo-controlled trials have examined the use of NAC monotherapy in treating IPF.94,95 The primary outcome was changes in FVC, and no significant difference was found between NAC and the placebo groups."
+      },
+      {
+       "pmid": "40226606",
+       "quote": "Two randomized, placebo-controlled studies, including the PANORAMA study, examined NAC combined with pirfenidone in patients with IPF.96,97 Although neither found a significant difference in the incidence of adverse events, both studies found a greater decline in FVC in patients receiving NAC; however, both were limited by the small sample size."
+      },
+      {
+       "pmid": "39314887",
+       "quote": "Combining inhaled N‐acetylcysteine and pirfenidone may worsen IPF."
+      },
+      {
+       "pmid": "40226606",
+       "quote": "Recently, a post hoc analysis of the PANTHERIPF trial postulated that an individual's response to NAC may be predicted by their genetic mutation with favorability toward those with MUC5B mutations."
+      },
+      {
+       "pmid": "40226606",
+       "quote": "This study also identified a subgroup of patients with the toll-interacting protein (TOLLIP) TT genotype in which NAC monotherapy was associated with a significant decrease in the composite endpoint of lung disease progression, hospital admission, transplantation, or death (hazard ratio 0.14)."
+      },
+      {
+       "pmid": "40226606",
+       "quote": "By contrast, the TOLLIP CC genotype was associated with a non-significant increase in the risk of the composite endpoint (hazard ratio 3.23). Based on these data, the phase 3 PRECISIONS trial is designed to compare the effect of NAC plus standard care in patients with IPF who have the TOLLIP TT genotype"
+      },
+      {
+       "pmid": "38963152",
+       "quote": "the NIH-funded PRECISIONS (NCT04300920) study is building on genetic-based insights to enroll IPF patients with a specific polymorphism in the TOLLIP gene to be tested in a randomized controlled trial of the antioxidant N-acetyl cysteine [36]."
+      },
+      {
+       "pmid": "40226606",
+       "quote": "Additionally, personalized medicine approaches, as seen with N-acetylcysteine and genetic markers like TOLLIP, hold promise but require further validation."
+      }
+     ]
+    },
+    {
+     "id": "ziritaxestat",
+     "name": "Ziritaxestat",
+     "aliases": [
+      "GLPG1690"
+     ],
+     "species": "human",
+     "species_basis": "human",
+     "drug_class": "small-molecule autotaxin inhibitor",
+     "target": "Autotaxin, an enzyme that makes lysophosphatidic acid (LPA), a profibrotic signalling lipid.",
+     "pathways": [
+      "Autotaxin/LPA"
+     ],
+     "summary": "Ziritaxestat (GLPG1690) blocks autotaxin, an enzyme that produces the scar-promoting lipid lysophosphatidic acid. A small phase 2a trial suggested a benefit, but two large phase 3 trials (ISABELA 1 and 2) were stopped early because the drug did not slow lung-function decline and was linked to more deaths than placebo.",
+     "outcome": "In the phase 2a FLORA trial, FVC changed by +25 mL on ziritaxestat vs. −70 mL on placebo at week 12. ISABELA 1 (525 patients randomised) and ISABELA 2 (781 patients) were terminated early: ziritaxestat did not reduce the rate of FVC decline and was associated with increased all-cause mortality compared with placebo.",
+     "status_in_sources": "Phase 3 trials terminated early for futility; further development halted (2024 review; 2025 review).",
+     "registry_search": [
+      "ziritaxestat",
+      "GLPG1690"
+     ],
+     "drugs": [
+      "ziritaxestat"
+     ],
+     "key_genes": [],
+     "uncertainty": "A 2024 review attributes the failure partly to the small, short phase 2 trial and to a two-way drug interaction with nintedanib discovered only after the phase 3 trials had started.",
+     "evidence": [
+      {
+       "pmid": "40226606",
+       "quote": "Ziritaxestat (GLPG1690): Autotaxin is elevated in many fibrotic conditions, and ziritaxestat is a potent and selective autotaxin inhibitor."
+      },
+      {
+       "pmid": "38963152",
+       "quote": "Ziritaxestat is a small molecule that selectively inhibits autotaxin, an enzyme involved in the production of lysophosphatidic acid, a profibrotic mediator that is upregulated in patients with IPF [7,8]."
+      },
+      {
+       "pmid": "40226606",
+       "quote": "The phase 2a randomized placebo-controlled trial (FLORA) found improvement in FVC in the treated patients (25 mL) vs. the placebo (−70 mL) at week 12."
+      },
+      {
+       "pmid": "38963152",
+       "quote": "The two trials were terminated early following a planned review of pooled unblinded data indicating that ziritaxestat did not reduce the rate of decline of FVC and was associated with increased all-cause mortality rates compared to placebo."
+      },
+      {
+       "pmid": "38963152",
+       "quote": "At the time of trial termination, 525 patients had been randomized in the ISABELA 1 trial and 781 patients in the ISABELA 2 trial, respectively."
+      },
+      {
+       "pmid": "40226606",
+       "quote": "the trials raised concerns about higher all-cause mortality in the ziritaxestat-treated groups, particularly at the higher dose, which contributed to the decision to halt further development of the drug."
+      },
+      {
+       "pmid": "38963152",
+       "quote": "The small sample size and relatively short duration in the phase II trial may have contributed to the failure to reproduce positive results in phase III. Furthermore, a bi-directional drug-drug interaction between ziritaxestat and nintedanib that was only identified after the initiation of the ISABELA trials was likely an important contributor to the failure of the studies."
+      }
+     ]
+    },
+    {
+     "id": "pamrevlumab",
+     "name": "Pamrevlumab",
+     "aliases": [
+      "FG-3019"
+     ],
+     "species": "human",
+     "species_basis": "human",
+     "drug_class": "fully human monoclonal antibody, given intravenously",
+     "target": "Connective tissue growth factor (CTGF), a secreted protein induced by TGF-β that drives fibroblast activation and matrix deposition.",
+     "pathways": [
+      "TGF-β"
+     ],
+     "summary": "Pamrevlumab (FG-3019) is an antibody that neutralises connective tissue growth factor, a TGF-β-induced protein that promotes scarring. A phase 2 trial (PRAISE) looked strongly positive, but the phase 3 trial ZEPHYRUS-1 missed its primary endpoint, and the second phase 3 trial, ZEPHYRUS-2, was discontinued.",
+     "outcome": "In PRAISE, pamrevlumab reduced the decline in percent predicted FVC at week 48 (by 60% in a 2024 review; by approximately 70% in a 2025 review), and disease progression was less frequent (10% vs. 31%). In ZEPHYRUS-1 (356 patients), mean FVC decline at week 48 was 260 ml with pamrevlumab vs. 330 ml with placebo (P = 0.29), and no secondary endpoint differed significantly.",
+     "status_in_sources": "Phase 3 ZEPHYRUS-1 failed its primary endpoint; ZEPHYRUS-2 discontinued (2024 review; 2025 review).",
+     "registry_search": [
+      "pamrevlumab",
+      "FG-3019"
+     ],
+     "drugs": [
+      "pamrevlumab"
+     ],
+     "key_genes": [
+      "CTGF"
+     ],
+     "uncertainty": "The size of the phase 2 effect differs between reviews: 60% (2024 review) vs. approximately 70% (2025 review). A separate 2024 review of therapeutic strategies describes therapies such as pamrevlumab as reducing fibrosis and improving lung function, without mentioning the failed phase 3 trial.",
+     "evidence": [
+      {
+       "pmid": "40226606",
+       "quote": "Pamrevlumab (FG-3019): Pamrevlumab is a monoclonal antibody that binds to connective tissue growth factor (CTGF)."
+      },
+      {
+       "pmid": "38963152",
+       "quote": "Pamrevlumab is a fully recombinant human monoclonal antibody against connective tissue growth factor (CTGF)"
+      },
+      {
+       "pmid": "39314887",
+       "quote": "therapies targeting TGF‐β signaling, such as pamrevlumab, a monoclonal antibody against CTGF, reduce fibrosis and improve lung function. 226 CTGF, induced by TGF‐β, is crucial in fibroblast activation and ECM production."
+      },
+      {
+       "pmid": "38963152",
+       "quote": "Pamrevlumab reduced the decline in the percentage of predicted FVC by 60% at week 48; the proportion of patients experiencing disease progression was also significantly lower in the pamrevlumab arm than in the placebo arm at week 48 (10% vs. 31%)."
+      },
+      {
+       "pmid": "40226606",
+       "quote": "The phase 2 PRAISE trial demonstrated that intravenous pamrevlumab reduced the decline in FVC by approximately 70 % in IPF patients at week 48 compared to the placebo group."
+      },
+      {
+       "pmid": "38963152",
+       "quote": "In ZEPHYRUS-1, a double-blind, placebo-controlled trial, 356 patients with IPF were randomized 1 : 1 to either pamrevlumab or placebo for 48 weeks [18]."
+      },
+      {
+       "pmid": "38963152",
+       "quote": "The study did not meet the primary endpoint of absolute change in FVC from baseline to week 48, as the mean FVC decline was 260 ml in the pamrevlumab arm compared to 330 ml in the placebo arm (P = 0.29)."
+      },
+      {
+       "pmid": "38963152",
+       "quote": "Similarly, there were no significant between-group differences in any of the secondary outcomes"
+      },
+      {
+       "pmid": "38963152",
+       "quote": "Based on the results of ZEPHYRUS-1, the decision to discontinue ZEPHYRUS-2 was made."
+      }
+     ]
+    },
+    {
+     "id": "zinpentraxin-alfa",
+     "name": "Zinpentraxin alfa",
+     "aliases": [
+      "PRM-151"
+     ],
+     "species": "human",
+     "species_basis": "human",
+     "drug_class": "recombinant human pentraxin-2 (serum amyloid P) protein, given by intravenous infusion",
+     "target": "Replaces pentraxin-2, a natural blood protein that regulates wound healing and fibrosis through modulation of monocyte differentiation; its plasma levels are reduced in IPF.",
+     "pathways": [],
+     "summary": "Zinpentraxin alfa (PRM-151) is a manufactured version of pentraxin-2, a natural blood protein that helps regulate wound healing and scarring and is reduced in the blood of people with IPF. A phase 2 trial suggested slower lung-function decline, but the phase 3 STARSCAPE trial was stopped early for futility. Reanalysis showed the phase 2 effect had been driven by three outlying patients.",
+     "outcome": "In phase 2, percent predicted FVC declined by −2.5 with PRM-151 vs. −4.8 with placebo at week 28. STARSCAPE randomised 664 patients and was terminated after a prespecified futility analysis showed no benefit over placebo. After removal of three outliers from the phase 2 data, FVC slopes were similar in the treatment and placebo arms.",
+     "status_in_sources": "Phase 3 STARSCAPE discontinued in February 2023 for futility (2025 review; 2024 review).",
+     "registry_search": [
+      "zinpentraxin alfa",
+      "PRM-151"
+     ],
+     "drugs": [
+      "zinpentraxin alfa"
+     ],
+     "key_genes": [],
+     "uncertainty": "The 2025 review says the details of the phase 3 failure were not disclosed, whereas the 2024 review reports the futility analysis and the outlier reanalysis. The 2024 review spells the name both 'zinpentraxin alfa' and 'zinpetraxin alfa'.",
+     "evidence": [
+      {
+       "pmid": "40226606",
+       "quote": "Zinpentraxin alfa (PRM-151): Pentraxin-2 (PTX2), also known as serum amyloid P, is a member of the pentraxin protein family and plays a critical role in fibrotic remodeling."
+      },
+      {
+       "pmid": "38963152",
+       "quote": "Pentraxin-2, also known as serum amyloid P, is an endogenous blood protein that plays a key role in regulating wound healing and fibrosis via modulation of monocyte differentiation [11]. Pentraxin-2 knockout mice develop exaggerated pulmonary fibrosis following bleomycin-induced lung injury [12], and levels of Pentraxin-2 are reduced in the plasma of patients with IPF [13]."
+      },
+      {
+       "pmid": "40226606",
+       "quote": "A randomized, phase 2 double-blind study investigated if recombinant human PTX2 protein (PRM-151) infusion can reduce FVC decline in IPF subjects at week 28. In the PRM-151 treatment group, there was a reduction in decline in the percentage mean predicted FVC (−2.5 vs. −4.8)"
+      },
+      {
+       "pmid": "38963152",
+       "quote": "Six hundred-sixty-four patients with IPF were randomized 1 : 1 to intravenous zinpetraxin alfa 10 mg/kg every 4 weeks or matching placebo."
+      },
+      {
+       "pmid": "38963152",
+       "quote": "The trial was terminated early following a prespecified futility analysis that showed no benefit of zinpetraxin alfa over placebo."
+      },
+      {
+       "pmid": "38963152",
+       "quote": "Posthoc analysis of the prior phase II data revealed that the apparent treatment effect was driven by three outliers"
+      },
+      {
+       "pmid": "38963152",
+       "quote": "After removal of the outliers from data analysis, the FVC slopes were similar in the zinpentraxin alfa and placebo arms, indicating no treatment effect."
+      },
+      {
+       "pmid": "40226606",
+       "quote": "A phase 3 study evaluating the efficacy of PRM-151 (STARSCAPE) was discontinued in February 2023 due to futility, although the details were not disclosed."
+      }
+     ]
+    },
+    {
+     "id": "olitigaltin",
+     "name": "Olitigaltin",
+     "aliases": [
+      "GB0139"
+     ],
+     "species": "human",
+     "species_basis": "human",
+     "drug_class": "inhaled small-molecule galectin-3 inhibitor",
+     "target": "Galectin-3, which is increased in lung lavage fluid from patients with IPF.",
+     "pathways": [],
+     "summary": "Olitigaltin (GB0139) is an inhaled drug that blocks galectin-3, a protein raised in the lungs of people with IPF. The phase 2b GALACTIC-1 trial missed its primary endpoint and was discontinued; lung function actually fell more on the drug than on placebo.",
+     "outcome": "In GALACTIC-1 (173 patients not taking pirfenidone or nintedanib, 52 weeks), mean FVC change was −316.6 ml with GB0139 3 mg vs. −127.4 ml with placebo. Higher incidences of adverse events were reported in 7.8% of patients on GB0139 vs. 1.4% on placebo.",
+     "status_in_sources": "Phase 2b GALACTIC-1 did not meet its primary endpoint and was discontinued (2025 review).",
+     "registry_search": [
+      "olitigaltin",
+      "GB0139"
+     ],
+     "drugs": [
+      "olitigaltin",
+      "GB0139"
+     ],
+     "key_genes": [],
+     "evidence": [
+      {
+       "pmid": "40226606",
+       "quote": "Olitigaltin (GB0139): GB0139 is a small molecule inhibitor of galectin-3 which is found to increase in the BAL fluid of patients with IPF."
+      },
+      {
+       "pmid": "40226606",
+       "quote": "The phase 2b GALACTIC-1 trial evaluating the safety and efficacy of inhaled GB0139 did not meet its primary endpoint of change from baseline in the rate of decline in FVC and was discontinued."
+      },
+      {
+       "pmid": "40226606",
+       "quote": "In the GALACTIC-1 trial, 173 patients who were not receiving pirfenidone or nintedanib, the current standard of care, received inhaled 3 mg dose of GB0139 or placebo over 52 weeks."
+      },
+      {
+       "pmid": "40226606",
+       "quote": "The mean change in FVC from baseline to week 52 was −316.6 ml in the GB0139 3 mg group compared to −127.4 ml in the placebo arm. Higher incidences of adverse events were reported in 7.8 % of patients in the GB0139 group versus 1.4 % of patients in the placebo group."
+      }
+     ]
+    },
+    {
+     "id": "bg00011",
+     "name": "BG00011",
+     "aliases": [],
+     "species": "human",
+     "species_basis": "human",
+     "drug_class": "humanised anti-αvβ6 integrin IgG1 monoclonal antibody, given by subcutaneous injection",
+     "target": "αvβ6 integrin, which activates latent TGF-β in the lung.",
+     "pathways": [
+      "TGF-β"
+     ],
+     "summary": "BG00011 is an antibody against αvβ6 integrin, a protein that switches on TGF-β. Its phase 2 trial was terminated in 2019: although it reduced TGF-β signalling, patients showed a trend towards worse lung function, more scarring on CT scans and more acute exacerbations.",
+     "outcome": "Patients receiving BG00011 showed a worsening trend of FVC after 26 weeks, with increasing fibrotic changes on CT and acute exacerbations, despite reduced TGF-β-mediated SMAD activation. Across its phase 2a and phase 2b studies it was associated with a significant imbalance of acute exacerbations compared with placebo.",
+     "status_in_sources": "Phase 2b trial terminated early, in 2019 (2025 review).",
+     "registry_search": [
+      "BG00011"
+     ],
+     "drugs": [
+      "BG00011"
+     ],
+     "key_genes": [],
+     "uncertainty": "The excess of acute exacerbations was postulated to come from prolonged TGF-β inhibition; the 2024 bexotegrast trial paper argues instead that it may be specific to BG00011. That paper was supported by Pliant Therapeutics, the developer of bexotegrast, another αvβ6-targeting drug.",
+     "evidence": [
+      {
+       "pmid": "40226606",
+       "quote": "αv integrins activate latent TGF-β via binding to the arginyl-glycyl-aspartic acid (RGD) sequence"
+      },
+      {
+       "pmid": "40226606",
+       "quote": "A trial using a subcutaneous injection of humanized anti-αvβ6 IgG1 monoclonal antibody (BG00011) was terminated in 2019 after a phase 2 trial. IPF subjects receiving BG00011 showed a worsening trend of FVC after 26 weeks, with increasing fibrotic changes on CT and incidences of exacerbation despite the reduction in TGF-β-mediated Smad activation."
+      },
+      {
+       "pmid": "40226606",
+       "quote": "Phase 2b trial of BG00011 was terminated early"
+      },
+      {
+       "pmid": "38843105",
+       "quote": "Previously, treatment with the anti-αvβ6 IgG1 monoclonal antibody BG00011 (up to 8 wk of treatment in a Phase-2a study and up to 40 wk of treatment in a Phase-2b study) was shown to be associated with a significant imbalance of IPF acute exacerbations compared with placebo (31, 32)."
+      },
+      {
+       "pmid": "38843105",
+       "quote": "The reported increase in acute exacerbations of IPF was postulated to be a result of the proinflammatory potential of prolonged TGF-β inhibition (32)."
+      },
+      {
+       "pmid": "38843105",
+       "quote": "Therefore, the increased risk of IPF acute exacerbation noted with BG00011 may be drug specific and not a result of prolonged TGF-β inhibition."
+      },
+      {
+       "pmid": "38843105",
+       "quote": "Supported by Pliant Therapeutics, Inc."
+      }
+     ]
+    },
+    {
+     "id": "bms-986020",
+     "name": "BMS-986020",
+     "aliases": [],
+     "species": "human",
+     "species_basis": "human",
+     "drug_class": "lysophosphatidic acid receptor-1 (LPA1) antagonist, first generation",
+     "target": "Lysophosphatidic acid receptor-1 (LPA1), which promotes fibroblast recruitment in animal models.",
+     "pathways": [
+      "Autotaxin/LPA"
+     ],
+     "summary": "BMS-986020 blocks the LPA1 receptor for the scar-promoting lipid lysophosphatidic acid. In a 26-week phase 2 trial it slowed lung-function decline, but the study was ended early because of liver and gallbladder toxicity. A second-generation compound, admilparant (BMS-986278), was developed to avoid these liver effects.",
+     "outcome": "The phase 2 placebo-controlled trial showed a significant reduction in the rate of FVC decline at 26 weeks, but hepatobiliary toxicity (elevated liver enzymes) and treatment-related cholecystitis led to early termination.",
+     "status_in_sources": "Phase 2 study terminated early for adverse events (2025 review); described as first-generation and associated with serious hepatic side effects (2026 review).",
+     "registry_search": [
+      "BMS-986020"
+     ],
+     "drugs": [
+      "BMS-986020"
+     ],
+     "key_genes": [],
+     "uncertainty": "The 2025 review reports a significant FVC benefit before toxicity stopped the trial, while the 2026 review groups BMS-986020 with ziritaxestat as having 'negative or inconclusive results'.",
+     "evidence": [
+      {
+       "pmid": "40226606",
+       "quote": "LPA1 promotes fibrosis via mediation of the fibroblast recruitment in animal models."
+      },
+      {
+       "pmid": "40226606",
+       "quote": "An LPA1 antagonist, BMS 986020, was evaluated in a phase 2, parallel-arm, randomized, double-blind, placebo-controlled trial over 26 weeks.86 A significant reduction in the rate of decline in the FVC at the end of 26 weeks was observed. Unfortunately, adverse reactions of hepatobiliary toxicity (elevated liver enzymes) and treatment-related cholecystitis led to the early termination of the study."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "Admilparant is a second-generation LPA antagonist that was developed to avoid the serious hepatic side effects associated with the first-generation BMS-986020 [81]."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "the negative or inconclusive results reported with agents such as ziritaxestat or BMS-986020"
+      }
+     ]
+    },
+    {
+     "id": "sildenafil-with-pirfenidone",
+     "name": "Sildenafil (added to pirfenidone)",
+     "aliases": [],
+     "species": "human",
+     "species_basis": "human",
+     "drug_class": "not described in the sources",
+     "target": "Not described in the sources.",
+     "pathways": [],
+     "summary": "One 2024 review lists a phase 2 trial in which sildenafil was added to pirfenidone in patients with advanced IPF at risk of pulmonary hypertension (high blood pressure in the lungs). The addition gave no extra benefit and raised no new safety issues.",
+     "outcome": "In a 52-week phase 2 trial, adding sildenafil to pirfenidone offered no additional treatment benefit for advanced IPF patients at risk of pulmonary hypertension, and no new safety issues were noted.",
+     "status_in_sources": "No added benefit in a phase 2 trial (2024 review).",
+     "registry_search": [
+      "sildenafil"
+     ],
+     "drugs": [
+      "sildenafil"
+     ],
+     "key_genes": [],
+     "uncertainty": "Supported only by a single table entry in one review; the trial's size and numbers are not given.",
+     "evidence": [
+      {
+       "pmid": "39314887",
+       "quote": "Phase 2 52 weeks Adding sildenafil to pirfenidone offered no additional treatment benefits for advanced IPF patients with pulmonary hypertension risk, and no new safety issues were noted."
+      }
+     ]
+    },
+    {
+     "id": "bexotegrast",
+     "name": "Bexotegrast",
+     "aliases": [
+      "PLN-74809"
+     ],
+     "group": "Integrin / TGF-β activation",
+     "species_basis": "human",
+     "drug_class": "Oral, once-daily dual-selective inhibitor of αvβ6 and αvβ1 integrins",
+     "target": "Integrins αvβ6 (on lung epithelial cells) and αvβ1 (on fibroblasts), which activate latent TGF-β",
+     "pathways": [
+      "TGF-β"
+     ],
+     "summary": "TGF-β is made in an inactive form, and two integrins, αvβ6 and αvβ1, help switch it on in the scarred lung. Bexotegrast blocks both, aiming to reduce TGF-β activity locally rather than throughout the body. In the 12-week Phase 2a INTEGRIS-IPF trial it was well tolerated, and exploratory analyses showed less FVC decline than placebo. A PET imaging study showed that the drug occupies its target in the lungs in a dose-dependent way, supporting 160–320 mg doses for the larger BEACON-IPF trial.",
+     "outcome": "INTEGRIS-IPF (Phase 2a, 119 randomised, at least 12 weeks): adverse event rates similar with bexotegrast and placebo (62/89 [69.7%] vs 21/31 [67.7%]); diarrhoea most common. Exploratory FVC change to week 12 (modified ITT): −3.6 ml pooled bexotegrast vs −110.5 ml placebo, statistically significant for 80 mg and 320 mg but not 160 mg. A 2025 review reports different figures for the same trial: 15.1 ml vs 74.1 mL average decline. PET study (8 participants completed): estimated maximum αvβ6 receptor occupancy 35%, 53%, 71%, 88% and 92% after single 60, 80, 120, 240 and 320 mg doses.",
+     "status_in_sources": "Phase 2a INTEGRIS-IPF completed; 52-week BEACON-IPF planned (2024 trial paper); Phase 2b/3 BEACON-IPF ongoing (2025 PET study); 2025 review: 'Phase 3 trial ongoing (BEACON-IPF)' in its table but 'currently in phase 2' in its text, results expected as early as mid-2025; 'under Phase II clinical evaluation' (2026 TGF-β review); failed to show a favourable risk–benefit profile in the BEACON-IPF phase 2b/3 trial, and IPF development was discontinued (2026 review)",
+     "registry_search": [
+      "bexotegrast",
+      "PLN-74809"
+     ],
+     "drugs": [
+      "bexotegrast"
+     ],
+     "uncertainty": "Both primary papers were supported by Pliant Therapeutics, the drug's developer; in the PET study the sponsor was involved in study design, data analysis and manuscript preparation, and some authors are former Pliant employees. INTEGRIS-IPF was small and not powered to assess efficacy, and its FVC results were exploratory. The FVC figures given in the 2025 review do not match those in the trial paper. The sources disagree on the trial stage (Phase 2, 2b/3 or 3).",
+     "evidence": [
+      {
+       "pmid": "38843105",
+       "quote": "Bexotegrast (PLN-74809) is an oral, once-daily investigational drug in development for the treatment of IPF. Bexotegrast blocks the activation of TGF-β by preventing αvβ6 and αvβ1 binding to the arginine-glycine-aspartate sequence of latent TGF-β,"
+      },
+      {
+       "pmid": "39499805",
+       "quote": "Increased expression of integrins αvβ6 on lung epithelial cells and αvβ1 on lung fibroblasts activates latent TGF-β (10–13),"
+      },
+      {
+       "pmid": "39499805",
+       "quote": "it is proposed that dual-selective inhibition of the αvβ6/αvβ1– TGF-β axis may allow for a localized and, therefore, potentially safer approach to reducing TGF-β activation in the fibrotic lung."
+      },
+      {
+       "pmid": "38843105",
+       "quote": "Bexotegrast was well tolerated, with similar rates of TEAEs in the pooled bexotegrast and placebo groups (62/89 [69.7%] and 21/31 [67.7%], respectively). Diarrhea was the most common TEAE; most participants with diarrhea also received nintedanib."
+      },
+      {
+       "pmid": "38843105",
+       "quote": "In total, 119 participants met the eligibility criteria and were randomized"
+      },
+      {
+       "pmid": "38843105",
+       "quote": "−3.6 (SE = 21.97) for the pooled bexotegrast treatment cohort, compared with −110.5 ml (SE = 36.38) for participants in the placebo group"
+      },
+      {
+       "pmid": "38843105",
+       "quote": "Statistical significance was identified for the absolute change in FVC (in milliliters) at Week 12 for the 80-mg and 320-mg doses but not the 160-mg dose,"
+      },
+      {
+       "pmid": "40226606",
+       "quote": "the average decline in FVC for patients on the placebo was 74.1 mL vs. 15.1 ml in the PLN-74809 group,"
+      },
+      {
+       "pmid": "39499805",
+       "quote": "Estimated maximum receptor occupancy was 35%, 53%, 71%, 88%, and 92% after single 60-, 80-, 120-, 240-, and 320-mg doses of bexotegrast, respectively."
+      },
+      {
+       "pmid": "39499805",
+       "quote": "Eight participants completed the study."
+      },
+      {
+       "pmid": "39499805",
+       "quote": "Overall, this study supports the late-stage evaluation of bexotegrast at 160-mg and 320-mg doses in the ongoing Phase 2b/3 BEACON-IPF trial"
+      },
+      {
+       "pmid": "38843105",
+       "quote": "Longer term (52-wk) treatment in the BEACON-IPF trial will assess the durability of the antifibrotic effects and safety profile,"
+      },
+      {
+       "pmid": "40226606",
+       "quote": "Phase 2b trial of BG00011 was terminated early;Phase 3 trial ongoing for PLN-74809 (BEACON-IPF)"
+      },
+      {
+       "pmid": "40226606",
+       "quote": "A dual αvβ6 and αvβ1 oral inhibitor (PLN-74809 on bexotegrast) is currently in phase 2 clinical trial.80"
+      },
+      {
+       "pmid": "40226606",
+       "quote": "with results expected as early as mid-2025."
+      },
+      {
+       "pmid": "41827913",
+       "quote": "This compound is currently under Phase II clinical evaluation for IPF [115,116]."
+      },
+      {
+       "pmid": "39499805",
+       "quote": "Supported by Pliant Therapeutics, Inc., which, as study sponsor, was also involved in the study design, data analysis, and preparation of the manuscript."
+      },
+      {
+       "pmid": "39499805",
+       "quote": "Former employee of Pliant Therapeutics, Inc."
+      },
+      {
+       "pmid": "38843105",
+       "quote": "Another limitation of the present design is that it was not powered to adequately assess efficacy with relatively small patient numbers in each dose group."
+      },
+      {
+       "pmid": "38843105",
+       "quote": "Supported by Pliant Therapeutics, Inc."
+      },
+      {
+       "pmid": "41951242",
+       "quote": "the αvβ6/αvβ1 inhibitor bexotegrast (PLN-74809) failed to demonstrate a favourable risk–benefit profile in the BEACON-IPF phase 2b/3 trial, leading to discontinuation of IPF development"
+      }
+     ],
+     "species": "human",
+     "placement_note": "Listed under “Tried and failed”. ClinicalTrials.gov lists its most advanced IPF trial, NCT06097260, as terminated with the reason “DSMB recommendation”, and a 2026 review reports that it failed to show a favourable risk–benefit profile in BEACON-IPF and that IPF development was discontinued. The older sources on this card still describe the trial as planned or ongoing."
+    }
+   ]
+  },
+  {
+   "id": "lessons",
+   "title": "What the failures taught",
+   "intro": [
+    {
+     "text": "The reviews draw several lessons from these failures. Most trials have used the change in lung function (FVC) over one year as their main measure, because it tracks the risk of death and because trials powered on death are impractical; reviewers now also call for measures of how patients feel and function. Better trial design, choice of endpoints, statistics and recruitment are expected to raise the chance that late-stage trials succeed.",
+     "evidence": [
+      {
+       "pmid": "38963152",
+       "quote": "Change in FVC over 1 year has been used as a primary endpoint in most RCTs in IPF based on its correlation with increased risk of mortality [19] and the shared view that studies with mortality as an endpoint are impracticable [20]."
+      },
+      {
+       "pmid": "38963152",
+       "quote": "Patient reported outcomes (PRO), such as disease-related symptoms, provide direct assessment of how patients ‘feel’"
+      },
+      {
+       "pmid": "38963152",
+       "quote": "Advances in study design, end point selection and statistical analysis, and innovative strategies for more efficient enrolment of study participants have the potential to increase the likelihood of success of late-phase clinical trials in IPF."
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "id": "lesson-inflammation",
+     "name": "Suppressing inflammation was the wrong strategy",
+     "species": "human",
+     "species_basis": "human",
+     "summary": "IPF was long treated as a chronic inflammatory disease, but the harm seen with triple therapy in PANTHER-IPF shifted drug development. The current view is that IPF starts with repeated injury to the lung lining that recruits scar-promoting macrophages and activates fibroblasts, so development turned to antifibrotic drugs aimed at growth factors such as TGF-β. Guidelines now generally advise against immunosuppressants and steroids in IPF. One 2026 commentary nonetheless speculates that survival signals with nerandomilast in non-IPF fibrosis may suggest some role for anti-inflammatory effects.",
+     "evidence": [
+      {
+       "pmid": "40226606",
+       "quote": "IPF has long been considered a chronic inflammatory condition."
+      },
+      {
+       "pmid": "40226606",
+       "quote": "The current concept is that IPF is a complex disease that begins with repeated epithelial injuries that lead to the recruitment of pro-fibrotic macrophages and activation of (myo)fibroblasts."
+      },
+      {
+       "pmid": "40226606",
+       "quote": "The failure of the PANTHER trial marked a significant shift in developing therapies for IPF."
+      },
+      {
+       "pmid": "40226606",
+       "quote": "Hence, there is significant interest in developing anti-fibrotic, rather than anti-inflammatory, therapeutics targeting growth factors such as transforming growth factor-β (TGF-β)."
+      },
+      {
+       "pmid": "39314887",
+       "quote": "However, current guidelines generally recommend against their use in IPF, except in specific situations, such as managing acute exacerbations."
+      },
+      {
+       "pmid": "41560330",
+       "quote": "Although the trial did not achieve composite secondary endpoints, positive signals on risk reduction of death in Fibroneer-ILD, but not in Fibroneer-IPF trial with higher dose (18 mg bid) nerandomilast, may suggest a role for anti-inflammatory modulation of the drug."
+      }
+     ]
+    },
+    {
+     "id": "lesson-small-trials",
+     "name": "Small early trials can overstate benefit",
+     "species": "human",
+     "species_basis": "human",
+     "summary": "Several drugs that looked good in phase 2 failed in phase 3. The reviews blame small and short phase 2 trials, effects driven by a few outlying patients, and the way missing data were handled, and recommend checking data patient by patient, running analyses that exclude outliers, and powering phase 3 trials on cautious effect estimates. A short-term FVC benefit with ziritaxestat at three months did not hold up over 12 months. A 2015 review adds that early stopping after interim analyses has sometimes undermined trials.",
+     "evidence": [
+      {
+       "pmid": "38963152",
+       "quote": "The small sample size and relatively short duration in the phase II trial may have contributed to the failure to reproduce positive results in phase III."
+      },
+      {
+       "pmid": "38963152",
+       "quote": "importance of analyzing data at patient level and routinely performing sensitivity analyses that exclude outliers"
+      },
+      {
+       "pmid": "38963152",
+       "quote": "Handling of missing data in small early phase trials can disproportionately influence estimates of effect size. Phase III studies should be powered using conservative estimates of effect size to ensure that smaller magnitudes of benefit are not overlooked in phase III trials."
+      },
+      {
+       "pmid": "38963152",
+       "quote": "as shown by the GLPG1690 (ziritaxestat) trials where the favorable effect on three-month FVC change observed in the phase II trial [8] was not confirmed in the 12-month phase III trial [10]."
+      },
+      {
+       "pmid": "26557253",
+       "quote": "First, it seems that interim analyses have sometimes broken study liability."
+      }
+     ]
+    },
+    {
+     "id": "lesson-background-therapy",
+     "name": "New drugs must be tested alongside existing ones",
+     "species": "human",
+     "species_basis": "human",
+     "summary": "Most patients now take pirfenidone or nintedanib, and interactions with these background drugs can sink a trial. A two-way interaction between ziritaxestat and nintedanib, found only after phase 3 began, likely contributed to that drug's failure; pirfenidone halves blood levels of nerandomilast, so only the higher dose worked in patients taking it. Reviewers recommend allowing background therapy in phase 2 trials, note that excluding it slows recruitment, and warn that variable background therapy makes treatment effects harder to isolate.",
+     "evidence": [
+      {
+       "pmid": "38963152",
+       "quote": "Furthermore, a bi-directional drug-drug interaction between ziritaxestat and nintedanib that was only identified after the initiation of the ISABELA trials was likely an important contributor to the failure of the studies. Phase II trials should allow background antifibrotic therapy in order not to miss potential pharmacogenomic interactions."
+      },
+      {
+       "pmid": "38963152",
+       "quote": "Excluding patients taking background antifibrotic therapy appreciably slows phase III trial recruitment."
+      },
+      {
+       "pmid": "43062734",
+       "quote": "Both doses of nerandomilast were effective at reducing FVC decline in patients taking nintedanib or no background therapy, but only the 18 mg bid dose was effective in patients taking pirfenidone, due to a drug–drug interaction that reduced blood levels of nerandomilast by about 50% [14]."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "Furthermore, variability in background therapies may further confound the interpretation of both investigational and approved interventions, limiting the ability to isolate treatment-specific effects."
+      }
+     ]
+    },
+    {
+     "id": "lesson-preclinical-single-targets",
+     "name": "Animal results and single targets can mislead",
+     "species": "human",
+     "species_basis": "mixed_species",
+     "summary": "N-acetylcysteine showed antifibrotic effects in many animal studies yet failed in a placebo-controlled trial, so a 2015 review warns that preclinical data must be viewed with caution; no current animal model properly mimics the varied scarring in human IPF. A 2026 review argues that many failures, such as ziritaxestat and BMS-986020, may reflect not poor target choice but the limits of blocking one pathway in a highly interconnected, redundant scarring network, and favours combination treatment and selecting patients by biomarkers.",
+     "evidence": [
+      {
+       "pmid": "26557253",
+       "quote": "Second, the applicability of preclinical data on IPF drugs must be viewed with caution due to at the high number of the studies claiming evidence on the efficacy for NAC as an antifibrotic agent whereas the endpoints of clinical placebo-controlled study were negative."
+      },
+      {
+       "pmid": "26557253",
+       "quote": "none of the current animal models properly mimic the heterogeneous process of fibrosis in IPF"
+      },
+      {
+       "pmid": "42351721",
+       "quote": "These findings suggest that clinical failure in IPF may not necessarily reflect inadequate target selection or insufficient pharmacological potency, but rather the intrinsic limitations of attempting to modulate isolated pathways within a highly interconnected fibrotic network."
+      },
+      {
+       "pmid": "42351721",
+       "quote": "Future progress in IPF therapy will likely require a shift toward integrated strategies, including combination regimens, biomarker-driven patient stratification, and adaptive clinical trial designs."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "26557253",
+  "38843105",
+  "38963152",
+  "39314887",
+  "40226606",
+  "41560330",
+  "42351721",
+  "43062734",
+  "39499805",
+  "41827913",
+  "41951242"
+ ]
+}

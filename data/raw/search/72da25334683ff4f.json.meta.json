@@ -1,0 +1,12 @@
+{
+  "path": "data/raw/search/72da25334683ff4f.json",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%22idiopathic+pulmonary+fibrosis%22+single-cell+atlas+aberrant+basaloid+OPEN_ACCESS%3Ay%29+AND+OPEN_ACCESS%3Ay+AND+IN_EPMC%3Ay+AND+SRC%3AMED&format=json&resultType=lite&pageSize=12",
+  "sha256": "3cbe7dce588f39a9fd60d2f375afc64504ffec6ed53e1445eed15534bb29fafe",
+  "fetched_at": "2026-11-27T11:26:30+00:00",
+  "status": 200,
+  "content_type": "application/json;charset=UTF-8",
+  "capture_method": "api",
+  "captured_on": null,
+  "label": null,
+  "note": null
+}

@@ -1,0 +1,12 @@
+{
+  "path": "data/raw/search/ctgov-ba2fe3f886b51bef.json",
+  "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=idiopathic+pulmonary+fibrosis&query.intr=pirfenidone&pageSize=100&format=json&fields=NCTId%2CBriefTitle%2COverallStatus%2CWhyStopped%2CPhase%2CStudyType%2CEnrollmentCount%2CStartDate%2CPrimaryCompletionDate%2CLeadSponsorName%2CHasResults%2CCondition%2CInterventionName%2CLastUpdatePostDate",
+  "sha256": "cfcc434d775bd129d5c070ba6c493b670a1d86fd4312157ffbd63f8ff2463320",
+  "fetched_at": "2026-11-27T12:23:24+00:00",
+  "status": 200,
+  "content_type": "application/json",
+  "capture_method": "api",
+  "captured_on": null,
+  "label": null,
+  "note": null
+}

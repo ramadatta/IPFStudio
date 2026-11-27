@@ -1,0 +1,89 @@
+{
+  "pmid": "42897617",
+  "pmcid": "PMC13681763",
+  "doi": "10.1186/s12931-026-03836-7",
+  "title": "Single\u2011cell and spatial transcriptomics in chronic lung disease: cellular heterogeneity and molecular mechanisms in IPF and COPD.",
+  "first_author": "Huang X",
+  "author_string": "Huang X, Qu F, Luo Q, Li Y.",
+  "journal": "Respir Res",
+  "year": 2026,
+  "is_open_access": true,
+  "license": "cc by",
+  "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+  ],
+  "retracted": false,
+  "grants": [
+    {
+      "agency": "National Key R&D Program of China",
+      "grantId": "2022YFF1202101",
+      "orderIn": 0
+    },
+    {
+      "agency": "Self-supporting Program of Guangzhou National Laboratory",
+      "grantId": "No. SRPG22007",
+      "orderIn": 0
+    },
+    {
+      "agency": "Young Scientists Program of Guangzhou Laboratory",
+      "grantId": "QNPG23-01",
+      "orderIn": 0
+    },
+    {
+      "agency": "National Natural Science Foundation of China",
+      "grantId": "82400622",
+      "orderIn": 0
+    },
+    {
+      "agency": "Major Project of Guangzhou National Laboratory",
+      "grantId": "GZNL2025C01013",
+      "orderIn": 0
+    },
+    {
+      "agency": "Basic and Applied Basic Research Foundation of Guangdong Province",
+      "grantId": "2025A1515011597",
+      "orderIn": 0
+    }
+  ],
+  "source_access": "full_text_oa",
+  "metadata": {
+    "path": "data/raw/papers/42897617/epmc_core.json",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A42897617+AND+SRC%3AMED&format=json&resultType=core",
+    "sha256": "de579998a628795a42c3532b79bb55012d3f75635a96e0d27025d95346759837",
+    "fetched_at": "2026-11-27T11:29:41+00:00",
+    "status": 200,
+    "content_type": "application/json;charset=UTF-8",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "fulltext": {
+    "path": "data/raw/papers/42897617/fulltext.xml",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13681763/fullTextXML",
+    "sha256": "f9870106442cf8100c0f085c8358a76ce75bc33fe7bb179f7964cb810b9217c8",
+    "fetched_at": "2026-11-27T11:30:07+00:00",
+    "status": 200,
+    "content_type": "application/xml",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "ncbi_summary": {
+    "path": "data/raw/papers/42897617/ncbi_esummary.json",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?tool=ipfstudio&db=pubmed&id=42897617&retmode=json",
+    "sha256": "a51e5740fa3b51339274a314bbb28ab4c785b73946d1baafd580943d221f0615",
+    "fetched_at": "2026-11-27T11:30:07+00:00",
+    "status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "ncbi_doi": "10.1186/s12931-026-03836-7",
+  "warnings": []
+}

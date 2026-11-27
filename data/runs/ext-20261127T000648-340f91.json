@@ -1,0 +1,300 @@
+{
+  "run_id": "ext-20261127T000648-340f91",
+  "stage": "extract",
+  "complete": true,
+  "model": {
+    "provider": "blablador",
+    "id": "15 - DeepSeek-V4.1-Flash on JUWELS Booster",
+    "family": "deepseek"
+  },
+  "model_options": {
+    "chat_template_kwargs": {
+      "thinking": false
+    }
+  },
+  "startup": {
+    "catalog_log": "data/runs/catalog-blablador-20261127T000648.json",
+    "n_models": 75
+  },
+  "served_models": [
+    "15 - DeepSeek-V4.1-Flash on JUWELS Booster"
+  ],
+  "prompt_sha256": "1d223c64680e3ce375d3f8f853388bdf4c4c3c7b4148706fc2b6bb1f9d13fbed",
+  "source_keys": [
+    "pmid:34666752"
+  ],
+  "sources_done": [
+    "pmid:34666752"
+  ],
+  "parse_metrics": {
+    "calls": 12,
+    "calls_with_any_parse_or_schema_failure": 1,
+    "calls_failed_after_retries": 0,
+    "parse_failures": 1,
+    "schema_failures": 0,
+    "refusals": 0,
+    "refusal_texts": 0,
+    "other_errors": 0,
+    "attempts": 13,
+    "cache_hits": 4,
+    "rate_limit_waits": 0,
+    "waited_seconds": 0.0,
+    "parse_failure_rate": 0.0833,
+    "final_parse_failure_rate": 0.0
+  },
+  "calls": [
+    {
+      "source": "pmid-34666752",
+      "source_key": "pmid:34666752",
+      "chunk_id": "funding_coi",
+      "task": "provenance",
+      "served_model": "15 - DeepSeek-V4.1-Flash on JUWELS Booster",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 1,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 0
+      },
+      "input_tokens": 710,
+      "output_tokens": 170
+    },
+    {
+      "source": "pmid-34666752",
+      "source_key": "pmid:34666752",
+      "chunk_id": "abstract/1",
+      "task": "claims",
+      "served_model": "15 - DeepSeek-V4.1-Flash on JUWELS Booster",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 1,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 0
+      },
+      "input_tokens": 2078,
+      "output_tokens": 1201,
+      "n_claims": 1,
+      "n_aliases": 0
+    },
+    {
+      "source": "pmid-34666752",
+      "source_key": "pmid:34666752",
+      "chunk_id": "introduction/1",
+      "task": "aliases",
+      "served_model": "15 - DeepSeek-V4.1-Flash on JUWELS Booster",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 1,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 0
+      },
+      "input_tokens": 1360,
+      "output_tokens": 9,
+      "n_claims": 0,
+      "n_aliases": 0
+    },
+    {
+      "source": "pmid-34666752",
+      "source_key": "pmid:34666752",
+      "chunk_id": "methods/1",
+      "task": "aliases",
+      "served_model": "15 - DeepSeek-V4.1-Flash on JUWELS Booster",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 1,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 0
+      },
+      "input_tokens": 1247,
+      "output_tokens": 9,
+      "n_claims": 0,
+      "n_aliases": 0
+    },
+    {
+      "source": "pmid-34666752",
+      "source_key": "pmid:34666752",
+      "chunk_id": "results/1",
+      "task": "claims",
+      "served_model": "15 - DeepSeek-V4.1-Flash on JUWELS Booster",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 0
+      },
+      "input_tokens": 2712,
+      "output_tokens": 4002,
+      "n_claims": 16,
+      "n_aliases": 4
+    },
+    {
+      "source": "pmid-34666752",
+      "source_key": "pmid:34666752",
+      "chunk_id": "results/2",
+      "task": "claims",
+      "served_model": "15 - DeepSeek-V4.1-Flash on JUWELS Booster",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 0
+      },
+      "input_tokens": 2592,
+      "output_tokens": 4083,
+      "n_claims": 16,
+      "n_aliases": 3
+    },
+    {
+      "source": "pmid-34666752",
+      "source_key": "pmid:34666752",
+      "chunk_id": "results/3",
+      "task": "claims",
+      "served_model": "15 - DeepSeek-V4.1-Flash on JUWELS Booster",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 0
+      },
+      "input_tokens": 2531,
+      "output_tokens": 3946,
+      "n_claims": 18,
+      "n_aliases": 0
+    },
+    {
+      "source": "pmid-34666752",
+      "source_key": "pmid:34666752",
+      "chunk_id": "figure_legends/1",
+      "task": "claims",
+      "served_model": "15 - DeepSeek-V4.1-Flash on JUWELS Booster",
+      "stats": {
+        "attempts": 2,
+        "parse_failures": 1,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 0
+      },
+      "input_tokens": 5444,
+      "output_tokens": 7914,
+      "n_claims": 25,
+      "n_aliases": 12
+    },
+    {
+      "source": "pmid-34666752",
+      "source_key": "pmid:34666752",
+      "chunk_id": "figure_legends/2",
+      "task": "claims",
+      "served_model": "15 - DeepSeek-V4.1-Flash on JUWELS Booster",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 0
+      },
+      "input_tokens": 2706,
+      "output_tokens": 2349,
+      "n_claims": 7,
+      "n_aliases": 3
+    },
+    {
+      "source": "pmid-34666752",
+      "source_key": "pmid:34666752",
+      "chunk_id": "tables/1",
+      "task": "claims",
+      "served_model": "15 - DeepSeek-V4.1-Flash on JUWELS Booster",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 0
+      },
+      "input_tokens": 2234,
+      "output_tokens": 3303,
+      "n_claims": 16,
+      "n_aliases": 0
+    },
+    {
+      "source": "pmid-34666752",
+      "source_key": "pmid:34666752",
+      "chunk_id": "discussion/1",
+      "task": "aliases",
+      "served_model": "15 - DeepSeek-V4.1-Flash on JUWELS Booster",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 0
+      },
+      "input_tokens": 1597,
+      "output_tokens": 9,
+      "n_claims": 0,
+      "n_aliases": 0
+    },
+    {
+      "source": "pmid-34666752",
+      "source_key": "pmid:34666752",
+      "chunk_id": "discussion/2",
+      "task": "aliases",
+      "served_model": "15 - DeepSeek-V4.1-Flash on JUWELS Booster",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 0
+      },
+      "input_tokens": 1051,
+      "output_tokens": 9,
+      "n_claims": 0,
+      "n_aliases": 0
+    }
+  ],
+  "n_records": 99,
+  "n_aliases": 19,
+  "n_rejects": 56
+}

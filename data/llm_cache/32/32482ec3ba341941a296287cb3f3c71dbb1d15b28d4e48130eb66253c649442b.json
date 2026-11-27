@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T01:46:44"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"supported\",\n  \"quotes\": [\n    \"PLN-74809, but not 3G9, was also able to block integrin-mediated adhesion to LAP by HLFs isolated from normal or fibrotic lung tissue, with IC50 values of 15.7 nM and 23.5 nM, respectively (Fig. 3D, E).\",\n    \"Dual αvβ6/αvβ1 inhibitor PLN-74809 was tested alongside specific inhibitors ... to confirm ... adhesion to LAP.\",\n    \"primary human lung fibroblast (HLF; n = 3 individual healthy donors and n = 4 donors with IPF) adhesion to LAP.\"\n  ],\n  \"location\": \"results/2\",\n  \"species_in_source\": \"in_vitro_human\",\n  \"direction_in_source\": \"down\",\n  \"is_own_data\": true,\n  \"reason\": \"The document reports that PLN-74809 directly inhibited adhesion of IPF-derived human lung fibroblasts to TGF-β latency-associated peptide in an in vitro assay.\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 592,
+   "prompt_tokens": 6601,
+   "total_tokens": 7193,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 1322
+ }
+}

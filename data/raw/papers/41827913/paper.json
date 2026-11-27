@@ -1,0 +1,64 @@
+{
+  "pmid": "41827913",
+  "pmcid": "PMC12985053",
+  "doi": "10.3390/cells15050480",
+  "title": "TGF-\u03b2 Signaling as a Pathological Continuum Linking Idiopathic Pulmonary Fibrosis and Lung Cancer.",
+  "first_author": "Huang KL",
+  "author_string": "Huang KL, Wang LK, Tsai FM.",
+  "journal": "Cells",
+  "year": 2026,
+  "is_open_access": true,
+  "license": "cc by",
+  "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+  ],
+  "retracted": false,
+  "grants": [
+    {
+      "agency": "Taipei Tzu Chi Hospital",
+      "grantId": "TCRD-TPE-113-20(3/3)",
+      "orderIn": 0
+    }
+  ],
+  "source_access": "full_text_oa",
+  "metadata": {
+    "path": "data/raw/papers/41827913/epmc_core.json",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A41827913+AND+SRC%3AMED&format=json&resultType=core",
+    "sha256": "263cf568652f2ed682c2655bc98890cd84a64f8eb73587a77e123548aa3e758d",
+    "fetched_at": "2026-11-27T11:51:12+00:00",
+    "status": 200,
+    "content_type": "application/json;charset=UTF-8",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "fulltext": {
+    "path": "data/raw/papers/41827913/fulltext.xml",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12985053/fullTextXML",
+    "sha256": "3d470f9a109ecd2d3911690108c803fa9a790b15e4405b654d1d658dfcd90e5f",
+    "fetched_at": "2026-11-27T11:52:01+00:00",
+    "status": 200,
+    "content_type": "application/xml",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "ncbi_summary": {
+    "path": "data/raw/papers/41827913/ncbi_esummary.json",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?tool=ipfstudio&db=pubmed&id=41827913&retmode=json",
+    "sha256": "152f908fa8b1cd3ce13560dcc9ff3d9b49c3da1c7529b402fd9ed2b2cb7e0b2a",
+    "fetched_at": "2026-11-27T11:52:01+00:00",
+    "status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "ncbi_doi": "10.3390/cells15050480",
+  "warnings": []
+}

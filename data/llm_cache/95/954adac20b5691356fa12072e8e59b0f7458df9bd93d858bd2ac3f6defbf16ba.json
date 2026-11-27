@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T01:41:04"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"supported\",\n  \"quotes\": [\n    \"PLN-74809 inhibited αvβ6- and αvβ1-induced TGF-β activation with IC50 values of 29.8 nM and 19.2 nM, respectively.\",\n    \"Potency and selectivity of small-molecule αv integrin inhibitors for blocking latent TGF-β activation by αvβ6 and αvβ1 was also evaluated in co-culture assays combining integrin αvβ6- or αvβ1-expressing cells with a TGF-β-sensitive reporter cell line (Table 1).\"\n  ],\n  \"location\": \"results/1\",\n  \"species_in_source\": \"human\",\n  \"direction_in_source\": \"down\",\n  \"is_own_data\": true,\n  \"reason\": \"The document directly reports that PLN-74809 inhibits αvβ6-induced TGF-β activation with an IC50 of 29.8 nM in co-culture assays, matching the claim.\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 598,
+   "prompt_tokens": 7517,
+   "total_tokens": 8115,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 1383
+ }
+}

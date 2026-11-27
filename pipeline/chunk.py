@@ -6,7 +6,7 @@ unknown. Chunks follow the paper's own structure, not character counts:
     abstract | introduction | methods | results | discussion | figure_legends | tables |
     funding_coi | press_release | other
 
-A section larger than the budget (IPF_CHUNK_CHARS, default 20000) splits at its
+A section larger than the budget (IPF_CHUNK_CHARS, default 5000) splits at its
 subsections, then at paragraph boundaries. It never splits mid-paragraph. Each chunk
 keeps labelled parts (a figure, a subsection, a paragraph), so a quote can be traced
 to e.g. "figure_legends/1#Fig. 1" or "results/2#Effect of dual inhibition".
@@ -26,7 +26,7 @@ from dataclasses import dataclass, field
 from pipeline.retrieve import ROOT, load_paper
 from pipeline.text import _itertext, html_to_text, normalise
 
-DEFAULT_BUDGET = 20000
+DEFAULT_BUDGET = 5000
 
 CLAIM_KINDS = {"abstract", "results", "figure_legends", "tables", "press_release"}
 ALIAS_ONLY_KINDS = {"introduction", "methods", "discussion", "other"}

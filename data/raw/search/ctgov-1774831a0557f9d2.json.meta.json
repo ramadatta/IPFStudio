@@ -1,0 +1,12 @@
+{
+  "path": "data/raw/search/ctgov-1774831a0557f9d2.json",
+  "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=idiopathic+pulmonary+fibrosis&query.intr=sildenafil&pageSize=100&format=json&fields=NCTId%2CBriefTitle%2COverallStatus%2CWhyStopped%2CPhase%2CStudyType%2CEnrollmentCount%2CStartDate%2CPrimaryCompletionDate%2CLeadSponsorName%2CHasResults%2CCondition%2CInterventionName%2CLastUpdatePostDate",
+  "sha256": "cf1d9d3d48fbe14a8f128bfac3724166826a40e02bd1124ab8834773a4a5a854",
+  "fetched_at": "2026-11-27T12:30:51+00:00",
+  "status": 200,
+  "content_type": "application/json",
+  "capture_method": "api",
+  "captured_on": null,
+  "label": null,
+  "note": null
+}

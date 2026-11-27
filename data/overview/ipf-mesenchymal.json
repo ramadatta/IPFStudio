@@ -1,0 +1,259 @@
+{
+  "topic": "ipf-mesenchymal",
+  "title": "Fibroblasts and mesenchymal cells in IPF",
+  "intro": [
+    {
+      "text": "Collagen-making cells keep the lung's architecture in shape, and in pulmonary fibrosis they also drive scarring. Single-cell studies show that the lung's mesenchymal compartment is much more varied than the classic split into 'fibroblasts' and 'myofibroblasts' suggests. In IPF, fibroblast activation follows a regional pattern, and no single conventional marker captures it.",
+      "evidence": [
+        {"pmid": "32317643", "quote": "Collagen-producing cells maintain the complex architecture of the lung and drive pathologic scarring in pulmonary fibrosis."},
+        {"pmid": "42897617", "quote": "Fibroblasts are central effectors of tissue remodeling in IPF, but single-cell studies have shown that the mesenchymal compartment is far more heterogeneous than suggested by traditional histologic definitions of"},
+        {"pmid": "42897617", "quote": "These findings indicate that fibroblast activation in IPF is regionally patterned and cannot be captured by any single conventional marker."}
+      ]
+    },
+    {
+      "text": "Each atlas named its fibroblast populations in its own way, so this page keeps every paper's own label and does not merge populations that the papers themselves do not equate. All the human atlases here studied lungs removed at transplant, which reflect end-stage disease and not early IPF. The authors also warn that cell proportions from dissociated tissue are estimates, and that it is hard to tell a passing cell state from a distinct population.",
+      "evidence": [
+        {"pmid": "32832599", "quote": "Naturally, these tissues represent the end stage of the disease and not early stages."},
+        {"pmid": "32832598", "quote": "PF samples were collected from lungs at the time of organ transplantation, reflecting advanced disease; whether similar changes in cell types present and gene expression programs would be found at early disease stages is not known."},
+        {"pmid": "32832599", "quote": "we believe that the changes in cellular proportions reported by us need to be taken as estimates and not as accurate numeric estimations."},
+        {"pmid": "32832599", "quote": "Another important limitation is again common to studies similar to ours, which is the difficulty in distinguishing transient cellular states from distinct populations."}
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mesenchymal",
+      "title": "Fibroblasts and mesenchymal cells",
+      "intro": [
+        {
+          "text": "Fibrotic lungs contain more fibroblasts overall, including a clear expansion of cells carrying the pan-fibroblast marker LUM. On top of this general rise, particular fibroblast subtypes expand in separate parts of the lung: airway-lining myofibroblasts, subpleural HAS1-high cells, and lipofibroblast-like cells spread through the interstitium. One study describes this as a global disturbance of fibroblasts combined with the growth of specific disease-associated subtypes. Smooth muscle cells and pericytes, by contrast, make little collagen.",
+          "evidence": [
+            {"pmid": "32832598", "quote": "While the overall proportion of fibroblasts was higher in PF lungs compared to controls as anticipated (table S4), there was also a specific enrichment in fibrotic lungs of ACTA2+ myofibroblasts, a PLIN2+ lipofibroblast-like group, and a previously undescribed HAS1hi fibroblast population (fig. S18 and table S4)."},
+            {"pmid": "32832598", "quote": "As anticipated, there was notable expansion of LUM+ cells (a pan-fibroblast marker) in PF lungs compared to control (Fig. 6, D to F)."},
+            {"pmid": "32832598", "quote": "Together, these data suggest that a global dysregulation of fibroblasts occurs in PF along with the expansion of specific pathogenic subtypes in spatially distinct niches driving pathologic ECM deposition and expansion (Fig. 6L)."},
+            {"pmid": "32317643", "quote": "Our results confirm that smooth muscle cells and pericytes express low levels of collagen in both mice and humans"}
+          ]
+        },
+        {
+          "text": "The classic myofibroblast marker, alpha-smooth muscle actin (gene ACTA2), does not reliably pick out the fibroblasts that drive disease. It is expressed most strongly by smooth muscle cells and pericytes, and single-cell work points to CTHRC1 as a more specific marker of disease-associated, scar-forming fibroblasts.",
+          "evidence": [
+            {"pmid": "32317643", "quote": "Taken together with our scRNA-seq data showing the higher ACTA2 expression in smooth muscle cells and pericytes, these data suggest that α-SMA is not a specific marker of pathologic fibroblasts producing the highest levels of ECM."},
+            {"pmid": "42897617", "quote": "Accordingly, ACTA2, although widely used to define myofibroblasts, does not reliably distinguish pathological fibrosis-associated fibroblasts from other activated stromal cells [40, 74–76]. Single-cell analyses instead identify CTHRC1 as a relatively more specific marker of disease-associated profibrotic fibroblasts [40, 41]."}
+          ]
+        }
+      ],
+      "items": [
+        {
+          "id": "alveolar-fibroblast",
+          "name": "Alveolar fibroblasts",
+          "species": "human",
+          "summary": "A fibroblast population of the healthy lung, marked by NPNT and CES1 and expressing PDGFRA. It was found in a small human atlas and again when larger datasets of normal and IPF lungs were reanalysed.",
+          "changes_in_ipf": "In the human atlas, this cluster was made up mostly of cells from normal lungs. The texts give no human measurement of where these cells sit or what they become in IPF.",
+          "markers": ["NPNT", "CES1", "PDGFRA"],
+          "atlas_labels": [{"pmid": "32317643", "label": "alveolar fibroblasts"}],
+          "uncertainty": "A review proposes that disease fibroblast states arise from resident alveolar fibroblasts. The trajectory work it cites for this idea comes from a mouse fibrosis study, so the human data here do not establish it.",
+          "evidence": [
+            {"pmid": "32317643", "quote": "Cluster 1, which was enriched with cells from normal lungs, expressed alveolar fibroblast markers such as NPNT and CES1 (Fig. 5e, Supplementary Fig. 5b)."},
+            {"pmid": "32317643", "quote": "Clusters 1, 3, 4 expressed PDGFRA, and clusters 0, 2, 6 expressed PDGFRB (Fig. 5e)."},
+            {"pmid": "32317643", "quote": "After focusing on COL1A1+ cells, we found similar heterogeneous populations including RGS5+ CSPG4+ pericytes, MYH11+ MYL9+ smooth muscle cells, NPNT+ CES1+ alveolar fibroblasts, and PI16+ DCN+ adventitial fibroblasts (Supplementary Fig. 6a, b)."},
+            {"pmid": "42897617", "quote": "In a murine fibrosis study, Tsukui et al. mapped collagen-producing mesenchymal cells and identified a distinct Cthrc1 + fibroblast population in alveolar regions with high ECM-producing activity [40]."},
+            {"pmid": "42897617", "quote": "Trajectory analyses further suggest that these pathological states arise from resident alveolar fibroblasts, consistent with a transition from a homeostatic mesenchymal compartment to fibrosis-driving cell states [40]."}
+          ]
+        },
+        {
+          "id": "adventitial-fibroblast",
+          "name": "Adventitial fibroblasts",
+          "species": "human",
+          "summary": "A fibroblast population marked by PI16 and DCN and expressing PDGFRA. It was found in the human collagen-producing cell atlas and again in a larger reanalysed dataset of normal and IPF lungs.",
+          "changes_in_ipf": "The human texts do not describe a specific change in this population in IPF.",
+          "markers": ["PI16", "DCN", "PDGFRA"],
+          "atlas_labels": [{"pmid": "32317643", "label": "adventitial fibroblasts"}],
+          "evidence": [
+            {"pmid": "32317643", "quote": "Cluster 4 expressed the markers of adventitial fibroblasts such as PI16 and DCN (Fig. 5e)."},
+            {"pmid": "32317643", "quote": "Clusters 1, 3, 4 expressed PDGFRA, and clusters 0, 2, 6 expressed PDGFRB (Fig. 5e)."},
+            {"pmid": "32317643", "quote": "After focusing on COL1A1+ cells, we found similar heterogeneous populations including RGS5+ CSPG4+ pericytes, MYH11+ MYL9+ smooth muscle cells, NPNT+ CES1+ alveolar fibroblasts, and PI16+ DCN+ adventitial fibroblasts (Supplementary Fig. 6a, b)."}
+          ]
+        },
+        {
+          "id": "cthrc1-fibroblast",
+          "name": "CTHRC1+ pathologic fibroblasts",
+          "species": "human",
+          "summary": "The collagen-producing cells with the highest COL1A1 expression. They are marked by CTHRC1 and also make other scar-matrix genes such as COL3A1, TNC and POSTN. Their CTHRC1 level tracks their collagen level, while ACTA2 tracks collagen poorly.",
+          "changes_in_ipf": "Largely restricted to fibrotic lungs, in both IPF and scleroderma. Seen in the authors' own samples and in reanalysed larger IPF datasets. In IPF tissue, CTHRC1 RNA and protein are highest inside fibroblastic foci, the active sites of collagen production. These foci are also alpha-SMA positive, but alpha-SMA-positive cells are also found outside the foci.",
+          "markers": ["CTHRC1", "COL1A1", "COL3A1", "TNC", "POSTN"],
+          "atlas_labels": [
+            {"pmid": "32317643", "label": "CTHRC1+ pathologic fibroblasts"},
+            {"pmid": "42897617", "label": "CTHRC1 + fibroblasts"}
+          ],
+          "naming_note": "None of the texts equates this population with Habermann's 'ACTA2+ myofibroblasts' or Adams' 'IPF myofibroblasts'. The review notes that one CTHRC1+ subset has been described as a WNT5A+ CTHRC1+ myofibroblast population, so the boundary between 'pathologic fibroblast' and 'myofibroblast' labels is not settled.",
+          "uncertainty": "The review describes CTHRC1+ pathological fibroblast states as heterogeneous, not a single population. Where these cells come from in the human lung is not shown by these texts.",
+          "evidence": [
+            {"pmid": "32317643", "quote": "Cluster 3 showed the highest COL1A1 expression and was enriched with cells from fibrosis patients (Fig. 5c, f, Supplementary Fig. 5b). As seen in mice, CTHRC1 expression correlated with COL1A1 expression and was largely restricted to cells from fibrotic lungs, and ACTA2 expression was poorly correlated with COL1A1 (Fig. 5f)."},
+            {"pmid": "32317643", "quote": "As we found in mice, CTHRC1+ cells also expressed other ECM genes such as TNC, POSTN, and COL3A1 (Fig. 5g)."},
+            {"pmid": "32317643", "quote": "A fraction of cells, which were mainly from IPF lungs, highly expressed CTHRC1 and other ECM-related genes such as COL1A1, COL3A1, TNC, and POSTN (Supplementary Fig. 6c)."},
+            {"pmid": "32317643", "quote": "The highest CTHRC1 RNA and protein expression was observed within fibroblastic foci, which are known as active sites of collagen production and leading edges of fibrogenesis (Fig. 6a)26,27."},
+            {"pmid": "32317643", "quote": "Although fibroblastic foci populated with CTHRC1+ pathologic fibroblasts were also positive for α-SMA, α-SMA+ cells were also evident outside fibroblastic foci (Fig. 6b)."},
+            {"pmid": "32317643", "quote": "In humans with pulmonary fibrosis we and others have analyzed, CTHRC1+ fibroblasts emerged in pulmonary fibrosis associated with IPF and scleroderma, suggesting that there might be common mechanisms of fibrosis associated with CTHRC1+ fibroblasts in both diseases."},
+            {"pmid": "42897617", "quote": "More recent integrated single-cell and spatial analyses further suggest that CTHRC1 + pathological fibroblast states are heterogeneous, including a WNT5A + CTHRC1 + myofibroblast population enriched in IPF and positioned near the terminal end of a pathological fibroblast differentiation trajectory [77]."}
+          ]
+        },
+        {
+          "id": "acta2-myofibroblast-habermann",
+          "name": "ACTA2+ myofibroblasts (subepithelial)",
+          "species": "human",
+          "summary": "Myofibroblasts that carry alpha-smooth muscle actin together with the pan-fibroblast marker LUM and make COL1A1. Activated myofibroblasts produce large amounts of collagen and other matrix.",
+          "changes_in_ipf": "Specifically enriched in lungs with pulmonary fibrosis. They sit beneath the epithelium around large airways and in areas of cystic remodelling, and are rarely found around airways in control lungs.",
+          "markers": ["ACTA2", "LUM", "COL1A1"],
+          "atlas_labels": [
+            {"pmid": "32832598", "label": "ACTA2+ myofibroblasts"},
+            {"pmid": "42897617", "label": "ACTA2 + Myofibroblasts"}
+          ],
+          "naming_note": "Adams also uses the label 'myofibroblasts', but defines it by a muscle-like gene programme that includes ACTA2-negative cells in control lungs. Neither paper equates its myofibroblasts with the other's, so they are listed separately here.",
+          "uncertainty": "The authors note that fibroblast groups other than myofibroblasts may also contribute significantly to scar matrix. The study cannot assess how stable these phenotypes are over time.",
+          "evidence": [
+            {"pmid": "32832598", "quote": "While the overall proportion of fibroblasts was higher in PF lungs compared to controls as anticipated (table S4), there was also a specific enrichment in fibrotic lungs of ACTA2+ myofibroblasts, a PLIN2+ lipofibroblast-like group, and a previously undescribed HAS1hi fibroblast population (fig. S18 and table S4)."},
+            {"pmid": "32832598", "quote": "α–Smooth muscle actin (αSMA)+/LUM+ myofibroblasts were found coexpressing COL1A1 in subepithelial regions around large airways (Fig. 6, D and E) in PF and rarely around airways in control lungs (Fig. 6F)."},
+            {"pmid": "32832598", "quote": "These data suggest that while activated myofibroblasts produce high levels of collagen and other ECM components, other transcriptionally distinct fibroblast groups may also play a significant role. These distinct fibroblast subtypes localize to distinct regions of the lung; myofibroblasts in subepithelial regions around airways and areas of cystic remodeling"},
+            {"pmid": "32832598", "quote": "The stability of these distinct phenotypes over time in vivo cannot be assessed by this study"}
+          ]
+        },
+        {
+          "id": "myofibroblast-adams",
+          "name": "Myofibroblasts and the IPF myofibroblast archetype",
+          "species": "human",
+          "summary": "A stromal population defined by a muscle-like gene programme (MYLK, NEBL, MYO10, MYO1D, RYR2, ITGA8), found in both IPF and control lungs. In IPF it reaches an extreme state rich in fibrillar collagens and ACTA2.",
+          "changes_in_ipf": "IPF cells gather at one end of a continuum. This IPF enrichment was highly significant. The analysis suggests that ACTA2-expressing IPF myofibroblasts are not a separate cell type but one end of a continuum that links to quiescent ACTA2-negative cells in control lungs. In the IPF lung, aberrant basaloid epithelial cells lie at the edge of myofibroblast foci.",
+          "markers": ["MYLK", "NEBL", "MYO10", "ITGA8", "ACTA2"],
+          "atlas_labels": [
+            {"pmid": "32832599", "label": "myofibroblasts"},
+            {"pmid": "32832599", "label": "IPF myofibroblasts"}
+          ],
+          "naming_note": "Habermann reports 'ACTA2+ myofibroblasts' and Tsukui reports 'CTHRC1+ pathologic fibroblasts'. None of the texts states that either matches the Adams myofibroblast population.",
+          "uncertainty": "The authors call the cellular source of IPF myofibroblasts a matter of considerable debate. Their own computational analysis found no evidence that resident or activated fibroblasts give rise to them. Similar cells were also present in control and COPD lungs.",
+          "evidence": [
+            {"pmid": "32832599", "quote": "This strategy allowed us to identify two stromal populations: fibroblasts, characterized by expression of CD34, FBN1, FBLN2, and VIT and myofibroblasts that consistently express MYLK, NEBL, MYO10, MYO1D, RYR2, and ITGA8, as described in the murine lung (Fig. 4A) (21)."},
+            {"pmid": "32832599", "quote": "While these features are consistent across both cell populations in IPF and control lungs (Fig. 4, A and B), the IPF lung contains a myofibroblast phenotype enriched with fibrillar collagens, and ACTA2 (Fig. 4, B to D)"},
+            {"pmid": "32832599", "quote": "Cross-subject IPF enrichment analysis of these archetypes demonstrates a high level of significance in myofibroblasts (Wilcoxon rank-sum, P = 9.45 × 10−9; linear mixed model, P < 1 × 10−4)"},
+            {"pmid": "32832599", "quote": "Our analysis suggests that pathological, ACTA2-expressing IPF myofibroblasts are not a discrete cell type, but rather one extreme pole of a continuum connected to a quiescent ACTA2-negative stromal population represented in control lungs."},
+            {"pmid": "32832599", "quote": "The cellular source of this pathological cell population remains a matter of considerable debate."},
+            {"pmid": "32832599", "quote": "we did not observe any evidence suggesting that resident lung fibroblasts or activated fibroblasts were the source for IPF myofibroblasts."},
+            {"pmid": "32832599", "quote": "Among stromal cells, we identify IPF myofibroblasts and invasive fibroblasts with partially overlapping cells in control and COPD lungs."},
+            {"pmid": "32832599", "quote": "aberrant basaloid cells that coexpress basal epithelial, mesenchymal, senescence, and developmental markers and are located at the edge of myofibroblast foci in the IPF lung."}
+          ]
+        },
+        {
+          "id": "fibroblast-invasive-adams",
+          "name": "Fibroblasts and the invasive fibroblast archetype",
+          "species": "human",
+          "summary": "A stromal fibroblast population marked by CD34, FBN1, FBLN2 and VIT, found in both IPF and control lungs.",
+          "changes_in_ipf": "In IPF, part of this population shows higher expression of HAS1, HAS2, FBN1 and the chemokine CXCL14, with genes associated with invasive fibroblasts increasing at the IPF end of the continuum. The paper describes these cells as invasive fibroblasts.",
+          "markers": ["CD34", "FBN1", "FBLN2", "VIT", "HAS1", "CXCL14"],
+          "atlas_labels": [
+            {"pmid": "32832599", "label": "fibroblasts"},
+            {"pmid": "32832599", "label": "invasive fibroblasts"}
+          ],
+          "naming_note": "Both this archetype and Habermann's 'HAS1hi fibroblasts' show raised HAS1. Neither text says they are the same population.",
+          "uncertainty": "IPF enrichment of the fibroblast archetype was only marginally significant, and the linear mixed model did not reach P < 0.05. The paths toward the IPF state ran within fibroblasts and within myofibroblasts, but not necessarily from one to the other.",
+          "evidence": [
+            {"pmid": "32832599", "quote": "This strategy allowed us to identify two stromal populations: fibroblasts, characterized by expression of CD34, FBN1, FBLN2, and VIT and myofibroblasts that consistently express MYLK, NEBL, MYO10, MYO1D, RYR2, and ITGA8, as described in the murine lung (Fig. 4A) (21)."},
+            {"pmid": "32832599", "quote": "and a fibroblast phenotype that exhibits increased expression of HAS1, HAS2, FBN1, and the SHH-induced chemokine, CXCL14 (Fig. 4, B to D) (22)."},
+            {"pmid": "32832599", "quote": "Spearman correlations between diffusion pseudotime (DPT) distances and gene expression reveal both gradual and stepwise increases in expression of genes commonly associated with activated myofibroblasts (Fig. 4D) or invasive fibroblasts (Fig. 4E) at the IPF edge of each manifold."},
+            {"pmid": "32832599", "quote": "but only a marginal level of significance among fibroblasts (Wilcoxon rank-sum, P = 0.0153; linear mixed model, P = 0.0645)."},
+            {"pmid": "32832599", "quote": "Together, these results suggest a continuous trajectory toward IPF archetypes co-occurring within fibroblasts and myofibroblasts, but not necessarily across them."},
+            {"pmid": "32832599", "quote": "Among stromal cells, we identify IPF myofibroblasts and invasive fibroblasts with partially overlapping cells in control and COPD lungs."}
+          ]
+        },
+        {
+          "id": "has1hi-fibroblast",
+          "name": "HAS1-high fibroblasts",
+          "species": "human",
+          "summary": "A matrix-producing fibroblast population with high expression of HAS1 (hyaluronan synthase 1). Its upregulated genes point to cellular stress, IL-4/IL-13 signalling, and programmes (TWIST and SNAI1) previously linked to epithelial-mesenchymal transition in other systems.",
+          "changes_in_ipf": "First described in this atlas. The population consisted entirely of cells from IPF lungs. In tissue, HAS1+ cells sit almost only in the region just beneath the pleura, where they co-express COL1A1. In fibrotic lungs they were found deeper below the pleural surface than in controls, which the authors read as a possible invasive behaviour. Spatial analysis has linked HAS1hi fibroblasts to ECM- and fibrosis-related programmes aligned with fibroblastic foci in human IPF tissue.",
+          "markers": ["HAS1", "HAS2", "COL1A1", "LUM"],
+          "atlas_labels": [
+            {"pmid": "32832598", "label": "HAS1hi fibroblasts"},
+            {"pmid": "32832598", "label": "HAS1 high"},
+            {"pmid": "42897617", "label": "HAS1hi fibroblasts"}
+          ],
+          "naming_note": "The Adams IPF fibroblast archetype also shows increased HAS1 and HAS2, but neither paper equates the two populations.",
+          "uncertainty": "The invasive behaviour is offered as a possibility, based on depth measurements in 6 fibrotic and 2 control lungs. A label-transfer method could not detect this cell type in two other published IPF datasets.",
+          "evidence": [
+            {"pmid": "32832598", "quote": "In addition to myofibroblasts, we identified a unique HAS1hi ECM-producing population, which is markedly enriched in lungs from patients with IPF and localizes to peripheral and subpleural regions."},
+            {"pmid": "32832598", "quote": "Further investigation revealed that the HAS1hi population was composed entirely of cells from IPF lungs. Analysis of genes that were up-regulated in HAS1hi cells indicated enrichment for pathways associated with cellular stress, interleukin-4 (IL4)/IL13 signaling (fig. S19), and programs previously implicated in epithelial-mesenchymal transition in other systems (TWIST and SNAI1) (Fig. 6C and table S5)."},
+            {"pmid": "32832598", "quote": "HAS1+ cells were found near exclusively in subpleural regions, where they colocalized with COL1A1 in IPF lungs (Fig. 6, G and H). In PF lungs, HAS1+ cells were found at increased depth from the pleural surface compared to control lungs, suggesting a possible invasive phenotype (Fig. 6I)."},
+            {"pmid": "32832598", "quote": "Quantification of maximal depth of invasion from the pleural surface of HAS1+ cells in control (n = 2) and PF lungs (n = 6)."},
+            {"pmid": "32832598", "quote": "Cell type proportion (table S11) was calculated per cell type per study, excluding HAS1 high cell type since TransferAnchor was unable to detect this cell type in Morse et al. (21) and Reyfman et al. (24) dataset."},
+            {"pmid": "42897617", "quote": "HAS1 + fibroblasts Subpleural ECM-producing fibroblasts LUM, PDGFRA, COL1A1, HAS1, HAS2, TWIST"},
+            {"pmid": "42897617", "quote": "Consistently, spatial factor analysis identified ECM- and fibrosis-related programs aligned with fibroblastic foci and associated with KRT5 −/KRT17 + aberrant basaloid cells, myofibroblasts, and HAS1hi fibroblasts in human IPF tissue [103]."},
+            {"pmid": "32832599", "quote": "and a fibroblast phenotype that exhibits increased expression of HAS1, HAS2, FBN1, and the SHH-induced chemokine, CXCL14 (Fig. 4, B to D) (22)."}
+          ]
+        },
+        {
+          "id": "plin2-lipofibroblast-like",
+          "name": "PLIN2+ lipofibroblast-like fibroblasts",
+          "species": "human",
+          "summary": "A fibroblast group marked by PLIN2 (perilipin 2), described as lipofibroblast-like.",
+          "changes_in_ipf": "Specifically enriched in fibrotic lungs. In tissue, PLIN2+ fibroblasts are spread through the interstitium and around alveoli. The group had too few control cells for formal disease-versus-control expression testing.",
+          "markers": ["PLIN2", "LUM", "PDGFRA"],
+          "atlas_labels": [
+            {"pmid": "32832598", "label": "PLIN2+ lipofibroblast-like"},
+            {"pmid": "32832598", "label": "Perilipin 2 (PLIN2+) fibroblasts"},
+            {"pmid": "42897617", "label": "PLIN2 + lipofibroblast-like"}
+          ],
+          "uncertainty": "The review states that lipofibroblast markers vary between datasets. It also says that homeostatic lipogenic (fat-handling) programmes, including PLIN2-marked ones, are reduced in fibrosis, whereas this atlas found PLIN2+ fibroblasts enriched in fibrotic lungs. The review's sentence draws on both mouse and human studies and does not say which species the reduction was seen in.",
+          "evidence": [
+            {"pmid": "32832598", "quote": "While the overall proportion of fibroblasts was higher in PF lungs compared to controls as anticipated (table S4), there was also a specific enrichment in fibrotic lungs of ACTA2+ myofibroblasts, a PLIN2+ lipofibroblast-like group, and a previously undescribed HAS1hi fibroblast population (fig. S18 and table S4)."},
+            {"pmid": "32832598", "quote": "PLIN2+ fibroblasts were found diffusely within interstitial regions and around alveoli (Fig. 6, J and K)."},
+            {"pmid": "32832598", "quote": "excluding Perilipin 2 (PLIN2+) fibroblasts and KRT5−/KRT17+ epithelial cells, which did not contain sufficient numbers of control cells for differential expression testing"},
+            {"pmid": "42897617", "quote": "PLIN2 + lipofibroblast-like Lipid-associated fibroblasts in interstitial regions PLIN2, LUM, PDGFRA"},
+            {"pmid": "42897617", "quote": "Mouse and human single-cell studies have identified lipofibroblast-associated programs marked by TCF21, PLIN2, FGF10, and additional lipogenic signatures, although marker definitions vary across datasets [71, 82]. In fibrosis, these homeostatic lipogenic programs are reduced or attenuated, whereas inflammatory and ECM-producing fibroblast states become more prominent, suggesting a shift from epithelial-supportive mesenchyme toward pathological remodeling [81]."}
+          ]
+        },
+        {
+          "id": "pericyte",
+          "name": "Pericytes",
+          "species": "human",
+          "summary": "Mesenchymal cells marked by RGS5 together with MCAM, CSPG4 or COX4I2, and by PDGFRB. Pericytes make little collagen but express more ACTA2 than the main collagen-producing fibroblasts.",
+          "changes_in_ipf": "In the human collagen-producing cell atlas, pericyte numbers were higher in both IPF and scleroderma lungs.",
+          "markers": ["RGS5", "MCAM", "CSPG4", "COX4I2", "PDGFRB"],
+          "atlas_labels": [
+            {"pmid": "32317643", "label": "pericytes"},
+            {"pmid": "32832599", "label": "pericytes"}
+          ],
+          "uncertainty": "The increase comes from a small cohort of three IPF and two scleroderma lungs. Cell proportions from dissociated tissue are regarded as estimates.",
+          "evidence": [
+            {"pmid": "32317643", "quote": "Cluster 0 expressed pericyte markers including RGS5 and MCAM, and clusters 2, 6 expressed the highest levels of smooth muscle markers including MYH11 and MYL9 (Fig. 5e). We observed increased number of pericytes (cluster 0) both in IPF and scleroderma lungs (Supplementary Fig. 5b)."},
+            {"pmid": "32317643", "quote": "Clusters 1, 3, 4 expressed PDGFRA, and clusters 0, 2, 6 expressed PDGFRB (Fig. 5e)."},
+            {"pmid": "32317643", "quote": "After focusing on COL1A1+ cells, we found similar heterogeneous populations including RGS5+ CSPG4+ pericytes, MYH11+ MYL9+ smooth muscle cells, NPNT+ CES1+ alveolar fibroblasts, and PI16+ DCN+ adventitial fibroblasts (Supplementary Fig. 6a, b)."},
+            {"pmid": "32832599", "quote": "To characterize myofibroblasts and fibroblasts in the IPF lung, we first focused on cell populations characterized by PDGFRB expression and then removed cells characterized as smooth muscle cells (DES, ACTG2, and PLN) or pericytes (RGS5 and COX4I2)."},
+            {"pmid": "32317643", "quote": "Taken together with our scRNA-seq data showing the higher ACTA2 expression in smooth muscle cells and pericytes, these data suggest that α-SMA is not a specific marker of pathologic fibroblasts producing the highest levels of ECM."},
+            {"pmid": "32317643", "quote": "Our results confirm that smooth muscle cells and pericytes express low levels of collagen in both mice and humans"},
+            {"pmid": "32317643", "quote": "We collected samples from explanted lungs of three IPF patients and two scleroderma patients"},
+            {"pmid": "32832599", "quote": "we believe that the changes in cellular proportions reported by us need to be taken as estimates and not as accurate numeric estimations."}
+          ]
+        },
+        {
+          "id": "smooth-muscle",
+          "name": "Smooth muscle cells",
+          "species": "human",
+          "summary": "Contractile mesenchymal cells marked by MYH11 and MYL9, or by DES, ACTG2 and PLN. All three atlases identify them alongside fibroblasts. They express high ACTA2 but little collagen.",
+          "changes_in_ipf": "The texts do not describe a change in smooth muscle cells in IPF. Their high ACTA2 expression is one reason alpha-smooth muscle actin does not specifically mark scar-forming fibroblasts.",
+          "markers": ["MYH11", "MYL9", "DES", "ACTG2", "ACTA2"],
+          "atlas_labels": [
+            {"pmid": "32317643", "label": "smooth muscle cells"},
+            {"pmid": "32832598", "label": "smooth muscle cells"},
+            {"pmid": "32832599", "label": "smooth muscle cells"}
+          ],
+          "evidence": [
+            {"pmid": "32317643", "quote": "Cluster 0 expressed pericyte markers including RGS5 and MCAM, and clusters 2, 6 expressed the highest levels of smooth muscle markers including MYH11 and MYL9 (Fig. 5e). We observed increased number of pericytes (cluster 0) both in IPF and scleroderma lungs (Supplementary Fig. 5b)."},
+            {"pmid": "32832599", "quote": "To characterize myofibroblasts and fibroblasts in the IPF lung, we first focused on cell populations characterized by PDGFRB expression and then removed cells characterized as smooth muscle cells (DES, ACTG2, and PLN) or pericytes (RGS5 and COX4I2)."},
+            {"pmid": "32832598", "quote": "we identified four discrete populations of fibroblasts in addition to smooth muscle cells and mesothelial cells (Fig. 6A)."},
+            {"pmid": "32317643", "quote": "Taken together with our scRNA-seq data showing the higher ACTA2 expression in smooth muscle cells and pericytes, these data suggest that α-SMA is not a specific marker of pathologic fibroblasts producing the highest levels of ECM."},
+            {"pmid": "32317643", "quote": "Our results confirm that smooth muscle cells and pericytes express low levels of collagen in both mice and humans"}
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": ["32317643", "32832598", "32832599", "42897617"]
+}

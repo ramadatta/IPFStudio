@@ -1,0 +1,12 @@
+{
+  "path": "data/raw/search/cd047047d1be7708.json",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%28pirfenidone+OR+nintedanib+OR+nerandomilast%29+AND+TITLE%3A%28%22idiopathic+pulmonary+fibrosis%22%29+PUB_TYPE%3A%22Randomized+Controlled+Trial%22%29+AND+OPEN_ACCESS%3Ay+AND+IN_EPMC%3Ay+AND+SRC%3AMED&format=json&resultType=lite&pageSize=15",
+  "sha256": "eaf588b6fcb0ca8dc04ace5d59dbe78f299f81977bed8209ab89665b86b5b744",
+  "fetched_at": "2026-11-27T12:15:16+00:00",
+  "status": 200,
+  "content_type": "application/json;charset=UTF-8",
+  "capture_method": "api",
+  "captured_on": null,
+  "label": null,
+  "note": null
+}

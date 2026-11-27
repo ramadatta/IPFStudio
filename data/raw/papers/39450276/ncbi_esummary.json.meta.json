@@ -1,0 +1,12 @@
+{
+  "path": "data/raw/papers/39450276/ncbi_esummary.json",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?tool=ipfstudio&db=pubmed&id=39450276&retmode=json",
+  "sha256": "27ffde87bb0cbe31f43ba0a9f4649cf10dce7f2a5bcf822c7d386208dbc066f4",
+  "fetched_at": "2026-11-27T11:53:29+00:00",
+  "status": 200,
+  "content_type": "application/json; charset=UTF-8",
+  "capture_method": "api",
+  "captured_on": null,
+  "label": null,
+  "note": null
+}

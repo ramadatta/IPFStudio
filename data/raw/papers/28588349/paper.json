@@ -1,0 +1,69 @@
+{
+  "pmid": "28588349",
+  "pmcid": "PMC5447271",
+  "doi": "10.1155/2017/3520581",
+  "title": "Distinct Roles of Wnt/<i>\u03b2</i>-Catenin Signaling in the Pathogenesis of Chronic Obstructive Pulmonary Disease and Idiopathic Pulmonary Fibrosis.",
+  "first_author": "Shi J",
+  "author_string": "Shi J, Li F, Luo M, Wei J, Liu X.",
+  "journal": "Mediators Inflamm",
+  "year": 2017,
+  "is_open_access": true,
+  "license": "cc by",
+  "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+  ],
+  "retracted": false,
+  "grants": [
+    {
+      "agency": "National Natural Science Foundation of China",
+      "grantId": "31472191",
+      "orderIn": 0
+    },
+    {
+      "agency": "National Natural Science Foundation of China",
+      "grantId": "81460247",
+      "orderIn": 0
+    }
+  ],
+  "source_access": "full_text_oa",
+  "metadata": {
+    "path": "data/raw/papers/28588349/epmc_core.json",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A28588349+AND+SRC%3AMED&format=json&resultType=core",
+    "sha256": "8dd97980b68b88d25aab96d32fc4d38e87334934eb2cd3badfc9dc8a6c54dc8c",
+    "fetched_at": "2026-11-27T11:49:17+00:00",
+    "status": 200,
+    "content_type": "application/json;charset=UTF-8",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "fulltext": {
+    "path": "data/raw/papers/28588349/fulltext.xml",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5447271/fullTextXML",
+    "sha256": "89d81b8dab320b35ceb7a60f56087b4b28d8678317221895d82ec533a9c09efb",
+    "fetched_at": "2026-11-27T11:49:26+00:00",
+    "status": 200,
+    "content_type": "application/xml",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "ncbi_summary": {
+    "path": "data/raw/papers/28588349/ncbi_esummary.json",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?tool=ipfstudio&db=pubmed&id=28588349&retmode=json",
+    "sha256": "1fe0fa16575b35430430eec13bfd8af75ed44a09332ecc29afb1f889017d918c",
+    "fetched_at": "2026-11-27T11:49:26+00:00",
+    "status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "ncbi_doi": "10.1155/2017/3520581",
+  "warnings": []
+}

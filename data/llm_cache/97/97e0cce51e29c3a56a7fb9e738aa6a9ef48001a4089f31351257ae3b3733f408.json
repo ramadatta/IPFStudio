@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T01:48:08"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"partially_supported\",\n  \"quotes\": [\n    \"PLN-74809 inhibited αvβ6- and αvβ1-induced TGF-β activation with IC50 values of 29.8 nM and 19.2 nM, respectively.\",\n    \"αvβ1 19.2 0.6×\"\n  ],\n  \"location\": \"results/1\",\n  \"species_in_source\": \"human\",\n  \"direction_in_source\": \"down\",\n  \"is_own_data\": true,\n  \"reason\": \"The document reports PLN-74809 inhibits αvβ1-mediated TGF-β activation with an IC50 of 19.2 nM and a 0.6-fold selectivity versus αvβ6, matching the claim's quantitative details, but the source data are from human assays whereas the claim specifies species 'other', leading to a species mismatch.\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 1079,
+   "prompt_tokens": 7474,
+   "total_tokens": 8553,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 3009
+ }
+}

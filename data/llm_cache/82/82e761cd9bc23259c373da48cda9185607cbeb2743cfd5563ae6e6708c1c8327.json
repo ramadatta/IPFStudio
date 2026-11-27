@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T01:43:00"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"supported\",\n  \"quotes\": [\n    \"Individually, pan-αv integrin- and pan-β1 integrin-blocking antibodies also inhibited HLF adhesion to LAP, indicating that αvβ1 specifically, not additional αv- or β1-containing integrins, drives this cell–ligand interaction.\",\n    \"Dual αvβ6/αvβ1 inhibitor, PLN-74809, was tested alongside specific inhibitors of αvβ6 (3G9) and αvβ1 (Compound A) to confirm the respective role of these integrins in mediating primary human lung epithelial cell ... and primary human lung fibroblast (HLF; ... ) adhesion to LAP.\"\n  ],\n  \"location\": \"section id=\\\"results/2\\\"\",\n  \"species_in_source\": \"in_vitro_human\",\n  \"direction_in_source\": \"down\",\n  \"is_own_data\": true,\n  \"reason\": \"The document reports that pan-αv and pan-β1 integrin-blocking antibodies each inhibited human lung fibroblast adhesion to LAP, matching the claim.\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 464,
+   "prompt_tokens": 6992,
+   "total_tokens": 7456,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 926
+ }
+}

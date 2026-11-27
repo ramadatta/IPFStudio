@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T09:52:22"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"supported\",\n  \"quotes\": [\n    \"αvβ1-selective inhibitor, Compound A, also blocked normal and IPF HLFs from adhering to LAP with IC50 values of 26.1 nM and 24.4 nM, respectively.\"\n  ],\n  \"location\": \"results/2\",\n  \"species_in_source\": \"in_vitro_human\",\n  \"direction_in_source\": \"down\",\n  \"is_own_data\": true,\n  \"reason\": \"The document reports that Compound A inhibited adhesion of IPF-derived human lung fibroblasts to TGF-β LAP in an ex vivo adhesion assay, matching the claim.\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 1089,
+   "prompt_tokens": 6852,
+   "total_tokens": 7941,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 3340
+ }
+}

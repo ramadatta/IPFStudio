@@ -1,0 +1,478 @@
+{
+ "topic": "pathway-notch",
+ "title": "Notch signalling",
+ "require_species_basis": true,
+ "intro": [
+  {
+   "text": "Notch is one of several signalling pathways that guide how the lung is built during development and that are switched back on in pulmonary fibrosis, alongside TGF-β, Wnt and Hedgehog. TGF-β is by far the most studied of these in fibrosis; Notch has become a research focus more recently. Reviews describe Notch acting on many cell types in the scarring lung: it can push epithelial cells, pericytes and fibroblasts towards becoming matrix-producing myofibroblasts, it shapes immune cells, and it may interfere with autophagy, the cell's recycling system. This has made blocking Notch a proposed treatment idea.",
+   "evidence": [
+    {
+     "pmid": "39409132",
+     "quote": "numerous factors and signaling pathways involved in organ development, such as Notch, Wnt, TGF-β, etc., also participate in fibrogenesis"
+    },
+    {
+     "pmid": "33208483",
+     "quote": "other critical developmental pathways during pseudoglandular lung development such as the Wnt, Notch and YAP pathways, which have been involved in IPF pathophysiology."
+    },
+    {
+     "pmid": "39450276",
+     "quote": "Various signaling pathways regulate pulmonary fibrosis, including the TGF-β, Notch, Wnt, Hedgehog, and mTOR pathways. Among these, the TGF-β pathway is extensively studied, while the Notch pathway has emerged as a recent research focus."
+    },
+    {
+     "pmid": "39450276",
+     "quote": "The Notch pathway influences the fibrotic process by modulating immune cell differentiation (e.g., macrophages, lymphocytes), inhibiting autophagy, and promoting interstitial transformation. Consequently, inhibiting Notch signaling represents a promising approach to mitigating pulmonary fibrosis."
+    },
+    {
+     "pmid": "39314887",
+     "quote": "In PF, Notch signaling is aberrantly activated, contributing to the transition of various cell types such as fibroblasts and pericytes into myofibroblasts, which are pivotal for ECM deposition and tissue remodeling."
+    },
+    {
+     "pmid": "39450276",
+     "quote": "various findings demonstrate that the Notch signaling pathway primarily induces EMT, myofibroblast differentiation, and cellular senescence by cross-talking with various signaling cascades."
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "notch",
+   "title": "Notch",
+   "intro": [
+    {
+     "text": "Most of what is known about Notch in lung fibrosis comes from mouse and rat models (including bleomycin injury) and from cells grown in culture, including rat, mouse and human cell lines. Direct evidence from people with IPF is thinner: reviews report that Notch-related proteins are increased in the scarred alveolar regions of IPF lungs, and single-cell studies of human IPF lungs link Notch signalling to particular airway basal cells and fibroblast subsets. Each card below states which kind of evidence it rests on.",
+     "evidence": [
+      {
+       "pmid": "39450276",
+       "quote": "The Notch signaling pathway-related protein expression is markedly upregulated in fibrotic alveolar regions of IPF patients"
+      },
+      {
+       "pmid": "39450276",
+       "quote": "Animal studies corroborate the activation of Notch signaling in pulmonary fibrosis, consistent with observations in lung specimens from patients with idiopathic interstitial pneumonia and pulmonary fibrosis"
+      },
+      {
+       "pmid": "42897617",
+       "quote": "SPB Basal cells primed for secretory differentiation KRT5, KRT17, CEACAM6, SERPINs O-glycan biosynthesis; Notch3 signaling Human"
+      },
+      {
+       "pmid": "39409132",
+       "quote": "Studies in mouse models of experimentally induced lung fibrosis have demonstrated that the Jagged1/Notch and TGF-β1/SMAD pathways work together to promote EMT and myofibroblast differentiation"
+      },
+      {
+       "pmid": "39450276",
+       "quote": "in bleomycin-induced pulmonary fibrosis, mice lacking Notch1 exhibit reduced levels of myofibroblasts and collagen I in the lung compared to controls."
+      },
+      {
+       "pmid": "39450276",
+       "quote": "In a rat model of bleomycin-induced pulmonary fibrosis, the Jagged 1/Notch1 signaling pathway has been observed to induce alpha-smooth muscle actin (α-SMA) expression via NF-κB activation, promoting endothelial mesenchymal transition (EndMT) and accelerating fibrosis"
+      },
+      {
+       "pmid": "39409132",
+       "quote": "Notch1 induces the production of TGF-β1 and the phosphorylation of SMAD3 that activate the expression of α-SMA in rat alveolar epithelial cell line RLE-6TN."
+      },
+      {
+       "pmid": "39409132",
+       "quote": "all four Notch receptors can initiate fibroblast to myofibroblast transition in primary human alveolar fibroblast cultures"
+      },
+      {
+       "pmid": "42897617",
+       "quote": "AF2 Notch-dependent niche cell PDGFRB, COX4I2, NOTCH3 Notch signaling pathway Human; mouse"
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "id": "notch-core",
+     "name": "How the pathway works",
+     "species": "not stated (general mammalian biology)",
+     "species_basis": "not_stated",
+     "summary": "Notch works only between cells that touch: a Notch receptor on one cell binds a ligand anchored in the membrane of its neighbour. Mammals have four receptors (Notch1 to Notch4) and five ligands: two of the Jagged family (JAG1, JAG2) and three Delta-like ligands (DLL1, DLL3, DLL4). Ligand binding triggers two cuts in the receptor, first by an ADAM enzyme and then by γ-secretase, which frees the Notch intracellular domain (NICD). NICD moves to the nucleus and joins the DNA-binding protein CSL (also called RBPJ), turning it from a repressor into an activator. The main target genes are the Hes and Hey families, which themselves encode gene-switching proteins that mostly act as repressors.",
+     "key_genes": [
+      "JAG1",
+      "JAG2",
+      "DLL1",
+      "DLL3",
+      "DLL4",
+      "RBPJ"
+     ],
+     "evidence": [
+      {
+       "pmid": "39409132",
+       "quote": "The Notch signaling pathway plays a crucial role in determining cell fate and is activated through direct cell-to-cell contact. The Notch receptor on one cell binds to a transmembrane ligand, such as Jagged or Delta-like, present on a neighboring cell."
+      },
+      {
+       "pmid": "39409132",
+       "quote": "Mammals have four Notch receptors (Notch1-4), with their intracellular domains (N1ICD, N2ICD, N3ICD, and N4ICD), five ligands—two Jagged family ligands (JAG1 and JAG2), and three delta-like ligands (DLL1, DLL3, and DLL4)"
+      },
+      {
+       "pmid": "39450276",
+       "quote": "Subsequent binding of the ligand to the receptor triggers the metalloprotease ADAM to execute a second cleavage (S2 cleavage), followed by endocytosis of the remaining transmembrane and intracellular regions into recipient cells. The final cleavage (S3 cleavage) is carried out by γ-secretase, leading to the release of the Notch intracellular domain (NICD)."
+      },
+      {
+       "pmid": "39409132",
+       "quote": "The NICD then moves into the nucleus where it forms a complex with CSL protein (CBF-1/RBPJ, Su(H), Lag-1). CSL is a transcription regulator, which acts as a repressor when not bound to NICD and as an activator when bound to NICD."
+      },
+      {
+       "pmid": "39409132",
+       "quote": "NICD-CSL complex promotes the expression of Notch target genes, firstly members of Hes, and Hey gene families, which encode basic helix-loop-helix (bHLH) transcription factors essential for mediating Notch’s downstream effects"
+      },
+      {
+       "pmid": "39450276",
+       "quote": "These genes encode basic helix-loop-helix transcription factors, typically functioning as transcriptional repressors"
+      }
+     ]
+    },
+    {
+     "id": "notch-normal-lung",
+     "name": "Normal roles in the lung",
+     "species": "not stated",
+     "species_basis": "not_stated",
+     "summary": "Notch is important for lung development, and its receptors and ligands are found in both the epithelium (the lining cells) and the stroma (the supporting tissue). In the normal lung all four receptors and five ligands are expressed; one review says Notch1 is the main receptor in alveolar epithelial cells and Notch3 in blood-vessel lining cells. One review adds that Notch2 helps maintain airway basal cells and holds back the formation of ciliated cells, a role it links to IPF.",
+     "uncertainty": "The reviews do not say which species these normal-lung observations come from.",
+     "evidence": [
+      {
+       "pmid": "39450276",
+       "quote": "The Notch signaling pathway plays a crucial role in lung development, with receptors and ligands expressed in both the lung epithelium and stroma."
+      },
+      {
+       "pmid": "39450276",
+       "quote": "In the normal lung, four Notch receptors and five ligands are expressed. Notch1 predominates inalveolar epithelial cells, whereas Notch3 is prominent in vascular endothelial cells."
+      },
+      {
+       "pmid": "39450276",
+       "quote": "play a broader role in regulating basal cell maintenance and inhibiting ciliated cell differentiation"
+      }
+     ]
+    },
+    {
+     "id": "notch-in-ipf-lungs",
+     "name": "Evidence that Notch is active in IPF lungs",
+     "species": "human and mouse",
+     "species_basis": "human_and_mouse",
+     "summary": "In people: a review reports that Notch-related proteins are markedly increased in the scarred alveolar regions of IPF lungs, and that lung samples from patients with idiopathic interstitial pneumonia and pulmonary fibrosis show Notch activation. The review does not say how the proteins were measured. A review table of cell states found by single-cell and spatial studies of IPF lists Notch3 signalling in a human basal cell subset primed to become secretory cells (SPB cells), and NOTCH3 as a marker of AF2 fibroblasts, a 'Notch-dependent niche cell' reported in both human and mouse. In animals: studies of lung fibrosis in animal models also show the pathway switched on, consistent with the human samples.",
+     "changes_in_ipf": "Notch-related proteins are increased in fibrotic alveolar regions of IPF lungs; Notch3 signalling is a listed feature of SPB basal cells in human single-cell data.",
+     "key_genes": [
+      "NOTCH3"
+     ],
+     "evidence": [
+      {
+       "pmid": "39450276",
+       "quote": "The Notch signaling pathway-related protein expression is markedly upregulated in fibrotic alveolar regions of IPF patients"
+      },
+      {
+       "pmid": "39450276",
+       "quote": "Animal studies corroborate the activation of Notch signaling in pulmonary fibrosis, consistent with observations in lung specimens from patients with idiopathic interstitial pneumonia and pulmonary fibrosis"
+      },
+      {
+       "pmid": "42897617",
+       "quote": "Table 1 Disease-associated cell states in IPF identified by single-cell and spatial transcriptomic studies Cell Type/State Characteristic Features Markers Molecules/Pathways Species Ref Epithelial and progenitor cell states SPB Basal cells primed for secretory differentiation KRT5, KRT17, CEACAM6, SERPINs O-glycan biosynthesis; Notch3 signaling Human"
+      },
+      {
+       "pmid": "42897617",
+       "quote": "AF2 Notch-dependent niche cell PDGFRB, COX4I2, NOTCH3 Notch signaling pathway Human; mouse"
+      },
+      {
+       "pmid": "39314887",
+       "quote": "In PF, Notch signaling is aberrantly activated, contributing to the transition of various cell types such as fibroblasts and pericytes into myofibroblasts"
+      }
+     ]
+    },
+    {
+     "id": "notch-epithelium",
+     "name": "Effects on the lung epithelium",
+     "species": "human and mouse",
+     "species_basis": "human_and_mouse",
+     "summary": "A review lists several effects of Notch receptors on lining cells in fibrosis, without saying in which species they were found. Notch1 is said to drive scarring by making alveolar epithelial cells multiply while blocking the processing of Napsin A and surfactant precursor proteins, and to push alveolar epithelial cells towards a connective-tissue-like (mesenchymal) state through the TGF-β1–Smad3 pathway. Notch2 changes the activity of pro-fibrotic genes, helps maintain basal cells and holds back the formation of ciliated cells, which the review links to IPF. Notch3 is said to restrain the maturation and secretory function of secretory-primed basal (SPB) cells, a basal cell state that single-cell studies describe in human IPF lungs. A separate single-cell review describes alveolar fibroblast subsets forming a Notch-dependent niche with basal cells marked by Krt5 (written in the mouse gene style), which favours faulty remodelling over repair by AT2 cells; it lists this niche as seen in both human and mouse.",
+     "key_genes": [
+      "KRT5"
+     ],
+     "uncertainty": "These sources do not describe Notch in transitional epithelial cells or in bronchiolisation of the IPF lung directly; the links to basal cells are the closest they come.",
+     "evidence": [
+      {
+       "pmid": "39450276",
+       "quote": "Notch 1 additionally stimulates fibroplasia by inducing alveolar epithelial cell proliferation and inhibiting Napsin A and surfactant preprotein processing"
+      },
+      {
+       "pmid": "39450276",
+       "quote": "Notch1 has been found to induce alveolar epithelial cells to undergo mesenchymal transformation through the TGF-β1-Smad3 pathway."
+      },
+      {
+       "pmid": "39450276",
+       "quote": "Notch2 induces alterations in cellular expression of pro-fibrotic genes. and, notably, play a broader role in regulating basal cell maintenance and inhibiting ciliated cell differentiation, which are implicated in IPF pathogenesis"
+      },
+      {
+       "pmid": "39450276",
+       "quote": "Notch3 promotes fibroblast survival by controlling myofibroblast differentiation and further regulates fibrosis by suppressing secretory primed basal (SPB) cells differentiation and secretory function"
+      },
+      {
+       "pmid": "42897617",
+       "quote": "SPB Basal cells primed for secretory differentiation KRT5, KRT17, CEACAM6, SERPINs O-glycan biosynthesis; Notch3 signaling Human"
+      },
+      {
+       "pmid": "42897617",
+       "quote": "including alveolar fibroblast subsets termed AF1 and AF2 cells, have been shown to form a Notch-dependent microenvironment with Krt5 + basal cells while suppressing Wnt/Fgf-associated regenerative signaling, thereby favoring maladaptive epithelial remodeling over effective AT2-mediated repair"
+      }
+     ]
+    },
+    {
+     "id": "notch-fibroblasts",
+     "name": "Effects on fibroblasts and myofibroblasts",
+     "species": "human cells in culture and mouse",
+     "species_basis": "human_and_mouse",
+     "summary": "Human cells in culture: in primary human alveolar fibroblasts, each of the four Notch receptors can start the change from fibroblast to myofibroblast, the matrix-producing cell of scar tissue. Mice: in bleomycin-induced lung fibrosis, mice lacking Notch1 had fewer myofibroblasts and less collagen I in the lung than controls, and lung fibroblasts taken from mice lacking Notch3 responded only weakly to TGF-β1, forming fewer α-SMA-positive myofibroblasts. In mouse injury models a fibroblast population defined by Notch3 and Nrarp controls scarring through cross-talk with Wnt signalling, and related work suggests that Notch3-dependent conversion of one alveolar fibroblast type (AF1) into another (AF2), via a myofibroblast stage, builds a diseased niche linked to faulty epithelial repair. Species not stated: reviews also say Notch3 helps fibroblasts survive by controlling myofibroblast differentiation, and that losing Notch3 lessens pulmonary fibrosis and slows the decline in lung function.",
+     "key_genes": [
+      "NOTCH3",
+      "PDGFRA",
+      "PDGFRB"
+     ],
+     "evidence": [
+      {
+       "pmid": "39409132",
+       "quote": "all four Notch receptors can initiate fibroblast to myofibroblast transition in primary human alveolar fibroblast cultures"
+      },
+      {
+       "pmid": "39450276",
+       "quote": "in bleomycin-induced pulmonary fibrosis, mice lacking Notch1 exhibit reduced levels of myofibroblasts and collagen I in the lung compared to controls."
+      },
+      {
+       "pmid": "39409132",
+       "quote": "Primary lung fibroblasts isolated from Notch3 knockout (Notch3-KO) mice exhibit a weak response to TGF-β1 stimulation. The number of α-SMA-positive cells was markedly decreased in Notch3-KO cells at multiple time points, specifically 24 h, 48 h, 72 h, and 5 days after treatment with TGF-β1, indicating reduced myofibroblast differentiation"
+      },
+      {
+       "pmid": "42897617",
+       "quote": "In murine injury models, a Pdgfrbhi fibroblast population defined by Notch3 and Nrarp regulates fibrogenesis through Notch-Wnt crosstalk"
+      },
+      {
+       "pmid": "42897617",
+       "quote": "Related studies further suggest that Notch3-dependent differentiation from Pdgfra + alveolar fibroblasts (AF1) to Pdgfrb + alveolar fibroblasts (AF2), through an Acta2 + myofibroblast intermediate, contributes to formation of a pathological mesenchymal niche associated with aberrant epithelial repair"
+      },
+      {
+       "pmid": "42897617",
+       "quote": "AF1 Mesenchymal progenitor cell PDGFRA, LIMCH1, TCF21 Notch signaling; Wnt/Fgf signaling Human; mouse [42] AF2 Notch-dependent niche cell PDGFRB, COX4I2, NOTCH3"
+      },
+      {
+       "pmid": "39450276",
+       "quote": "Notch3 promotes fibroblast survival by controlling myofibroblast differentiation"
+      },
+      {
+       "pmid": "39314887",
+       "quote": "Notch3 deficiency attenuates PF and impedes lung function decline, indicating the distinct roles of different Notch receptors in fibrosis."
+      }
+     ]
+    },
+    {
+     "id": "notch-vessels-pericytes",
+     "name": "Blood vessels and pericytes",
+     "species": "mouse; others not stated",
+     "species_basis": "mixed_species",
+     "summary": "Blood-vessel lining cells (endothelial cells) can turn into myofibroblast-like cells, a process called endothelial-to-mesenchymal transition (EndMT), which one review calls an important mechanism in IPF. In mouse pulmonary fibrosis, activating signalling through the ligand Dll4 and the receptor Notch4 intensifies this tissue transformation while limiting endothelial cell growth. Jagged1–Notch1 signalling in lung microvascular endothelial cells also promotes EndMT. Pericytes, the cells wrapped around small vessels, can become myofibroblasts too; reviews say Notch1 promotes this through PDGFR and ROCK1 signalling, and that a study focused on IPF found Notch1 regulates the growth of small vessels by changing the level of PDGFRβ, a receptor on pericytes.",
+     "uncertainty": "Only the Dll4–Notch4 finding is stated to come from mice; the reviews do not give the species for the endothelial-cell and pericyte findings. One review says the mechanism of Notch in pericyte differentiation remains unclear.",
+     "evidence": [
+      {
+       "pmid": "39450276",
+       "quote": "Recently, EndMT has emerged as an important mechanism in the development of IPF, with signaling pathways such as Dll4/Notch4 and Jagged 1/Notch1 prominently implicated in its progression."
+      },
+      {
+       "pmid": "39450276",
+       "quote": "In murine pulmonary fibrosis, activation of Dll4/Notch4/CBF1 signaling intensifies interstitial transformation by impeding endothelial cell proliferation"
+      },
+      {
+       "pmid": "39450276",
+       "quote": "activation of the Jagged 1/Notch 1 signaling pathway in pulmonary microvascular endothelial cells (PMVECs), promoting EndMT, a process playing multiple significant roles in the pathogenesis of pulmonary fibrosis"
+      },
+      {
+       "pmid": "39314887",
+       "quote": "Notably, Notch1 promotes pericyte‐to‐myofibroblast transition through the PDGFR/ROCK1 signaling pathway, enhancing fibroblast proliferation and differentiation, and exacerbating fibrosis."
+      },
+      {
+       "pmid": "39450276",
+       "quote": "Another study focusing on IPF revealed that Notch1 regulates microangiogenesis by modulating PDGFRβ expression, a receptor present on pericytes."
+      },
+      {
+       "pmid": "39450276",
+       "quote": "Notch signaling is widely implicated in pericyte differentiation based on available evidence, although the specific mechanism remains elusive."
+      }
+     ]
+    },
+    {
+     "id": "notch-immune",
+     "name": "Immune cells",
+     "species": "not stated; one rat model",
+     "species_basis": "mixed_species",
+     "summary": "Notch helps decide whether macrophages take an inflammatory (M1) or an anti-inflammatory (M2) form: more Notch signalling favours M1 and less favours M2. A review suggests that steering macrophages by blocking Notch may improve pulmonary fibrosis and lung function, but says the mechanism in lung macrophages is unknown. Notch also shapes helper T cells: blocking it lowered the share of Th2 cells, a pro-fibrotic subset, and lessened fibrosis in a rat model of pulmonary fibrosis.",
+     "uncertainty": "The macrophage findings are not stated to come from lung fibrosis or from a particular species; only the T-cell result is tied to an animal model (rat).",
+     "evidence": [
+      {
+       "pmid": "39450276",
+       "quote": "Overexpression of Notch signaling induces the expression of the M1 phenotype in macrophages, whereas inhibition of Notch signaling leads to the expression of the M2 phenotype"
+      },
+      {
+       "pmid": "39450276",
+       "quote": "Research suggests that inhibiting the Notch signaling pathway to regulate macrophage polarization may improve pulmonary fibrosis and facilitate lung function recovery (Wang et al., 2023). However,the precise mechanism through which Notch regulates lung macrophage polarization remains elusive."
+      },
+      {
+       "pmid": "39450276",
+       "quote": "Moreover, Notch signaling inhibition decreased the proportion of Th2 cells and subsequently attenuated fibrosis in a rat model of pulmonary fibrosis"
+      },
+      {
+       "pmid": "39450276",
+       "quote": "Conversely, Th2 cells produce an array of inflammatory factors, including IL-4, IL-13, IL-31, and TGF-β, which foster fibroblast and macrophage activation, as well as collagen synthesis, thereby promoting fibrogenesis"
+      }
+     ]
+    },
+    {
+     "id": "notch-tgfb-crosstalk",
+     "name": "Cross-talk with TGF-β and other pathways",
+     "species": "human and rat cells in culture; mouse",
+     "species_basis": "mixed_species",
+     "summary": "In lung fibrosis, Notch and TGF-β mostly reinforce each other. TGF-β raises the levels of Notch receptors and ligands, and one review describes TGF-β/Smad3 signalling helping Notch1 bind Jagged-1, release NICD and switch on HES-1, increasing matrix production. Cell culture: in a rat alveolar epithelial cell line, Notch1 and TGF-β each switched the other on and both were needed to raise α-SMA; in human lung fibroblasts (IMR-90), TGF-β1 raised Notch3; in a human lung cancer cell line (A549), TGF-β raised Notch2, Notch4 and Jagged1, and blocking Notch weakened the epithelial-to-mesenchymal change; in primary human fibroblasts, active Notch4 raised TGF-β1. Mice: in experimental lung fibrosis, Jagged1/Notch and TGF-β1/SMAD signalling work together to drive myofibroblast formation. Notch also acts with inflammatory pathways (NF-κB, MAPK, Akt), and in mouse injury models with Wnt.",
+     "uncertainty": "The partnership depends on the organ. A cross-organ review finds the two pathways cooperate in lung, liver and kidney fibrosis, but in heart (cardiac) fibrosis most studies find Notch opposes TGF-β and protects against scarring.",
+     "evidence": [
+      {
+       "pmid": "39314887",
+       "quote": "The crosstalk between Notch and TGF‐β signaling pathways amplifies the fibrotic response. TGF‐β upregulates Notch receptors and ligands, thereby enhancing Notch signaling activity."
+      },
+      {
+       "pmid": "39450276",
+       "quote": "Activation of the TGF-β/Smad3 pathway facilitates Notch1 binding to its ligand Jagged-1, releasing NICD to translocate to the nucleus. There, it binds to the DNA-binding protein CSL, thereby upregulating downstream transcription factor HES-1 expression, enhancing extracellular matrix secretion and synthesis"
+      },
+      {
+       "pmid": "39409132",
+       "quote": "Notch1 induces the production of TGF-β1 and the phosphorylation of SMAD3 that activate the expression of α-SMA in rat alveolar epithelial cell line RLE-6TN."
+      },
+      {
+       "pmid": "39409132",
+       "quote": "Thus, in RLE-6TN cells, Notch and TGF-β signaling act synergistically during myofibroblast differentiation. Activation of one pathway triggers the other, and both are essential for the upregulation of α-SMA"
+      },
+      {
+       "pmid": "39409132",
+       "quote": "Incubation with TGF-β1 leads to an increase in the expression of Notch3 in human lung fibroblasts IMR-90"
+      },
+      {
+       "pmid": "39409132",
+       "quote": "In alveolar epithelial cells from the human adenocarcinoma cell line A549, activation of the TGF-β pathway also leads to an increased expression of Notch2, Notch4, and the ligand Jagged1. Inhibition of Notch signaling significantly diminishes TGF-β1-induced EMT by suppressing the activation of Snai1."
+      },
+      {
+       "pmid": "39409132",
+       "quote": "overexpression of the intracellular domain of Notch4 (N4ICD) in primary cultures of human fibroblasts increases expression of TGF-β1 and phosphorylation of SMAD2"
+      },
+      {
+       "pmid": "39409132",
+       "quote": "Studies in mouse models of experimentally induced lung fibrosis have demonstrated that the Jagged1/Notch and TGF-β1/SMAD pathways work together to promote EMT and myofibroblast differentiation"
+      },
+      {
+       "pmid": "39450276",
+       "quote": "It synergizes with inflammatory signaling pathways such as nuclear factor kappa-B (NF-κB), mitogen-activated protein kinase (MAPK), and protein kinase B (Akt)"
+      },
+      {
+       "pmid": "42897617",
+       "quote": "In murine injury models, a Pdgfrbhi fibroblast population defined by Notch3 and Nrarp regulates fibrogenesis through Notch-Wnt crosstalk"
+      },
+      {
+       "pmid": "39409132",
+       "quote": "In most cases, TGF-β and Notch signaling pathways demonstrate functional synergy in the development of fibrosis, such as in lung, liver, or kidney fibrosis. However, in cardiac fibrosis, Notch signaling acts as an antagonist to TGF-β pathway, preventing the myofibroblast transformation of heart cells."
+      }
+     ]
+    },
+    {
+     "id": "notch-inhibitors",
+     "name": "Drugs and experimental inhibitors",
+     "species": "not stated; one mouse kidney model; no patient data",
+     "species_basis": "mixed_species",
+     "summary": "Blocking Notch is proposed as a way to slow pulmonary fibrosis, but the evidence here is experimental. DAPT, a γ-secretase inhibitor that stops NICD from being released, blocked the conversion of fibroblasts into myofibroblasts in lung fibrosis studies, lowering vimentin and α-SMA; the review does not say in which species. Another inhibitor, dibenzazepine (DBZ), reduced scarring in a mouse model of kidney (not lung) fibrosis. A single-cell review reports that blocking Notch signalling inside AF1 fibroblasts prevented the injury-induced diseased niche, favoured healthy regeneration and improved lung function, without stating the species in that passage.",
+     "drugs": [
+      "DAPT",
+      "dibenzazepine"
+     ],
+     "uncertainty": "None of these reviews describes a Notch inhibitor tested in people with IPF. One review notes that different Notch receptors play distinct roles, so effective treatment may need to target specific parts of the pathway.",
+     "evidence": [
+      {
+       "pmid": "39450276",
+       "quote": "Consequently, inhibiting Notch signaling represents a promising approach to mitigating pulmonary fibrosis."
+      },
+      {
+       "pmid": "39409132",
+       "quote": "The inhibition of Notch signaling with specific antagonist DAPT (γ-secretase inhibitor prevents the release of NICD)"
+      },
+      {
+       "pmid": "39450276",
+       "quote": "Moreover, inhibition of Notch1 using DAPT impedes the conversion of fibroblasts to myofibroblasts, resulting in the downregulation of vimentin and α-SMA protein expression, thereby impeding the progression of pulmonary fibrosis"
+      },
+      {
+       "pmid": "39409132",
+       "quote": "Inhibition of Notch signaling with dibenzazepine (DBZ) significantly reduced fibrotic tissue transformation and the expression of fibrogenesis markers, such as collagens, α-SMA, and fibronectin"
+      },
+      {
+       "pmid": "39409132",
+       "quote": "The impact of Notch signaling on TGF-β has been demonstrated both in vivo and in vitro using the unilateral ureteral obstruction (UUO) mouse model."
+      },
+      {
+       "pmid": "42897617",
+       "quote": "IPF Notch signaling AF1-derived AF2 cells; Krt5 + basal cells Inhibition of intracellular Notch signaling in AF1 cells Block injury-induced niche formation; Rewire signaling to favor euplastic regeneration; Improve lung function"
+      },
+      {
+       "pmid": "39314887",
+       "quote": "indicating the distinct roles of different Notch receptors in fibrosis. 164 This highlights the importance of specific targeting of the Notch signaling pathway to achieve effective therapeutic outcomes."
+      }
+     ]
+    },
+    {
+     "id": "notch-open-questions",
+     "name": "Open questions",
+     "species": "not stated",
+     "species_basis": "not_stated",
+     "summary": "The reviews agree that Notch is involved in IPF but that how it works there is still unclear. Whether Notch helps or hinders scarring depends on the cell and the organ, and the many possible ways it interacts with TGF-β make outcomes hard to predict and complicate the search for treatments. Some proposed roles are still hypotheses: one review suggests, by analogy with kidney, cancer and stem-cell studies, that Notch may affect lung fibrosis by reducing autophagy. It is also unclear how changes in Notch1 and Notch4 signalling relate to EndMT in the fibrotic lung.",
+     "evidence": [
+      {
+       "pmid": "39450276",
+       "quote": "The Notch signaling pathway has been implicated in the pathogenesis of IPF."
+      },
+      {
+       "pmid": "39450276",
+       "quote": "Nevertheless, the precise mechanisms underlying the Notch signaling pathway’s involvement in pulmonary fibrosis remain elusive."
+      },
+      {
+       "pmid": "39409132",
+       "quote": "The diversity of potential interaction mechanisms leads to ambiguous outcomes in the activation of these signaling pathways, complicating the search for therapeutic approaches to treat fibrosis."
+      },
+      {
+       "pmid": "39409132",
+       "quote": "The outcomes and mechanisms of this crosstalk vary depending on the cellular context"
+      },
+      {
+       "pmid": "39450276",
+       "quote": "Therefore, it is hypothesized that the Notch pathway influences lung fibrosis through its regulation of autophagy."
+      },
+      {
+       "pmid": "39450276",
+       "quote": "In research on tubulointerstitial fibrosis associated with diabetic nephropathy, it was observed that Notch1 downregulates PTEN protein expression via the transcription factor Hes1."
+      },
+      {
+       "pmid": "39450276",
+       "quote": "Similarly, studies on breast cancer have shown that HES1 inhibits the expression of the tumor suppressor gene P53 and prevents apoptosis through the PTEN/PI3K/AKT/mTOR signaling pathway"
+      },
+      {
+       "pmid": "39450276",
+       "quote": "Furthermore, it has been found that inhibition of the Notch signaling pathway can regulate autophagy in mesenchymal stem cells via the PTEN/PI3K/Akt/mTOR pathway"
+      },
+      {
+       "pmid": "39409132",
+       "quote": "Therefore, Notch signaling plays a complex role in fibrosis, contributing to fibrogenesis in various organs but also demonstrating cardioprotective effects by attenuating fibrosis after MI."
+      },
+      {
+       "pmid": "39450276",
+       "quote": "Therefore, elucidating changes in Notch 1 and Notch 4 signaling pathways in lung fibrosis, and their correlation with EndoMT, is crucial"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "33208483",
+  "39314887",
+  "39409132",
+  "39450276",
+  "42897617"
+ ]
+}

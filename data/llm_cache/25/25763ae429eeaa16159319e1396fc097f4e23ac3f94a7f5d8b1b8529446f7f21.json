@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T09:50:27"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"partially_supported\",\n  \"quotes\": [\n    \"dual αvβ6/αvβ1 inhibition resulting in a greater reduction in expression of α-smooth muscle actin 2 (ACTA2; 33% decrease, P\\u2009<\\u20090.01)\",\n    \"and plasminogen activator inhibitor 1 (SERPINE1; 45% decrease, P\\u2009<\\u20090.01)\",\n    \"including collagen type III alpha I (COL3A1; 30% reduction, P\\u2009<\\u20090.001), (SERPINE1; 39% reduction, P\\u2009<\\u20090.001), and tissue inhibitor of metalloproteinase 1 (TIMP1; 26% reduction, P\\u2009<\\u20090.05)\"\n  ],\n  \"location\": \"results/1\",\n  \"species_in_source\": \"human\",\n  \"direction_in_source\": \"down\",\n  \"is_own_data\": true,\n  \"reason\": \"The document reports that dual integrin inhibition reduced expression of several fibrosis-related genes (ACTA2, SERPINE1, COL3A1, TIMP1) in IPF patient lung slices, but does not provide data for many other listed genes, so the claim is only partially supported.\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 2312,
+   "prompt_tokens": 8432,
+   "total_tokens": 10744,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 6617
+ }
+}

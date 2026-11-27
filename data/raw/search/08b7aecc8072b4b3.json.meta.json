@@ -1,0 +1,12 @@
+{
+  "path": "data/raw/search/08b7aecc8072b4b3.json",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%28Wnt+OR+%22%CE%B2-catenin%22+OR+%22beta-catenin%22%29+AND+TITLE%3A%28%22pulmonary+fibrosis%22+OR+%22lung+fibrosis%22%29+PUB_TYPE%3A%22review%22%29+AND+OPEN_ACCESS%3Ay+AND+IN_EPMC%3Ay+AND+SRC%3AMED&format=json&resultType=lite&pageSize=12",
+  "sha256": "65efc986452c73990095c397b028a6306977d327faafec4b2e5c994a36cbcc10",
+  "fetched_at": "2026-11-27T11:44:55+00:00",
+  "status": 200,
+  "content_type": "application/json;charset=UTF-8",
+  "capture_method": "api",
+  "captured_on": null,
+  "label": null,
+  "note": null
+}

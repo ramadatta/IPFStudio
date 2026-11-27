@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T01:41:17"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"supported\",\n  \"quotes\": [\n    \"Selective αvβ1 inhibitor, Compound A, blocked αvβ1- and αvβ6-induced TGF-β activation with IC50 values of 7.9 nM and 6047 nM, respectively\",\n    \"Compound A, a αvβ1-specific small-molecule inhibitor, was determined to have an IC50 of 2.3 nM for αvβ1 with 22-fold selectivity over αvβ6\"\n  ],\n  \"location\": \"results/1\",\n  \"species_in_source\": \"human\",\n  \"direction_in_source\": \"down\",\n  \"is_own_data\": true,\n  \"reason\": \"The document directly reports that Compound A inhibits αvβ6-induced TGF-β activation with an IC50 of 6047 nM, matching the claim.\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 629,
+   "prompt_tokens": 7428,
+   "total_tokens": 8057,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 1714
+ }
+}

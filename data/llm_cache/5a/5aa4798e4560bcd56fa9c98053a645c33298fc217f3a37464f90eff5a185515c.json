@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T09:44:53"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"supported\",\n  \"quotes\": [\n    \"Following 3 days of treatment, dual αvβ6/αvβ1 inhibitor PLN-74809 dose-dependently reduced Col1a1 mRNA expression in PCLSs prepared from fibrotic mouse lungs by up to 71%,\"\n  ],\n  \"location\": \"results/2\",\n  \"species_in_source\": \"mouse\",\n  \"direction_in_source\": \"down\",\n  \"is_own_data\": true,\n  \"reason\": \"The document reports that PLN-74809 reduced Col1a1 mRNA expression by up to 71% after 3 days in mouse precision-cut lung slices, matching the claim.\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 628,
+   "prompt_tokens": 6906,
+   "total_tokens": 7534,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 1629
+ }
+}

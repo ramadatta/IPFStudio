@@ -1,0 +1,1736 @@
+{
+  "run_id": "ver-20261127T004041-c0b00e",
+  "stage": "verify",
+  "model": {
+    "provider": "blablador",
+    "id": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+    "family": "gpt-oss"
+  },
+  "model_options": {},
+  "startup": {
+    "catalog_log": "data/runs/catalog-blablador-20261127T004041.json",
+    "n_models": 75
+  },
+  "extraction_models": [
+    "15 - DeepSeek-V4.1-Flash on JUWELS Booster [deepseek]"
+  ],
+  "served_models": [
+    "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025"
+  ],
+  "prompt_sha256": "88222c3223dc08b4e01121a14e83dbb6b8825b2b9a59c9713ffadcab060c9452",
+  "card_fields": [
+    "statement",
+    "relation",
+    "direction",
+    "species",
+    "evidence_class",
+    "entities"
+  ],
+  "counts": {
+    "verified": 30,
+    "unverified": 47,
+    "conflicting": 20,
+    "failed": 2
+  },
+  "parse_metrics": {
+    "calls": 99,
+    "calls_with_any_parse_or_schema_failure": 0,
+    "calls_failed_after_retries": 0,
+    "parse_failures": 0,
+    "schema_failures": 0,
+    "refusals": 0,
+    "refusal_texts": 0,
+    "other_errors": 0,
+    "attempts": 102,
+    "cache_hits": 0,
+    "rate_limit_waits": 0,
+    "waited_seconds": 0.0,
+    "parse_failure_rate": 0.0,
+    "final_parse_failure_rate": 0.0
+  },
+  "calls": [
+    {
+      "claim_id": "pmid-34666752-treatment-with-dual-v-6-v-1-integrin-inh-35e0f274",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1550
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "verified"
+    },
+    {
+      "claim_id": "pmid-34666752-pln-74809-inhibits-v-6-with-an-ic50-of-5-1ba09012",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1680
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "verified"
+    },
+    {
+      "claim_id": "pmid-34666752-pln-74809-inhibits-v-1-with-an-ic50-of-3-dd2091f0",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 892
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-compound-a-inhibits-v-1-with-an-ic50-of-c5c91222",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 861
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-3g9-inhibits-v-6-ligand-binding-with-an-0f48904a",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 800
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "verified"
+    },
+    {
+      "claim_id": "pmid-34666752-pln-74809-inhibits-v-6-induced-tgf-activ-20700919",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1383
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "conflicting"
+    },
+    {
+      "claim_id": "pmid-34666752-pln-74809-inhibits-v-1-induced-tgf-activ-c83cd9bc",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 958
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "verified"
+    },
+    {
+      "claim_id": "pmid-34666752-compound-a-blocks-v-1-induced-tgf-activa-52def30d",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1904
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "conflicting"
+    },
+    {
+      "claim_id": "pmid-34666752-compound-a-blocks-v-6-induced-tgf-activa-21bf582d",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1714
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "conflicting"
+    },
+    {
+      "claim_id": "pmid-34666752-3g9-inhibits-v-6-induced-tgf-activation-59cdda64",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1054
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "verified"
+    },
+    {
+      "claim_id": "pmid-34666752-pln-74809-reduces-col1a1-mrna-expression-54ea5d06",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 2603
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-combined-3g9-and-compound-a-reduces-col1-c3ca3a22",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1256
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-3g9-alone-does-not-significantly-reduce-8b0fbb0a",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1791
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "verified"
+    },
+    {
+      "claim_id": "pmid-34666752-compound-a-alone-does-not-significantly-1ecdddec",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1852
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "verified"
+    },
+    {
+      "claim_id": "pmid-34666752-dual-v-6-v-1-inhibition-reduces-acta2-mr-13d73abe",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1110
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "verified"
+    },
+    {
+      "claim_id": "pmid-34666752-dual-v-6-v-1-inhibition-reduces-serpine1-06b0a19a",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1331
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-pln-74809-at-2-nm-significantly-reduces-50b24243",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1075
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-in-precision-cut-lung-slices-from-bleomy-f9b446f5",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 991
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-in-precision-cut-lung-slices-from-fibrot-880cc70d",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1112
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-in-precision-cut-lung-slices-from-fibrot-7f1f5e0a",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1241
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "verified"
+    },
+    {
+      "claim_id": "pmid-34666752-in-precision-cut-lung-slices-from-fibrot-48923753",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1610
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-in-precision-cut-lung-slices-from-fibrot-6250b195",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1665
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-mean-v-1-protein-levels-were-elevated-2-35ab3889",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 839
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-mean-v-1-protein-levels-were-elevated-1-73edd5a1",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1361
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "verified"
+    },
+    {
+      "claim_id": "pmid-34666752-pln-74809-fully-inhibited-v-6-integrin-m-777b483b",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1749
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-3g9-fully-inhibited-v-6-integrin-mediate-8de83c94",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1319
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-compound-a-did-not-effectively-block-nor-96f8ad75",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 818
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-pln-74809-blocked-integrin-mediated-adhe-97d88751",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1435
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-pln-74809-blocked-integrin-mediated-adhe-36652e90",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 3306
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "verified"
+    },
+    {
+      "claim_id": "pmid-34666752-3g9-did-not-block-integrin-mediated-adhe-49ace947",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 2563
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "verified"
+    },
+    {
+      "claim_id": "pmid-34666752-compound-a-blocked-adhesion-of-normal-hu-59fd7e62",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1788
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "verified"
+    },
+    {
+      "claim_id": "pmid-34666752-compound-a-blocked-adhesion-of-ipf-human-bb589477",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 2296
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "verified"
+    },
+    {
+      "claim_id": "pmid-34666752-pan-v-integrin-and-pan-1-integrin-blocki-ecc5ffb8",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 926
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-dual-v-6-v-1-inhibition-reduced-intersti-a4fad283",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1469
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "verified"
+    },
+    {
+      "claim_id": "pmid-34666752-pln-74809-dose-dependently-blocked-smad3-44296afd",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1558
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "verified"
+    },
+    {
+      "claim_id": "pmid-34666752-pln-74809-dose-dependently-reduced-total-d50898f9",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 646
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "verified"
+    },
+    {
+      "claim_id": "pmid-34666752-pln-74809-dose-dependently-reduced-the-r-2af383e7",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 855
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "verified"
+    },
+    {
+      "claim_id": "pmid-34666752-smad2-or-smad3-phosphorylation-in-bal-ce-a2d1535e",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 2333
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-smad2-or-smad3-phosphorylation-in-bal-ce-9b21dd10",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1855
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-pln-74809-significantly-reduced-col1a1-m-7720ae25",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1943
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-pln-74809-combined-with-nintedanib-signi-768ad8d1",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 2031
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-pln-74809-combined-with-pirfenidone-sign-bb52711b",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1095
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-nintedanib-alone-did-not-change-col1a1-m-f0f080a1",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 4118
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-pirfenidone-alone-did-not-change-col1a1-a495a0df",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1680
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-pln-74809-reduced-col3a1-mrna-expression-b86412d4",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1422
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "verified"
+    },
+    {
+      "claim_id": "pmid-34666752-pln-74809-reduced-serpine1-mrna-expressi-b02c45fc",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 2213
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-pln-74809-reduced-timp1-mrna-expression-523e8c88",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1312
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-pln-74809-alone-significantly-reduced-co-a6e434fc",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1606
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-pln-74809-combined-with-nintedanib-or-pi-4d2ec525",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1231
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "verified"
+    },
+    {
+      "claim_id": "pmid-34666752-nintedanib-and-pirfenidone-alone-did-not-cdb3b6d3",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1655
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "verified"
+    },
+    {
+      "claim_id": "pmid-34666752-the-minimum-concentrations-required-to-r-2c0ce87c",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1305
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-in-ipf-patient-lung-slices-v-1-inhibitio-30656ce5",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1573
+      },
+      "windows": 2,
+      "verdict": "contradicted",
+      "status": "conflicting"
+    },
+    {
+      "claim_id": "pmid-34666752-in-ipf-patient-lung-slices-v-6-inhibitio-7eda8331",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1611
+      },
+      "windows": 2,
+      "verdict": "contradicted",
+      "status": "conflicting"
+    },
+    {
+      "claim_id": "pmid-34666752-in-ipf-patient-lung-slices-dual-v-6-v-1-9caf6075",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 2188
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-in-ipf-patient-lung-slices-compound-a-pl-ecd0b62d",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 3065
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-in-ipf-patient-lung-slices-alk5-inhibiti-2a517929",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 2,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 3066
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "verified"
+    },
+    {
+      "claim_id": "pmid-34666752-in-ipf-patient-lung-slices-integrin-inhi-86545fdb",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 2269
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-in-chronic-bleomycin-mouse-lung-slices-c-51078687",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 2176
+      },
+      "windows": 2,
+      "verdict": "contradicted",
+      "status": "conflicting"
+    },
+    {
+      "claim_id": "pmid-34666752-in-chronic-bleomycin-mouse-lung-slices-3-1a0bda26",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1479
+      },
+      "windows": 2,
+      "verdict": "contradicted",
+      "status": "conflicting"
+    },
+    {
+      "claim_id": "pmid-34666752-in-chronic-bleomycin-mouse-lung-slices-p-ed788dd0",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 2535
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "verified"
+    },
+    {
+      "claim_id": "pmid-34666752-in-chronic-bleomycin-mouse-lung-slices-a-ae3c4434",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 2,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 3830
+      },
+      "windows": 2,
+      "verdict": "not_found",
+      "status": "failed"
+    },
+    {
+      "claim_id": "pmid-34666752-in-acute-bleomycin-mouse-lung-slices-3g9-9e990923",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 2,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 5407
+      },
+      "windows": 2,
+      "verdict": "not_found",
+      "status": "failed"
+    },
+    {
+      "claim_id": "pmid-34666752-in-acute-bleomycin-mouse-lung-slices-pln-c1e019b7",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 2127
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-in-acute-bleomycin-mouse-lung-slices-gsk-742e5c0b",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 2445
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-in-acute-bleomycin-mouse-lung-slices-cwh-b3a38b48",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 2618
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-v-1-protein-levels-were-higher-in-ipf-lu-046cd8af",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1256
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-v-1-protein-levels-were-higher-in-fibrot-49fbb5fc",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 595
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "verified"
+    },
+    {
+      "claim_id": "pmid-34666752-3g9-blocked-adhesion-of-normal-human-bro-273bd8a2",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1813
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-compound-a-blocked-adhesion-of-normal-hu-928df5c4",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1706
+      },
+      "windows": 2,
+      "verdict": "contradicted",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-pln-74809-blocked-adhesion-of-normal-hum-c6176d7b",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1550
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-3g9-blocked-adhesion-of-normal-human-lun-3241c0d3",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 2606
+      },
+      "windows": 2,
+      "verdict": "contradicted",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-compound-a-blocked-adhesion-of-normal-hu-c7813c55",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 2057
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "verified"
+    },
+    {
+      "claim_id": "pmid-34666752-pln-74809-blocked-adhesion-of-normal-hum-285f709e",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 2961
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "verified"
+    },
+    {
+      "claim_id": "pmid-34666752-3g9-blocked-adhesion-of-ipf-lung-fibrobl-40d45801",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 2990
+      },
+      "windows": 2,
+      "verdict": "contradicted",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-compound-a-blocked-adhesion-of-ipf-lung-a74f360b",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 2628
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-pln-74809-blocked-adhesion-of-ipf-lung-f-f998da16",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1322
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "verified"
+    },
+    {
+      "claim_id": "pmid-34666752-in-bleomycin-challenged-mice-oral-pln-74-edca1600",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1029
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-in-bleomycin-challenged-mice-oral-pln-74-7cbda9e1",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1431
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "verified"
+    },
+    {
+      "claim_id": "pmid-34666752-in-precision-cut-lung-slices-from-ipf-pa-6ec27836",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1212
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "verified"
+    },
+    {
+      "claim_id": "pmid-34666752-in-precision-cut-lung-slices-from-ipf-pa-8a4408bd",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 2057
+      },
+      "windows": 2,
+      "verdict": "contradicted",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-in-precision-cut-lung-slices-from-ipf-pa-13d350ef",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 2293
+      },
+      "windows": 2,
+      "verdict": "contradicted",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-in-precision-cut-lung-slices-from-ipf-pa-e04621f3",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 2606
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-in-precision-cut-lung-slices-from-chroni-b2a95d5f",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 3877
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "verified"
+    },
+    {
+      "claim_id": "pmid-34666752-compound-a-inhibits-v-1-ligand-binding-w-cb50e6fd",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1794
+      },
+      "windows": 2,
+      "verdict": "partially_supported",
+      "status": "conflicting"
+    },
+    {
+      "claim_id": "pmid-34666752-compound-a-inhibits-v-6-ligand-binding-w-9c622223",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 2387
+      },
+      "windows": 2,
+      "verdict": "partially_supported",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-compound-a-inhibits-v-1-mediated-tgf-act-19fb3c95",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 2312
+      },
+      "windows": 2,
+      "verdict": "partially_supported",
+      "status": "conflicting"
+    },
+    {
+      "claim_id": "pmid-34666752-compound-a-inhibits-v-6-mediated-tgf-act-8fca2922",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 2973
+      },
+      "windows": 2,
+      "verdict": "supported",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-pln-74809-inhibits-v-6-ligand-binding-wi-0ee48331",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1720
+      },
+      "windows": 2,
+      "verdict": "partially_supported",
+      "status": "conflicting"
+    },
+    {
+      "claim_id": "pmid-34666752-pln-74809-inhibits-v-1-ligand-binding-wi-951e371f",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 4106
+      },
+      "windows": 2,
+      "verdict": "partially_supported",
+      "status": "conflicting"
+    },
+    {
+      "claim_id": "pmid-34666752-pln-74809-inhibits-v-6-mediated-tgf-acti-7d0e6866",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 2099
+      },
+      "windows": 2,
+      "verdict": "partially_supported",
+      "status": "conflicting"
+    },
+    {
+      "claim_id": "pmid-34666752-pln-74809-inhibits-v-1-mediated-tgf-acti-07185e98",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 3009
+      },
+      "windows": 2,
+      "verdict": "partially_supported",
+      "status": "conflicting"
+    },
+    {
+      "claim_id": "pmid-34666752-cwhm-12-inhibits-v-1-ligand-binding-with-2d51a534",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 2026
+      },
+      "windows": 2,
+      "verdict": "partially_supported",
+      "status": "conflicting"
+    },
+    {
+      "claim_id": "pmid-34666752-cwhm-12-inhibits-v-6-ligand-binding-with-e1a2f4ec",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 5331
+      },
+      "windows": 2,
+      "verdict": "partially_supported",
+      "status": "conflicting"
+    },
+    {
+      "claim_id": "pmid-34666752-cwhm-12-inhibits-v-1-mediated-tgf-activa-7a507c23",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 1934
+      },
+      "windows": 2,
+      "verdict": "partially_supported",
+      "status": "conflicting"
+    },
+    {
+      "claim_id": "pmid-34666752-cwhm-12-inhibits-v-6-mediated-tgf-activa-8e5201ff",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 3409
+      },
+      "windows": 2,
+      "verdict": "partially_supported",
+      "status": "unverified"
+    },
+    {
+      "claim_id": "pmid-34666752-gsk3008348-inhibits-v-6-ligand-binding-w-97e5eea5",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 2279
+      },
+      "windows": 2,
+      "verdict": "partially_supported",
+      "status": "conflicting"
+    },
+    {
+      "claim_id": "pmid-34666752-gsk3008348-inhibits-v-1-ligand-binding-w-21c2c1b8",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 3998
+      },
+      "windows": 2,
+      "verdict": "partially_supported",
+      "status": "conflicting"
+    },
+    {
+      "claim_id": "pmid-34666752-gsk3008348-inhibits-v-6-mediated-tgf-act-8e8cafa2",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 3036
+      },
+      "windows": 2,
+      "verdict": "partially_supported",
+      "status": "conflicting"
+    },
+    {
+      "claim_id": "pmid-34666752-gsk3008348-inhibits-v-1-mediated-tgf-act-fd4e509a",
+      "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+      "stats": {
+        "attempts": 1,
+        "parse_failures": 0,
+        "schema_failures": 0,
+        "refusal_texts": 0,
+        "cache_hits": 0,
+        "rate_limit_waits": 0,
+        "waited_seconds": 0.0,
+        "reasoning_chars": 3688
+      },
+      "windows": 2,
+      "verdict": "partially_supported",
+      "status": "conflicting"
+    }
+  ]
+}

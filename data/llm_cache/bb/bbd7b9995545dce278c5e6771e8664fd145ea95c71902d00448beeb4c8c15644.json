@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T01:49:30"
+ },
+ "response": {
+  "text": "{\"verdict\":\"stated\",\"quotes\":[\"Cpd A: Compound A\",\"Cpd A: Compound A\",\"Cpd A: Compound A\"],\"reason\":\"The figure legends explicitly define Cpd A as Compound A, directly equating the two names.\"}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 266,
+   "prompt_tokens": 6740,
+   "total_tokens": 7006,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 775
+ }
+}

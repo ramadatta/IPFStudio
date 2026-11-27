@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T09:52:31"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"supported\",\n  \"quotes\": [\n    \"Morphometric analysis of lung tissue sections following SHG imaging showed a reduction in interstitial fibrillar collagen deposition in bleomycin-challenged mice receiving PLN-74809 compared with vehicle.\",\n    \"Morphometric analysis of interstitial fibrillar collagen deposition from SHG imaging in lung tissue from bleomycin-challenged mice treated with PLN-74809 or vehicle.\"\n  ],\n  \"location\": \"results/3\",\n  \"species_in_source\": \"mouse\",\n  \"direction_in_source\": \"down\",\n  \"is_own_data\": true,\n  \"reason\": \"The document reports that oral PLN-74809 administered to bleomycin-challenged mice reduced interstitial fibrillar collagen deposition in lung tissue compared with vehicle, directly supporting the claim.\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 974,
+   "prompt_tokens": 7353,
+   "total_tokens": 8327,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 3399
+ }
+}

@@ -1,0 +1,12 @@
+{
+  "path": "data/raw/search/7fffa90169ca0339.json",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28ABSTRACT%3A%28%22Wnt%22%29+AND+TITLE%3A%28%22idiopathic+pulmonary+fibrosis%22+OR+%22pulmonary+fibrosis%22+OR+%22lung+fibrosis%22%29+PUB_TYPE%3A%22review%22%29+AND+OPEN_ACCESS%3Ay+AND+IN_EPMC%3Ay+AND+SRC%3AMED&format=json&resultType=lite&pageSize=15",
+  "sha256": "9b7e84305806c96eb79887074ab46d8fd4c4615e6e2c800cf9cbf71dd9b72091",
+  "fetched_at": "2026-11-27T11:47:24+00:00",
+  "status": 200,
+  "content_type": "application/json;charset=UTF-8",
+  "capture_method": "api",
+  "captured_on": null,
+  "label": null,
+  "note": null
+}

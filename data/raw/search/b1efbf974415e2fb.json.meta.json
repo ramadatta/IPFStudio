@@ -1,0 +1,12 @@
+{
+  "path": "data/raw/search/b1efbf974415e2fb.json",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%28%22pulmonary+fibrosis%22%29+AND+TITLE%3A%28pathogenesis+OR+mechanisms+OR+pathobiology%29+PUB_TYPE%3A%22review%22+PUB_YEAR%3A%5B2022+TO+2026%5D%29+AND+OPEN_ACCESS%3Ay+AND+IN_EPMC%3Ay+AND+SRC%3AMED&format=json&resultType=lite&pageSize=12",
+  "sha256": "70069d82e07821320f3e94e42c4013baa82ecb2a1179c1ad5bf2a035073a6a5c",
+  "fetched_at": "2026-11-27T12:41:17+00:00",
+  "status": 200,
+  "content_type": "application/json;charset=UTF-8",
+  "capture_method": "api",
+  "captured_on": null,
+  "label": null,
+  "note": null
+}

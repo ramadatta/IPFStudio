@@ -19,7 +19,14 @@ Status:
     failed       the source does not say this, or only cites it from other work
     conflicting  contradicted, partially supported, species/direction mismatch, or retracted
     unverified   check could not be run: source missing, refusal, unparseable verifier output
-                 after bounded retries, verifier quote not locatable, served by the extractor
+                 after bounded retries, no usable verifier quote, served by the extractor
+
+Quote check. Each verifier quote must be one contiguous span of the cached text, at most
+MAX_QUOTE_WORDS words. A failing quote gets one cause: over_length (verbatim, but over the
+cap), ellipsis_stitched (fragments joined with "..."), not_in_source, or no_quotes. Matching
+is never relaxed. If no quote passes, the verifier gets ONE correction retry on the same
+excerpts, told only what was wrong with its own quotes (never anything from the extraction).
+The causes are counted per run (`quote_metrics`) next to the parse metrics.
 
     uv run python -m pipeline.verify data/drafts/<run_id>.jsonl [--run-id ver-...] [--no-audit]
 """
@@ -30,7 +37,9 @@ import argparse
 import hashlib
 import json
 import os
+import re
 import sys
+from collections import Counter
 import uuid
 from datetime import date, datetime, timezone
 from pathlib import Path
@@ -46,6 +55,13 @@ EVIDENCE = ROOT / "data" / "evidence.jsonl"
 ALIASES = ROOT / "data" / "aliases.jsonl"
 RUNS = ROOT / "data" / "runs"
 
+QUOTE_RULE = f"""quotes: 1-3 quotes that best bear on your verdict. Each quote is ONE contiguous span \
+copied character-for-character from the excerpts: at most {MAX_QUOTE_WORDS} words, never joined with \
+"..." or "\u2026", with nothing added, dropped, reordered or reformatted. If the relevant sentence is \
+longer than {MAX_QUOTE_WORDS} words, copy only the contiguous clause that carries the finding (leave \
+out figure references if that is what it takes). For a table, quote only cells that appear next to \
+each other in the excerpt text; never rebuild a row."""
+
 SYSTEM = f"""You are an independent fact-checker for a biomedical evidence database. You will be \
 given ONE claim and EXCERPTS (whole sections) of ONE source document. Decide whether THIS \
 document, from its own data, supports the claim exactly as stated.
@@ -58,8 +74,9 @@ direction and species.
 effect (or vice versa).
 - "not_found": the excerpts do not report this, or mention it only by citing other work.
 
-quotes: 1-3 VERBATIM spans (each at most {MAX_QUOTE_WORDS} words) copied character-for-character \
-from the excerpts that best bear on your verdict. Report the species and direction the DOCUMENT \
+{QUOTE_RULE}
+
+Report the species and direction the DOCUMENT \
 gives for this finding, independently of the claim. Be strict: when in doubt, do not say "supported"."""
 
 OUTPUT_SCHEMA = L.obj({
@@ -140,13 +157,106 @@ def _add_stats(acc: dict, s: dict) -> dict:
     return acc
 
 
+# --------------------------------------------------------------------------- #
+# Quote check
+# --------------------------------------------------------------------------- #
+ELLIPSIS = re.compile(r"\.\.\.|\u2026")
+QUOTE_KINDS = ("no_quotes", "not_in_source", "ellipsis_stitched", "over_length")  # worst first
+
+
+def quote_problem(q: str, text: str) -> str | None:
+    """None if the quote is usable; otherwise its one cause."""
+    if not q or not q.strip():
+        return "not_in_source"
+    if quote_in_text(q, text):
+        return "over_length" if len(q.split()) > MAX_QUOTE_WORDS else None
+    return "ellipsis_stitched" if ELLIPSIS.search(q) else "not_in_source"
+
+
+def quote_check(quotes: list[str], text: str) -> tuple[list[str], list[dict]]:
+    """(usable quotes, one problem per failing quote)."""
+    if not quotes:
+        return [], [{"index": 0, "kind": "no_quotes", "words": 0, "quote": ""}]
+    located, problems = [], []
+    for i, q in enumerate(quotes, 1):
+        k = quote_problem(q, text)
+        if k is None:
+            located.append(q)
+        else:
+            problems.append({"index": i, "kind": k, "words": len(q.split()), "quote": q})
+    return located, problems
+
+
+def primary_kind(problems: list[dict]) -> str:
+    return min((p["kind"] for p in problems), key=QUOTE_KINDS.index)
+
+
+def _describe(p: dict) -> str:
+    if p["kind"] == "no_quotes":
+        return "no quotes returned"
+    if p["kind"] == "over_length":
+        return f"quote {p['index']} is verbatim but {p['words']} words (cap {MAX_QUOTE_WORDS})"
+    if p["kind"] == "ellipsis_stitched":
+        return f"quote {p['index']} stitches fragments with '...' (not one span of the source)"
+    return f"quote {p['index']} not found verbatim in cached source"
+
+
+def quote_failure_reason(problems: list[dict]) -> str:
+    return f"verifier quote check failed ({primary_kind(problems)}): " + "; ".join(_describe(p) for p in problems)
+
+
+CORRECTION = """Your previous answer is below. None of its quotes passed the automatic verbatim check:
+{problems}
+
+Every quote must be ONE contiguous span copied character-for-character from the excerpts, at most \
+{n} words, with no "..." or "\u2026" and no words added, dropped, changed or reformatted. If a sentence is \
+too long, copy a shorter contiguous part of it. Re-read the excerpts, re-assess, and return the \
+complete JSON object again.
+
+Previous answer:
+{prev}"""
+
+
+def correction_prompt(user: str, data: dict, problems: list[dict]) -> str:
+    """The retry is told only about its OWN quotes; nothing from the extraction is added."""
+    lines = []
+    for p in problems:
+        q = f': "{p["quote"]}"' if p["quote"] else ""
+        lines.append(f"- {_describe(p)}{q}")
+    return user + "\n\n" + CORRECTION.format(problems="\n".join(lines), n=MAX_QUOTE_WORDS,
+                                              prev=json.dumps(data, ensure_ascii=False, indent=2))
+
+
+def summarise_quotes(calls: list[dict]) -> dict:
+    """Quote-check failures as a first-class metric, by cause."""
+    first, after, retry_err = Counter(), Counter(), 0
+    retried = [c for c in calls if "quote_retry" in c]
+    for c in calls:
+        first.update(c.get("quote_problems", []))
+    for c in retried:
+        r = c["quote_retry"]
+        if r.get("error"):
+            retry_err += 1
+        elif not r.get("resolved"):
+            after[r.get("primary_after")] += 1
+    return {
+        "calls": len(calls),
+        "quotes_failed_first_pass_by_kind": dict(first),
+        "claims_without_usable_quote_first_pass": len(retried),
+        "correction_retries": len(retried),
+        "resolved_by_retry": sum(1 for c in retried if c["quote_retry"].get("resolved")),
+        "retry_errors": retry_err,
+        "still_without_usable_quote_by_kind": dict(after),
+    }
+
+
 def decide(rec: ClaimRecord, v: dict, src: SourceText) -> tuple[str, str, str | None]:
-    located = [q for q in v.get("quotes", []) if len(q.split()) <= MAX_QUOTE_WORDS and quote_in_text(q, src.text)]
+    located, problems = quote_check(v.get("quotes", []), src.text)
     base = f"verifier verdict={v['verdict']}; {v.get('reason', '').strip()}"
     if v.get("location"):
         base += f" [location: {v['location']}]"
     if not located:
-        return "unverified", f"verifier quote(s) not found verbatim in cached source; {base}", None
+        return "unverified", f"{quote_failure_reason(problems)}; {base}", None
     q = located[0]
     if rec.source.retracted:
         return "conflicting", f"source is retracted; {base}", q
@@ -167,33 +277,68 @@ def decide(rec: ClaimRecord, v: dict, src: SourceText) -> tuple[str, str, str | 
 
 
 def _windowed_check(client: L.LLM, model: L.ModelSpec, system: str, schema: dict, user: str,
-                    wins: list[list[Chunk]], call: dict, not_found: str) -> tuple[dict | None, list[str], str | None]:
+                    wins: list[list[Chunk]], call: dict, not_found: str
+                    ) -> tuple[dict | None, list[str], str | None, list[Chunk] | None]:
     """Try windows in rank order until the verdict is not `not_found`. Returns
-    (verdict data or None, chunk ids shown, error reason or None)."""
+    (verdict data or None, chunk ids shown, error reason or None, window that gave the verdict)."""
     shown: list[str] = []
     stats: dict = {}
-    data = None
+    data, last = None, None
     for w in wins:
+        last = w
         shown += [c.chunk_id for c in w]
         try:
             res = client.complete_json(model=model, system=system, user=user, schema=schema, max_tokens=4000,
                                        cached_context="Document excerpts:\n" + render(w))
         except L.ParseFailure as e:
             call.update(stats=_add_stats(stats, e.stats.to_dict()), error_kind="parse_failure", windows=len(shown))
-            return None, shown, f"verifier output unparseable after {e.stats.attempts} attempts"
+            return None, shown, f"verifier output unparseable after {e.stats.attempts} attempts", last
         except L.LLMRefusal as e:
             call.update(stats=stats, error_kind="refusal")
-            return None, shown, f"verifier refusal: {e}"
+            return None, shown, f"verifier refusal: {e}", last
         except L.LLMError as e:
             call.update(stats=stats, error_kind="llm_error")
-            return None, shown, f"verifier error: {e}"
+            return None, shown, f"verifier error: {e}", last
         _add_stats(stats, res.stats.to_dict())
         call["served_model"] = res.served_model
         data = res.data
         if data.get("verdict") != not_found:
             break
     call.update(stats=stats, windows=len(wins), verdict=(data or {}).get("verdict"))
-    return data, shown, None
+    return data, shown, None, last
+
+
+def _quote_pass(client: L.LLM, model: L.ModelSpec, system: str, schema: dict, user: str,
+                window: list[Chunk] | None, data: dict, text: str, call: dict,
+                forbidden_ids: set[str]) -> tuple[dict, str | None]:
+    """Record first-pass quote problems; if no quote is usable, run ONE correction retry on
+    the same excerpts. Returns (data to decide on, note for the reason or None)."""
+    located, problems = quote_check(data.get("quotes", []), text)
+    call["quote_problems"] = [p["kind"] for p in problems]
+    if located or window is None:
+        return data, None
+    retry = {"problems_before": call["quote_problems"], "verdict_before": data.get("verdict")}
+    call["quote_retry"] = retry
+    try:
+        res = client.complete_json(model=model, system=system, user=correction_prompt(user, data, problems),
+                                   schema=schema, max_tokens=4000, cached_context="Document excerpts:\n" + render(window))
+    except (L.ParseFailure, L.LLMRefusal, L.LLMError) as e:
+        if isinstance(e, L.ParseFailure):
+            _add_stats(call.setdefault("stats", {}), e.stats.to_dict())
+        retry["error"] = f"{type(e).__name__}: {e}"[:300]
+        return data, f"quote-correction retry failed ({type(e).__name__})"
+    _add_stats(call.setdefault("stats", {}), res.stats.to_dict())
+    retry["served_model"] = res.served_model
+    if res.served_model in forbidden_ids:
+        retry["error"] = f"served by {res.served_model}, the extraction model"
+        return data, f"quote-correction retry was served by {res.served_model}, the extraction model"
+    new = res.data
+    located2, problems2 = quote_check(new.get("quotes", []), text)
+    retry.update(verdict_after=new.get("verdict"), problems_after=[p["kind"] for p in problems2],
+                 resolved=bool(located2))
+    if not located2:
+        retry["primary_after"] = primary_kind(problems2)
+    return new, "after one quote-correction retry"
 
 
 def verify_one(rec: ClaimRecord, client: L.LLM, model: L.ModelSpec, run_id: str,
@@ -219,14 +364,17 @@ def verify_one(rec: ClaimRecord, client: L.LLM, model: L.ModelSpec, run_id: str,
     wins = windows(source_chunks(rec, src), query, int(os.environ.get("IPF_VERIFY_CONTEXT_CHARS", 24000)),
                    int(os.environ.get("IPF_VERIFY_WINDOWS", 3)))
     user = "Claim to check:\n" + json.dumps(card, ensure_ascii=False, indent=2)
-    data, shown, err = _windowed_check(client, model, SYSTEM, OUTPUT_SCHEMA, user, wins, call, "not_found")
+    data, shown, err, last = _windowed_check(client, model, SYSTEM, OUTPUT_SCHEMA, user, wins, call, "not_found")
     upd["verification_chunks"] = shown
     if err:
         return done(verification_status="unverified", verification_reason=err)
     if call.get("served_model") in forbidden_ids:
         return done(verification_status="unverified",
                     verification_reason=f"verifier was served by {call['served_model']}, the extraction model")
+    data, note = _quote_pass(client, model, SYSTEM, OUTPUT_SCHEMA, user, last, data, src.text, call, forbidden_ids)
     status, reason, located = decide(rec, data, src)
+    if note:
+        reason = f"{reason} ({note})"
     upd.update(verification_status=status, verification_reason=reason)
     if status == "verified":
         upd["verified_on"] = date.today()
@@ -285,7 +433,8 @@ def run(drafts: list[ClaimRecord], client: L.LLM, model: L.ModelSpec, run_id: st
         "served_models": sorted({c["served_model"] for c in calls if c.get("served_model")}),
         "prompt_sha256": hashlib.sha256((SYSTEM + json.dumps(OUTPUT_SCHEMA, sort_keys=True)).encode()).hexdigest(),
         "card_fields": list(CARD_FIELDS) + ["entities"],
-        "counts": _status_counts(out), "parse_metrics": L.summarise_calls(calls), "calls": calls,
+        "counts": _status_counts(out), "parse_metrics": L.summarise_calls(calls),
+        "quote_metrics": summarise_quotes(calls), "calls": calls,
     }
     if write:
         RUNS.mkdir(parents=True, exist_ok=True)
@@ -305,7 +454,7 @@ study or protocol code that merely contains a drug code is NOT the same entity a
 - "not_stated": it does not (including when both appear but are never equated).
 - "contradicted": the document indicates they are different entities.
 
-quotes: 1-3 VERBATIM spans (each at most {MAX_QUOTE_WORDS} words) that bear on your verdict."""
+{QUOTE_RULE}"""
 
 ALIAS_SCHEMA = L.obj({
     "verdict": L.enum(["stated", "not_stated", "contradicted"]),
@@ -315,10 +464,10 @@ ALIAS_SCHEMA = L.obj({
 
 
 def decide_alias(a: AliasAssertion, v: dict, text: str) -> tuple[str, str, str | None]:
-    located = [q for q in v.get("quotes", []) if len(q.split()) <= MAX_QUOTE_WORDS and quote_in_text(q, text)]
+    located, problems = quote_check(v.get("quotes", []), text)
     base = f"verifier verdict={v['verdict']}; {v.get('reason', '').strip()}"
     if not located:
-        return "unverified", f"verifier quote(s) not found verbatim in cached source; {base}", None
+        return "unverified", f"{quote_failure_reason(problems)}; {base}", None
     if v["verdict"] == "not_stated":
         return "failed", base, located[0]
     if v["verdict"] == "contradicted":
@@ -350,13 +499,17 @@ def verify_alias(a: AliasAssertion, client: L.LLM, model: L.ModelSpec, run_id: s
                    int(os.environ.get("IPF_VERIFY_CONTEXT_CHARS", 24000)), int(os.environ.get("IPF_VERIFY_WINDOWS", 3)))
     user = "Names to check:\n" + json.dumps({"entity_type": a.entity_type, "name_1": a.name, "name_2": a.alias},
                                             ensure_ascii=False)
-    data, _, err = _windowed_check(client, model, ALIAS_SYSTEM, ALIAS_SCHEMA, user, wins, call, "not_stated")
+    data, _, err, last = _windowed_check(client, model, ALIAS_SYSTEM, ALIAS_SCHEMA, user, wins, call, "not_stated")
     if err:
         return done(verification_status="unverified", verification_reason=err)
     if call.get("served_model") in forbidden_ids:
         return done(verification_status="unverified",
                     verification_reason=f"verifier was served by {call['served_model']}, the extraction model")
+    data, note = _quote_pass(client, model, ALIAS_SYSTEM, ALIAS_SCHEMA, user, last, data, src.text, call,
+                             forbidden_ids)
     status, reason, located = decide_alias(a, data, src.text)
+    if note:
+        reason = f"{reason} ({note})"
     upd.update(verification_status=status, verification_reason=reason)
     if status == "verified":
         upd["verified_on"] = date.today()
@@ -379,7 +532,7 @@ def run_aliases(aliases: list[AliasAssertion], client: L.LLM, model: L.ModelSpec
         if write:
             merge_into(ALIASES, [r], "alias_id")
     return {"records": out, "calls": calls, "counts": _status_counts(out), "run_id": run_id,
-            "parse_metrics": L.summarise_calls(calls)}
+            "parse_metrics": L.summarise_calls(calls), "quote_metrics": summarise_quotes(calls)}
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -406,6 +559,7 @@ def main(argv: list[str] | None = None) -> int:
         aliases = [AliasAssertion.model_validate_json(l) for l in alias_path.read_text().splitlines() if l.strip()]
         ar = run_aliases(aliases, client, specs["verify"], run_id=m["run_id"])
         m["alias_counts"], m["alias_parse_metrics"], m["alias_calls"] = ar["counts"], ar["parse_metrics"], ar["calls"]
+        m["alias_quote_metrics"] = ar["quote_metrics"]
         print(f"aliases: {ar['counts']}")
     if not a.no_audit:
         from eval import verifier_audit

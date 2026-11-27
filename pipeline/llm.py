@@ -159,10 +159,10 @@ class OpenAICompatProvider:
     def chat(self, *, model: str, messages: list[dict], max_tokens: int, json_mode: bool = False,
              extra_body: dict | None = None) -> ChatResponse:
         """Streams, so a slow-but-alive generation is not killed by a read timeout. A total
-        wall-clock budget (IPF_CALL_BUDGET_S, default 600) ends runaway generations; that is
+        wall-clock budget (IPF_CALL_BUDGET_S, default 900) ends runaway generations; that is
         a hard LLMError, never retried identically (the same request would run away again)."""
         o = self._openai
-        budget = float(os.environ.get("IPF_CALL_BUDGET_S", 600))
+        budget = float(os.environ.get("IPF_CALL_BUDGET_S", 900))
         kw = {"response_format": {"type": "json_object"}} if json_mode else {}
         if extra_body:
             kw["extra_body"] = extra_body

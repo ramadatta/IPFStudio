@@ -1,0 +1,12 @@
+{
+  "path": "data/raw/search/ce336f9335456810.json",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%28PANTHER+OR+%22prednisone%2C+azathioprine%22+OR+acetylcysteine%29+AND+TITLE%3A%28%22pulmonary+fibrosis%22%29%29+AND+OPEN_ACCESS%3Ay+AND+IN_EPMC%3Ay+AND+SRC%3AMED&format=json&resultType=lite&pageSize=20",
+  "sha256": "c8e69cc5833e1d35af06d789939096104cac9577a2ecb9fb790f160203fb23da",
+  "fetched_at": "2026-11-27T12:16:00+00:00",
+  "status": 200,
+  "content_type": "application/json;charset=UTF-8",
+  "capture_method": "api",
+  "captured_on": null,
+  "label": null,
+  "note": null
+}

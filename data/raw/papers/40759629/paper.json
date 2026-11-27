@@ -1,0 +1,68 @@
+{
+  "pmid": "40759629",
+  "pmcid": "PMC12322046",
+  "doi": "10.1038/s41467-025-61880-1",
+  "title": "Temporo-spatial cellular atlas of the regenerating alveolar niche in idiopathic pulmonary fibrosis.",
+  "first_author": "Weeratunga P",
+  "author_string": "Weeratunga P, Hunter B, Sergeant M, Bull J, Clelland C, Denney L, Vuppusetty C, Burgoyne R, Woo J, Hu T, Borthwick L, Shaw J, Antanaviciute A, Filby A, Byrne H, Fisher A, Ho LP.",
+  "journal": "Nat Commun",
+  "year": 2025,
+  "is_open_access": true,
+  "license": "cc by",
+  "pub_types": [
+    "research-article",
+    "Journal Article"
+  ],
+  "retracted": false,
+  "grants": [
+    {
+      "agency": "RCUK | MRC | Medical Research Foundation",
+      "grantId": "MR/S020918/1",
+      "orderIn": 0
+    },
+    {
+      "agency": "National Institute for Health Research (NIHR)",
+      "grantId": "203311",
+      "orderIn": 0
+    }
+  ],
+  "source_access": "full_text_oa",
+  "metadata": {
+    "path": "data/raw/papers/40759629/epmc_core.json",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A40759629+AND+SRC%3AMED&format=json&resultType=core",
+    "sha256": "45768696c7c473aeb039267b2baa10766ece3e124e26c399129e1862f4773cdb",
+    "fetched_at": "2026-11-27T15:32:56+00:00",
+    "status": 200,
+    "content_type": "application/json;charset=UTF-8",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "fulltext": {
+    "path": "data/raw/papers/40759629/fulltext.xml",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12322046/fullTextXML",
+    "sha256": "cadbfec2300a85e087e07a3a8500cb4c1fad05b1497fb9249c08044c84deeebf",
+    "fetched_at": "2026-11-27T15:33:33+00:00",
+    "status": 200,
+    "content_type": "application/xml",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "ncbi_summary": {
+    "path": "data/raw/papers/40759629/ncbi_esummary.json",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?tool=ipfstudio&db=pubmed&id=40759629&retmode=json",
+    "sha256": "17c0d18b0a88c6a98dd9bfdc2c91af3b2a15325e596c7f474be0ccb2695ffe87",
+    "fetched_at": "2026-11-27T15:33:34+00:00",
+    "status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "ncbi_doi": "10.1038/s41467-025-61880-1",
+  "warnings": []
+}

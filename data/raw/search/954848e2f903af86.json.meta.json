@@ -1,0 +1,12 @@
+{
+  "path": "data/raw/search/954848e2f903af86.json",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%28crosstalk+OR+%22cross-talk%22+OR+interaction+OR+communication%29+AND+TITLE%3A%28fibroblast+OR+macrophage+OR+epithelial%29+AND+TITLE%3A%28%22pulmonary+fibrosis%22+OR+%22lung+fibrosis%22%29%29+AND+OPEN_ACCESS%3Ay+AND+IN_EPMC%3Ay+AND+SRC%3AMED&format=json&resultType=lite&pageSize=15",
+  "sha256": "bf9f43d12a00072657da8b9319af33f8198b59aee9d88a7cb5f8e14c89cce40e",
+  "fetched_at": "2026-11-27T15:30:22+00:00",
+  "status": 200,
+  "content_type": "application/json;charset=UTF-8",
+  "capture_method": "api",
+  "captured_on": null,
+  "label": null,
+  "note": null
+}

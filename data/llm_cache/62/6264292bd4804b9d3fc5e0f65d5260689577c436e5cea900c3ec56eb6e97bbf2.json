@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T01:45:16"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"not_found\",\n  \"quotes\": [\n    \"Compound A = 471 nM; 3G9 = 0.5 µg/ml; PLN-74809 = 1.82 µM; ALK5i (R 268,712) = 1 µM.\",\n    \"Effect of selective αvβ6 or αvβ1, dual αvβ6/αvβ1, or multi-αv inhibition on Col1a1 expression in A PCLSs generated from chronic bleomycin-challenged mouse lungs...\"\n  ],\n  \"location\": \"figure_legends/2\",\n  \"species_in_source\": \"mouse\",\n  \"direction_in_source\": null,\n  \"is_own_data\": false,\n  \"reason\": \"The document lists ALK5i (R 268,712) as a treatment condition in mouse chronic lung slice experiments but does not report its effect on Col1a1 expression versus DMSO.\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 744,
+   "prompt_tokens": 6823,
+   "total_tokens": 7567,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 1882
+ }
+}

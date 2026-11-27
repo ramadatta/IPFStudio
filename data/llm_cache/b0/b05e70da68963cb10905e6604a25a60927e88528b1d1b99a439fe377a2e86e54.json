@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T01:40:59"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"supported\",\n  \"quotes\": [\n    \"An αvβ6-specific blocking antibody, 3G9, with previously described selectivity profile [45] was found to inhibit αvβ6-ligand binding with an IC50 of 7.34 nM.\",\n    \"The potency and selectivity of small-molecule αv integrin inhibitors were profiled using human integrin ligand-binding assays (Table 1).\",\n    \"αvβ6-specific blocking antibody, 3G9, inhibited αvβ6-induced TGF-β activation with an IC50 value of 0.19 nM.\"\n  ],\n  \"location\": \"results/1\",\n  \"species_in_source\": \"in_vitro_human\",\n  \"direction_in_source\": \"down\",\n  \"is_own_data\": true,\n  \"reason\": \"The document directly reports that 3G9 inhibits αvβ6 ligand binding with an IC50 of 7.34 nM in human integrin assays.\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 446,
+   "prompt_tokens": 7460,
+   "total_tokens": 7906,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 800
+ }
+}

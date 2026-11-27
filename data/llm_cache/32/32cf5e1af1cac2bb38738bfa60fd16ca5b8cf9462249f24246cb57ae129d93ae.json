@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T01:49:46"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"stated\",\n  \"quotes\": [\n    \"SERPINE1: Serpin family E member 1\",\n    \"SERPINE1: Serpin family E member 1\"\n  ],\n  \"reason\": \"The figure legends explicitly list SERPINE1 followed by a colon and the full name 'Serpin family E member 1', directly equating the two identifiers.\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 369,
+   "prompt_tokens": 6656,
+   "total_tokens": 7025,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 970
+ }
+}

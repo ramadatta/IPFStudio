@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T01:49:39"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"stated\",\n  \"quotes\": [\n    \"COL3A1: Collagen type III alpha I\",\n    \"COL3A1: Collagen type III alpha I; ...\"\n  ],\n  \"reason\": \"The figure legend explicitly defines COL3A1 as Collagen type III alpha I, directly equating the gene symbol with its protein name.\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 334,
+   "prompt_tokens": 6655,
+   "total_tokens": 6989,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 900
+ }
+}

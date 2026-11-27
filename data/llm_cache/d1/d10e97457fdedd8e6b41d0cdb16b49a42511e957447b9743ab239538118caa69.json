@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T09:46:46"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"supported\",\n  \"quotes\": [\n    \"Phosphorylation of Smad2 or Smad3 in BAL cells and lung tissue from bleomycin-challenged mice (Fig. 5A, B) inversely correlated with plasma concentrations of PLN-74809.\"\n  ],\n  \"location\": \"results/3\",\n  \"species_in_source\": \"mouse\",\n  \"direction_in_source\": \"down\",\n  \"is_own_data\": true,\n  \"reason\": \"The document reports that in bleomycin-challenged mice, Smad2/3 phosphorylation in BAL cells and lung tissue inversely correlated with plasma PLN-74809 levels, matching the claim.\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 760,
+   "prompt_tokens": 6531,
+   "total_tokens": 7291,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 2459
+ }
+}

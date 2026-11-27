@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T09:53:17"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"partially_supported\",\n  \"quotes\": [\n    \"αvβ6 49.8 22×\",\n    \"αvβ1 2.3 1×\"\n  ],\n  \"location\": \"Table 1\",\n  \"species_in_source\": \"human\",\n  \"direction_in_source\": \"down\",\n  \"is_own_data\": true,\n  \"reason\": \"The document reports Compound A inhibits αvβ6 ligand binding with an IC50 of 49.8 nM and 22‑fold lower potency than against αvβ1, matching the claim's quantitative details, but the assay was performed with human integrins whereas the claim specifies species \\\"other\\\".\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 1225,
+   "prompt_tokens": 7947,
+   "total_tokens": 9172,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 3300
+ }
+}

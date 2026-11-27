@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T01:46:09"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"contradicted\",\n  \"quotes\": [\n    \"αvβ1-selective inhibitor, Compound A, was unable to effectively block normal human bronchial epithelial cell adhesion to LAP at the concentrations tested (IC50 > 1000 nM; Fig. 3C).\",\n    \"PLN-74809 and 3G9 fully inhibited αvβ6 integrin‑mediated adhesion to LAP by normal human bronchial epithelial cells with IC50 values of 39.3 nM and 0.368 nM, respectively.\"\n  ],\n  \"location\": \"results/2\",\n  \"species_in_source\": \"in_vitro_human\",\n  \"direction_in_source\": \"unchanged\",\n  \"is_own_data\": true,\n  \"reason\": \"The document reports that Compound A did not block adhesion of normal human bronchial epithelial cells to TGF‑β LAP, contradicting the claim that it inhibited this adhesion.\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 656,
+   "prompt_tokens": 6775,
+   "total_tokens": 7431,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 1706
+ }
+}

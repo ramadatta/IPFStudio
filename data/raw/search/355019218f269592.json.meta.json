@@ -1,0 +1,12 @@
+{
+  "path": "data/raw/search/355019218f269592.json",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%28interferon+OR+bosentan+OR+ambrisentan+OR+warfarin+OR+anticoagulation+OR+imatinib+OR+sildenafil%29+AND+TITLE%3A%28%22idiopathic+pulmonary+fibrosis%22%29+PUB_TYPE%3A%22Randomized+Controlled+Trial%22%29+AND+OPEN_ACCESS%3Ay+AND+IN_EPMC%3Ay+AND+SRC%3AMED&format=json&resultType=lite&pageSize=20",
+  "sha256": "b4ac920bd955405ebb4accc5ec9f870f351d529af9333ef6e809f6584efd2be2",
+  "fetched_at": "2026-11-27T12:16:01+00:00",
+  "status": 200,
+  "content_type": "application/json;charset=UTF-8",
+  "capture_method": "api",
+  "captured_on": null,
+  "label": null,
+  "note": null
+}

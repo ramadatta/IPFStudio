@@ -1,0 +1,70 @@
+{
+  "pmid": "39937013",
+  "pmcid": "PMC11817138",
+  "doi": "10.3390/cells14030222",
+  "title": "Update of Aging Hallmarks in Idiopathic Pulmonary Fibrosis.",
+  "first_author": "Torres-Machorro AL",
+  "author_string": "Torres-Machorro AL, Garc\u00eda-Vicente \u00c1, Espina-Ordo\u00f1ez M, Luis-Garc\u00eda E, Negreros M, Herrera I, Becerril C, Toscano F, Cisneros J, Maldonado M.",
+  "journal": "Cells",
+  "year": 2025,
+  "is_open_access": true,
+  "license": "cc by",
+  "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "review-article",
+    "Review",
+    "Journal Article"
+  ],
+  "retracted": false,
+  "grants": [
+    {
+      "agency": "Consejo Nacional de Humanidades, Ciencias y Tecnolog\u00edas (CONAHCYT)",
+      "grantId": "CF-2023-I-114",
+      "orderIn": 0
+    },
+    {
+      "agency": "Ciencia de Frontera 2023",
+      "grantId": "CF-2023-I-114",
+      "orderIn": 0
+    }
+  ],
+  "source_access": "full_text_oa",
+  "metadata": {
+    "path": "data/raw/papers/39937013/epmc_core.json",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A39937013+AND+SRC%3AMED&format=json&resultType=core",
+    "sha256": "091b8ddf9d35794cec17b17f8d79f7dd4c755b8e7d7798f207c8209c5cad7dd1",
+    "fetched_at": "2026-11-27T12:44:25+00:00",
+    "status": 200,
+    "content_type": "application/json;charset=UTF-8",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "fulltext": {
+    "path": "data/raw/papers/39937013/fulltext.xml",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11817138/fullTextXML",
+    "sha256": "c86792630cfea0c3abf44ef7742fba53d5c3aa3075bcb8626ea80b96208bea53",
+    "fetched_at": "2026-11-27T12:44:26+00:00",
+    "status": 200,
+    "content_type": "application/xml",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "ncbi_summary": {
+    "path": "data/raw/papers/39937013/ncbi_esummary.json",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?tool=ipfstudio&db=pubmed&id=39937013&retmode=json",
+    "sha256": "8f267676864f7a4c93ba5e804e30df37d3e4a7b1cc398ea2ddb1b7c155d9d89c",
+    "fetched_at": "2026-11-27T12:44:26+00:00",
+    "status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "ncbi_doi": "10.3390/cells14030222",
+  "warnings": []
+}

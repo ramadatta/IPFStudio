@@ -1,0 +1,12 @@
+{
+  "path": "data/raw/search/56a693b002213259.json",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%28ISABELA+OR+ziritaxestat+OR+ZEPHYRUS+OR+pamrevlumab+OR+%22BI+1015550%22+OR+FIBRONEER+OR+INPULSIS+OR+ASCEND+OR+CAPACITY%29+AND+%28%22pulmonary+fibrosis%22%29%29+AND+OPEN_ACCESS%3Ay+AND+IN_EPMC%3Ay+AND+SRC%3AMED&format=json&resultType=lite&pageSize=20",
+  "sha256": "09b94626e1ae2850c9c0506e0e69545702bd79bd390730f186857895c48bdd5a",
+  "fetched_at": "2026-11-27T12:16:01+00:00",
+  "status": 200,
+  "content_type": "application/json;charset=UTF-8",
+  "capture_method": "api",
+  "captured_on": null,
+  "label": null,
+  "note": null
+}

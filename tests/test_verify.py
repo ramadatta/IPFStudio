@@ -91,7 +91,8 @@ def test_supported_with_located_quote_is_verified(draft):
 
 def test_invented_verifier_quote_is_unverified(draft):
     rec, _, _ = run(draft, verdict(quotes=["PLN-74809 cured fibrosis"]))
-    assert rec.verification_status == "unverified" and "not found verbatim" in rec.verification_reason
+    assert rec.verification_status == "unverified"
+    assert "quote check failed (not_in_source)" in rec.verification_reason
 
 
 @pytest.mark.parametrize("over,status", [
@@ -142,3 +143,112 @@ def test_merge_replaces_by_claim_id(draft, tmp_path):
     verify.merge_into_evidence([draft], p)
     verify.merge_into_evidence([draft], p)
     assert len(p.read_text().splitlines()) == 1
+
+
+# ---- quote check and correction retry --------------------------------------------
+LONG_QUOTE = ("Following a 7-day incubation, dual αvβ6/αvβ1 inhibitor, PLN-74809, or a combination of "
+              "αvβ6-inhibiting antibody, 3G9, and αvβ1-small-molecule inhibitor, Compound A, significantly reduced "
+              "collagen type I alpha I (COL1A1) mRNA expression by 54% and 39%, respectively")
+STITCHED = "dual αvβ6/αvβ1 inhibitor, PLN-74809 ... significantly reduced collagen type I alpha I (COL1A1)"
+ALTERED = "PLN-74809 significantly reduced COL1A1 mRNA expression by 54% (P < 0.001)"
+
+
+@pytest.fixture(scope="module")
+def text(draft):
+    return verify.load_source_text(draft).text
+
+
+def test_quote_problem_causes(text):
+    from pipeline.text import quote_in_text
+    assert quote_in_text(LONG_QUOTE, text) and len(LONG_QUOTE.split()) > verify.MAX_QUOTE_WORDS
+    assert verify.quote_problem(SUPPORT_QUOTE, text) is None
+    assert verify.quote_problem(LONG_QUOTE, text) == "over_length"
+    assert verify.quote_problem(STITCHED, text) == "ellipsis_stitched"
+    assert verify.quote_problem(STITCHED.replace("...", "\u2026"), text) == "ellipsis_stitched"
+    assert verify.quote_problem(ALTERED, text) == "not_in_source"
+    assert verify.quote_check([], text) == ([], [{"index": 0, "kind": "no_quotes", "words": 0, "quote": ""}])
+
+
+def test_matching_is_not_relaxed(text):
+    """Every fragment of STITCHED is verbatim, yet the stitched quote is never usable."""
+    assert verify.quote_check([STITCHED, LONG_QUOTE], text)[0] == []
+
+
+@pytest.mark.parametrize("bad,kind", [([LONG_QUOTE], "over_length"), ([STITCHED], "ellipsis_stitched"),
+                                      ([ALTERED], "not_in_source"), ([], "no_quotes")])
+def test_honest_reason_per_cause_after_one_retry(draft, bad, kind):
+    rec, fake, m = run(draft, verdict(quotes=bad))  # the fake repeats: the retry fails the same way
+    assert len(fake.prompts) == 2, "exactly one correction retry"
+    assert rec.verification_status == "unverified"
+    assert f"verifier quote check failed ({kind})" in rec.verification_reason
+    assert "after one quote-correction retry" in rec.verification_reason
+    qm = m["quote_metrics"]
+    assert qm["correction_retries"] == 1 and qm["resolved_by_retry"] == 0
+    assert qm["still_without_usable_quote_by_kind"] == {kind: 1}
+
+
+def test_worst_cause_names_the_reason(draft):
+    rec, _, m = run(draft, verdict(quotes=[LONG_QUOTE, ALTERED, STITCHED]))
+    assert "quote check failed (not_in_source)" in rec.verification_reason
+    assert m["quote_metrics"]["quotes_failed_first_pass_by_kind"] == {
+        "over_length": 1, "not_in_source": 1, "ellipsis_stitched": 1}
+
+
+def test_retry_that_fixes_the_quote_is_decided_normally(draft):
+    rec, fake, m = run(draft, verdict(quotes=[LONG_QUOTE]), verdict())
+    assert len(fake.prompts) == 2 and rec.verification_status == "verified"
+    assert rec.verification_reason.endswith("(after one quote-correction retry)")
+    assert m["quote_metrics"]["resolved_by_retry"] == 1
+    assert m["calls"][0]["quote_retry"]["problems_before"] == ["over_length"]
+
+
+def test_retry_verdict_change_is_used_and_recorded(draft):
+    rec, _, m = run(draft, verdict(quotes=[STITCHED]), verdict(verdict="contradicted", quotes=[GOOD_QUOTE]))
+    assert rec.verification_status == "conflicting"
+    r = m["calls"][0]["quote_retry"]
+    assert (r["verdict_before"], r["verdict_after"], r["resolved"]) == ("supported", "contradicted", True)
+
+
+def test_no_retry_when_any_quote_is_usable(draft):
+    rec, fake, m = run(draft, verdict(quotes=[LONG_QUOTE, SUPPORT_QUOTE]))
+    assert len(fake.prompts) == 1 and rec.verification_status == "verified"
+    assert m["quote_metrics"]["correction_retries"] == 0
+    assert m["quote_metrics"]["quotes_failed_first_pass_by_kind"] == {"over_length": 1}
+
+
+def test_retry_is_blind_and_uses_the_same_excerpts(draft, monkeypatch):
+    monkeypatch.setenv("IPF_VERIFY_CONTEXT_CHARS", "9000")
+    _, fake, _ = run(draft, verdict(verdict="not_found"), verdict(quotes=[LONG_QUOTE]), verdict())
+    first, second, retry = fake.prompts
+    assert retry["cached_context"] == second["cached_context"] != first["cached_context"]
+    assert retry["user"].startswith(second["user"]) and LONG_QUOTE in retry["user"]
+    assert retry["system"] == second["system"]
+    added = retry["user"][len(second["user"]):].replace(LONG_QUOTE, "")  # minus the verifier's own echoed quote
+    for leaked in [draft.supporting_quote, draft.result, draft.limitation, draft.comparator,
+                   draft.supporting_quote_chunk, "supporting_quote", "ext-test", EXT.id]:
+        assert leaked not in added, f"leaked into retry prompt: {leaked!r}"
+
+
+def test_retry_error_keeps_first_reason_and_is_counted(draft):
+    rec, _, m = run(draft, verdict(quotes=[LONG_QUOTE]), LLMRefusal("content filter"))
+    assert rec.verification_status == "unverified"
+    assert "quote check failed (over_length)" in rec.verification_reason
+    assert "quote-correction retry failed (LLMRefusal)" in rec.verification_reason
+    assert m["quote_metrics"]["retry_errors"] == 1
+
+
+def test_retry_served_by_extractor_is_not_used(draft):
+    class Swap(FakeLLM):
+        def complete_json(self, **kw):
+            res = super().complete_json(**kw)
+            if len(self.prompts) == 2:
+                res.served_model = EXT.id
+            return res
+    fake = Swap([verdict(quotes=[LONG_QUOTE]), verdict()])
+    rec = verify.run([draft], fake, VER, run_id="ver-test", write=False)["records"][0]
+    assert rec.verification_status == "unverified" and "extraction model" in rec.verification_reason
+
+
+def test_prompt_forbids_ellipsis_and_states_cap():
+    for p in (verify.SYSTEM, verify.ALIAS_SYSTEM):
+        assert "ONE contiguous span" in p and f"at most {verify.MAX_QUOTE_WORDS} words" in p and '"..."' in p

@@ -1,0 +1,12 @@
+{
+  "path": "data/raw/search/ctgov-505a68e1ae897a6c.json",
+  "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=idiopathic+pulmonary+fibrosis&query.intr=PRECISIONS&pageSize=100&format=json&fields=NCTId%2CBriefTitle%2COverallStatus%2CWhyStopped%2CPhase%2CStudyType%2CEnrollmentCount%2CStartDate%2CPrimaryCompletionDate%2CLeadSponsorName%2CHasResults%2CCondition%2CInterventionName%2CLastUpdatePostDate",
+  "sha256": "5f13568d7d1fad6306da71a85644234f58b45f64480988b59e70b695d0da2c04",
+  "fetched_at": "2026-11-27T12:30:46+00:00",
+  "status": 200,
+  "content_type": "application/json",
+  "capture_method": "api",
+  "captured_on": null,
+  "label": null,
+  "note": null
+}

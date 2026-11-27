@@ -1,0 +1,12 @@
+{
+  "path": "data/raw/search/93a0cb5125ce3484.json",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%22idiopathic+pulmonary+fibrosis%22+TITLE%3A%28pathways+OR+signaling+OR+signalling%29+PUB_TYPE%3A%22review%22%29+AND+OPEN_ACCESS%3Ay+AND+IN_EPMC%3Ay+AND+SRC%3AMED&format=json&resultType=lite&pageSize=12",
+  "sha256": "7ba1e4ad1d8e7bec8a739c7b07b7f36be74c8cb647b475b57bcbf724c67b52dc",
+  "fetched_at": "2026-11-27T11:46:58+00:00",
+  "status": 200,
+  "content_type": "application/json;charset=UTF-8",
+  "capture_method": "api",
+  "captured_on": null,
+  "label": null,
+  "note": null
+}

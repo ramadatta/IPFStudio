@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T01:48:42"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"partially_supported\",\n  \"quotes\": [\n    \"GSK3008348 (multi-αv inhibitor) ... αvβ6 ... Ligand binding IC50 (nM) 3.4\",\n    \"The potency and selectivity of small-molecule αv integrin inhibitors were profiled using human integrin ligand-binding assays (Table 1).\"\n  ],\n  \"location\": \"Table 1\",\n  \"species_in_source\": \"human\",\n  \"direction_in_source\": \"down\",\n  \"is_own_data\": true,\n  \"reason\": \"The document provides an IC50 of 3.4 nM for GSK3008348 inhibiting αvβ6 ligand binding in human integrin assays, matching the claim's value and direction, but the claim specifies species \\\"other\\\" whereas the source data are from human integrins.\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 795,
+   "prompt_tokens": 7457,
+   "total_tokens": 8252,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 2279
+ }
+}

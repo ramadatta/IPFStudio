@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T01:45:33"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"not_found\",\n  \"quotes\": [\n    \"PCLSs prepared from explanted lung tissue from patients with IPF (n\\u202f=\\u202f5\\u20137 individual patients; n\\u202f\\u2265\\u202f3 slices per patient/treatment) were treated with integrin inhibitors or vehicle for 7 days prior to fibrogenic gene expression analysis.\",\n    \"Mouse PCLSs were generated and cultured as previously described [39].\"\n  ],\n  \"location\": null,\n  \"species_in_source\": \"human\",\n  \"direction_in_source\": \"n/a\",\n  \"is_own_data\": true,\n  \"reason\": \"The document reports experiments on human IPF lung slices and mentions mouse PCLSs, but does not provide data on 3G9 treatment in acute bleomycin mouse lung slices or its effect on Col1a1 expression.\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 612,
+   "prompt_tokens": 4652,
+   "total_tokens": 5264,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 1655
+ }
+}

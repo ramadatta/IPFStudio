@@ -1,0 +1,64 @@
+{
+  "pmid": "41409095",
+  "pmcid": "PMC12706183",
+  "doi": "10.1002/mco2.70521",
+  "title": "Idiopathic Pulmonary Fibrosis: Cellular Heterogeneity, Mechanisms, and Therapeutic Implications.",
+  "first_author": "Zuo L",
+  "author_string": "Zuo L, Liu Q, Ye D, Fan J, Wu L.",
+  "journal": "MedComm (2020)",
+  "year": 2025,
+  "is_open_access": true,
+  "license": "cc by",
+  "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+  ],
+  "retracted": false,
+  "grants": [
+    {
+      "agency": "National Natural Science Foundation of China",
+      "grantId": "8197010641",
+      "orderIn": 0
+    }
+  ],
+  "source_access": "full_text_oa",
+  "metadata": {
+    "path": "data/raw/papers/41409095/epmc_core.json",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A41409095+AND+SRC%3AMED&format=json&resultType=core",
+    "sha256": "b69c7ecc7376cab8068d60cacc709b34b99ed2dbd20290dd219a39ca62aa59f3",
+    "fetched_at": "2026-11-27T15:30:40+00:00",
+    "status": 200,
+    "content_type": "application/json;charset=UTF-8",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "fulltext": {
+    "path": "data/raw/papers/41409095/fulltext.xml",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12706183/fullTextXML",
+    "sha256": "38cf467e39de098bc70787e121f7219deee533a0ccb023c8f48db786746fe5d5",
+    "fetched_at": "2026-11-27T15:31:05+00:00",
+    "status": 200,
+    "content_type": "application/xml",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "ncbi_summary": {
+    "path": "data/raw/papers/41409095/ncbi_esummary.json",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?tool=ipfstudio&db=pubmed&id=41409095&retmode=json",
+    "sha256": "c9367ca21d3e542a2243b4f7ccac6050f57964ddf3bd8a5966d1d245a290c0db",
+    "fetched_at": "2026-11-27T15:31:06+00:00",
+    "status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "ncbi_doi": "10.1002/mco2.70521",
+  "warnings": []
+}

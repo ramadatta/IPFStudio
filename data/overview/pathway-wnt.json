@@ -1,0 +1,551 @@
+{
+ "topic": "pathway-wnt",
+ "title": "WNT signalling",
+ "require_species_basis": true,
+ "intro": [
+  {
+   "text": "WNT proteins are a large family of secreted growth factors that steer how cells decide their fate while the lung develops, and the same pathway is switched back on during injury repair in the adult lung. In IPF, the leading idea is that repeated small injuries to the alveolar lining are followed by faulty repair, and WNT signalling is one of the developmental pathways thought to be reactivated in this process, alongside TGF-β, Sonic hedgehog and FGF.",
+   "evidence": [
+    {
+     "pmid": "18478089",
+     "quote": "The Wnt family constitutes a large family of highly conserved secreted growth factors essential to organ development, a process often recapitulated in organ failure."
+    },
+    {
+     "pmid": "28588349",
+     "quote": "In mature lungs, Wnt signaling is often reactivated during injury repair and tissue regeneration."
+    },
+    {
+     "pmid": "28588349",
+     "quote": "the mostly acceptable hypothesis for pathogenesis of IPF is continuous alveolar epithelium microinjuries and abnormal tissue repairs caused by a cascade of dysregulated signaling in epithelial-fibroblast crosstalk"
+    },
+    {
+     "pmid": "33208483",
+     "quote": "Key embryonic signalling pathways and networks, namely Wingless Integration (Wnt), Sonic hedgehog (SHH), transforming growth factor (TGF)-β and fibroblast growth factor (FGF) are reactivated in IPF"
+    }
+   ]
+  },
+  {
+   "text": "Measurements in human IPF lungs show more WNT pathway activity than in donor lungs, mostly in the epithelium. Reviews also describe active WNT signalling in IPF fibroblasts and close cross-talk with TGF-β. Blocking the pathway reduces inflammation and scarring in experimental models, but WNT is also needed by the alveolar stem cells that repair the lung, so any treatment would have to be used with care.",
+   "evidence": [
+    {
+     "pmid": "18478089",
+     "quote": "Our study demonstrates that the Wnt/β-catenin pathway is expressed and operative in adult lung epithelium."
+    },
+    {
+     "pmid": "33208483",
+     "quote": "Among others, aberrant expression of profibrotic Wnt-β-catenin, transforming growth factor-β and Sonic hedgehog pathways in IPF fibroblasts has been assessed."
+    },
+    {
+     "pmid": "28588349",
+     "quote": "Intriguingly, Wnt/β-catenin signaling is activated in IPF; an inhibition of this signaling leads to an alleviation of pulmonary inflammation and fibrosis in experimental models."
+    },
+    {
+     "pmid": "33208483",
+     "quote": "A broad canonical Wnt inhibition approach should be taken even more cautiously as a recent study showed that lung alveolar epithelial type 2 stem cells display active Wnt signalling"
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "wnt",
+   "title": "WNT",
+   "intro": [
+    {
+     "text": "The WNT pathway has a main, β-catenin-dependent ('canonical') branch and several β-catenin-independent ('non-canonical') branches. Both have been linked to pulmonary fibrosis, but the canonical branch has been studied much more. The cards below separate what was measured in human tissue, what was shown in cultured cells, and what comes from mouse models.",
+     "evidence": [
+      {
+       "pmid": "39314887",
+       "quote": "WNT signaling pathways are classified into canonical (β‐catenin‐dependent) and noncanonical (β‐catenin‐independent) pathways. In the context of PF, both pathways are implicated, although the canonical WNT/β‐catenin pathway has been more extensively studied."
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "id": "wnt-core",
+     "name": "How the pathway works",
+     "species": "human",
+     "species_basis": "not_stated",
+     "summary": "A WNT protein binds a Frizzled (FZD) receptor at the cell surface, often together with a co-receptor, LRP5 or LRP6. Without WNT, a 'destruction complex' (GSK3β, casein kinase I, Axin and APC) tags β-catenin for breakdown. When WNT binds, this complex is blocked, β-catenin builds up, moves into the nucleus and switches on target genes together with TCF/LEF transcription factors. Non-canonical branches work without β-catenin: the planar cell polarity branch acts through the small GTPases RAC1 and RHOA and JNK to organise the cell skeleton, and the WNT/calcium branch releases calcium, which activates calcineurin and the transcription factor NFAT. The pathway is also tuned from outside the cell by secreted antagonists such as sFRPs, WIF1 and the Dickkopf (DKK) proteins; DKK1 and DKK3 block signalling by binding and degrading LRP5/6.",
+     "key_genes": [
+      "LRP5",
+      "LEF1",
+      "RAC1",
+      "RHOA",
+      "WIF1",
+      "DKK1",
+      "DKK3"
+     ],
+     "evidence": [
+      {
+       "pmid": "39314887",
+       "quote": "Activation of the canonical WNT pathway typically involves the binding of WNT ligands to Frizzled receptors and coreceptors, such as LRP5/6, leading to the stabilization and nuclear translocation of β‐catenin."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "In a steady state without a Wnt ligand, the cytosolic β-catenin is phosphorylated by a complex consisting of glycogen synthase kinase 3β (GSK3β), casein kinase I (CKI), Axin, and adenomatous polyposis coli (APC) [19]."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "The accumulated cytosolic β-catenin is then translocated into the nucleus and bind to transcriptional factors T-cell factor/lymphoid enhancer factor 1 (TCF/LEF1), which initiates the expression of Wnt target genes [15]."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "Upon binding to FZD receptor, Wnt activates a cascade of the small GTPases RAC1 and Ras homolog gene family member A (RHOA) and JNK exerts downstream effectors that asymmetrically direct cytoskeletal organization"
+      },
+      {
+       "pmid": "28588349",
+       "quote": "The evoked Ca2+ concentration activates the phosphatase calcineurin, which leads to dephosphorylation of transcription factor nuclear factor of activated T-cells (NFAT) to regulate the transcription of genes controlling cell fate and cell migration [21]."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "extracellular antagonists such as Wise (Sostdc1), secreted frizzled-related protein (SFRP), the Wnt inhibitory factor 1 (WIF1), Cerberus, and the Dickkopf (DKK) family of secreted proteins [24]."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "The DKK1 and DKK3 proteins are the most studied members of the family; these can inhibit Wnt signaling by binding to and degrading coreceptor LRP5/6"
+      }
+     ]
+    },
+    {
+     "id": "wnt-increased",
+     "name": "WNT signalling is increased in human IPF lungs",
+     "species": "human",
+     "species_basis": "human",
+     "summary": "In lung tissue from 12 IPF patients and 12 transplant donors, RNA for the WNT ligands Wnt1, Wnt7b and Wnt10b, the receptors Fzd2 and Fzd3, β-catenin and the transcription factor Lef1 was higher in IPF, while Wnt3a was lower. Protein measurements in lung extracts (6 IPF, 6 donors) showed more phosphorylated LRP6 and GSK-3β and more total β-catenin, signs that the pathway is switched on, and the WNT target genes fibronectin 1, MMP7 and cyclin D1 were raised. Earlier unbiased gene-expression screens had found raised WNT target genes, including WISP1, MMP7 and SFRP2, in IPF lungs. A review adds that WNT/β-catenin is reactivated broadly across IPF lung regions, including areas that look normal.",
+     "changes_in_ipf": "Up in IPF: Wnt1, Wnt7b, Wnt10b, Fzd2, Fzd3, β-catenin, Lef1 (RNA); phospho-LRP6, phospho-GSK-3β, β-catenin (protein); target genes FN1, MMP7, cyclin D1. Down: Wnt3a. Unchanged: the most abundant receptors Fzd1 and Fzd4 and co-receptors Lrp5 and Lrp6.",
+     "key_genes": [
+      "WNT1",
+      "WNT3A",
+      "FZD2",
+      "LEF1"
+     ],
+     "uncertainty": "The same study did not see widespread β-catenin in cell nuclei, unlike an earlier report, and concluded that WNT activation in IPF may be more subtle than previously assumed.",
+     "evidence": [
+      {
+       "pmid": "18478089",
+       "quote": "Wnt1, 7b and 10b, Fzd2 and 3, β-catenin, and Lef1 expression was significantly increased in IPF."
+      },
+      {
+       "pmid": "18478089",
+       "quote": "In IPF lung specimens, Wnt1, 7b, and 10b mRNA levels were markedly upregulated (log-fold change of 1.19±0.43, 1.05±0.43, and 1.58±0.59, respectively), whereas Wnt3a was significantly downregulated (log-fold change −1.93±0.65)"
+      },
+      {
+       "pmid": "18478089",
+       "quote": "Results are derived from 12 donors and 12 IPF patients and presented as mean±s.e.m., * p<0.05."
+      },
+      {
+       "pmid": "18478089",
+       "quote": "the most abundant receptors in the human lung were Fzd1 and 4, and the co-receptors Lrp5 and 6, but their expression was similar in control and IPF lungs."
+      },
+      {
+       "pmid": "18478089",
+       "quote": "we observed an increased phosphorylation of both, Gsk-3β and Lrp6, in IPF. This is consistent with increased expression of total β-catenin (Figure 7a), and indicative of activated Wnt/β-catenin signaling."
+      },
+      {
+       "pmid": "18478089",
+       "quote": "Next, we analyzed the expression of the well-characterized Wnt target genes fibronectin (Fn) 1, matrix metalloproteinase (Mmp) 7, and cyclin D1 in IPF lungs."
+      },
+      {
+       "pmid": "18478089",
+       "quote": "As depicted in Figure 7b, all of these Wnt target genes were upregulated in IPF lung samples, as compared with transplant donor samples."
+      },
+      {
+       "pmid": "18478089",
+       "quote": "Results are derived from 6 donors and 6 IPF patients and presented as mean±s.e.m., * p<0.05."
+      },
+      {
+       "pmid": "18478089",
+       "quote": "Unbiased microarray screens have recently revealed the overexpression of Wnt target genes, including Wnt-induced signaling pathway protein (Wisp) 1, matrix metalloproteinase (Mmp) 7, or secreted frizzled-related protein (Sfrp) 2, in IPF lungs [16], [17], [22]."
+      },
+      {
+       "pmid": "33208483",
+       "quote": "it has been shown that developmental pathway such as Wnt/β-CAT, SHH/GLI or FGFs are usually reactivated broadly in all the IPF lung regions including territories of normal aspects"
+      },
+      {
+       "pmid": "18478089",
+       "quote": "we did not observe widespread nuclear staining of β-catenin using immunohistochemistry in our study. This may be due to different antibody or tissue preparations in these two studies, but moreover suggests that Wnt activation in IPF is more subtle than previously assumed."
+      }
+     ]
+    },
+    {
+     "id": "wnt-cells",
+     "name": "Which cells make WNT signals and which respond",
+     "species": "human",
+     "species_basis": "human",
+     "summary": "Staining of human lung sections placed most of the WNT machinery in the bronchial and alveolar epithelium. Wnt1 was seen in bronchial epithelium and alveolar type II (AT2) cells and, in IPF, in hyperplastic AT2 cells, bronchial cells and endothelial cells. β-catenin was strongest in hyperplastic AT2 cells, especially where alveoli had taken on an airway-like look (bronchiolisation). AT2 cells isolated from IPF lungs had more Wnt7b, Wnt10b, Fzd3, GSK-3β, β-catenin and Lef1 RNA than donor AT2 cells. The authors concluded that WNT signalling in the adult lung starts in the epithelium and acts on epithelial cells and on nearby fibroblasts. A review adds that Wnt5A is found in epithelial cells, smooth muscle, endothelium and the myofibroblasts of fibroblastic foci in IPF lungs, and Wnt7B in regions of active hyperplasia, metaplasia and fibrosis. In a single-cell atlas, predicted epithelial-to-fibroblast signalling in fibrotic lungs included WNT co-receptors.",
+     "key_genes": [
+      "WNT1",
+      "WNT7B",
+      "FZD3",
+      "LEF1",
+      "WNT5A"
+     ],
+     "uncertainty": "The single-cell result is a computational prediction of ligand-receptor signalling, not a measurement of signalling.",
+     "evidence": [
+      {
+       "pmid": "18478089",
+       "quote": "Wnt1 was mainly expressed in bronchial and alveolar epithelium, with strong staining of alveolar epithelial type II (ATII) cells (Figure 2). Additionally, Wnt1 was expressed in vascular smooth muscle cells (Figure 2a, upper panel). In IPF (Figure 2b), Wnt1 staining was observed in hyperplastic ATII cells and bronchial epithelial cells."
+      },
+      {
+       "pmid": "18478089",
+       "quote": "Interestingly, Wnt1 was also expressed by endothelial cells in IPF tissues (Figure 2b, lower panel, arrowhead)."
+      },
+      {
+       "pmid": "18478089",
+       "quote": "Strong β-catenin expression was noticed in hyperplastic ATII cells, in particular in areas of bronchiolization (Figure 4b)"
+      },
+      {
+       "pmid": "18478089",
+       "quote": "we observed increased mRNA expression of Wnt7b and 10b in ATII cells from IPF patients. Wnt3a was downregulated in IPF ATII cells, while Wnt1 levels remained unchanged. Furthermore, we observed significantly increased mRNA levels of the receptor Fzd3 and the intracellular signaling molecules Gsk-3β, β-catenin, and Lef1 in IPF ATII cells (Figure 6b and 6c, respectively)."
+      },
+      {
+       "pmid": "18478089",
+       "quote": "this indicates that Wnt signaling in the adult lung initiates from the epithelium and acts in an autocrine and paracrine fashion on epithelial and mesenchymal cells, respectively."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "Wnt5A was expressed in pulmonary epithelial cells, smooth muscle cells, endothelial cells, and myofibroblasts of fibroblastic foci and throughout the interstitium of IPF lung."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "an abundance of the Wnt7B protein was found in regions of active hyperplasia, metaplasia, and fibrotic change in human IPF lungs."
+      },
+      {
+       "pmid": "32832598",
+       "quote": "In contrast, a more complex network involving multiple growth factors, cytokines, and chemokines signaling through integrins, Wingless (Wnt) co-receptors, and other pathways was observed for epithelial-driven signaling."
+      }
+     ]
+    },
+    {
+     "id": "wnt-fibroblasts",
+     "name": "Effects on fibroblasts",
+     "species": "human",
+     "species_basis": "human_and_mouse",
+     "summary": "Several WNT ligands push fibroblasts towards a scar-forming state, but the evidence comes from different systems. In a mouse fibroblast cell line (NIH-3T3), recombinant Wnt3a raised the myofibroblast markers Acta2 and Fsp1 and increased collagen about as much as TGF-β1, without making the cells divide more. A review reports raised Wnt5A in fibroblasts from IPF patients, where it may help them grow, survive and make matrix, and that Wnt5B in human lung fibroblasts depends on TGF-β/Smad3 and induces fibronectin, versican, α-SMA and CTGF. Knocking down the WNT receptor FZD8 in lung fibroblasts blocked TGF-β1-induced matrix production, and mice lacking FZD8 developed less bleomycin-induced fibrosis. Wnt10A correlates with poor survival in IPF patients, and silencing it reduced collagen production by fibroblasts. A second review says non-canonical WNT5A and WNT11 signalling promotes myofibroblast differentiation, without naming the species.",
+     "key_genes": [
+      "WNT3A",
+      "WNT5A",
+      "WNT5B",
+      "FZD8",
+      "WNT10A",
+      "WNT11"
+     ],
+     "evidence": [
+      {
+       "pmid": "18478089",
+       "quote": "Wnt3a led to a significant induction of the Wnt target gene cyclin D1 and the myofibroblast activation markers smooth muscle actin (Acta2) and fibroblast-specific protein (Fsp) 1"
+      },
+      {
+       "pmid": "18478089",
+       "quote": "This coincided with increased collagen production, assessed by Sircol assays, in response to Wnt3a, to levels similar to those due to treatment with TGF-β1 (fold induction of 3.07±0.3 and 2.6±0.2 for Wnt3a and TGF-β1, respectively; Figure 9b)."
+      },
+      {
+       "pmid": "18478089",
+       "quote": "The NIH-3T3 murine fibroblast cell line [German Collection of Microorganisms and Cell Cultures (DSMZ, Braunschweig, Germany)]"
+      },
+      {
+       "pmid": "18478089",
+       "quote": "In contrast, Wnt3a treatment did not affect fibroblast proliferation (data not shown)"
+      },
+      {
+       "pmid": "28588349",
+       "quote": "This was further supported by evidence of elevated Wnt5A in pulmonary fibroblasts of IPF patients. In this scenario, it might function to promote proliferation and survival of lung fibroblasts as well as augment expression of ECM, such as fibronectin and integrin of lung cells [82]."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "In addition to Wnt5A, Wnt5B was also highly expressed in human lung fibroblasts, which was TGF-β/Smad3 dependent. It could also mimic functional effects of TGF-β on induction of fibroblast activation by enhancing the expression of ECMs, including fibronectin, versican, α-SMA, and connective tissue growth factor (CTGF) [47]."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "knockdown of FZD8 expression abolished TGF-beta1-induced production of ECM and partially prevented Wnt5B-induced alterations in cellular impedance in lung fibroblasts [58]."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "Even more, FZD8 gene null mice exhibited an attenuated bleomycin-induced lung fibrosis phenotype in vivo [58]."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "Wnt10A is another ligand involved in the Wnt/β-catenin signaling pathway and has been demonstrated to correlate with a poor survival in IPF patients [63]."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "In contrast, siRNA-mediated inhibition of Wnt10A reduced the production of collagen in fibroblasts cells"
+      },
+      {
+       "pmid": "39314887",
+       "quote": "Noncanonical WNT signaling pathways such as WNT5A and WNT11 promote myofibroblast differentiation and exacerbate fibrotic responses."
+      }
+     ]
+    },
+    {
+     "id": "wnt-epithelium",
+     "name": "Effects on the alveolar epithelium",
+     "species": "human",
+     "species_basis": "human_and_mouse",
+     "summary": "In a human lung epithelial cell line (A549), Wnt3a strongly activated a β-catenin reporter and more than doubled cell numbers, which fits the idea that WNT drives the AT2 cell overgrowth (hyperplasia) seen in IPF tissue. Most other epithelial findings are from mice. In mouse lungs and isolated mouse AT2 cells, Wnt3A induced the inflammatory signals IL-1β and IL-6. In mouse lung epithelial cells, activating WNT/β-catenin switched on genes of epithelial-to-mesenchymal transition (EMT). The WNT target WISP1 was raised in AT2 cells of a mouse fibrosis model and of IPF patients, and recombinant WISP1 increased proliferation and EMT in mouse AT2 cells.",
+     "key_genes": [
+      "WISP1"
+     ],
+     "evidence": [
+      {
+       "pmid": "18478089",
+       "quote": "Using a Tcf/Lef-driven reporter gene assay, we first demonstrated that Wnt3a elicited a potent canonical Wnt/β-catenin response, while Wnt7a did not (fold induction of 8.96±1.59 and 0.89±0.09 for Wnt3a and Wnt7a, respectively; Figure 8a)."
+      },
+      {
+       "pmid": "18478089",
+       "quote": "Furthermore, Wnt3a stimulation led to a strong increase of A549 cell proliferation (268×103±28×103 versus 119×103±16×103 for Wnt3a and control, respectively; Figure 8b)."
+      },
+      {
+       "pmid": "18478089",
+       "quote": "the human lung epithelial cell line A549 (ATCC #CCL-185)"
+      },
+      {
+       "pmid": "18478089",
+       "quote": "This suggests that Wnt signaling, which is known to drive epithelial cell hyperplasia in non-pulmonary epithelia [13], may regulate ATII cell hyperplasia and increased bronchial epithelial cell proliferation in IPF."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "Interestingly, both IL-1β and IL-6 were significantly induced in mice lungs intratracheally instilled with bleomycin or Wnt3A protein in vivo and in primary murine AECII cells exposed to Wnt3A protein in vitro [67]."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "previously experimental studies in murine lung epithelial cells also demonstrated that activating the Wnt/β-catenin pathway could lead to the expression of EMT-related genes, CArG box-binding factor-A, fibroblast-specific protein (FSP)-1, α-SMA, and vimentin"
+      },
+      {
+       "pmid": "28588349",
+       "quote": "the expression of WNT1-inducible signaling protein-1 (WISP1), a Wnt target gene, was elevated in AECII cells of both a mouse model of pulmonary fibrosis and in IPF patients [48]."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "Cell exposed to recombinant WISP1 led to an increased proliferation and EMT in mouse primary AECII cells, as well as an increased deposition of ECM components in mouse and human lung fibroblasts."
+      }
+     ]
+    },
+    {
+     "id": "wnt-sfrp2",
+     "name": "sFRP2 and non-canonical WNT: pushing AT2 cells towards basal cells",
+     "species": "human",
+     "species_basis": "human_cells_in_vitro",
+     "summary": "sFRP2 resembles part of a Frizzled receptor and was first described as a WNT blocker, but it can also promote non-canonical WNT signalling. In cultures of human AT2 cells with fibroblasts (organoids), adding sFRP2 turned AT2 cells into KRT5-positive basal-like cells in a dose-dependent way, and silencing SFRP2 in adult human lung fibroblasts reduced this change. sFRP2 lowered the canonical WNT target AXIN2, whereas Wnt3a raised it, so sFRP2 was not acting through β-catenin. Instead it worked through the receptor FZD5 (the most abundant Frizzled on AT2 cells): knocking down FZD5 almost completely blocked sFRP2-induced KRT5, and the calcium-pathway inhibitors KN93 and tacrolimus also blocked it. In HEK293 cells, sFRP2 moved NFATC3 into the nucleus only when FZD5 was present.",
+     "key_genes": [
+      "SFRP2",
+      "KRT5",
+      "AXIN2",
+      "FZD5",
+      "NFATC3"
+     ],
+     "drugs": [
+      "KN93",
+      "tacrolimus"
+     ],
+     "uncertainty": "The authors have no direct evidence linking nuclear NFAT to switching on the basal-cell program, and could not detect nuclear NFAT in primary AT2 cells. These are culture and lung-slice experiments, not measurements in patients.",
+     "evidence": [
+      {
+       "pmid": "38980870",
+       "quote": "sFRP2 structurally resembles the ectodomain of a Frizzled receptor and was originally identified as a Wnt antagonist (29, 30), presumably by acting as a decoy for Wnt ligand binding. Subsequently, positive effects of sFRP2 on canonical Wnt signaling have been identified (31), and sFRP2 has been found to interact with FZD5 and FZD7 to promote noncanonical Wnt activity (25, 32)."
+      },
+      {
+       "pmid": "38980870",
+       "quote": "Low concentrations of sFRP2 (10 ng/ml) supported AEC2 integrity with SFTPC expression, whereas progressively higher concentrations effected transdifferentiation of the AEC2 cells to KRT5+ basal-like cells (Figure 5A)."
+      },
+      {
+       "pmid": "38980870",
+       "quote": "The expression of sFRP2 in primary adult human lung mesenchyme (AHLM) was silenced immediately prior to formation of organoids"
+      },
+      {
+       "pmid": "38980870",
+       "quote": "The sfrp2 silencing markedly attenuated both loss of SFTPC and gain of KRT5 protein levels in AEC2s in coculture organoids, as compared with organoids formed with AHLM treated with control siRNA (Figure 5C and Supplemental Table 4)."
+      },
+      {
+       "pmid": "38980870",
+       "quote": "As expected, sFRP2 suppressed whereas Wnt3a induced axin2 mRNA expression in isolated AEC2s, confirming that sFRP2 does not promote detectable canonical Wnt signaling in these cells."
+      },
+      {
+       "pmid": "38980870",
+       "quote": "Frizzled 5 (Fzd5) is the Frizzled with the highest expression in AEC2s, but Fzd6 is the most expressed Frizzled receptor in BCs."
+      },
+      {
+       "pmid": "38980870",
+       "quote": "The fzd5 knockdown in AEC2s almost completely blocked the induction of krt5 mRNA expression by sFRP2, while fzd6 knockdown did not have a significant effect (Figure 6C)."
+      },
+      {
+       "pmid": "38980870",
+       "quote": "KN93 blocked upregulation of krt5 mRNA and downregulation of axin2 mRNA in 2D cultures of AEC2s stimulated with sFRP2 (60 ng/ml) (Figure 6D)."
+      },
+      {
+       "pmid": "38980870",
+       "quote": "Similarly, tacrolimus, a direct inhibitor of calcineurin activity, completely blocked sFRP2-induced krt5 expression and restored axin2 levels to those of untreated controls (Figure 6E)."
+      },
+      {
+       "pmid": "38980870",
+       "quote": "We observed that sFRP2 in 3 independent experiments induced nuclear NFATC3 accumulation and this was completely dependent on prior transfection of the cells with FZD5 cDNA, confirmed by Western blotting (Figure 6F)."
+      },
+      {
+       "pmid": "38980870",
+       "quote": "we have no evidence for a direct connection between nuclear NFAT and activation of the BC transcriptional state."
+      }
+     ]
+    },
+    {
+     "id": "wnt-tgfb",
+     "name": "Cross-talk with TGF-β",
+     "species": "human",
+     "species_basis": "human_and_mouse",
+     "summary": "WNT and TGF-β signalling are intertwined. In lung biopsies from people with interstitial lung disease, sFRP2 was a TGF-β1 target made by fibroblasts: two weeks of oral EGCG, which blocks TGF-β1 signalling in fibroblasts, lowered fibroblast sFRP2, and sFRP2-expressing cells clustered near AT2 cells. In cultured human lung fibroblasts, TGF-β1 raised SFRP2, and of the five human sFRPs only sFRP2 was strongly induced. In donor lung slices, TGF-β1 alone produced KRT17-positive basaloid cells, and TGF-β1 plus sFRP2 added strong KRT5, a basal-cell marker. A review describes further links, mostly from cell and mouse work: TGF-β and Smad2/3 can activate WNT/β-catenin, Smad3 can bind β-catenin directly, and WNT/β-catenin is needed for TGF-β/Smad2/3 signalling during myofibroblast proliferation. TGF-β also induced Wnt10A in a bleomycin mouse model.",
+     "key_genes": [
+      "SFRP2",
+      "KRT17",
+      "KRT5",
+      "WNT10A"
+     ],
+     "drugs": [
+      "EGCG"
+     ],
+     "uncertainty": "The review notes that TGF-β failed to switch on canonical WNT target genes in human lung fibroblasts, so TGF-β-driven β-catenin activation may not depend on canonical WNT signalling.",
+     "evidence": [
+      {
+       "pmid": "38980870",
+       "quote": "Notably, EGCG reduced fibroblast secreted frizzled-related protein 2 (sFRP2), an unrecognized TGF-β1 fibroblast target gene induced near type II alveolar epithelial cells (AEC2s) in situ."
+      },
+      {
+       "pmid": "38980870",
+       "quote": "they took 600 mg of EGCG by mouth once daily for 2 weeks prior to biopsy, and a spare biopsy was obtained at the time of surgical resection."
+      },
+      {
+       "pmid": "38980870",
+       "quote": "found clusters of sfrp2+ cells to be substantially correlated with proximity to sftpc+ AEC2s and krt17+sftpc+ alveolar-basal intermediate (ABIs) cells"
+      },
+      {
+       "pmid": "38980870",
+       "quote": "We confirmed that sFRP2 is a TGF-β1 target gene, based on strong and specific upregulation of sFRP2 mRNA by TGF-β1 in primary human lung fibroblasts that was suppressed when a TGF-β1 inhibitor was added to the culture (Figure 4B)."
+      },
+      {
+       "pmid": "38980870",
+       "quote": "among the 5 known human sFRPs, only sFRP2 is strongly upregulated by TGF-β1 (Supplemental Figure 4A)"
+      },
+      {
+       "pmid": "38980870",
+       "quote": "We found that TGF-β1 signaling alone promotes a spread, AEC2-derived SFTPC–KRT17+ basaloid state, perhaps to cover denuded alveolar walls"
+      },
+      {
+       "pmid": "38980870",
+       "quote": "Combined treatment with TGF-β1 and sFRP2 (60 ng/mL) induced a strong expression of KRT5 detected by both Western blot analysis of lung slices"
+      },
+      {
+       "pmid": "28588349",
+       "quote": "in which TGF-β and Smad2/3 can activate Wnt/β-catenin signaling [94]."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "TGF-β/Smad signaling could activate Wnt/β-catenin through a mechanism by which Smad3 directly interacted with β-catenin."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "However, activating Wnt/β-catenin signaling was required for TGF-β/Smad2/3 signaling during myofibroblast proliferation"
+      },
+      {
+       "pmid": "28588349",
+       "quote": "Experimental pathogenic studies further revealed that an induced Wnt10A expression correlated with an enhanced TGF-β in the lung of bleomycin-induced PF mice. Intriguingly, the introduction of TGF-β could induce expression of Wnt10A and collagen."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "TGF-β failed to promote the expression of canonical Wnt target genes in human lung fibroblasts [47]. These findings further supported that the TGF-β/Smad signaling-induced Wnt β-catenin activation might not be dependent on canonical Wnt signaling [58]."
+      }
+     ]
+    },
+    {
+     "id": "wnt-drugs",
+     "name": "Experimental WNT inhibitors (mouse models only)",
+     "species": "mouse",
+     "species_basis": "mouse",
+     "summary": "One review states that attempts to treat lung fibrosis through the WNT/β-catenin pathway have been limited to cell and animal studies. In bleomycin-injured mice, ICG-001, which blocks β-catenin's partnership with the co-activator CBP, prevented fibrosis and, given later, partly reversed it and improved survival. XAV939, which targets tankyrase 1/2, reduced bleomycin fibrosis and improved survival. siRNA against β-catenin given into the airways lowered collagen, MMP2 and TGF-β, and an antibody that neutralises WISP1 reduced fibrosis and improved survival. NSC668036, which blocks the WNT signalling protein Dishevelled, reduced TGF-β1-driven matrix production in cultured fibroblasts and fibrosis in bleomycin mice. None of these results is from patients.",
+     "drugs": [
+      "ICG-001",
+      "XAV939",
+      "NSC668036"
+     ],
+     "key_genes": [
+      "WISP1"
+     ],
+     "evidence": [
+      {
+       "pmid": "33208483",
+       "quote": "To date, attempts to treat lung fibrosis through the Wnt-β-catenin pathway have been limited to in vitro and in vivo studies (table 1)."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "Mice that concurrently received bleomycin and ICG-001, a small molecule inhibitor that selectively blocks CBP/β-catenin without interfering p300/β-catenin interaction, showed a significantly inhibited β-catenin signaling and attenuated bleomycin-induced pulmonary fibrosis with preserved epithelium in the lung."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "Furthermore, later administrations of ICG-001 in bleomycin-injured mice also halted disease progression, reversed established injury, and significantly improved survival rates [65]."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "XAV939 is an extensively investigated Wnt/β-catenin signaling inhibitor that targets tankyrase 1/2, which also showed the ability to attenuate bleomycin-induced lung fibrosis, improve the survival of mice with lung injuries, and reduce Wnt/ β-catenin signaling activity [100, 103]."
+      },
+      {
+       "pmid": "33208483",
+       "quote": "administered siRNA directed against β-catenin. This resulted, as expected, in a lower expression of β-catenin in the lungs but also in lower collagen deposition, type 2 matrix-metalloprotease (MMP2) and TGF-β1."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "neutralizing WISP1 with specific antibodies led to the attenuation of lung fibrosis and increased survival rate in bleomycin-induced PF mice"
+      },
+      {
+       "pmid": "28588349",
+       "quote": "NSC668036, a small organic inhibitor of the PDZ domain of Dvl was able to suppress the expression of Wnt/β-catenin signaling and abrogate TGF-β1-induced cell migration and ECM production in fibroblasts in vitro."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "Furthermore, it also displayed the ability to suppress TGF-β1 expression and ECM deposition, while enhancing the expression of cytokeratin (CK)19, occludin, and E-cadherin genes to inhibit pulmonary fibrogenesis in bleomycin-induced PF mice [59]."
+      }
+     ]
+    },
+    {
+     "id": "wnt-open",
+     "name": "Open questions: WNT is also needed for repair",
+     "species": "human",
+     "species_basis": "human_and_mouse",
+     "summary": "Blocking WNT is double-edged. One review warns that treatments aimed at developmental pathways will probably interfere with normal wound healing and regeneration: in mouse fibrosis, removing β-catenin from the epithelium made fibrosis worse, and alveolar AT2 stem cells show active WNT signalling. Canonical WNT activity has been linked to keeping AT2 cells in their normal state, yet it is increased in IPF even though AT2 cells are lost. In human tissue, WNT activation in IPF may be subtler than first thought. Different WNT ligands may act differently depending on which receptors, inhibitors and other pathways are present. Reviews conclude that the mechanisms behind WNT signalling in IPF remain largely unknown.",
+     "evidence": [
+      {
+       "pmid": "33208483",
+       "quote": "However, a major hurdle will be that treatments directed against these pathways will probably interfere with normal wound healing or regeneration, exposing patients to potentially serious adverse events. This is illustrated by the worsening of lung fibrosis observed after epithelial-specific removal of β-catenin in murine fibrosis."
+      },
+      {
+       "pmid": "33208483",
+       "quote": "A broad canonical Wnt inhibition approach should be taken even more cautiously as a recent study showed that lung alveolar epithelial type 2 stem cells display active Wnt signalling"
+      },
+      {
+       "pmid": "38980870",
+       "quote": "Canonical Wnt activity has been repeatedly linked to maintenance of AEC2 fate (33, 34), but is also known to be increased in IPF (35, 36) despite AEC2 loss."
+      },
+      {
+       "pmid": "18478089",
+       "quote": "suggests that Wnt activation in IPF is more subtle than previously assumed."
+      },
+      {
+       "pmid": "18478089",
+       "quote": "In general, a specific biological effect induced by Wnt ligand exposure depends on the expression of distinct Wnt receptors and signaling molecules, distinct ECM molecules such as glypicans, but also on the presence of Wnt inhibitors, such as Dickkopfs, secreted frizzled receptor proteins, or Wnt inhibitory factor [31], [32]."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "molecular mechanisms underpinning the pathogenesis of Wnt signaling in both COPD and IPF, remain largely unknown."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "18478089",
+  "28588349",
+  "33208483",
+  "39314887",
+  "32832598",
+  "38980870"
+ ]
+}

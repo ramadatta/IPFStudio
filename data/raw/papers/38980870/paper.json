@@ -1,0 +1,95 @@
+{
+  "pmid": "38980870",
+  "pmcid": "PMC11405054",
+  "doi": "10.1172/jci174598",
+  "title": "A fibroblast-dependent TGF-\u03b21/sFRP2 noncanonical Wnt signaling axis promotes epithelial metaplasia in idiopathic pulmonary fibrosis.",
+  "first_author": "Cohen ML",
+  "author_string": "Cohen ML, Brumwell AN, Ho TC, Garakani K, Montas G, Leong D, Ding VW, Golden JA, Trinh BN, Jablons DM, Matthay MA, Jones KD, Wolters PJ, Wei Y, Chapman HA, Le Saux CJ.",
+  "journal": "J Clin Invest",
+  "year": 2024,
+  "is_open_access": true,
+  "license": "cc by",
+  "pub_types": [
+    "Clinical Trial",
+    "Research Support, U.S. Gov't, P.H.S.",
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+  ],
+  "retracted": false,
+  "grants": [
+    {
+      "agency": "NHLBI NIH HHS",
+      "acronym": "HL",
+      "grantId": "F32 HL156356",
+      "orderIn": 0
+    },
+    {
+      "agency": "California Institute for Regenerative Medicine",
+      "grantId": "DISC0-13788",
+      "orderIn": 0
+    },
+    {
+      "agency": "NHLBI NIH HHS",
+      "acronym": "HL",
+      "grantId": "R35 HL150767",
+      "orderIn": 0
+    },
+    {
+      "agency": "National Institutes of Health",
+      "grantId": "R35HL150767,U01HL134766,5T32HL007185,F32HL156356",
+      "orderIn": 0
+    },
+    {
+      "agency": "NHLBI NIH HHS",
+      "acronym": "HL",
+      "grantId": "T32 HL007185",
+      "orderIn": 0
+    },
+    {
+      "agency": "NHLBI NIH HHS",
+      "acronym": "HL",
+      "grantId": "U01 HL134766",
+      "orderIn": 0
+    }
+  ],
+  "source_access": "full_text_oa",
+  "metadata": {
+    "path": "data/raw/papers/38980870/epmc_core.json",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A38980870+AND+SRC%3AMED&format=json&resultType=core",
+    "sha256": "e486951c7a687ca3f97981d474975797bac18a426c64ea6c1e2d5503eae2e0fb",
+    "fetched_at": "2026-11-27T11:49:08+00:00",
+    "status": 200,
+    "content_type": "application/json;charset=UTF-8",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "fulltext": {
+    "path": "data/raw/papers/38980870/fulltext.xml",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11405054/fullTextXML",
+    "sha256": "7577cc85fbf85db0ee773f6d6b196f5efbd6b872a705cfbd3870a7f8a7eac68d",
+    "fetched_at": "2026-11-27T11:49:17+00:00",
+    "status": 200,
+    "content_type": "application/xml",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "ncbi_summary": {
+    "path": "data/raw/papers/38980870/ncbi_esummary.json",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?tool=ipfstudio&db=pubmed&id=38980870&retmode=json",
+    "sha256": "24761a491d7bbf9c78a8566bfd1d41ae47c5dbe02e30b81dd66ecf0452855569",
+    "fetched_at": "2026-11-27T11:49:17+00:00",
+    "status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "ncbi_doi": "10.1172/JCI174598",
+  "warnings": []
+}

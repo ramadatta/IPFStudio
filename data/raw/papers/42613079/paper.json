@@ -1,0 +1,77 @@
+{
+  "pmid": "42613079",
+  "pmcid": "PMC13482731",
+  "doi": "10.1183/16000617.0033-2026",
+  "title": "Murine models of pulmonary fibrosis: mechanisms, limitations and translational insights.",
+  "first_author": "Lou KF",
+  "author_string": "Lou KF, Fulcer MM, Lotesto MJ, Davis JM, Ortiz Serrano TP, Ma R, Ridge KM.",
+  "journal": "Eur Respir Rev",
+  "year": 2026,
+  "is_open_access": true,
+  "license": "cc by-nc",
+  "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+  ],
+  "retracted": false,
+  "grants": [
+    {
+      "agency": "NHLBI NIH HHS",
+      "acronym": "HL",
+      "grantId": "P01 HL154998",
+      "orderIn": 0
+    },
+    {
+      "agency": "NHLBI NIH HHS",
+      "acronym": "HL",
+      "grantId": "R01 HL166807",
+      "orderIn": 0
+    },
+    {
+      "agency": "NHLBI NIH HHS",
+      "acronym": "HL",
+      "grantId": "T32 HL076139",
+      "orderIn": 0
+    }
+  ],
+  "source_access": "full_text_oa",
+  "metadata": {
+    "path": "data/raw/papers/42613079/epmc_core.json",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A42613079+AND+SRC%3AMED&format=json&resultType=core",
+    "sha256": "3b477f8c45de94d9b7accc4fb24c2f6d0b9e2eab8532ef375b4e856559de87a3",
+    "fetched_at": "2026-11-27T12:45:42+00:00",
+    "status": 200,
+    "content_type": "application/json;charset=UTF-8",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "fulltext": {
+    "path": "data/raw/papers/42613079/fulltext.xml",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13482731/fullTextXML",
+    "sha256": "d12d6f45f54adf4d51814b6a780576746be6a2647db06651f07c8871a8b79fea",
+    "fetched_at": "2026-11-27T12:45:52+00:00",
+    "status": 200,
+    "content_type": "application/xml",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "ncbi_summary": {
+    "path": "data/raw/papers/42613079/ncbi_esummary.json",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?tool=ipfstudio&db=pubmed&id=42613079&retmode=json",
+    "sha256": "ef7630b63223992a661fa66038b6b6b858a432ccdba1f5c7d29aaf051ae17e7f",
+    "fetched_at": "2026-11-27T12:45:52+00:00",
+    "status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "ncbi_doi": "10.1183/16000617.0033-2026",
+  "warnings": []
+}

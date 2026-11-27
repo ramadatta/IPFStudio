@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T01:49:48"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"stated\",\n  \"quotes\": [\n    \"SNAI1: Snail family transcriptional repressor 1\",\n    \"SNAI1: Snail family transcriptional repressor 1; TIMP1: tissue inhibitor of metalloproteinase 1\",\n    \"SNAI1: Snail family transcriptional repressor 1; TIMP1: tissue inhibitor of metalloproteinase 1\"\n  ],\n  \"reason\": \"The document explicitly defines SNAI1 as the abbreviation for \\\"Snail family transcriptional repressor 1\\\" in the figure legends.\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 308,
+   "prompt_tokens": 6241,
+   "total_tokens": 6549,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 673
+ }
+}

@@ -1,0 +1,59 @@
+{
+  "pmid": "38963152",
+  "pmcid": "PMC11377049",
+  "doi": "10.1097/mcp.0000000000001099",
+  "title": "The future of clinical trials in idiopathic pulmonary fibrosis.",
+  "first_author": "Spagnolo P",
+  "author_string": "Spagnolo P, Maher TM.",
+  "journal": "Curr Opin Pulm Med",
+  "year": 2024,
+  "is_open_access": true,
+  "license": "cc by",
+  "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Review",
+    "Journal Article"
+  ],
+  "retracted": false,
+  "grants": [],
+  "source_access": "full_text_oa",
+  "metadata": {
+    "path": "data/raw/papers/38963152/epmc_core.json",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A38963152+AND+SRC%3AMED&format=json&resultType=core",
+    "sha256": "13271425082c0c3420eef09c7f17517619462082fa009bc9b6c3853a88db18a0",
+    "fetched_at": "2026-11-27T12:20:05+00:00",
+    "status": 200,
+    "content_type": "application/json;charset=UTF-8",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "fulltext": {
+    "path": "data/raw/papers/38963152/fulltext.xml",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11377049/fullTextXML",
+    "sha256": "e95c0b3154c3065d059c0b7e6d2cf9bffcfdffdb137695592f9077d4dd140286",
+    "fetched_at": "2026-11-27T12:20:27+00:00",
+    "status": 200,
+    "content_type": "application/xml",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "ncbi_summary": {
+    "path": "data/raw/papers/38963152/ncbi_esummary.json",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?tool=ipfstudio&db=pubmed&id=38963152&retmode=json",
+    "sha256": "6fbde310ec538c8caa5d12027122fd60030188de7a6d7de07ce9092df639eecc",
+    "fetched_at": "2026-11-27T12:20:27+00:00",
+    "status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "ncbi_doi": "10.1097/MCP.0000000000001099",
+  "warnings": []
+}

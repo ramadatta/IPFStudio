@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T01:47:14"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"supported\",\n  \"quotes\": [\n    \"PLN-74809 significantly reduced COL1A1 mRNA expression when tested alone (42%; P < 0.001) ... while nintedanib and pirfenidone alone had no effect on COL1A1 expression\",\n    \"PLN-74809 was also more effective at reducing the expression of additional fibrosis-related genes, relative to vehicle, ... COL3A1; 30% reduction, P < 0.001\",\n    \"Effect of dual αvβ6/αvβ1 inhibitor (PLN-74809) ... on B fibrosis-related gene expression in PCLSs prepared from explanted lung tissue from patients with IPF\"\n  ],\n  \"location\": \"Fig 6 / Results section\",\n  \"species_in_source\": \"human\",\n  \"direction_in_source\": \"down\",\n  \"is_own_data\": true,\n  \"reason\": \"The document reports that PLN-74809 treatment in precision-cut lung slices from IPF patients reduced collagen (COL1A1) and other fibrosis-related gene expression compared to DMSO control.\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 918,
+   "prompt_tokens": 6796,
+   "total_tokens": 7714,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 2606
+ }
+}

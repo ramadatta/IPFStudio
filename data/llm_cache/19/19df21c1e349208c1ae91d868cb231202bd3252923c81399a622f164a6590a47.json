@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T01:42:00"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"supported\",\n  \"quotes\": [\n    \"dual inhibition of αvβ6/αvβ1 for 7 days with ... a combination of αvβ6 inhibitor, 3G9, and αvβ1 inhibitor, Compound A, was also effective at significantly reducing Col1a1 mRNA expression in PCLSs prepared from fibrotic mouse lungs\",\n    \"whereas treatment with 3G9 or Compound A alone was not (Fig. 2A).\"\n  ],\n  \"location\": \"results/2\",\n  \"species_in_source\": \"mouse\",\n  \"direction_in_source\": \"down\",\n  \"is_own_data\": true,\n  \"reason\": \"The document reports that a 7‑day combination treatment of 3G9 and Compound A significantly reduced Col1a1 mRNA in precision‑cut lung slices from fibrotic mouse lungs.\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 531,
+   "prompt_tokens": 6879,
+   "total_tokens": 7410,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 1241
+ }
+}

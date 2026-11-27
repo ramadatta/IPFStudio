@@ -1,0 +1,12 @@
+{
+  "path": "data/raw/papers/39329703/fulltext.xml",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11430237/fullTextXML",
+  "sha256": "a1f87cd95702583045c5819a4dec5f565201adfaf3445b890d96206d380bba34",
+  "fetched_at": "2026-11-27T12:45:15+00:00",
+  "status": 200,
+  "content_type": "application/xml",
+  "capture_method": "api",
+  "captured_on": null,
+  "label": null,
+  "note": null
+}

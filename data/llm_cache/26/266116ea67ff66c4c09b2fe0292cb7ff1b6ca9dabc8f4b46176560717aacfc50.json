@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T01:49:32"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"stated\",\n  \"quotes\": [\n    \"ALK5i (R 268712) = 1 µM.\",\n    \"ALK5i (R 268,712) = 1 µM.\",\n    \"Compound A = 471 nM; 3G9 = 0.5 µg/ml; PLN-74809 = 1.82 µM; TGF-β type I receptor inhibitor (ALK5i [R 268712]) = 1 µM.\"\n  ],\n  \"reason\": \"The document explicitly equates ALK5i with the code R 268712 by listing them together in parentheses, indicating they are the same entity.\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 320,
+   "prompt_tokens": 5978,
+   "total_tokens": 6298,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 473
+ }
+}

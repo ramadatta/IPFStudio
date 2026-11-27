@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T01:48:26"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"partially_supported\",\n  \"quotes\": [\n    \"CWHM-12 (multi-αv inhibitor) … αvβ6 6.1 4.7×\",\n    \"The potency and selectivity of small-molecule αv integrin inhibitors were profiled using human integrin ligand-binding assays (Table 1).\",\n    \"CWHM-12 ... were determined to be less selective for αvβ6 and αvβ1 than PLN-74809 and Compound A, respectively.\"\n  ],\n  \"location\": \"Table 1\",\n  \"species_in_source\": \"human\",\n  \"direction_in_source\": \"down\",\n  \"is_own_data\": true,\n  \"reason\": \"The document reports CWHM-12 inhibiting αvβ6 ligand binding with an IC50 of 6.1 nM and a 4.7‑fold selectivity versus αvβ1, but the assay was performed with human integrins, whereas the claim specifies species 'other'.\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 1939,
+   "prompt_tokens": 7470,
+   "total_tokens": 9409,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 5331
+ }
+}

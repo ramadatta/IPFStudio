@@ -1,0 +1,59 @@
+{
+  "pmid": "42909980",
+  "pmcid": "PMC13685760",
+  "doi": "10.7150/ijbs.137072",
+  "title": "Spatiotemporal Immune-Fibroblast Crosstalk in Pulmonary Fibrosis: From Failed Repair to Fibrotic Niche Formation.",
+  "first_author": "Lu S",
+  "author_string": "Lu S, Zhang W, Zhao X, Feng C, Chen W, Shi Y, Fang J.",
+  "journal": "Int J Biol Sci",
+  "year": 2026,
+  "is_open_access": true,
+  "license": "cc by",
+  "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "review-article",
+    "Review",
+    "Journal Article"
+  ],
+  "retracted": false,
+  "grants": [],
+  "source_access": "full_text_oa",
+  "metadata": {
+    "path": "data/raw/papers/42909980/epmc_core.json",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A42909980+AND+SRC%3AMED&format=json&resultType=core",
+    "sha256": "aac4967f384ed7f6582b159443353f2dbd5480e770b701c4643202fc21ff9624",
+    "fetched_at": "2026-11-27T15:31:20+00:00",
+    "status": 200,
+    "content_type": "application/json;charset=UTF-8",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "fulltext": {
+    "path": "data/raw/papers/42909980/fulltext.xml",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13685760/fullTextXML",
+    "sha256": "13cf7e4abe6b19f9cac0f13d2c8f20a9d60f481b7cdbd20f99ec8949bcca4e55",
+    "fetched_at": "2026-11-27T15:31:21+00:00",
+    "status": 200,
+    "content_type": "application/xml",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "ncbi_summary": {
+    "path": "data/raw/papers/42909980/ncbi_esummary.json",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?tool=ipfstudio&db=pubmed&id=42909980&retmode=json",
+    "sha256": "15852b2747cc5dee707cc30cc2cb7c9f73c3f8c563601509704ac315c965b685",
+    "fetched_at": "2026-11-27T15:31:22+00:00",
+    "status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "ncbi_doi": "10.7150/ijbs.137072",
+  "warnings": []
+}

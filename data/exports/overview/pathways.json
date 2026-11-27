@@ -1,0 +1,2036 @@
+{
+ "topic": "pathways",
+ "title": "Signalling pathways",
+ "require_species_basis": true,
+ "intro": [
+  {
+   "text": "IPF is now thought of as a disease that starts in the epithelium. After repeated injury, alveolar type 2 cells are damaged and then multiply as a repair response; activated epithelial cells release growth factors that draw in immune cells and fibroblasts with a profibrotic character. Signals from the epithelium push fibroblasts to become myofibroblasts, the cells that lay down scar.",
+   "evidence": [
+    {
+     "pmid": "33208483",
+     "quote": "Although the precise cause of IPF is unknown, the disease is now considered to be epithelium-driven."
+    },
+    {
+     "pmid": "33208483",
+     "quote": "leads to injury of type 2 pneumocytes with activation of endoplasmic reticulum stress and unfolded protein cellular response, and early apoptosis, followed by reactive AE2C hyperplasia and hypertrophy as a repair response"
+    },
+    {
+     "pmid": "33208483",
+     "quote": "Activated epithelial cells secrete cytokines and growth factors which promote the recruitment of inflammatory and immune cells, and the accumulation of fibroblasts with a profibrotic phenotype"
+    },
+    {
+     "pmid": "33208483",
+     "quote": "Signals are then delivered to fibroblasts that undergo differentiation into myofibroblasts."
+    }
+   ]
+  },
+  {
+   "text": "Rebuilding lung tissue in this way switches on pathways that normally guide the lung as it develops before birth, controlling how cells change, grow and move. Abnormal activity of the WNT/β-catenin, TGF-β and Sonic hedgehog pathways has been reported in IPF fibroblasts. As in cancer, these embryonic programmes appear to be re-activated in the wrong place and at the wrong time. This page covers three of them: TGF-β, WNT and Notch. Each card is labelled with the kind of evidence it rests on: human tissue, human cells grown in culture, or mouse models.",
+   "evidence": [
+    {
+     "pmid": "33208483",
+     "quote": "These changes in lung architecture require the activation of developmental pathways that are important regulators of cell transformation, growth and migration."
+    },
+    {
+     "pmid": "33208483",
+     "quote": "Among others, aberrant expression of profibrotic Wnt-β-catenin, transforming growth factor-β and Sonic hedgehog pathways in IPF fibroblasts has been assessed."
+    },
+    {
+     "pmid": "33208483",
+     "quote": "Similarly to cancer, there is a body of evidence suggesting an aberrant re-activation of embryonic and developmental pathways in IPF that participate in remodelling and fibrosis"
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "tgfb",
+   "title": "TGF-β",
+   "intro": [
+    {
+     "text": "TGF-β (transforming growth factor-β) is a signalling protein that, in healthy tissue, helps wounds heal and regulates cell growth, development and immune responses. In IPF it is regarded as the most central of the many factors that drive scarring: raised TGF-β signalling is described as a hallmark of the disease, pushing fibroblasts to become collagen-producing myofibroblasts and laying down scar tissue that impairs lung function. It is one of several developmental signalling pathways, together with WNT, Sonic hedgehog and FGF, that the reviews describe as switched back on in IPF.",
+     "evidence": [
+      {
+       "pmid": "34198949",
+       "quote": "TGF-β regulates cell proliferation and differentiation, immune regulation, embryonic development, and angiogenesis"
+      },
+      {
+       "pmid": "41827913",
+       "quote": "Among these pro-fibrotic mediators, TGF-β is widely recognized as the most central and integrative regulator."
+      },
+      {
+       "pmid": "34666752",
+       "quote": "Elevated transforming growth factor-β (TGF-β) signaling is a hallmark of IPF, promoting fibroblast-to-myofibroblast transition, collagen gene expression, and the deposition of scar tissue which impairs pulmonary function"
+      },
+      {
+       "pmid": "33208483",
+       "quote": "Key embryonic signalling pathways and networks, namely Wingless Integration (Wnt), Sonic hedgehog (SHH), transforming growth factor (TGF)-β and fibroblast growth factor (FGF) are reactivated in IPF"
+      }
+     ]
+    },
+    {
+     "text": "One review frames the problem as one of timing. After a one-off injury, TGF-β is switched on briefly and then fades as the injury resolves. In IPF, repeated injury to the lung lining, mechanical tension and feedback from stiffened scar tissue are thought to keep the signal on, so repair turns into progressive scarring.",
+     "evidence": [
+      {
+       "pmid": "41827913",
+       "quote": "During normal wound healing, TGF-β activation is typically transient and reversible, diminishing as inflammatory stimuli resolve."
+      },
+      {
+       "pmid": "41827913",
+       "quote": "In contrast, in IPF persistent stimuli—including recurrent epithelial injury, increased mechanical tension, and feedback from a stiffened ECM—establish a positive feedback loop that sustains the long-term activation of both SMAD and non-SMAD pathways."
+      }
+     ]
+    },
+    {
+     "text": "Many cell types can both make TGF-β and respond to it. In the injured lung, the reviews name the cells lining the air sacs (alveolar epithelial cells), macrophages, platelets and regulatory T cells as sources, and in the fibrotic lung injured epithelial cells, activated macrophages and other supporting (stromal) cells, which set up local loops that amplify the signal. The reviews do not say which species these statements rest on.",
+     "evidence": [
+      {
+       "pmid": "34198949",
+       "quote": "Epithelial, hematopoietic, neuronal, and connective tissue cells can produce TGF-β and have TGF-β receptors (TβRs)"
+      },
+      {
+       "pmid": "34198949",
+       "quote": "In the wound healing process, TGF-β is released from alveolar epithelial cells, macrophages, platelet granules, and infiltrating regulatory T cells after an injury event"
+      },
+      {
+       "pmid": "41827913",
+       "quote": "TGF-β is abundantly produced by injured epithelial cells, activated macrophages, and other stromal components within the fibrotic lung, establishing local positive feedback loops that further amplify its signaling output"
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "id": "tgfb-core",
+     "name": "How the pathway works",
+     "species": "human",
+     "species_basis": "not_stated",
+     "summary": "Mammals make three closely related forms, TGF-β1, TGF-β2 and TGF-β3; TGF-β1 is the main one implicated in fibrotic lung disease. TGF-β is not released in an active form: it is held in a latent complex, bound to a latency-associated peptide (LAP) and anchored to the extracellular matrix, and must be released mechanically or by enzymes before it can act. Active TGF-β binds the type II receptor, which recruits and phosphorylates the type I receptor. The receptors then phosphorylate SMAD2 and SMAD3, which join SMAD4 and move into the nucleus to switch on target genes such as fibronectin, collagens and PAI-1. The receptors also act through other (non-SMAD) routes, including MAPK, PI3K/AKT and RhoA/ROCK.",
+     "changes_in_ipf": "Normally TGF-β switches on SMAD7, which binds the activated type I receptor and blocks the pathway, a built-in brake. In IPF this brake appears weakened, which one review attributes to faster breakdown of inhibitory components, silencing of the SMAD7 gene and repression by microRNAs such as miR-21, allowing SMAD2/3 to stay active.",
+     "key_genes": [
+      "SMAD2",
+      "SMAD3",
+      "SMAD4",
+      "SMAD7"
+     ],
+     "uncertainty": "How much each branch (SMAD versus non-SMAD) contributes depends on the cell type, its surroundings and timing.",
+     "evidence": [
+      {
+       "pmid": "41827913",
+       "quote": "In mammals, three highly homologous isoforms—TGF-β1, TGF-β2, and TGF-β3—have been identified."
+      },
+      {
+       "pmid": "41827913",
+       "quote": "TGF-β1 is the predominant isoform implicated in fibrotic lung disease"
+      },
+      {
+       "pmid": "41827913",
+       "quote": "Importantly, TGF-β is not secreted in an active form. Instead, it is produced as a latent complex consisting of the mature cytokine non-covalently bound to latency-associated peptide (LAP) and further tethered to the extracellular matrix through latent TGF-β–binding proteins (LTBPs)"
+      },
+      {
+       "pmid": "41827913",
+       "quote": "Activation requires mechanical or proteolytic release, which constitutes a critical regulatory checkpoint in fibrotic disease. Activated TGF-β ligands initially bind to the transmembrane type II TGF-β receptor (TβRII), which subsequently recruits and phosphorylates the type I receptor (TβRI), forming an active receptor complex."
+      },
+      {
+       "pmid": "41827913",
+       "quote": "This receptor activation initiates the canonical Smad pathway, whereby receptor-phosphorylated Smad2 and Smad3 associate with Smad4 and translocate into the nucleus to regulate the transcription of target genes."
+      },
+      {
+       "pmid": "34198949",
+       "quote": "the complex translocates into the nucleus to bind certain Smad binding sequences in the promoter regions of target genes, including fibronectin, collagens, and PAI-1, to promote their transcription"
+      },
+      {
+       "pmid": "41827913",
+       "quote": "In parallel, TGF-β receptors can activate multiple non-canonical (non-Smad) signaling pathways, including MAPK, PI3K/AKT, and RhoA/ROCK cascades. The relative contribution of these signaling branches varies depending on the cell type, microenvironmental context, and temporal dynamics"
+      },
+      {
+       "pmid": "34198949",
+       "quote": "I-Smad Smad7 is induced by TGF-β signaling, which binds to activated TβRI to inhibit phosphorylation of R-Smad and negatively regulate the TGF-β-Smad pathway"
+      },
+      {
+       "pmid": "41827913",
+       "quote": "However, in pathological contexts including IPF and lung cancer, this regulatory circuit appears impaired. Mechanistic studies suggest that enhanced SMURF-mediated degradation of inhibitory components, epigenetic silencing of SMAD7, microRNA-mediated repression (e.g., miR-21), and reduced protein stability collectively weaken negative feedback control"
+      },
+      {
+       "pmid": "41827913",
+       "quote": "The disruption of this inhibitory checkpoint permits sustained SMAD2/3 activation"
+      }
+     ],
+     "markers": [],
+     "atlas_labels": [],
+     "links": [],
+     "mentioned_on": []
+    },
+    {
+     "id": "tgfb-activation",
+     "name": "How latent TGF-β is activated in the lung",
+     "species": "human",
+     "species_basis": "human_and_mouse",
+     "summary": "Because TGF-β is stored in an inactive form, the step that releases it is a key control point. In IPF, one review gives a central role to αvβ6 integrin, a cell-surface adhesion protein: mechanical tension from epithelial cells or myofibroblasts changes the shape of the latent complex and frees active TGF-β without cutting it. Stiffer scar tissue boosts this, so fibrosis drives more TGF-β activation, which drives more fibrosis. The αv integrins bind a short sequence (RGD) in the latent complex and can activate TGF-β1 and TGF-β3. Reactive oxygen species can also help release TGF-β1 from its latent complex in the matrix.",
+     "changes_in_ipf": "In human IPF lungs, αvβ6 sits on abnormal epithelial cells and αvβ1 on fibroblasts. Higher αvβ6 levels in the lung lining of people with IPF are reported to track with how fast the disease progresses. In one study, αvβ1 protein was 2.7-fold higher in lung tissue from 21 people with IPF than from 10 healthy people. In mice, animals lacking the ITGB6 gene (the β6 subunit of αvβ6) are protected from bleomycin-induced lung fibrosis.",
+     "key_genes": [
+      "ITGB6"
+     ],
+     "uncertainty": "The αvβ1 measurement comes from a study funded by Pliant Therapeutics, which develops an αvβ6/αvβ1 inhibitor.",
+     "evidence": [
+      {
+       "pmid": "41827913",
+       "quote": "In the lung—particularly in IPF—αvβ6 integrin–mediated mechanotransduction plays a central role in latent TGF-β activation. Mechanical tension generated by epithelial cells or myofibroblasts induces conformational changes in the LAP complex, releasing active TGF-β without proteolytic cleavage"
+      },
+      {
+       "pmid": "41827913",
+       "quote": "Matrix stiffening further amplifies this process, establishing a feed-forward loop in which fibrosis enhances TGF-β activation, which in turn promotes additional ECM deposition and tissue rigidity."
+      },
+      {
+       "pmid": "34666752",
+       "quote": "αv integrins are upregulated in fibrotic tissues and can induce activation of two of the three TGF-β isoforms (TGF-β1 and TGF-β3) through binding to the Arg-Gly-Asp (RGD) sequence present in the latent TGF-β complex"
+      },
+      {
+       "pmid": "39314887",
+       "quote": "ROS can enhance the activation of TGF-β1 by promoting its release and activation from latent complexes in the ECM."
+      },
+      {
+       "pmid": "34666752",
+       "quote": "αv integrins, key regulators of transforming growth factor-β activation and fibrogenesis in in vivo models of pulmonary fibrosis, are expressed on abnormal epithelial cells (αvβ6) and fibroblasts (αvβ1) in fibrotic lungs."
+      },
+      {
+       "pmid": "34666752",
+       "quote": "Elevated αvβ6 levels in lung epithelium of patients with IPF correlate with disease progression rate, and integrin subunit β6 (ITGB6) knockout mice are protected from bleomycin-induced lung fibrosis"
+      },
+      {
+       "pmid": "34666752",
+       "quote": "Mean αvβ1 protein levels were elevated by 2.7-fold (Fig. 3A; P < 0.001) in lung tissue from patients with IPF (n = 21) compared with healthy subjects (n = 10)."
+      },
+      {
+       "pmid": "34666752",
+       "quote": "The study design, and collection, analysis, and interpretation of data was funded by Pliant Therapeutics, Inc."
+      }
+     ],
+     "markers": [],
+     "atlas_labels": [],
+     "links": [],
+     "mentioned_on": []
+    },
+    {
+     "id": "tgfb-active-in-ipf",
+     "name": "Evidence that the pathway is active in IPF",
+     "species": "human",
+     "species_basis": "human_and_mouse",
+     "summary": "In patients: raised TGF-β levels have been found in fluid washed from the lungs (bronchoalveolar lavage) and in lung tissue of people with IPF. In IPF lung tissue, TGF-β1 is markedly increased, along with sustained activation of its receptors and of SMAD2/3, which a review reads as a signal that is switched on and never properly switched off; most studies have not found structural mutations in TGFB1 or the receptor genes. In mice: forcing lungs to overproduce TGF-β causes substantial fibrosis, mice with a surfactant protein C mutation develop TGF-β-dependent fibrosis, and mice lacking SMAD3 form fewer myofibroblasts and less matrix after bleomycin.",
+     "changes_in_ipf": "Reviews describe a 'huge activation' of the pathway in fibrosis and persistent activation that tracks with disease severity and progression.",
+     "key_genes": [
+      "TGFB1",
+      "SMAD3"
+     ],
+     "uncertainty": "The sources disagree on inherited variation. One review says polymorphisms in the TGF-β1 gene have been linked to higher susceptibility to IPF. Another says that core TGF-β pathway genes, including TGFB1, SMAD2, SMAD3 and SMAD4, have not emerged as significant loci in genome-wide association studies of IPF, where the strongest signals sit in non-TGF-β genes such as MUC5B and telomere genes. In one single-cell atlas of fibrotic lungs, SMAD3 was the only one of a small set of fibrosis-linked genes not significantly changed in any cell type.",
+     "evidence": [
+      {
+       "pmid": "39314887",
+       "quote": "Clinical evidence supports TGF-β's pivotal involvement in PF pathogenesis, as elevated levels have been detected in the BALF and lung tissues of patients with IPF."
+      },
+      {
+       "pmid": "41827913",
+       "quote": "In lung tissues from patients with IPF, TGF-β1 expression is markedly elevated and is accompanied by sustained phosphorylation and the nuclear translocation of TGF-β receptors (TGFBR1/2) and downstream SMAD2/3, indicating a chronic and insufficiently terminated activation state of this signaling axis"
+      },
+      {
+       "pmid": "41827913",
+       "quote": "Importantly, most studies have not identified structural mutations in TGFB1 or TGFBR genes"
+      },
+      {
+       "pmid": "33208483",
+       "quote": "Furthermore, fibrosis is characterised by a huge activation of the TGF-β pathway"
+      },
+      {
+       "pmid": "41827913",
+       "quote": "Extensive analyses of clinical specimens and experimental models consistently demonstrate that the persistent activation of TGF-β signaling strongly correlates with disease severity and progression in pulmonary fibrosis"
+      },
+      {
+       "pmid": "39314887",
+       "quote": "Experimental models highlight TGF-β's significance in fibrosis progression, with its overexpression in mouse lungs causing substantial fibrosis."
+      },
+      {
+       "pmid": "41827913",
+       "quote": "mice harboring surfactant protein C (SP-C) mutations develop spontaneous alveolar epithelial injury and TGF-β-dependent fibrosis"
+      },
+      {
+       "pmid": "41827913",
+       "quote": "SMAD3 knockout mice exhibit reduced myofibroblast differentiation and attenuated ECM deposition following bleomycin challenge"
+      },
+      {
+       "pmid": "39314887",
+       "quote": "Genetic links have also been found, with polymorphisms in the TGF-β1 gene associated with increased susceptibility to IPF."
+      },
+      {
+       "pmid": "41827913",
+       "quote": "To date, core TGF-β pathway genes (e.g., TGFB1, SMAD2, SMAD3, and SMAD4) have not emerged as significant GWAS loci. Instead, the strongest associations are consistently observed in non-TGF-β genes."
+      },
+      {
+       "pmid": "32832598",
+       "quote": "All of these genes except for SMAD3 were significantly differentially expressed in at least one cell type"
+      }
+     ],
+     "markers": [],
+     "atlas_labels": [],
+     "links": [],
+     "mentioned_on": []
+    },
+    {
+     "id": "tgfb-fibroblasts",
+     "name": "Effects on fibroblasts",
+     "species": "human",
+     "species_basis": "human_and_mouse",
+     "summary": "TGF-β turns fibroblasts into myofibroblasts, the main matrix-producing cells. It increases production of collagen, fibronectin and proteoglycans, and it tips the balance against matrix breakdown by lowering the activity of matrix-degrading enzymes and raising their inhibitors, such as PAI-1 and tissue inhibitors of metalloproteinases. It also raises other pro-fibrotic factors: CTGF, which carries TGF-β-induced collagen production in fibroblasts, and PDGF, which drives fibroblast multiplication. In human lung fibroblasts grown in culture, TGF-β1 works partly through non-SMAD routes: it activates PI3K, JNK and Akt, and ERK1/2 to raise α-smooth muscle actin and collagen, and blocking these kinases dampens the response. In bleomycin mouse models, signalling through SMAD2/3 drives the fibroblast-to-myofibroblast switch and collagen build-up.",
+     "key_genes": [
+      "CTGF",
+      "SMAD2"
+     ],
+     "evidence": [
+      {
+       "pmid": "34198949",
+       "quote": "TGF-β promotes gene transcription to increase the production of collagen, fibronectin, and proteoglycans, thereby elevating the production and deposition of extracellular matrix"
+      },
+      {
+       "pmid": "34198949",
+       "quote": "TGF-β reduces the function of enzymes involved in extracellular matrix degradation, such as collagenase, heparinase, matrix metalloproteinases, plasminogen activators, elastases, and stromelysin, and increases the activity of enzymes that inhibit the degradation of the extracellular matrix, including plasminogen activator inhibitor type 1 (PAI-1) and tissue inhibitor of metalloprotease"
+      },
+      {
+       "pmid": "34198949",
+       "quote": "TGF-β promotes fibroblast transformation into myofibroblasts"
+      },
+      {
+       "pmid": "34198949",
+       "quote": "CTGF mediates TGF-β-induced collagen synthesis by fibroblasts."
+      },
+      {
+       "pmid": "34198949",
+       "quote": "PDGF is upregulated by TGF-β stimulation [14], is a potent mitogen for fibroblasts, and plays an essential role in the expansion of myofibroblasts"
+      },
+      {
+       "pmid": "41827913",
+       "quote": "in primary human lung fibroblasts, TGF-β1 drives profibrotic gene expression through coordinated activation of the PI3K, JNK, and Akt signaling pathways, and pharmacological inhibition of these kinases markedly reduces TGF-β1-induced responses"
+      },
+      {
+       "pmid": "41827913",
+       "quote": "In human lung fibroblasts, TGF-β1 stimulates ERK1/2 phosphorylation, leading to increased α-SMA and collagen production, and ERK inhibition attenuates these effects"
+      },
+      {
+       "pmid": "41827913",
+       "quote": "Through canonical SMAD2/3 signaling, TGF-β drives the fibroblast-to-myofibroblast transition (FMT) and upregulates ECM genes such as α-SMA and collagens. These mechanisms have been robustly demonstrated in bleomycin-induced and other experimental pulmonary fibrosis models"
+      }
+     ],
+     "markers": [],
+     "atlas_labels": [],
+     "links": [],
+     "mentioned_on": []
+    },
+    {
+     "id": "tgfb-epithelium",
+     "name": "Effects on epithelial cells",
+     "species": "human",
+     "species_basis": "human_and_mouse",
+     "summary": "TGF-β is one of the best-studied triggers of epithelial–mesenchymal transition (EMT), in which epithelial cells lose features such as E-cadherin and gain mesenchymal ones such as N-cadherin, vimentin and fibronectin. Reviews say TGF-β pushes lung epithelial cells into partial or complete EMT while impairing proper regeneration of the lining, and that in alveolar epithelial cells this works partly through p38 MAPK and JNK. In human IPF lungs, one single-cell atlas found that the abnormal 'aberrant basaloid' epithelial cells lining myofibroblast foci show EMT features and are partially senescent (permanently arrested). In animal models and organoids, injured alveolar type II cells can sustain fibrosis through their own TGF-β activation loops.",
+     "uncertainty": "Whether EMT supplies myofibroblasts is debated. Early cell-culture and animal studies suggested epithelial cells could become collagen-producing fibroblasts, but lineage-tracing studies in mice show they rarely complete that change; a review concludes EMT in IPF may mainly be a state of epithelial plasticity that amplifies fibrotic signalling. The atlas authors likewise note that apparent EMT in cells on fibroblastic foci is not supported by lineage tracing in animal models.",
+     "evidence": [
+      {
+       "pmid": "34198949",
+       "quote": "TGF-β is a central regulator of myofibroblast recruitment, activation, and differentiation during tissue repair [66] and is one of the most-studied growth factors involved in EMT"
+      },
+      {
+       "pmid": "34198949",
+       "quote": "During EMT, cells lose epithelial markers, including E-cadherin and cytokeratins, alter surfactant production, and gain mesenchymal markers, such as N-cadherin, vimentin, smooth muscle actin, and fibronectin"
+      },
+      {
+       "pmid": "41827913",
+       "quote": "Concurrently, TGF-β induces epithelial plasticity through a partial or complete EMT, while impairing effective epithelial regeneration, ultimately leading to an irreversible fibrotic architecture"
+      },
+      {
+       "pmid": "41827913",
+       "quote": "TGF-β1 induces EMT in alveolar epithelial cells partially through p38 MAPK and JNK activation, where blockade of these kinases attenuates EMT phenotypes"
+      },
+      {
+       "pmid": "32832599",
+       "quote": "Our results suggest that myofibroblast foci are lined by a layer of aberrant basaloid cells that exhibit EMT features, are capable of activating TGFB1 locally through their integrin repertoire, and are partially senescent but still maintain progenitor features."
+      },
+      {
+       "pmid": "41827913",
+       "quote": "Recent animal models and organoid studies further indicate that injured alveolar type II epithelial cells can sustain fibrosis through autocrine TGF-β activation loops"
+      },
+      {
+       "pmid": "41827913",
+       "quote": "However, the precise contribution of EMT to the myofibroblast pool in IPF remains a matter of ongoing debate. Early in vitro and animal studies suggested that epithelial cells could undergo EMT and directly transition into collagen-producing fibroblasts."
+      },
+      {
+       "pmid": "41827913",
+       "quote": "lineage-tracing studies in genetically engineered mouse models have demonstrated that, although epithelial cells exhibit partial EMT phenotypes and contribute to profibrotic signaling, they rarely complete full transdifferentiation into functional myofibroblasts in vivo"
+      },
+      {
+       "pmid": "41827913",
+       "quote": "These findings suggest that EMT in IPF may primarily represent a state of epithelial plasticity that amplifies fibrogenic signaling rather than serving as a dominant cellular source of myofibroblasts."
+      },
+      {
+       "pmid": "32832599",
+       "quote": "these cells have been a source for controversy because they seemed to have acquired mesenchymal features and lost some epithelial features, suggesting active EMT (29), a finding not supported by lineage tracing experiments in animal models of disease"
+      }
+     ],
+     "markers": [],
+     "atlas_labels": [],
+     "links": [
+      {
+       "kind": "cell",
+       "page": "ipf-cell-states",
+       "id": "aberrant-basaloid",
+       "label": "Aberrant basaloid cells (KRT5−/KRT17+ epithelial cells)"
+      }
+     ],
+     "mentioned_on": []
+    },
+    {
+     "id": "tgfb-cells-atlas",
+     "name": "Which human IPF cells carry TGF-β pathway programmes",
+     "species": "human",
+     "species_basis": "human",
+     "summary": "Single-cell studies of human lungs point to a disease-specific epithelial cell as a likely local activator. In one atlas, KRT5−/KRT17+ cells expressed ITGB6 and were the main cell type expressing integrin αVβ6, the TGF-β activator; in another, aberrant basaloid cells had the highest αVβ6 subunit expression of all profiled cells, and the authors propose they can activate TGFB1 locally. A review summarising human single-cell work lists TGF-β signalling as a feature of ACTA2+ myofibroblasts, and TGF-β activation as a feature of aberrant basaloid cells. In a gene-network comparison of IPF and control lungs, genes most changed in influence were enriched for 'response to TGFB1'.",
+     "key_genes": [
+      "ITGB6",
+      "TGFB1",
+      "ACTA2"
+     ],
+     "uncertainty": "These are RNA measurements and computational inferences, not direct measurements of active TGF-β protein. The two atlases name the epithelial population differently; whether their populations are the same is not stated by the atlases themselves.",
+     "evidence": [
+      {
+       "pmid": "32832598",
+       "quote": "Unexpectedly, these cells expressed genes typical of a distal epithelial program including SOX9, NAPSA, and ITGB6"
+      },
+      {
+       "pmid": "32832598",
+       "quote": "This KRT5−/KRT17+ population highly expressed MMP7 (Figs. 1E and 4H), the most well-validated IPF biomarker in peripheral blood (27), was the predominant cell type–expressing integrin αVβ6 (Fig. 4H), previously implicated in transforming growth factor β activation"
+      },
+      {
+       "pmid": "32832599",
+       "quote": "the highest normalized expression levels across all profiled cell types of established IPF-related molecules, such as matrix metallopeptidase 7 (MMP7) (13), combined with αVβ6 integrin subunits"
+      },
+      {
+       "pmid": "32832599",
+       "quote": "aberrant basaloid cells that exhibit EMT features, are capable of activating TGFB1 locally through their integrin repertoire"
+      },
+      {
+       "pmid": "42897617",
+       "quote": "ACTA2 + Myofibroblasts Activated fibroblasts in subepithelial regions ACTA2, LUM, COL1A1 ECM expansion; TGF-β signaling Human"
+      },
+      {
+       "pmid": "42897617",
+       "quote": "Aberrant Basaloid cells Pathologic epithelial cells enriched in fibrotic regions with mesenchymal-like and matrix-associated features TP63, KRT17, KRT8, LAMB3, LAMC2, VIM, CDH2, FN1, COL1A1, MMP7, EMT-associated programs; senescence-related genes; TGF-β activation; integrin signaling; SOX9 Human"
+      },
+      {
+       "pmid": "32832599",
+       "quote": "Gene set enrichment of these genes returned biological features including cellular aging, senescence, response to TGFB1, epithelial tube formation, and smooth muscle cell differentiation"
+      }
+     ],
+     "markers": [],
+     "atlas_labels": [],
+     "links": [
+      {
+       "kind": "cell",
+       "page": "ipf-cell-states",
+       "id": "aberrant-basaloid",
+       "label": "Aberrant basaloid cells (KRT5−/KRT17+ epithelial cells)"
+      },
+      {
+       "kind": "cell",
+       "page": "ipf-cell-states",
+       "id": "acta2-myofibroblast-habermann",
+       "label": "ACTA2+ myofibroblasts (subepithelial)"
+      }
+     ],
+     "mentioned_on": []
+    },
+    {
+     "id": "tgfb-crosstalk",
+     "name": "Cross-talk with other pathways",
+     "species": "human",
+     "species_basis": "human_and_mouse",
+     "summary": "TGF-β does not act alone. Non-canonical WNT5A/JNK/ROCK signalling is reported to promote activation of latent TGF-β. In adult lung mesenchymal cells, TGF-β/SMAD signalling strongly switches on the hedgehog/GLI pathway, helping these cells survive and become myofibroblasts, the opposite of its effect in the fetal lung, and TGF-β1 lowers FGF10. In human lung fibroblasts from both control and IPF lungs grown in culture, FGF9 partly reversed the effects of TGF-β. TGF-β also raises Notch receptors and ligands, and can switch on YAP/TAZ independently of the usual Hippo pathway, setting up a loop in which YAP/TAZ boosts TGF-β target genes. In bleomycin mice, the WNT inhibitor XAV939 dampened lung fibrosis through inhibition of TGF-β1 and FGF-2.",
+     "key_genes": [
+      "WNT5A",
+      "FGF10",
+      "FGF9"
+     ],
+     "drugs": [
+      "XAV939"
+     ],
+     "evidence": [
+      {
+       "pmid": "41827913",
+       "quote": "Recent mechanistic research revealed that non-canonical WNT5A/JNK/ROCK signaling promotes activation of latent TGF-β, driving fibroblast–myofibroblast transition and persistent fibrosis"
+      },
+      {
+       "pmid": "33208483",
+       "quote": "Similarly to fetal lung, TGF-β1 still downregulates FGF10 expression in adult lung mesenchymal cells [38]. In contrast to fetal lung, the canonical TGF-β/SMAD pathway strongly upregulates the hedgehog/GLI pathway in mesenchymal cells promoting their survival and myofibroblastic differentiation as well"
+      },
+      {
+       "pmid": "33208483",
+       "quote": "Indeed, FGF9 partially reverted the effects of TGF-β in both control and IPF primary lung fibroblasts"
+      },
+      {
+       "pmid": "39314887",
+       "quote": "TGF-β upregulates Notch receptors and ligands, thereby enhancing Notch signaling activity."
+      },
+      {
+       "pmid": "39314887",
+       "quote": "TGF-β signaling is a major driver of fibrosis and can activate YAP/TAZ independently of the canonical Hippo pathway. This interaction creates a feedback loop that enhances the fibrotic response. For instance, YAP/TAZ can enhance the transcription of TGF-β target genes"
+      },
+      {
+       "pmid": "33208483",
+       "quote": "Wnt inhibition by the pharmacological agent XAV939, administered intraperitoneally, results in dampened lung fibrosis in bleomycin mice through TGF-β1 and FGF-2 inhibition"
+      }
+     ],
+     "markers": [],
+     "atlas_labels": [],
+     "links": [],
+     "mentioned_on": []
+    },
+    {
+     "id": "tgfb-drugs",
+     "name": "Drugs aimed at the pathway",
+     "species": "human",
+     "species_basis": "human_and_mouse",
+     "summary": "Several strategies have reached people with IPF, according to a 2026 review. Fresolimumab, an antibody that neutralises all three TGF-β forms, was acceptably safe in early trials, but a clear improvement in lung function has not been established and no advanced-phase success has been reported. TRK-250, which targets TGF-β RNA, is described as in early clinical development; galunisertib, which blocks the type I receptor kinase (ALK5), as under clinical evaluation in IPF. PLN-74809, which blocks the activators αvβ6 and αvβ1, is described as in Phase II; data on another anti-integrin agent, BG00011, are called limited and inconclusive. Pamrevlumab, an antibody against the downstream mediator CTGF, is described as in Phase III. The approved drugs pirfenidone and nintedanib are not specific TGF-β blockers: pirfenidone is reported to suppress TGF-β1 expression and Smad3 signalling, and nintedanib may modulate TGF-β-related pathways.",
+     "changes_in_ipf": "In a study funded by Pliant Therapeutics, many of whose authors are company employees holding shares, PLN-74809 lowered COL1A1 (type I collagen) RNA by 42% in slices of explanted human IPF lung kept in culture, whereas nintedanib and pirfenidone at roughly the blood levels reached in patients had no effect on it. In bleomycin mice, PLN-74809 reduced SMAD3 phosphorylation and collagen deposition in a dose-dependent way.",
+     "key_genes": [
+      "COL1A1"
+     ],
+     "drugs": [
+      "Fresolimumab",
+      "TRK-250",
+      "galunisertib",
+      "PLN-74809",
+      "BG00011",
+      "Pamrevlumab",
+      "Pirfenidone",
+      "Nintedanib"
+     ],
+     "uncertainty": "The trial statuses are as reported by the review at the time of writing, not checked against trial registries here. The PLN-74809 lung-slice and mouse results come from a sponsor-funded study, and lung slices cannot show changes in collagen protein deposition.",
+     "evidence": [
+      {
+       "pmid": "41827913",
+       "quote": "Fresolimumab (GC1008) is a humanized monoclonal antibody capable of neutralizing all three TGF-β isoforms (TGF-β1, β2, and β3) and has been evaluated in early-phase clinical trials for IPF and other fibrotic disorders."
+      },
+      {
+       "pmid": "41827913",
+       "quote": "Although these studies demonstrated acceptable safety and tolerability, a definitive improvement in pulmonary function among IPF patients has not been firmly established, and no advanced-phase success has yet been reported."
+      },
+      {
+       "pmid": "41827913",
+       "quote": "TRK-250, an antisense oligonucleotide that targets TGF-β mRNA, aims to directly reduce TGF-β production at the transcriptional and translational levels and is currently in early clinical development"
+      },
+      {
+       "pmid": "41827913",
+       "quote": "galunisertib (LY2157299) is a small-molecule inhibitor of ALK5 (TGF-β receptor I kinase) that suppresses downstream SMAD2/3 phosphorylation"
+      },
+      {
+       "pmid": "41827913",
+       "quote": "Clinical evaluation in IPF is ongoing, and studies in selected tumors have demonstrated favorable safety and early biomarker modulation."
+      },
+      {
+       "pmid": "41827913",
+       "quote": "PLN-74809, a dual αvβ6/αvβ1 integrin inhibitor, reduces TGF-β activation, attenuates SMAD3 phosphorylation, and suppresses fibrotic gene expression. This compound is currently under Phase II clinical evaluation for IPF"
+      },
+      {
+       "pmid": "41827913",
+       "quote": "Other anti-integrin strategies, such as BG00011, have also been assessed in early-phase trials regarding safety and TGF-β pathway modulation; however, available data remain limited and inconclusive"
+      },
+      {
+       "pmid": "41827913",
+       "quote": "Pamrevlumab (FG-3019), a monoclonal antibody against CTGF, has demonstrated potential improvements in lung function and quality of life measures in chronic IPF studies and is currently being evaluated in large-scale Phase III trials"
+      },
+      {
+       "pmid": "41827913",
+       "quote": "Pirfenidone, an oral anti-fibrotic drug approved by the U.S. FDA and European regulatory agencies for IPF, exhibits pleiotropic mechanisms, including the suppression of TGF-β1 expression, inhibition of Smad3 signaling, reduction in fibroblast activation, and attenuation of ECM deposition."
+      },
+      {
+       "pmid": "41827913",
+       "quote": "Nintedanib, a multitarget receptor tyrosine kinase inhibitor"
+      },
+      {
+       "pmid": "41827913",
+       "quote": "Although not a direct TGF-β inhibitor, it may exert modulatory effects on TGF-β-related pathways"
+      },
+      {
+       "pmid": "34666752",
+       "quote": "PLN-74809 significantly reduced COL1A1 mRNA expression when tested alone (42%; P < 0.001)"
+      },
+      {
+       "pmid": "34666752",
+       "quote": "while nintedanib and pirfenidone alone had no effect on COL1A1 expression when tested at their approximate clinical maximum observed drug concentration (Cmax) levels"
+      },
+      {
+       "pmid": "34666752",
+       "quote": "Antifibrotic efficacy of dual αvβ6/αvβ1 integrin inhibitor PLN-74809 was confirmed in vivo, where dose-dependent inhibition of pulmonary Smad3 phosphorylation and collagen deposition was observed."
+      },
+      {
+       "pmid": "34666752",
+       "quote": "The study design, and collection, analysis, and interpretation of data was funded by Pliant Therapeutics, Inc."
+      },
+      {
+       "pmid": "34666752",
+       "quote": "Employee of Pliant Therapeutics and holds shares in the company."
+      },
+      {
+       "pmid": "34666752",
+       "quote": "this model system is not conducive to measuring changes in collagen protein deposition"
+      }
+     ],
+     "markers": [],
+     "atlas_labels": [],
+     "links": [
+      {
+       "kind": "drug",
+       "page": "drugs",
+       "id": "pirfenidone",
+       "label": "Pirfenidone"
+      },
+      {
+       "kind": "drug",
+       "page": "drugs",
+       "id": "nintedanib",
+       "label": "Nintedanib"
+      },
+      {
+       "kind": "drug",
+       "page": "drugs",
+       "id": "pamrevlumab",
+       "label": "Pamrevlumab"
+      },
+      {
+       "kind": "drug",
+       "page": "drugs",
+       "id": "bg00011",
+       "label": "BG00011"
+      },
+      {
+       "kind": "drug",
+       "page": "drugs",
+       "id": "bexotegrast",
+       "label": "Bexotegrast"
+      },
+      {
+       "kind": "drug",
+       "page": "drugs",
+       "id": "trk-250",
+       "label": "TRK-250"
+      },
+      {
+       "kind": "drug",
+       "page": "drugs",
+       "id": "galunisertib",
+       "label": "Galunisertib"
+      }
+     ],
+     "mentioned_on": []
+    },
+    {
+     "id": "tgfb-caveats",
+     "name": "Why blocking TGF-β is hard",
+     "species": "human",
+     "species_basis": "mixed_species",
+     "summary": "TGF-β also does many necessary jobs in the body, so blocking it everywhere may cause toxic effects; the reviews warn that broad inhibition may disrupt tissue repair and immune balance, and that systemic suppression may impair tissue repair and cardiovascular health. This is the rationale for more targeted approaches, such as blocking only the integrins that activate TGF-β in fibrotic tissue. In mice, animals lacking SMAD3 are protected from TGF-β-driven lung fibrosis but develop emphysema-like damage as they age, suggesting SMAD3 is also needed to keep the air sacs intact. Much of the supporting evidence for integrin blockade comes from the bleomycin mouse model, which does not precisely reproduce the human disease.",
+     "key_genes": [
+      "SMAD3"
+     ],
+     "evidence": [
+      {
+       "pmid": "34666752",
+       "quote": "However, because TGF-β also regulates many important homeostatic functions throughout the body, its systemic inhibition may result in toxicities and a targeted approach for TGF-β inhibition is desired"
+      },
+      {
+       "pmid": "41827913",
+       "quote": "Given the multifunctional role of TGF-β in normal physiological regulation, indiscriminate inhibition may disrupt tissue repair and immune homeostasis, leading to adverse effects or limited tolerability."
+      },
+      {
+       "pmid": "41827913",
+       "quote": "systemic TGF-β suppression may also impair tissue repair and cardiovascular homeostasis"
+      },
+      {
+       "pmid": "34666752",
+       "quote": "Targeting αv integrins, therefore, represents an appealing strategy for restricting TGF-β signaling inhibition to fibrotic tissues."
+      },
+      {
+       "pmid": "33208483",
+       "quote": "even though Smad3−/− mice are protected against TGF-β mediated pulmonary fibrosis, ageing Smad3 null mice display an emphysema-like phenotype, indicative that SMAD3 transcriptional activator downstream of TGF-β1 signalling is also required to maintain alveolar integrity"
+      },
+      {
+       "pmid": "34666752",
+       "quote": "Previous studies demonstrating antifibrotic effects from αv integrin inhibition [13, 14, 20] have largely been limited to the bleomycin mouse model, which does not precisely replicate human disease"
+      }
+     ],
+     "markers": [],
+     "atlas_labels": [],
+     "links": [],
+     "mentioned_on": []
+    }
+   ]
+  },
+  {
+   "id": "wnt",
+   "title": "WNT",
+   "intro": [
+    {
+     "text": "WNT proteins are a large family of secreted growth factors that steer how cells decide their fate while the lung develops, and the same pathway is switched back on during injury repair in the adult lung. In IPF, the leading idea is that repeated small injuries to the alveolar lining are followed by faulty repair, and WNT signalling is one of the developmental pathways thought to be reactivated in this process, alongside TGF-β, Sonic hedgehog and FGF.",
+     "evidence": [
+      {
+       "pmid": "18478089",
+       "quote": "The Wnt family constitutes a large family of highly conserved secreted growth factors essential to organ development, a process often recapitulated in organ failure."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "In mature lungs, Wnt signaling is often reactivated during injury repair and tissue regeneration."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "the mostly acceptable hypothesis for pathogenesis of IPF is continuous alveolar epithelium microinjuries and abnormal tissue repairs caused by a cascade of dysregulated signaling in epithelial-fibroblast crosstalk"
+      },
+      {
+       "pmid": "33208483",
+       "quote": "Key embryonic signalling pathways and networks, namely Wingless Integration (Wnt), Sonic hedgehog (SHH), transforming growth factor (TGF)-β and fibroblast growth factor (FGF) are reactivated in IPF"
+      }
+     ]
+    },
+    {
+     "text": "Measurements in human IPF lungs show more WNT pathway activity than in donor lungs, mostly in the epithelium. Reviews also describe active WNT signalling in IPF fibroblasts and close cross-talk with TGF-β. Blocking the pathway reduces inflammation and scarring in experimental models, but WNT is also needed by the alveolar stem cells that repair the lung, so any treatment would have to be used with care.",
+     "evidence": [
+      {
+       "pmid": "18478089",
+       "quote": "Our study demonstrates that the Wnt/β-catenin pathway is expressed and operative in adult lung epithelium."
+      },
+      {
+       "pmid": "33208483",
+       "quote": "Among others, aberrant expression of profibrotic Wnt-β-catenin, transforming growth factor-β and Sonic hedgehog pathways in IPF fibroblasts has been assessed."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "Intriguingly, Wnt/β-catenin signaling is activated in IPF; an inhibition of this signaling leads to an alleviation of pulmonary inflammation and fibrosis in experimental models."
+      },
+      {
+       "pmid": "33208483",
+       "quote": "A broad canonical Wnt inhibition approach should be taken even more cautiously as a recent study showed that lung alveolar epithelial type 2 stem cells display active Wnt signalling"
+      }
+     ]
+    },
+    {
+     "text": "The WNT pathway has a main, β-catenin-dependent ('canonical') branch and several β-catenin-independent ('non-canonical') branches. Both have been linked to pulmonary fibrosis, but the canonical branch has been studied much more. The cards below separate what was measured in human tissue, what was shown in cultured cells, and what comes from mouse models.",
+     "evidence": [
+      {
+       "pmid": "39314887",
+       "quote": "WNT signaling pathways are classified into canonical (β‐catenin‐dependent) and noncanonical (β‐catenin‐independent) pathways. In the context of PF, both pathways are implicated, although the canonical WNT/β‐catenin pathway has been more extensively studied."
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "id": "wnt-core",
+     "name": "How the pathway works",
+     "species": "human",
+     "species_basis": "not_stated",
+     "summary": "A WNT protein binds a Frizzled (FZD) receptor at the cell surface, often together with a co-receptor, LRP5 or LRP6. Without WNT, a 'destruction complex' (GSK3β, casein kinase I, Axin and APC) tags β-catenin for breakdown. When WNT binds, this complex is blocked, β-catenin builds up, moves into the nucleus and switches on target genes together with TCF/LEF transcription factors. Non-canonical branches work without β-catenin: the planar cell polarity branch acts through the small GTPases RAC1 and RHOA and JNK to organise the cell skeleton, and the WNT/calcium branch releases calcium, which activates calcineurin and the transcription factor NFAT. The pathway is also tuned from outside the cell by secreted antagonists such as sFRPs, WIF1 and the Dickkopf (DKK) proteins; DKK1 and DKK3 block signalling by binding and degrading LRP5/6.",
+     "key_genes": [
+      "LRP5",
+      "LEF1",
+      "RAC1",
+      "RHOA",
+      "WIF1",
+      "DKK1",
+      "DKK3"
+     ],
+     "evidence": [
+      {
+       "pmid": "39314887",
+       "quote": "Activation of the canonical WNT pathway typically involves the binding of WNT ligands to Frizzled receptors and coreceptors, such as LRP5/6, leading to the stabilization and nuclear translocation of β‐catenin."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "In a steady state without a Wnt ligand, the cytosolic β-catenin is phosphorylated by a complex consisting of glycogen synthase kinase 3β (GSK3β), casein kinase I (CKI), Axin, and adenomatous polyposis coli (APC) [19]."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "The accumulated cytosolic β-catenin is then translocated into the nucleus and bind to transcriptional factors T-cell factor/lymphoid enhancer factor 1 (TCF/LEF1), which initiates the expression of Wnt target genes [15]."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "Upon binding to FZD receptor, Wnt activates a cascade of the small GTPases RAC1 and Ras homolog gene family member A (RHOA) and JNK exerts downstream effectors that asymmetrically direct cytoskeletal organization"
+      },
+      {
+       "pmid": "28588349",
+       "quote": "The evoked Ca2+ concentration activates the phosphatase calcineurin, which leads to dephosphorylation of transcription factor nuclear factor of activated T-cells (NFAT) to regulate the transcription of genes controlling cell fate and cell migration [21]."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "extracellular antagonists such as Wise (Sostdc1), secreted frizzled-related protein (SFRP), the Wnt inhibitory factor 1 (WIF1), Cerberus, and the Dickkopf (DKK) family of secreted proteins [24]."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "The DKK1 and DKK3 proteins are the most studied members of the family; these can inhibit Wnt signaling by binding to and degrading coreceptor LRP5/6"
+      }
+     ],
+     "markers": [],
+     "atlas_labels": [],
+     "links": [],
+     "mentioned_on": []
+    },
+    {
+     "id": "wnt-increased",
+     "name": "WNT signalling is increased in human IPF lungs",
+     "species": "human",
+     "species_basis": "human",
+     "summary": "In lung tissue from 12 IPF patients and 12 transplant donors, RNA for the WNT ligands Wnt1, Wnt7b and Wnt10b, the receptors Fzd2 and Fzd3, β-catenin and the transcription factor Lef1 was higher in IPF, while Wnt3a was lower. Protein measurements in lung extracts (6 IPF, 6 donors) showed more phosphorylated LRP6 and GSK-3β and more total β-catenin, signs that the pathway is switched on, and the WNT target genes fibronectin 1, MMP7 and cyclin D1 were raised. Earlier unbiased gene-expression screens had found raised WNT target genes, including WISP1, MMP7 and SFRP2, in IPF lungs. A review adds that WNT/β-catenin is reactivated broadly across IPF lung regions, including areas that look normal.",
+     "changes_in_ipf": "Up in IPF: Wnt1, Wnt7b, Wnt10b, Fzd2, Fzd3, β-catenin, Lef1 (RNA); phospho-LRP6, phospho-GSK-3β, β-catenin (protein); target genes FN1, MMP7, cyclin D1. Down: Wnt3a. Unchanged: the most abundant receptors Fzd1 and Fzd4 and co-receptors Lrp5 and Lrp6.",
+     "key_genes": [
+      "WNT1",
+      "WNT3A",
+      "FZD2",
+      "LEF1"
+     ],
+     "uncertainty": "The same study did not see widespread β-catenin in cell nuclei, unlike an earlier report, and concluded that WNT activation in IPF may be more subtle than previously assumed.",
+     "evidence": [
+      {
+       "pmid": "18478089",
+       "quote": "Wnt1, 7b and 10b, Fzd2 and 3, β-catenin, and Lef1 expression was significantly increased in IPF."
+      },
+      {
+       "pmid": "18478089",
+       "quote": "In IPF lung specimens, Wnt1, 7b, and 10b mRNA levels were markedly upregulated (log-fold change of 1.19±0.43, 1.05±0.43, and 1.58±0.59, respectively), whereas Wnt3a was significantly downregulated (log-fold change −1.93±0.65)"
+      },
+      {
+       "pmid": "18478089",
+       "quote": "Results are derived from 12 donors and 12 IPF patients and presented as mean±s.e.m., * p<0.05."
+      },
+      {
+       "pmid": "18478089",
+       "quote": "the most abundant receptors in the human lung were Fzd1 and 4, and the co-receptors Lrp5 and 6, but their expression was similar in control and IPF lungs."
+      },
+      {
+       "pmid": "18478089",
+       "quote": "we observed an increased phosphorylation of both, Gsk-3β and Lrp6, in IPF. This is consistent with increased expression of total β-catenin (Figure 7a), and indicative of activated Wnt/β-catenin signaling."
+      },
+      {
+       "pmid": "18478089",
+       "quote": "Next, we analyzed the expression of the well-characterized Wnt target genes fibronectin (Fn) 1, matrix metalloproteinase (Mmp) 7, and cyclin D1 in IPF lungs."
+      },
+      {
+       "pmid": "18478089",
+       "quote": "As depicted in Figure 7b, all of these Wnt target genes were upregulated in IPF lung samples, as compared with transplant donor samples."
+      },
+      {
+       "pmid": "18478089",
+       "quote": "Results are derived from 6 donors and 6 IPF patients and presented as mean±s.e.m., * p<0.05."
+      },
+      {
+       "pmid": "18478089",
+       "quote": "Unbiased microarray screens have recently revealed the overexpression of Wnt target genes, including Wnt-induced signaling pathway protein (Wisp) 1, matrix metalloproteinase (Mmp) 7, or secreted frizzled-related protein (Sfrp) 2, in IPF lungs [16], [17], [22]."
+      },
+      {
+       "pmid": "33208483",
+       "quote": "it has been shown that developmental pathway such as Wnt/β-CAT, SHH/GLI or FGFs are usually reactivated broadly in all the IPF lung regions including territories of normal aspects"
+      },
+      {
+       "pmid": "18478089",
+       "quote": "we did not observe widespread nuclear staining of β-catenin using immunohistochemistry in our study. This may be due to different antibody or tissue preparations in these two studies, but moreover suggests that Wnt activation in IPF is more subtle than previously assumed."
+      }
+     ],
+     "markers": [],
+     "atlas_labels": [],
+     "links": [],
+     "mentioned_on": []
+    },
+    {
+     "id": "wnt-cells",
+     "name": "Which cells make WNT signals and which respond",
+     "species": "human",
+     "species_basis": "human",
+     "summary": "Staining of human lung sections placed most of the WNT machinery in the bronchial and alveolar epithelium. Wnt1 was seen in bronchial epithelium and alveolar type II (AT2) cells and, in IPF, in hyperplastic AT2 cells, bronchial cells and endothelial cells. β-catenin was strongest in hyperplastic AT2 cells, especially where alveoli had taken on an airway-like look (bronchiolisation). AT2 cells isolated from IPF lungs had more Wnt7b, Wnt10b, Fzd3, GSK-3β, β-catenin and Lef1 RNA than donor AT2 cells. The authors concluded that WNT signalling in the adult lung starts in the epithelium and acts on epithelial cells and on nearby fibroblasts. A review adds that Wnt5A is found in epithelial cells, smooth muscle, endothelium and the myofibroblasts of fibroblastic foci in IPF lungs, and Wnt7B in regions of active hyperplasia, metaplasia and fibrosis. In a single-cell atlas, predicted epithelial-to-fibroblast signalling in fibrotic lungs included WNT co-receptors.",
+     "key_genes": [
+      "WNT1",
+      "WNT7B",
+      "FZD3",
+      "LEF1",
+      "WNT5A"
+     ],
+     "uncertainty": "The single-cell result is a computational prediction of ligand-receptor signalling, not a measurement of signalling.",
+     "evidence": [
+      {
+       "pmid": "18478089",
+       "quote": "Wnt1 was mainly expressed in bronchial and alveolar epithelium, with strong staining of alveolar epithelial type II (ATII) cells (Figure 2). Additionally, Wnt1 was expressed in vascular smooth muscle cells (Figure 2a, upper panel). In IPF (Figure 2b), Wnt1 staining was observed in hyperplastic ATII cells and bronchial epithelial cells."
+      },
+      {
+       "pmid": "18478089",
+       "quote": "Interestingly, Wnt1 was also expressed by endothelial cells in IPF tissues (Figure 2b, lower panel, arrowhead)."
+      },
+      {
+       "pmid": "18478089",
+       "quote": "Strong β-catenin expression was noticed in hyperplastic ATII cells, in particular in areas of bronchiolization (Figure 4b)"
+      },
+      {
+       "pmid": "18478089",
+       "quote": "we observed increased mRNA expression of Wnt7b and 10b in ATII cells from IPF patients. Wnt3a was downregulated in IPF ATII cells, while Wnt1 levels remained unchanged. Furthermore, we observed significantly increased mRNA levels of the receptor Fzd3 and the intracellular signaling molecules Gsk-3β, β-catenin, and Lef1 in IPF ATII cells (Figure 6b and 6c, respectively)."
+      },
+      {
+       "pmid": "18478089",
+       "quote": "this indicates that Wnt signaling in the adult lung initiates from the epithelium and acts in an autocrine and paracrine fashion on epithelial and mesenchymal cells, respectively."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "Wnt5A was expressed in pulmonary epithelial cells, smooth muscle cells, endothelial cells, and myofibroblasts of fibroblastic foci and throughout the interstitium of IPF lung."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "an abundance of the Wnt7B protein was found in regions of active hyperplasia, metaplasia, and fibrotic change in human IPF lungs."
+      },
+      {
+       "pmid": "32832598",
+       "quote": "In contrast, a more complex network involving multiple growth factors, cytokines, and chemokines signaling through integrins, Wingless (Wnt) co-receptors, and other pathways was observed for epithelial-driven signaling."
+      }
+     ],
+     "markers": [],
+     "atlas_labels": [],
+     "links": [
+      {
+       "kind": "cell",
+       "page": "healthy-lung",
+       "id": "at2",
+       "label": "Alveolar type 2 (AT2) cell"
+      }
+     ],
+     "mentioned_on": []
+    },
+    {
+     "id": "wnt-fibroblasts",
+     "name": "Effects on fibroblasts",
+     "species": "human",
+     "species_basis": "human_and_mouse",
+     "summary": "Several WNT ligands push fibroblasts towards a scar-forming state, but the evidence comes from different systems. In a mouse fibroblast cell line (NIH-3T3), recombinant Wnt3a raised the myofibroblast markers Acta2 and Fsp1 and increased collagen about as much as TGF-β1, without making the cells divide more. A review reports raised Wnt5A in fibroblasts from IPF patients, where it may help them grow, survive and make matrix, and that Wnt5B in human lung fibroblasts depends on TGF-β/Smad3 and induces fibronectin, versican, α-SMA and CTGF. Knocking down the WNT receptor FZD8 in lung fibroblasts blocked TGF-β1-induced matrix production, and mice lacking FZD8 developed less bleomycin-induced fibrosis. Wnt10A correlates with poor survival in IPF patients, and silencing it reduced collagen production by fibroblasts. A second review says non-canonical WNT5A and WNT11 signalling promotes myofibroblast differentiation, without naming the species.",
+     "key_genes": [
+      "WNT3A",
+      "WNT5A",
+      "WNT5B",
+      "FZD8",
+      "WNT10A",
+      "WNT11"
+     ],
+     "evidence": [
+      {
+       "pmid": "18478089",
+       "quote": "Wnt3a led to a significant induction of the Wnt target gene cyclin D1 and the myofibroblast activation markers smooth muscle actin (Acta2) and fibroblast-specific protein (Fsp) 1"
+      },
+      {
+       "pmid": "18478089",
+       "quote": "This coincided with increased collagen production, assessed by Sircol assays, in response to Wnt3a, to levels similar to those due to treatment with TGF-β1 (fold induction of 3.07±0.3 and 2.6±0.2 for Wnt3a and TGF-β1, respectively; Figure 9b)."
+      },
+      {
+       "pmid": "18478089",
+       "quote": "The NIH-3T3 murine fibroblast cell line [German Collection of Microorganisms and Cell Cultures (DSMZ, Braunschweig, Germany)]"
+      },
+      {
+       "pmid": "18478089",
+       "quote": "In contrast, Wnt3a treatment did not affect fibroblast proliferation (data not shown)"
+      },
+      {
+       "pmid": "28588349",
+       "quote": "This was further supported by evidence of elevated Wnt5A in pulmonary fibroblasts of IPF patients. In this scenario, it might function to promote proliferation and survival of lung fibroblasts as well as augment expression of ECM, such as fibronectin and integrin of lung cells [82]."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "In addition to Wnt5A, Wnt5B was also highly expressed in human lung fibroblasts, which was TGF-β/Smad3 dependent. It could also mimic functional effects of TGF-β on induction of fibroblast activation by enhancing the expression of ECMs, including fibronectin, versican, α-SMA, and connective tissue growth factor (CTGF) [47]."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "knockdown of FZD8 expression abolished TGF-beta1-induced production of ECM and partially prevented Wnt5B-induced alterations in cellular impedance in lung fibroblasts [58]."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "Even more, FZD8 gene null mice exhibited an attenuated bleomycin-induced lung fibrosis phenotype in vivo [58]."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "Wnt10A is another ligand involved in the Wnt/β-catenin signaling pathway and has been demonstrated to correlate with a poor survival in IPF patients [63]."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "In contrast, siRNA-mediated inhibition of Wnt10A reduced the production of collagen in fibroblasts cells"
+      },
+      {
+       "pmid": "39314887",
+       "quote": "Noncanonical WNT signaling pathways such as WNT5A and WNT11 promote myofibroblast differentiation and exacerbate fibrotic responses."
+      }
+     ],
+     "markers": [],
+     "atlas_labels": [],
+     "links": [],
+     "mentioned_on": []
+    },
+    {
+     "id": "wnt-epithelium",
+     "name": "Effects on the alveolar epithelium",
+     "species": "human",
+     "species_basis": "human_and_mouse",
+     "summary": "In a human lung epithelial cell line (A549), Wnt3a strongly activated a β-catenin reporter and more than doubled cell numbers, which fits the idea that WNT drives the AT2 cell overgrowth (hyperplasia) seen in IPF tissue. Most other epithelial findings are from mice. In mouse lungs and isolated mouse AT2 cells, Wnt3A induced the inflammatory signals IL-1β and IL-6. In mouse lung epithelial cells, activating WNT/β-catenin switched on genes of epithelial-to-mesenchymal transition (EMT). The WNT target WISP1 was raised in AT2 cells of a mouse fibrosis model and of IPF patients, and recombinant WISP1 increased proliferation and EMT in mouse AT2 cells.",
+     "key_genes": [
+      "WISP1"
+     ],
+     "evidence": [
+      {
+       "pmid": "18478089",
+       "quote": "Using a Tcf/Lef-driven reporter gene assay, we first demonstrated that Wnt3a elicited a potent canonical Wnt/β-catenin response, while Wnt7a did not (fold induction of 8.96±1.59 and 0.89±0.09 for Wnt3a and Wnt7a, respectively; Figure 8a)."
+      },
+      {
+       "pmid": "18478089",
+       "quote": "Furthermore, Wnt3a stimulation led to a strong increase of A549 cell proliferation (268×103±28×103 versus 119×103±16×103 for Wnt3a and control, respectively; Figure 8b)."
+      },
+      {
+       "pmid": "18478089",
+       "quote": "the human lung epithelial cell line A549 (ATCC #CCL-185)"
+      },
+      {
+       "pmid": "18478089",
+       "quote": "This suggests that Wnt signaling, which is known to drive epithelial cell hyperplasia in non-pulmonary epithelia [13], may regulate ATII cell hyperplasia and increased bronchial epithelial cell proliferation in IPF."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "Interestingly, both IL-1β and IL-6 were significantly induced in mice lungs intratracheally instilled with bleomycin or Wnt3A protein in vivo and in primary murine AECII cells exposed to Wnt3A protein in vitro [67]."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "previously experimental studies in murine lung epithelial cells also demonstrated that activating the Wnt/β-catenin pathway could lead to the expression of EMT-related genes, CArG box-binding factor-A, fibroblast-specific protein (FSP)-1, α-SMA, and vimentin"
+      },
+      {
+       "pmid": "28588349",
+       "quote": "the expression of WNT1-inducible signaling protein-1 (WISP1), a Wnt target gene, was elevated in AECII cells of both a mouse model of pulmonary fibrosis and in IPF patients [48]."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "Cell exposed to recombinant WISP1 led to an increased proliferation and EMT in mouse primary AECII cells, as well as an increased deposition of ECM components in mouse and human lung fibroblasts."
+      }
+     ],
+     "markers": [],
+     "atlas_labels": [],
+     "links": [
+      {
+       "kind": "cell",
+       "page": "healthy-lung",
+       "id": "at2",
+       "label": "Alveolar type 2 (AT2) cell"
+      }
+     ],
+     "mentioned_on": []
+    },
+    {
+     "id": "wnt-sfrp2",
+     "name": "sFRP2 and non-canonical WNT: pushing AT2 cells towards basal cells",
+     "species": "human",
+     "species_basis": "human_cells_in_vitro",
+     "summary": "sFRP2 resembles part of a Frizzled receptor and was first described as a WNT blocker, but it can also promote non-canonical WNT signalling. In cultures of human AT2 cells with fibroblasts (organoids), adding sFRP2 turned AT2 cells into KRT5-positive basal-like cells in a dose-dependent way, and silencing SFRP2 in adult human lung fibroblasts reduced this change. sFRP2 lowered the canonical WNT target AXIN2, whereas Wnt3a raised it, so sFRP2 was not acting through β-catenin. Instead it worked through the receptor FZD5 (the most abundant Frizzled on AT2 cells): knocking down FZD5 almost completely blocked sFRP2-induced KRT5, and the calcium-pathway inhibitors KN93 and tacrolimus also blocked it. In HEK293 cells, sFRP2 moved NFATC3 into the nucleus only when FZD5 was present.",
+     "key_genes": [
+      "SFRP2",
+      "KRT5",
+      "AXIN2",
+      "FZD5",
+      "NFATC3"
+     ],
+     "drugs": [
+      "KN93",
+      "tacrolimus"
+     ],
+     "uncertainty": "The authors have no direct evidence linking nuclear NFAT to switching on the basal-cell program, and could not detect nuclear NFAT in primary AT2 cells. These are culture and lung-slice experiments, not measurements in patients.",
+     "evidence": [
+      {
+       "pmid": "38980870",
+       "quote": "sFRP2 structurally resembles the ectodomain of a Frizzled receptor and was originally identified as a Wnt antagonist (29, 30), presumably by acting as a decoy for Wnt ligand binding. Subsequently, positive effects of sFRP2 on canonical Wnt signaling have been identified (31), and sFRP2 has been found to interact with FZD5 and FZD7 to promote noncanonical Wnt activity (25, 32)."
+      },
+      {
+       "pmid": "38980870",
+       "quote": "Low concentrations of sFRP2 (10 ng/ml) supported AEC2 integrity with SFTPC expression, whereas progressively higher concentrations effected transdifferentiation of the AEC2 cells to KRT5+ basal-like cells (Figure 5A)."
+      },
+      {
+       "pmid": "38980870",
+       "quote": "The expression of sFRP2 in primary adult human lung mesenchyme (AHLM) was silenced immediately prior to formation of organoids"
+      },
+      {
+       "pmid": "38980870",
+       "quote": "The sfrp2 silencing markedly attenuated both loss of SFTPC and gain of KRT5 protein levels in AEC2s in coculture organoids, as compared with organoids formed with AHLM treated with control siRNA (Figure 5C and Supplemental Table 4)."
+      },
+      {
+       "pmid": "38980870",
+       "quote": "As expected, sFRP2 suppressed whereas Wnt3a induced axin2 mRNA expression in isolated AEC2s, confirming that sFRP2 does not promote detectable canonical Wnt signaling in these cells."
+      },
+      {
+       "pmid": "38980870",
+       "quote": "Frizzled 5 (Fzd5) is the Frizzled with the highest expression in AEC2s, but Fzd6 is the most expressed Frizzled receptor in BCs."
+      },
+      {
+       "pmid": "38980870",
+       "quote": "The fzd5 knockdown in AEC2s almost completely blocked the induction of krt5 mRNA expression by sFRP2, while fzd6 knockdown did not have a significant effect (Figure 6C)."
+      },
+      {
+       "pmid": "38980870",
+       "quote": "KN93 blocked upregulation of krt5 mRNA and downregulation of axin2 mRNA in 2D cultures of AEC2s stimulated with sFRP2 (60 ng/ml) (Figure 6D)."
+      },
+      {
+       "pmid": "38980870",
+       "quote": "Similarly, tacrolimus, a direct inhibitor of calcineurin activity, completely blocked sFRP2-induced krt5 expression and restored axin2 levels to those of untreated controls (Figure 6E)."
+      },
+      {
+       "pmid": "38980870",
+       "quote": "We observed that sFRP2 in 3 independent experiments induced nuclear NFATC3 accumulation and this was completely dependent on prior transfection of the cells with FZD5 cDNA, confirmed by Western blotting (Figure 6F)."
+      },
+      {
+       "pmid": "38980870",
+       "quote": "we have no evidence for a direct connection between nuclear NFAT and activation of the BC transcriptional state."
+      }
+     ],
+     "markers": [],
+     "atlas_labels": [],
+     "links": [
+      {
+       "kind": "cell",
+       "page": "healthy-lung",
+       "id": "basal",
+       "label": "Basal cell"
+      },
+      {
+       "kind": "cell",
+       "page": "healthy-lung",
+       "id": "at2",
+       "label": "Alveolar type 2 (AT2) cell"
+      }
+     ],
+     "mentioned_on": []
+    },
+    {
+     "id": "wnt-tgfb",
+     "name": "Cross-talk with TGF-β",
+     "species": "human",
+     "species_basis": "human_and_mouse",
+     "summary": "WNT and TGF-β signalling are intertwined. In lung biopsies from people with interstitial lung disease, sFRP2 was a TGF-β1 target made by fibroblasts: two weeks of oral EGCG, which blocks TGF-β1 signalling in fibroblasts, lowered fibroblast sFRP2, and sFRP2-expressing cells clustered near AT2 cells. In cultured human lung fibroblasts, TGF-β1 raised SFRP2, and of the five human sFRPs only sFRP2 was strongly induced. In donor lung slices, TGF-β1 alone produced KRT17-positive basaloid cells, and TGF-β1 plus sFRP2 added strong KRT5, a basal-cell marker. A review describes further links, mostly from cell and mouse work: TGF-β and Smad2/3 can activate WNT/β-catenin, Smad3 can bind β-catenin directly, and WNT/β-catenin is needed for TGF-β/Smad2/3 signalling during myofibroblast proliferation. TGF-β also induced Wnt10A in a bleomycin mouse model.",
+     "key_genes": [
+      "SFRP2",
+      "KRT17",
+      "KRT5",
+      "WNT10A"
+     ],
+     "drugs": [
+      "EGCG"
+     ],
+     "uncertainty": "The review notes that TGF-β failed to switch on canonical WNT target genes in human lung fibroblasts, so TGF-β-driven β-catenin activation may not depend on canonical WNT signalling.",
+     "evidence": [
+      {
+       "pmid": "38980870",
+       "quote": "Notably, EGCG reduced fibroblast secreted frizzled-related protein 2 (sFRP2), an unrecognized TGF-β1 fibroblast target gene induced near type II alveolar epithelial cells (AEC2s) in situ."
+      },
+      {
+       "pmid": "38980870",
+       "quote": "they took 600 mg of EGCG by mouth once daily for 2 weeks prior to biopsy, and a spare biopsy was obtained at the time of surgical resection."
+      },
+      {
+       "pmid": "38980870",
+       "quote": "found clusters of sfrp2+ cells to be substantially correlated with proximity to sftpc+ AEC2s and krt17+sftpc+ alveolar-basal intermediate (ABIs) cells"
+      },
+      {
+       "pmid": "38980870",
+       "quote": "We confirmed that sFRP2 is a TGF-β1 target gene, based on strong and specific upregulation of sFRP2 mRNA by TGF-β1 in primary human lung fibroblasts that was suppressed when a TGF-β1 inhibitor was added to the culture (Figure 4B)."
+      },
+      {
+       "pmid": "38980870",
+       "quote": "among the 5 known human sFRPs, only sFRP2 is strongly upregulated by TGF-β1 (Supplemental Figure 4A)"
+      },
+      {
+       "pmid": "38980870",
+       "quote": "We found that TGF-β1 signaling alone promotes a spread, AEC2-derived SFTPC–KRT17+ basaloid state, perhaps to cover denuded alveolar walls"
+      },
+      {
+       "pmid": "38980870",
+       "quote": "Combined treatment with TGF-β1 and sFRP2 (60 ng/mL) induced a strong expression of KRT5 detected by both Western blot analysis of lung slices"
+      },
+      {
+       "pmid": "28588349",
+       "quote": "in which TGF-β and Smad2/3 can activate Wnt/β-catenin signaling [94]."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "TGF-β/Smad signaling could activate Wnt/β-catenin through a mechanism by which Smad3 directly interacted with β-catenin."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "However, activating Wnt/β-catenin signaling was required for TGF-β/Smad2/3 signaling during myofibroblast proliferation"
+      },
+      {
+       "pmid": "28588349",
+       "quote": "Experimental pathogenic studies further revealed that an induced Wnt10A expression correlated with an enhanced TGF-β in the lung of bleomycin-induced PF mice. Intriguingly, the introduction of TGF-β could induce expression of Wnt10A and collagen."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "TGF-β failed to promote the expression of canonical Wnt target genes in human lung fibroblasts [47]. These findings further supported that the TGF-β/Smad signaling-induced Wnt β-catenin activation might not be dependent on canonical Wnt signaling [58]."
+      }
+     ],
+     "markers": [],
+     "atlas_labels": [],
+     "links": [
+      {
+       "kind": "cell",
+       "page": "healthy-lung",
+       "id": "at2",
+       "label": "Alveolar type 2 (AT2) cell"
+      }
+     ],
+     "mentioned_on": []
+    },
+    {
+     "id": "wnt-drugs",
+     "name": "Experimental WNT inhibitors (mouse models only)",
+     "species": "mouse",
+     "species_basis": "mouse",
+     "summary": "One review states that attempts to treat lung fibrosis through the WNT/β-catenin pathway have been limited to cell and animal studies. In bleomycin-injured mice, ICG-001, which blocks β-catenin's partnership with the co-activator CBP, prevented fibrosis and, given later, partly reversed it and improved survival. XAV939, which targets tankyrase 1/2, reduced bleomycin fibrosis and improved survival. siRNA against β-catenin given into the airways lowered collagen, MMP2 and TGF-β, and an antibody that neutralises WISP1 reduced fibrosis and improved survival. NSC668036, which blocks the WNT signalling protein Dishevelled, reduced TGF-β1-driven matrix production in cultured fibroblasts and fibrosis in bleomycin mice. None of these results is from patients.",
+     "drugs": [
+      "ICG-001",
+      "XAV939",
+      "NSC668036"
+     ],
+     "key_genes": [
+      "WISP1"
+     ],
+     "evidence": [
+      {
+       "pmid": "33208483",
+       "quote": "To date, attempts to treat lung fibrosis through the Wnt-β-catenin pathway have been limited to in vitro and in vivo studies (table 1)."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "Mice that concurrently received bleomycin and ICG-001, a small molecule inhibitor that selectively blocks CBP/β-catenin without interfering p300/β-catenin interaction, showed a significantly inhibited β-catenin signaling and attenuated bleomycin-induced pulmonary fibrosis with preserved epithelium in the lung."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "Furthermore, later administrations of ICG-001 in bleomycin-injured mice also halted disease progression, reversed established injury, and significantly improved survival rates [65]."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "XAV939 is an extensively investigated Wnt/β-catenin signaling inhibitor that targets tankyrase 1/2, which also showed the ability to attenuate bleomycin-induced lung fibrosis, improve the survival of mice with lung injuries, and reduce Wnt/ β-catenin signaling activity [100, 103]."
+      },
+      {
+       "pmid": "33208483",
+       "quote": "administered siRNA directed against β-catenin. This resulted, as expected, in a lower expression of β-catenin in the lungs but also in lower collagen deposition, type 2 matrix-metalloprotease (MMP2) and TGF-β1."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "neutralizing WISP1 with specific antibodies led to the attenuation of lung fibrosis and increased survival rate in bleomycin-induced PF mice"
+      },
+      {
+       "pmid": "28588349",
+       "quote": "NSC668036, a small organic inhibitor of the PDZ domain of Dvl was able to suppress the expression of Wnt/β-catenin signaling and abrogate TGF-β1-induced cell migration and ECM production in fibroblasts in vitro."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "Furthermore, it also displayed the ability to suppress TGF-β1 expression and ECM deposition, while enhancing the expression of cytokeratin (CK)19, occludin, and E-cadherin genes to inhibit pulmonary fibrogenesis in bleomycin-induced PF mice [59]."
+      }
+     ],
+     "markers": [],
+     "atlas_labels": [],
+     "links": [],
+     "mentioned_on": []
+    },
+    {
+     "id": "wnt-open",
+     "name": "Open questions: WNT is also needed for repair",
+     "species": "human",
+     "species_basis": "human_and_mouse",
+     "summary": "Blocking WNT is double-edged. One review warns that treatments aimed at developmental pathways will probably interfere with normal wound healing and regeneration: in mouse fibrosis, removing β-catenin from the epithelium made fibrosis worse, and alveolar AT2 stem cells show active WNT signalling. Canonical WNT activity has been linked to keeping AT2 cells in their normal state, yet it is increased in IPF even though AT2 cells are lost. In human tissue, WNT activation in IPF may be subtler than first thought. Different WNT ligands may act differently depending on which receptors, inhibitors and other pathways are present. Reviews conclude that the mechanisms behind WNT signalling in IPF remain largely unknown.",
+     "evidence": [
+      {
+       "pmid": "33208483",
+       "quote": "However, a major hurdle will be that treatments directed against these pathways will probably interfere with normal wound healing or regeneration, exposing patients to potentially serious adverse events. This is illustrated by the worsening of lung fibrosis observed after epithelial-specific removal of β-catenin in murine fibrosis."
+      },
+      {
+       "pmid": "33208483",
+       "quote": "A broad canonical Wnt inhibition approach should be taken even more cautiously as a recent study showed that lung alveolar epithelial type 2 stem cells display active Wnt signalling"
+      },
+      {
+       "pmid": "38980870",
+       "quote": "Canonical Wnt activity has been repeatedly linked to maintenance of AEC2 fate (33, 34), but is also known to be increased in IPF (35, 36) despite AEC2 loss."
+      },
+      {
+       "pmid": "18478089",
+       "quote": "suggests that Wnt activation in IPF is more subtle than previously assumed."
+      },
+      {
+       "pmid": "18478089",
+       "quote": "In general, a specific biological effect induced by Wnt ligand exposure depends on the expression of distinct Wnt receptors and signaling molecules, distinct ECM molecules such as glypicans, but also on the presence of Wnt inhibitors, such as Dickkopfs, secreted frizzled receptor proteins, or Wnt inhibitory factor [31], [32]."
+      },
+      {
+       "pmid": "28588349",
+       "quote": "molecular mechanisms underpinning the pathogenesis of Wnt signaling in both COPD and IPF, remain largely unknown."
+      }
+     ],
+     "markers": [],
+     "atlas_labels": [],
+     "links": [
+      {
+       "kind": "cell",
+       "page": "healthy-lung",
+       "id": "at2",
+       "label": "Alveolar type 2 (AT2) cell"
+      }
+     ],
+     "mentioned_on": []
+    }
+   ]
+  },
+  {
+   "id": "notch",
+   "title": "Notch",
+   "intro": [
+    {
+     "text": "Notch is one of several signalling pathways that guide how the lung is built during development and that are switched back on in pulmonary fibrosis, alongside TGF-β, Wnt and Hedgehog. TGF-β is by far the most studied of these in fibrosis; Notch has become a research focus more recently. Reviews describe Notch acting on many cell types in the scarring lung: it can push epithelial cells, pericytes and fibroblasts towards becoming matrix-producing myofibroblasts, it shapes immune cells, and it may interfere with autophagy, the cell's recycling system. This has made blocking Notch a proposed treatment idea.",
+     "evidence": [
+      {
+       "pmid": "39409132",
+       "quote": "numerous factors and signaling pathways involved in organ development, such as Notch, Wnt, TGF-β, etc., also participate in fibrogenesis"
+      },
+      {
+       "pmid": "33208483",
+       "quote": "other critical developmental pathways during pseudoglandular lung development such as the Wnt, Notch and YAP pathways, which have been involved in IPF pathophysiology."
+      },
+      {
+       "pmid": "39450276",
+       "quote": "Various signaling pathways regulate pulmonary fibrosis, including the TGF-β, Notch, Wnt, Hedgehog, and mTOR pathways. Among these, the TGF-β pathway is extensively studied, while the Notch pathway has emerged as a recent research focus."
+      },
+      {
+       "pmid": "39450276",
+       "quote": "The Notch pathway influences the fibrotic process by modulating immune cell differentiation (e.g., macrophages, lymphocytes), inhibiting autophagy, and promoting interstitial transformation. Consequently, inhibiting Notch signaling represents a promising approach to mitigating pulmonary fibrosis."
+      },
+      {
+       "pmid": "39314887",
+       "quote": "In PF, Notch signaling is aberrantly activated, contributing to the transition of various cell types such as fibroblasts and pericytes into myofibroblasts, which are pivotal for ECM deposition and tissue remodeling."
+      },
+      {
+       "pmid": "39450276",
+       "quote": "various findings demonstrate that the Notch signaling pathway primarily induces EMT, myofibroblast differentiation, and cellular senescence by cross-talking with various signaling cascades."
+      }
+     ]
+    },
+    {
+     "text": "Most of what is known about Notch in lung fibrosis comes from mouse and rat models (including bleomycin injury) and from cells grown in culture, including rat, mouse and human cell lines. Direct evidence from people with IPF is thinner: reviews report that Notch-related proteins are increased in the scarred alveolar regions of IPF lungs, and single-cell studies of human IPF lungs link Notch signalling to particular airway basal cells and fibroblast subsets. Each card below states which kind of evidence it rests on.",
+     "evidence": [
+      {
+       "pmid": "39450276",
+       "quote": "The Notch signaling pathway-related protein expression is markedly upregulated in fibrotic alveolar regions of IPF patients"
+      },
+      {
+       "pmid": "39450276",
+       "quote": "Animal studies corroborate the activation of Notch signaling in pulmonary fibrosis, consistent with observations in lung specimens from patients with idiopathic interstitial pneumonia and pulmonary fibrosis"
+      },
+      {
+       "pmid": "42897617",
+       "quote": "SPB Basal cells primed for secretory differentiation KRT5, KRT17, CEACAM6, SERPINs O-glycan biosynthesis; Notch3 signaling Human"
+      },
+      {
+       "pmid": "39409132",
+       "quote": "Studies in mouse models of experimentally induced lung fibrosis have demonstrated that the Jagged1/Notch and TGF-β1/SMAD pathways work together to promote EMT and myofibroblast differentiation"
+      },
+      {
+       "pmid": "39450276",
+       "quote": "in bleomycin-induced pulmonary fibrosis, mice lacking Notch1 exhibit reduced levels of myofibroblasts and collagen I in the lung compared to controls."
+      },
+      {
+       "pmid": "39450276",
+       "quote": "In a rat model of bleomycin-induced pulmonary fibrosis, the Jagged 1/Notch1 signaling pathway has been observed to induce alpha-smooth muscle actin (α-SMA) expression via NF-κB activation, promoting endothelial mesenchymal transition (EndMT) and accelerating fibrosis"
+      },
+      {
+       "pmid": "39409132",
+       "quote": "Notch1 induces the production of TGF-β1 and the phosphorylation of SMAD3 that activate the expression of α-SMA in rat alveolar epithelial cell line RLE-6TN."
+      },
+      {
+       "pmid": "39409132",
+       "quote": "all four Notch receptors can initiate fibroblast to myofibroblast transition in primary human alveolar fibroblast cultures"
+      },
+      {
+       "pmid": "42897617",
+       "quote": "AF2 Notch-dependent niche cell PDGFRB, COX4I2, NOTCH3 Notch signaling pathway Human; mouse"
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "id": "notch-core",
+     "name": "How the pathway works",
+     "species": "not stated (general mammalian biology)",
+     "species_basis": "not_stated",
+     "summary": "Notch works only between cells that touch: a Notch receptor on one cell binds a ligand anchored in the membrane of its neighbour. Mammals have four receptors (Notch1 to Notch4) and five ligands: two of the Jagged family (JAG1, JAG2) and three Delta-like ligands (DLL1, DLL3, DLL4). Ligand binding triggers two cuts in the receptor, first by an ADAM enzyme and then by γ-secretase, which frees the Notch intracellular domain (NICD). NICD moves to the nucleus and joins the DNA-binding protein CSL (also called RBPJ), turning it from a repressor into an activator. The main target genes are the Hes and Hey families, which themselves encode gene-switching proteins that mostly act as repressors.",
+     "key_genes": [
+      "JAG1",
+      "JAG2",
+      "DLL1",
+      "DLL3",
+      "DLL4",
+      "RBPJ"
+     ],
+     "evidence": [
+      {
+       "pmid": "39409132",
+       "quote": "The Notch signaling pathway plays a crucial role in determining cell fate and is activated through direct cell-to-cell contact. The Notch receptor on one cell binds to a transmembrane ligand, such as Jagged or Delta-like, present on a neighboring cell."
+      },
+      {
+       "pmid": "39409132",
+       "quote": "Mammals have four Notch receptors (Notch1-4), with their intracellular domains (N1ICD, N2ICD, N3ICD, and N4ICD), five ligands—two Jagged family ligands (JAG1 and JAG2), and three delta-like ligands (DLL1, DLL3, and DLL4)"
+      },
+      {
+       "pmid": "39450276",
+       "quote": "Subsequent binding of the ligand to the receptor triggers the metalloprotease ADAM to execute a second cleavage (S2 cleavage), followed by endocytosis of the remaining transmembrane and intracellular regions into recipient cells. The final cleavage (S3 cleavage) is carried out by γ-secretase, leading to the release of the Notch intracellular domain (NICD)."
+      },
+      {
+       "pmid": "39409132",
+       "quote": "The NICD then moves into the nucleus where it forms a complex with CSL protein (CBF-1/RBPJ, Su(H), Lag-1). CSL is a transcription regulator, which acts as a repressor when not bound to NICD and as an activator when bound to NICD."
+      },
+      {
+       "pmid": "39409132",
+       "quote": "NICD-CSL complex promotes the expression of Notch target genes, firstly members of Hes, and Hey gene families, which encode basic helix-loop-helix (bHLH) transcription factors essential for mediating Notch’s downstream effects"
+      },
+      {
+       "pmid": "39450276",
+       "quote": "These genes encode basic helix-loop-helix transcription factors, typically functioning as transcriptional repressors"
+      }
+     ],
+     "markers": [],
+     "atlas_labels": [],
+     "links": [],
+     "mentioned_on": []
+    },
+    {
+     "id": "notch-normal-lung",
+     "name": "Normal roles in the lung",
+     "species": "not stated",
+     "species_basis": "not_stated",
+     "summary": "Notch is important for lung development, and its receptors and ligands are found in both the epithelium (the lining cells) and the stroma (the supporting tissue). In the normal lung all four receptors and five ligands are expressed; one review says Notch1 is the main receptor in alveolar epithelial cells and Notch3 in blood-vessel lining cells. One review adds that Notch2 helps maintain airway basal cells and holds back the formation of ciliated cells, a role it links to IPF.",
+     "uncertainty": "The reviews do not say which species these normal-lung observations come from.",
+     "evidence": [
+      {
+       "pmid": "39450276",
+       "quote": "The Notch signaling pathway plays a crucial role in lung development, with receptors and ligands expressed in both the lung epithelium and stroma."
+      },
+      {
+       "pmid": "39450276",
+       "quote": "In the normal lung, four Notch receptors and five ligands are expressed. Notch1 predominates inalveolar epithelial cells, whereas Notch3 is prominent in vascular endothelial cells."
+      },
+      {
+       "pmid": "39450276",
+       "quote": "play a broader role in regulating basal cell maintenance and inhibiting ciliated cell differentiation"
+      }
+     ],
+     "markers": [],
+     "atlas_labels": [],
+     "links": [
+      {
+       "kind": "cell",
+       "page": "healthy-lung",
+       "id": "basal",
+       "label": "Basal cell"
+      },
+      {
+       "kind": "cell",
+       "page": "healthy-lung",
+       "id": "ciliated",
+       "label": "Ciliated cell"
+      }
+     ],
+     "mentioned_on": []
+    },
+    {
+     "id": "notch-in-ipf-lungs",
+     "name": "Evidence that Notch is active in IPF lungs",
+     "species": "human and mouse",
+     "species_basis": "human_and_mouse",
+     "summary": "In people: a review reports that Notch-related proteins are markedly increased in the scarred alveolar regions of IPF lungs, and that lung samples from patients with idiopathic interstitial pneumonia and pulmonary fibrosis show Notch activation. The review does not say how the proteins were measured. A review table of cell states found by single-cell and spatial studies of IPF lists Notch3 signalling in a human basal cell subset primed to become secretory cells (SPB cells), and NOTCH3 as a marker of AF2 fibroblasts, a 'Notch-dependent niche cell' reported in both human and mouse. In animals: studies of lung fibrosis in animal models also show the pathway switched on, consistent with the human samples.",
+     "changes_in_ipf": "Notch-related proteins are increased in fibrotic alveolar regions of IPF lungs; Notch3 signalling is a listed feature of SPB basal cells in human single-cell data.",
+     "key_genes": [
+      "NOTCH3"
+     ],
+     "evidence": [
+      {
+       "pmid": "39450276",
+       "quote": "The Notch signaling pathway-related protein expression is markedly upregulated in fibrotic alveolar regions of IPF patients"
+      },
+      {
+       "pmid": "39450276",
+       "quote": "Animal studies corroborate the activation of Notch signaling in pulmonary fibrosis, consistent with observations in lung specimens from patients with idiopathic interstitial pneumonia and pulmonary fibrosis"
+      },
+      {
+       "pmid": "42897617",
+       "quote": "Table 1 Disease-associated cell states in IPF identified by single-cell and spatial transcriptomic studies Cell Type/State Characteristic Features Markers Molecules/Pathways Species Ref Epithelial and progenitor cell states SPB Basal cells primed for secretory differentiation KRT5, KRT17, CEACAM6, SERPINs O-glycan biosynthesis; Notch3 signaling Human"
+      },
+      {
+       "pmid": "42897617",
+       "quote": "AF2 Notch-dependent niche cell PDGFRB, COX4I2, NOTCH3 Notch signaling pathway Human; mouse"
+      },
+      {
+       "pmid": "39314887",
+       "quote": "In PF, Notch signaling is aberrantly activated, contributing to the transition of various cell types such as fibroblasts and pericytes into myofibroblasts"
+      }
+     ],
+     "markers": [],
+     "atlas_labels": [],
+     "links": [
+      {
+       "kind": "cell",
+       "page": "healthy-lung",
+       "id": "basal",
+       "label": "Basal cell"
+      }
+     ],
+     "mentioned_on": []
+    },
+    {
+     "id": "notch-epithelium",
+     "name": "Effects on the lung epithelium",
+     "species": "human and mouse",
+     "species_basis": "human_and_mouse",
+     "summary": "A review lists several effects of Notch receptors on lining cells in fibrosis, without saying in which species they were found. Notch1 is said to drive scarring by making alveolar epithelial cells multiply while blocking the processing of Napsin A and surfactant precursor proteins, and to push alveolar epithelial cells towards a connective-tissue-like (mesenchymal) state through the TGF-β1–Smad3 pathway. Notch2 changes the activity of pro-fibrotic genes, helps maintain basal cells and holds back the formation of ciliated cells, which the review links to IPF. Notch3 is said to restrain the maturation and secretory function of secretory-primed basal (SPB) cells, a basal cell state that single-cell studies describe in human IPF lungs. A separate single-cell review describes alveolar fibroblast subsets forming a Notch-dependent niche with basal cells marked by Krt5 (written in the mouse gene style), which favours faulty remodelling over repair by AT2 cells; it lists this niche as seen in both human and mouse.",
+     "key_genes": [
+      "KRT5"
+     ],
+     "uncertainty": "These sources do not describe Notch in transitional epithelial cells or in bronchiolisation of the IPF lung directly; the links to basal cells are the closest they come.",
+     "evidence": [
+      {
+       "pmid": "39450276",
+       "quote": "Notch 1 additionally stimulates fibroplasia by inducing alveolar epithelial cell proliferation and inhibiting Napsin A and surfactant preprotein processing"
+      },
+      {
+       "pmid": "39450276",
+       "quote": "Notch1 has been found to induce alveolar epithelial cells to undergo mesenchymal transformation through the TGF-β1-Smad3 pathway."
+      },
+      {
+       "pmid": "39450276",
+       "quote": "Notch2 induces alterations in cellular expression of pro-fibrotic genes. and, notably, play a broader role in regulating basal cell maintenance and inhibiting ciliated cell differentiation, which are implicated in IPF pathogenesis"
+      },
+      {
+       "pmid": "39450276",
+       "quote": "Notch3 promotes fibroblast survival by controlling myofibroblast differentiation and further regulates fibrosis by suppressing secretory primed basal (SPB) cells differentiation and secretory function"
+      },
+      {
+       "pmid": "42897617",
+       "quote": "SPB Basal cells primed for secretory differentiation KRT5, KRT17, CEACAM6, SERPINs O-glycan biosynthesis; Notch3 signaling Human"
+      },
+      {
+       "pmid": "42897617",
+       "quote": "including alveolar fibroblast subsets termed AF1 and AF2 cells, have been shown to form a Notch-dependent microenvironment with Krt5 + basal cells while suppressing Wnt/Fgf-associated regenerative signaling, thereby favoring maladaptive epithelial remodeling over effective AT2-mediated repair"
+      }
+     ],
+     "markers": [],
+     "atlas_labels": [],
+     "links": [
+      {
+       "kind": "cell",
+       "page": "healthy-lung",
+       "id": "basal",
+       "label": "Basal cell"
+      },
+      {
+       "kind": "cell",
+       "page": "healthy-lung",
+       "id": "ciliated",
+       "label": "Ciliated cell"
+      },
+      {
+       "kind": "cell",
+       "page": "healthy-lung",
+       "id": "at2",
+       "label": "Alveolar type 2 (AT2) cell"
+      },
+      {
+       "kind": "cell",
+       "page": "healthy-lung",
+       "id": "alveolar-fibroblast",
+       "label": "Alveolar fibroblast"
+      }
+     ],
+     "mentioned_on": []
+    },
+    {
+     "id": "notch-fibroblasts",
+     "name": "Effects on fibroblasts and myofibroblasts",
+     "species": "human cells in culture and mouse",
+     "species_basis": "human_and_mouse",
+     "summary": "Human cells in culture: in primary human alveolar fibroblasts, each of the four Notch receptors can start the change from fibroblast to myofibroblast, the matrix-producing cell of scar tissue. Mice: in bleomycin-induced lung fibrosis, mice lacking Notch1 had fewer myofibroblasts and less collagen I in the lung than controls, and lung fibroblasts taken from mice lacking Notch3 responded only weakly to TGF-β1, forming fewer α-SMA-positive myofibroblasts. In mouse injury models a fibroblast population defined by Notch3 and Nrarp controls scarring through cross-talk with Wnt signalling, and related work suggests that Notch3-dependent conversion of one alveolar fibroblast type (AF1) into another (AF2), via a myofibroblast stage, builds a diseased niche linked to faulty epithelial repair. Species not stated: reviews also say Notch3 helps fibroblasts survive by controlling myofibroblast differentiation, and that losing Notch3 lessens pulmonary fibrosis and slows the decline in lung function.",
+     "key_genes": [
+      "NOTCH3",
+      "PDGFRA",
+      "PDGFRB"
+     ],
+     "evidence": [
+      {
+       "pmid": "39409132",
+       "quote": "all four Notch receptors can initiate fibroblast to myofibroblast transition in primary human alveolar fibroblast cultures"
+      },
+      {
+       "pmid": "39450276",
+       "quote": "in bleomycin-induced pulmonary fibrosis, mice lacking Notch1 exhibit reduced levels of myofibroblasts and collagen I in the lung compared to controls."
+      },
+      {
+       "pmid": "39409132",
+       "quote": "Primary lung fibroblasts isolated from Notch3 knockout (Notch3-KO) mice exhibit a weak response to TGF-β1 stimulation. The number of α-SMA-positive cells was markedly decreased in Notch3-KO cells at multiple time points, specifically 24 h, 48 h, 72 h, and 5 days after treatment with TGF-β1, indicating reduced myofibroblast differentiation"
+      },
+      {
+       "pmid": "42897617",
+       "quote": "In murine injury models, a Pdgfrbhi fibroblast population defined by Notch3 and Nrarp regulates fibrogenesis through Notch-Wnt crosstalk"
+      },
+      {
+       "pmid": "42897617",
+       "quote": "Related studies further suggest that Notch3-dependent differentiation from Pdgfra + alveolar fibroblasts (AF1) to Pdgfrb + alveolar fibroblasts (AF2), through an Acta2 + myofibroblast intermediate, contributes to formation of a pathological mesenchymal niche associated with aberrant epithelial repair"
+      },
+      {
+       "pmid": "42897617",
+       "quote": "AF1 Mesenchymal progenitor cell PDGFRA, LIMCH1, TCF21 Notch signaling; Wnt/Fgf signaling Human; mouse [42] AF2 Notch-dependent niche cell PDGFRB, COX4I2, NOTCH3"
+      },
+      {
+       "pmid": "39450276",
+       "quote": "Notch3 promotes fibroblast survival by controlling myofibroblast differentiation"
+      },
+      {
+       "pmid": "39314887",
+       "quote": "Notch3 deficiency attenuates PF and impedes lung function decline, indicating the distinct roles of different Notch receptors in fibrosis."
+      }
+     ],
+     "markers": [],
+     "atlas_labels": [],
+     "links": [
+      {
+       "kind": "cell",
+       "page": "healthy-lung",
+       "id": "alveolar-fibroblast",
+       "label": "Alveolar fibroblast"
+      }
+     ],
+     "mentioned_on": []
+    },
+    {
+     "id": "notch-vessels-pericytes",
+     "name": "Blood vessels and pericytes",
+     "species": "mouse; others not stated",
+     "species_basis": "mixed_species",
+     "summary": "Blood-vessel lining cells (endothelial cells) can turn into myofibroblast-like cells, a process called endothelial-to-mesenchymal transition (EndMT), which one review calls an important mechanism in IPF. In mouse pulmonary fibrosis, activating signalling through the ligand Dll4 and the receptor Notch4 intensifies this tissue transformation while limiting endothelial cell growth. Jagged1–Notch1 signalling in lung microvascular endothelial cells also promotes EndMT. Pericytes, the cells wrapped around small vessels, can become myofibroblasts too; reviews say Notch1 promotes this through PDGFR and ROCK1 signalling, and that a study focused on IPF found Notch1 regulates the growth of small vessels by changing the level of PDGFRβ, a receptor on pericytes.",
+     "uncertainty": "Only the Dll4–Notch4 finding is stated to come from mice; the reviews do not give the species for the endothelial-cell and pericyte findings. One review says the mechanism of Notch in pericyte differentiation remains unclear.",
+     "evidence": [
+      {
+       "pmid": "39450276",
+       "quote": "Recently, EndMT has emerged as an important mechanism in the development of IPF, with signaling pathways such as Dll4/Notch4 and Jagged 1/Notch1 prominently implicated in its progression."
+      },
+      {
+       "pmid": "39450276",
+       "quote": "In murine pulmonary fibrosis, activation of Dll4/Notch4/CBF1 signaling intensifies interstitial transformation by impeding endothelial cell proliferation"
+      },
+      {
+       "pmid": "39450276",
+       "quote": "activation of the Jagged 1/Notch 1 signaling pathway in pulmonary microvascular endothelial cells (PMVECs), promoting EndMT, a process playing multiple significant roles in the pathogenesis of pulmonary fibrosis"
+      },
+      {
+       "pmid": "39314887",
+       "quote": "Notably, Notch1 promotes pericyte‐to‐myofibroblast transition through the PDGFR/ROCK1 signaling pathway, enhancing fibroblast proliferation and differentiation, and exacerbating fibrosis."
+      },
+      {
+       "pmid": "39450276",
+       "quote": "Another study focusing on IPF revealed that Notch1 regulates microangiogenesis by modulating PDGFRβ expression, a receptor present on pericytes."
+      },
+      {
+       "pmid": "39450276",
+       "quote": "Notch signaling is widely implicated in pericyte differentiation based on available evidence, although the specific mechanism remains elusive."
+      }
+     ],
+     "markers": [],
+     "atlas_labels": [],
+     "links": [],
+     "mentioned_on": []
+    },
+    {
+     "id": "notch-immune",
+     "name": "Immune cells",
+     "species": "not stated; one rat model",
+     "species_basis": "mixed_species",
+     "summary": "Notch helps decide whether macrophages take an inflammatory (M1) or an anti-inflammatory (M2) form: more Notch signalling favours M1 and less favours M2. A review suggests that steering macrophages by blocking Notch may improve pulmonary fibrosis and lung function, but says the mechanism in lung macrophages is unknown. Notch also shapes helper T cells: blocking it lowered the share of Th2 cells, a pro-fibrotic subset, and lessened fibrosis in a rat model of pulmonary fibrosis.",
+     "uncertainty": "The macrophage findings are not stated to come from lung fibrosis or from a particular species; only the T-cell result is tied to an animal model (rat).",
+     "evidence": [
+      {
+       "pmid": "39450276",
+       "quote": "Overexpression of Notch signaling induces the expression of the M1 phenotype in macrophages, whereas inhibition of Notch signaling leads to the expression of the M2 phenotype"
+      },
+      {
+       "pmid": "39450276",
+       "quote": "Research suggests that inhibiting the Notch signaling pathway to regulate macrophage polarization may improve pulmonary fibrosis and facilitate lung function recovery (Wang et al., 2023). However,the precise mechanism through which Notch regulates lung macrophage polarization remains elusive."
+      },
+      {
+       "pmid": "39450276",
+       "quote": "Moreover, Notch signaling inhibition decreased the proportion of Th2 cells and subsequently attenuated fibrosis in a rat model of pulmonary fibrosis"
+      },
+      {
+       "pmid": "39450276",
+       "quote": "Conversely, Th2 cells produce an array of inflammatory factors, including IL-4, IL-13, IL-31, and TGF-β, which foster fibroblast and macrophage activation, as well as collagen synthesis, thereby promoting fibrogenesis"
+      }
+     ],
+     "markers": [],
+     "atlas_labels": [],
+     "links": [
+      {
+       "kind": "cell",
+       "page": "healthy-lung",
+       "id": "t-cell",
+       "label": "T cells (CD4+ and CD8+)"
+      }
+     ],
+     "mentioned_on": []
+    },
+    {
+     "id": "notch-tgfb-crosstalk",
+     "name": "Cross-talk with TGF-β and other pathways",
+     "species": "human and rat cells in culture; mouse",
+     "species_basis": "mixed_species",
+     "summary": "In lung fibrosis, Notch and TGF-β mostly reinforce each other. TGF-β raises the levels of Notch receptors and ligands, and one review describes TGF-β/Smad3 signalling helping Notch1 bind Jagged-1, release NICD and switch on HES-1, increasing matrix production. Cell culture: in a rat alveolar epithelial cell line, Notch1 and TGF-β each switched the other on and both were needed to raise α-SMA; in human lung fibroblasts (IMR-90), TGF-β1 raised Notch3; in a human lung cancer cell line (A549), TGF-β raised Notch2, Notch4 and Jagged1, and blocking Notch weakened the epithelial-to-mesenchymal change; in primary human fibroblasts, active Notch4 raised TGF-β1. Mice: in experimental lung fibrosis, Jagged1/Notch and TGF-β1/SMAD signalling work together to drive myofibroblast formation. Notch also acts with inflammatory pathways (NF-κB, MAPK, Akt), and in mouse injury models with Wnt.",
+     "uncertainty": "The partnership depends on the organ. A cross-organ review finds the two pathways cooperate in lung, liver and kidney fibrosis, but in heart (cardiac) fibrosis most studies find Notch opposes TGF-β and protects against scarring.",
+     "evidence": [
+      {
+       "pmid": "39314887",
+       "quote": "The crosstalk between Notch and TGF‐β signaling pathways amplifies the fibrotic response. TGF‐β upregulates Notch receptors and ligands, thereby enhancing Notch signaling activity."
+      },
+      {
+       "pmid": "39450276",
+       "quote": "Activation of the TGF-β/Smad3 pathway facilitates Notch1 binding to its ligand Jagged-1, releasing NICD to translocate to the nucleus. There, it binds to the DNA-binding protein CSL, thereby upregulating downstream transcription factor HES-1 expression, enhancing extracellular matrix secretion and synthesis"
+      },
+      {
+       "pmid": "39409132",
+       "quote": "Notch1 induces the production of TGF-β1 and the phosphorylation of SMAD3 that activate the expression of α-SMA in rat alveolar epithelial cell line RLE-6TN."
+      },
+      {
+       "pmid": "39409132",
+       "quote": "Thus, in RLE-6TN cells, Notch and TGF-β signaling act synergistically during myofibroblast differentiation. Activation of one pathway triggers the other, and both are essential for the upregulation of α-SMA"
+      },
+      {
+       "pmid": "39409132",
+       "quote": "Incubation with TGF-β1 leads to an increase in the expression of Notch3 in human lung fibroblasts IMR-90"
+      },
+      {
+       "pmid": "39409132",
+       "quote": "In alveolar epithelial cells from the human adenocarcinoma cell line A549, activation of the TGF-β pathway also leads to an increased expression of Notch2, Notch4, and the ligand Jagged1. Inhibition of Notch signaling significantly diminishes TGF-β1-induced EMT by suppressing the activation of Snai1."
+      },
+      {
+       "pmid": "39409132",
+       "quote": "overexpression of the intracellular domain of Notch4 (N4ICD) in primary cultures of human fibroblasts increases expression of TGF-β1 and phosphorylation of SMAD2"
+      },
+      {
+       "pmid": "39409132",
+       "quote": "Studies in mouse models of experimentally induced lung fibrosis have demonstrated that the Jagged1/Notch and TGF-β1/SMAD pathways work together to promote EMT and myofibroblast differentiation"
+      },
+      {
+       "pmid": "39450276",
+       "quote": "It synergizes with inflammatory signaling pathways such as nuclear factor kappa-B (NF-κB), mitogen-activated protein kinase (MAPK), and protein kinase B (Akt)"
+      },
+      {
+       "pmid": "42897617",
+       "quote": "In murine injury models, a Pdgfrbhi fibroblast population defined by Notch3 and Nrarp regulates fibrogenesis through Notch-Wnt crosstalk"
+      },
+      {
+       "pmid": "39409132",
+       "quote": "In most cases, TGF-β and Notch signaling pathways demonstrate functional synergy in the development of fibrosis, such as in lung, liver, or kidney fibrosis. However, in cardiac fibrosis, Notch signaling acts as an antagonist to TGF-β pathway, preventing the myofibroblast transformation of heart cells."
+      }
+     ],
+     "markers": [],
+     "atlas_labels": [],
+     "links": [],
+     "mentioned_on": []
+    },
+    {
+     "id": "notch-inhibitors",
+     "name": "Drugs and experimental inhibitors",
+     "species": "not stated; one mouse kidney model; no patient data",
+     "species_basis": "mixed_species",
+     "summary": "Blocking Notch is proposed as a way to slow pulmonary fibrosis, but the evidence here is experimental. DAPT, a γ-secretase inhibitor that stops NICD from being released, blocked the conversion of fibroblasts into myofibroblasts in lung fibrosis studies, lowering vimentin and α-SMA; the review does not say in which species. Another inhibitor, dibenzazepine (DBZ), reduced scarring in a mouse model of kidney (not lung) fibrosis. A single-cell review reports that blocking Notch signalling inside AF1 fibroblasts prevented the injury-induced diseased niche, favoured healthy regeneration and improved lung function, without stating the species in that passage.",
+     "drugs": [
+      "DAPT",
+      "dibenzazepine"
+     ],
+     "uncertainty": "None of these reviews describes a Notch inhibitor tested in people with IPF. One review notes that different Notch receptors play distinct roles, so effective treatment may need to target specific parts of the pathway.",
+     "evidence": [
+      {
+       "pmid": "39450276",
+       "quote": "Consequently, inhibiting Notch signaling represents a promising approach to mitigating pulmonary fibrosis."
+      },
+      {
+       "pmid": "39409132",
+       "quote": "The inhibition of Notch signaling with specific antagonist DAPT (γ-secretase inhibitor prevents the release of NICD)"
+      },
+      {
+       "pmid": "39450276",
+       "quote": "Moreover, inhibition of Notch1 using DAPT impedes the conversion of fibroblasts to myofibroblasts, resulting in the downregulation of vimentin and α-SMA protein expression, thereby impeding the progression of pulmonary fibrosis"
+      },
+      {
+       "pmid": "39409132",
+       "quote": "Inhibition of Notch signaling with dibenzazepine (DBZ) significantly reduced fibrotic tissue transformation and the expression of fibrogenesis markers, such as collagens, α-SMA, and fibronectin"
+      },
+      {
+       "pmid": "39409132",
+       "quote": "The impact of Notch signaling on TGF-β has been demonstrated both in vivo and in vitro using the unilateral ureteral obstruction (UUO) mouse model."
+      },
+      {
+       "pmid": "42897617",
+       "quote": "IPF Notch signaling AF1-derived AF2 cells; Krt5 + basal cells Inhibition of intracellular Notch signaling in AF1 cells Block injury-induced niche formation; Rewire signaling to favor euplastic regeneration; Improve lung function"
+      },
+      {
+       "pmid": "39314887",
+       "quote": "indicating the distinct roles of different Notch receptors in fibrosis. 164 This highlights the importance of specific targeting of the Notch signaling pathway to achieve effective therapeutic outcomes."
+      }
+     ],
+     "markers": [],
+     "atlas_labels": [],
+     "links": [],
+     "mentioned_on": []
+    },
+    {
+     "id": "notch-open-questions",
+     "name": "Open questions",
+     "species": "not stated",
+     "species_basis": "not_stated",
+     "summary": "The reviews agree that Notch is involved in IPF but that how it works there is still unclear. Whether Notch helps or hinders scarring depends on the cell and the organ, and the many possible ways it interacts with TGF-β make outcomes hard to predict and complicate the search for treatments. Some proposed roles are still hypotheses: one review suggests, by analogy with kidney, cancer and stem-cell studies, that Notch may affect lung fibrosis by reducing autophagy. It is also unclear how changes in Notch1 and Notch4 signalling relate to EndMT in the fibrotic lung.",
+     "evidence": [
+      {
+       "pmid": "39450276",
+       "quote": "The Notch signaling pathway has been implicated in the pathogenesis of IPF."
+      },
+      {
+       "pmid": "39450276",
+       "quote": "Nevertheless, the precise mechanisms underlying the Notch signaling pathway’s involvement in pulmonary fibrosis remain elusive."
+      },
+      {
+       "pmid": "39409132",
+       "quote": "The diversity of potential interaction mechanisms leads to ambiguous outcomes in the activation of these signaling pathways, complicating the search for therapeutic approaches to treat fibrosis."
+      },
+      {
+       "pmid": "39409132",
+       "quote": "The outcomes and mechanisms of this crosstalk vary depending on the cellular context"
+      },
+      {
+       "pmid": "39450276",
+       "quote": "Therefore, it is hypothesized that the Notch pathway influences lung fibrosis through its regulation of autophagy."
+      },
+      {
+       "pmid": "39450276",
+       "quote": "In research on tubulointerstitial fibrosis associated with diabetic nephropathy, it was observed that Notch1 downregulates PTEN protein expression via the transcription factor Hes1."
+      },
+      {
+       "pmid": "39450276",
+       "quote": "Similarly, studies on breast cancer have shown that HES1 inhibits the expression of the tumor suppressor gene P53 and prevents apoptosis through the PTEN/PI3K/AKT/mTOR signaling pathway"
+      },
+      {
+       "pmid": "39450276",
+       "quote": "Furthermore, it has been found that inhibition of the Notch signaling pathway can regulate autophagy in mesenchymal stem cells via the PTEN/PI3K/Akt/mTOR pathway"
+      },
+      {
+       "pmid": "39409132",
+       "quote": "Therefore, Notch signaling plays a complex role in fibrosis, contributing to fibrogenesis in various organs but also demonstrating cardioprotective effects by attenuating fibrosis after MI."
+      },
+      {
+       "pmid": "39450276",
+       "quote": "Therefore, elucidating changes in Notch 1 and Notch 4 signaling pathways in lung fibrosis, and their correlation with EndoMT, is crucial"
+      }
+     ],
+     "markers": [],
+     "atlas_labels": [],
+     "links": [],
+     "mentioned_on": []
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "pmid": "33208483",
+   "pmcid": "PMC9488512",
+   "doi": "10.1183/16000617.0140-2019",
+   "title": "Chaotic activation of developmental signalling pathways drives idiopathic pulmonary fibrosis.",
+   "first_author": "Froidure A",
+   "journal": "Eur Respir Rev",
+   "year": 2020,
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "pmid": "34198949",
+   "pmcid": "PMC8201174",
+   "doi": "10.3390/ijms22116107",
+   "title": "Molecular Pathogenesis of Pulmonary Fibrosis, with Focus on Pathways Related to TGF-β and the Ubiquitin-Proteasome Pathway.",
+   "first_author": "Inui N",
+   "journal": "Int J Mol Sci",
+   "year": 2021,
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "pmid": "41827913",
+   "pmcid": "PMC12985053",
+   "doi": "10.3390/cells15050480",
+   "title": "TGF-β Signaling as a Pathological Continuum Linking Idiopathic Pulmonary Fibrosis and Lung Cancer.",
+   "first_author": "Huang KL",
+   "journal": "Cells",
+   "year": 2026,
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "pmid": "39314887",
+   "pmcid": "PMC11417429",
+   "doi": "10.1002/mco2.744",
+   "title": "Pulmonary fibrosis: pathogenesis and therapeutic strategies.",
+   "first_author": "Wang J",
+   "journal": "MedComm (2020)",
+   "year": 2024,
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "pmid": "34666752",
+   "pmcid": "PMC8524858",
+   "doi": "10.1186/s12931-021-01863-0",
+   "title": "Dual inhibition of α<sub>v</sub>β<sub>6</sub> and α<sub>v</sub>β<sub>1</sub> reduces fibrogenesis in lung tissue explants from patients with IPF.",
+   "first_author": "Decaris ML",
+   "journal": "Respir Res",
+   "year": 2021,
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "pmid": "32832599",
+   "pmcid": "PMC7439502",
+   "doi": "10.1126/sciadv.aba1983",
+   "title": "Single-cell RNA-seq reveals ectopic and aberrant lung-resident cell populations in idiopathic pulmonary fibrosis.",
+   "first_author": "Adams TS",
+   "journal": "Sci Adv",
+   "year": 2020,
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "pmid": "32832598",
+   "pmcid": "PMC7439444",
+   "doi": "10.1126/sciadv.aba1972",
+   "title": "Single-cell RNA sequencing reveals profibrotic roles of distinct epithelial and mesenchymal lineages in pulmonary fibrosis.",
+   "first_author": "Habermann AC",
+   "journal": "Sci Adv",
+   "year": 2020,
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Research Support, U.S. Gov't, Non-P.H.S.",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "pmid": "42897617",
+   "pmcid": "PMC13681763",
+   "doi": "10.1186/s12931-026-03836-7",
+   "title": "Single‑cell and spatial transcriptomics in chronic lung disease: cellular heterogeneity and molecular mechanisms in IPF and COPD.",
+   "first_author": "Huang X",
+   "journal": "Respir Res",
+   "year": 2026,
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "pmid": "18478089",
+   "pmcid": "PMC2374879",
+   "doi": "10.1371/journal.pone.0002142",
+   "title": "Functional Wnt signaling is increased in idiopathic pulmonary fibrosis.",
+   "first_author": "Königshoff M",
+   "journal": "PLoS One",
+   "year": 2008,
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "pmid": "28588349",
+   "pmcid": "PMC5447271",
+   "doi": "10.1155/2017/3520581",
+   "title": "Distinct Roles of Wnt/<i>β</i>-Catenin Signaling in the Pathogenesis of Chronic Obstructive Pulmonary Disease and Idiopathic Pulmonary Fibrosis.",
+   "first_author": "Shi J",
+   "journal": "Mediators Inflamm",
+   "year": 2017,
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "pmid": "38980870",
+   "pmcid": "PMC11405054",
+   "doi": "10.1172/jci174598",
+   "title": "A fibroblast-dependent TGF-β1/sFRP2 noncanonical Wnt signaling axis promotes epithelial metaplasia in idiopathic pulmonary fibrosis.",
+   "first_author": "Cohen ML",
+   "journal": "J Clin Invest",
+   "year": 2024,
+   "pub_types": [
+    "Clinical Trial",
+    "Research Support, U.S. Gov't, P.H.S.",
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "pmid": "39409132",
+   "pmcid": "PMC11477142",
+   "doi": "10.3390/ijms251910803",
+   "title": "The Complex Interplay of TGF-β and Notch Signaling in the Pathogenesis of Fibrosis.",
+   "first_author": "Bakalenko N",
+   "journal": "Int J Mol Sci",
+   "year": 2024,
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "pmid": "39450276",
+   "pmcid": "PMC11499121",
+   "doi": "10.3389/fcell.2024.1450038",
+   "title": "Notch signaling regulates pulmonary fibrosis.",
+   "first_author": "Zhang X",
+   "journal": "Front Cell Dev Biol",
+   "year": 2024,
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  }
+ ],
+ "id": "pathways",
+ "generated_on": "2026-11-27"
+}

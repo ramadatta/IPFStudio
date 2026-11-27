@@ -1,0 +1,42 @@
+{
+ "generated_on": "2026-11-27",
+ "pages": [
+  {
+   "id": "healthy-lung",
+   "title": "Cell types of the healthy human lung",
+   "n_items": 44,
+   "n_sources": 3
+  },
+  {
+   "id": "ipf-cell-states",
+   "title": "Disease cell states in IPF",
+   "n_items": 23,
+   "n_sources": 6
+  },
+  {
+   "id": "pathways",
+   "title": "Signalling pathways",
+   "n_items": 28,
+   "n_sources": 13
+  },
+  {
+   "id": "drugs",
+   "title": "Drugs and trials",
+   "n_items": 41,
+   "n_sources": 11
+  },
+  {
+   "id": "mechanisms",
+   "title": "Mechanisms",
+   "n_items": 40,
+   "n_sources": 13
+  },
+  {
+   "id": "communication",
+   "title": "Cell\u2013cell communication",
+   "n_items": 29,
+   "n_sources": 13
+  }
+ ],
+ "skipped": {}
+}

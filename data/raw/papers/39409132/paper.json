@@ -1,0 +1,69 @@
+{
+  "pmid": "39409132",
+  "pmcid": "PMC11477142",
+  "doi": "10.3390/ijms251910803",
+  "title": "The Complex Interplay of TGF-\u03b2 and Notch Signaling in the Pathogenesis of Fibrosis.",
+  "first_author": "Bakalenko N",
+  "author_string": "Bakalenko N, Kuznetsova E, Malashicheva A.",
+  "journal": "Int J Mol Sci",
+  "year": 2024,
+  "is_open_access": true,
+  "license": "cc by",
+  "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+  ],
+  "retracted": false,
+  "grants": [
+    {
+      "agency": "Ministry of Science and Higher Education of the Russian Federation",
+      "grantId": "075-15-2021-1075",
+      "orderIn": 0
+    },
+    {
+      "agency": "Ministry of Science and Higher Education of the Russian Federation",
+      "grantId": "No. 075-15-2021-1075 dated 09/28/2021",
+      "orderIn": 0
+    }
+  ],
+  "source_access": "full_text_oa",
+  "metadata": {
+    "path": "data/raw/papers/39409132/epmc_core.json",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A39409132+AND+SRC%3AMED&format=json&resultType=core",
+    "sha256": "0bfd7c5977c09b58d7c292fa930621aa9f51e736c613dde9b9332b122bdf6671",
+    "fetched_at": "2026-11-27T11:53:29+00:00",
+    "status": 200,
+    "content_type": "application/json;charset=UTF-8",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "fulltext": {
+    "path": "data/raw/papers/39409132/fulltext.xml",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11477142/fullTextXML",
+    "sha256": "e1dcbc2ea4daed9f2c8ad156d0d8a5857553fab40722ea0606b41d1199297b6d",
+    "fetched_at": "2026-11-27T11:53:38+00:00",
+    "status": 200,
+    "content_type": "application/xml",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "ncbi_summary": {
+    "path": "data/raw/papers/39409132/ncbi_esummary.json",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?tool=ipfstudio&db=pubmed&id=39409132&retmode=json",
+    "sha256": "6fe01a7124266df9f822fb1c16ebccecabf22e8aca7f6a5d78df3262371f0ca6",
+    "fetched_at": "2026-11-27T11:53:38+00:00",
+    "status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "ncbi_doi": "10.3390/ijms251910803",
+  "warnings": []
+}

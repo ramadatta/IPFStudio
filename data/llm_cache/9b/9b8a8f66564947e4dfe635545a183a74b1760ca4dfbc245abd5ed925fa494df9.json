@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T01:43:12"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"supported\",\n  \"quotes\": [\n    \"Total pulmonary hydroxyproline levels ... were also dose-dependently reduced by PLN-74809 when compared with vehicle-treated mice (Additional file 1: Fig. S3A, B).\",\n    \"Dual αvβ6/αvβ1 inhibitor, PLN-74809, was dosed orally (100, 250, and 500 mg/kg twice daily [BID]) from Day 7 to Day 21 following bleomycin challenge.\"\n  ],\n  \"location\": \"section id=\\\"results/3\\\"\",\n  \"species_in_source\": \"mouse\",\n  \"direction_in_source\": \"down\",\n  \"is_own_data\": true,\n  \"reason\": \"The document reports that in bleomycin-challenged mice, PLN-74809 reduced total pulmonary hydroxyproline levels in a dose‑dependent manner compared with vehicle.\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 356,
+   "prompt_tokens": 6236,
+   "total_tokens": 6592,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 646
+ }
+}

@@ -1,0 +1,230 @@
+{
+  "pmid": "39901013",
+  "pmcid": "PMC11906353",
+  "doi": "10.1038/s41588-025-02080-x",
+  "title": "Spatial transcriptomics identifies molecular niche dysregulation associated with distal lung remodeling in pulmonary fibrosis.",
+  "first_author": "Vannan A",
+  "author_string": "Vannan A, Lyu R, Williams AL, Negretti NM, Mee ED, Hirsh J, Hirsh S, Hadad N, Nichols DS, Calvi CL, Taylor CJ, Polosukhin VV, Serezani APM, McCall AS, Gokey JJ, Shim H, Ware LB, Bacchetta MJ, Shaver CM, Blackwell TS, Walia R, Sucre JMS, Kropski JA, McCarthy DJ, Banovich NE.",
+  "journal": "Nat Genet",
+  "year": 2025,
+  "is_open_access": true,
+  "license": "cc by",
+  "pub_types": [
+    "research-article",
+    "Journal Article"
+  ],
+  "retracted": false,
+  "grants": [
+    {
+      "agency": "Department of Health | National Health and Medical Research Council",
+      "grantId": "GNT1195595",
+      "orderIn": 0
+    },
+    {
+      "agency": "U.S. Department of Health &amp; Human Services | NIH | National Heart, Lung, and Blood Institute",
+      "grantId": "HL158906",
+      "orderIn": 0
+    },
+    {
+      "agency": "NHLBI NIH HHS",
+      "acronym": "HL",
+      "grantId": "R01 HL158906",
+      "orderIn": 0
+    },
+    {
+      "agency": "U.S. Department of Health &amp; Human Services | NIH | National Human Genome Research Institute",
+      "grantId": "R01HG011886",
+      "orderIn": 0
+    },
+    {
+      "agency": "Department of Health | National Health and Medical Research Council",
+      "grantId": "GNT1162829",
+      "orderIn": 0
+    },
+    {
+      "agency": "U.S. Department of Health &amp; Human Services | NIH | National Heart, Lung, and Blood Institute",
+      "grantId": "P01HL092870",
+      "orderIn": 0
+    },
+    {
+      "agency": "United States Department of Defense | United States Army | Army Medical Command | Congressionally Directed Medical Research Programs",
+      "grantId": "W81XWH1910415",
+      "orderIn": 0
+    },
+    {
+      "agency": "NHGRI NIH HHS",
+      "acronym": "HG",
+      "grantId": "R01 HG011886",
+      "orderIn": 0
+    },
+    {
+      "agency": "U.S. Department of Health &amp; Human Services | NIH | National Heart, Lung, and Blood Institute",
+      "grantId": "U01HL175444",
+      "orderIn": 0
+    },
+    {
+      "agency": "NHLBI NIH HHS",
+      "acronym": "HL",
+      "grantId": "P01 HL092870",
+      "orderIn": 0
+    },
+    {
+      "agency": "Department of Health | National Health and Medical Research Council (NHMRC)",
+      "grantId": "GNT1195595",
+      "orderIn": 0
+    },
+    {
+      "agency": "U.S. Department of Health & Human Services | NIH | National Heart, Lung, and Blood Institute (NHLBI)",
+      "grantId": "HL158906",
+      "orderIn": 0
+    },
+    {
+      "agency": "NHLBI NIH HHS",
+      "acronym": "HL",
+      "grantId": "R01 HL160551",
+      "orderIn": 0
+    },
+    {
+      "agency": "NHLBI NIH HHS",
+      "acronym": "HL",
+      "grantId": "R01 HL168556",
+      "orderIn": 0
+    },
+    {
+      "agency": "NHLBI NIH HHS",
+      "acronym": "HL",
+      "grantId": "R01 HL175555",
+      "orderIn": 0
+    },
+    {
+      "agency": "U.S. Department of Health &amp; Human Services | NIH | National Heart, Lung, and Blood Institute",
+      "grantId": "R01HL145372",
+      "orderIn": 0
+    },
+    {
+      "agency": "U.S. Department of Health & Human Services | NIH | National Heart, Lung, and Blood Institute (NHLBI)",
+      "grantId": "R01HL160551",
+      "orderIn": 0
+    },
+    {
+      "agency": "U.S. Department of Health & Human Services | NIH | National Heart, Lung, and Blood Institute (NHLBI)",
+      "grantId": "HL126176",
+      "orderIn": 0
+    },
+    {
+      "agency": "BLRD VA",
+      "acronym": "BX",
+      "grantId": "I01 BX002378",
+      "orderIn": 0
+    },
+    {
+      "agency": "NHLBI NIH HHS",
+      "acronym": "HL",
+      "grantId": "R01 HL126176",
+      "orderIn": 0
+    },
+    {
+      "agency": "Department of Health | National Health and Medical Research Council (NHMRC)",
+      "grantId": "GNT1162829",
+      "orderIn": 0
+    },
+    {
+      "agency": "U.S. Department of Health &amp; Human Services | NIH | National Heart, Lung, and Blood Institute",
+      "grantId": "HL126176",
+      "orderIn": 0
+    },
+    {
+      "agency": "NHLBI NIH HHS",
+      "acronym": "HL",
+      "grantId": "R01 HL145372",
+      "orderIn": 0
+    },
+    {
+      "agency": "NHLBI NIH HHS",
+      "acronym": "HL",
+      "grantId": "T32 HL094296",
+      "orderIn": 0
+    },
+    {
+      "agency": "U.S. Department of Health & Human Services | NIH | National Heart, Lung, and Blood Institute (NHLBI)",
+      "grantId": "U01HL175444",
+      "orderIn": 0
+    },
+    {
+      "agency": "NHLBI NIH HHS",
+      "acronym": "HL",
+      "grantId": "P01 HL172729",
+      "orderIn": 0
+    },
+    {
+      "agency": "U.S. Department of Health & Human Services | NIH | National Heart, Lung, and Blood Institute (NHLBI)",
+      "grantId": "P01HL092870",
+      "orderIn": 0
+    },
+    {
+      "agency": "U.S. Department of Health & Human Services | NIH | National Human Genome Research Institute (NHGRI)",
+      "grantId": "R01HG011886",
+      "orderIn": 0
+    },
+    {
+      "agency": "U.S. Department of Health & Human Services | NIH | National Heart, Lung, and Blood Institute (NHLBI)",
+      "grantId": "R01HL145372",
+      "orderIn": 0
+    },
+    {
+      "agency": "U.S. Department of Health &amp; Human Services | NIH | National Heart, Lung, and Blood Institute",
+      "grantId": "R01HL160551",
+      "orderIn": 0
+    },
+    {
+      "agency": "NHLBI NIH HHS",
+      "acronym": "HL",
+      "grantId": "U01 HL175444",
+      "orderIn": 0
+    },
+    {
+      "agency": "United States Department of Defense | United States Army | Army Medical Command | Congressionally Directed Medical Research Programs (CDMRP)",
+      "grantId": "W81XWH1910415",
+      "orderIn": 0
+    }
+  ],
+  "source_access": "full_text_oa",
+  "metadata": {
+    "path": "data/raw/papers/39901013/epmc_core.json",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A39901013+AND+SRC%3AMED&format=json&resultType=core",
+    "sha256": "3be6de10e3d73be686c70ce7f44824ce83c426e5f2d133fe7ad4be14aa7920fe",
+    "fetched_at": "2026-11-27T15:32:02+00:00",
+    "status": 200,
+    "content_type": "application/json;charset=UTF-8",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "fulltext": {
+    "path": "data/raw/papers/39901013/fulltext.xml",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11906353/fullTextXML",
+    "sha256": "db58e0eebd6ac71b57c8c39d2f7c7956147c25cb7c08d4d758f148901d0392a7",
+    "fetched_at": "2026-11-27T15:32:25+00:00",
+    "status": 200,
+    "content_type": "application/xml",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "ncbi_summary": {
+    "path": "data/raw/papers/39901013/ncbi_esummary.json",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?tool=ipfstudio&db=pubmed&id=39901013&retmode=json",
+    "sha256": "277c74b2d110c800f986c8152276d158044df37ebca59e1debde73d4c4decc16",
+    "fetched_at": "2026-11-27T15:32:26+00:00",
+    "status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "ncbi_doi": "10.1038/s41588-025-02080-x",
+  "warnings": []
+}

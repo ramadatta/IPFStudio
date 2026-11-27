@@ -262,3 +262,67 @@ independent IPF tissues" fit neither integer field. They stay verbatim in
   deterministic guards (verbatim quotes, numbers in source) and the blind
   verifier exist to catch exactly that. The verifier and auditor keep their
   defaults until a run shows they need changing.
+
+## 2026-11-27: Verifier quote check reports its cause; one correction retry
+
+- **What happened.** In the first verify run (`ver-20261127T004041-c0b00e`),
+  47 of 99 claims ended `unverified` because no verifier quote passed the check.
+  Every record carried the same reason, "not found verbatim in cached source",
+  but there were three different causes. In 27 claims the quote *was* verbatim
+  but over the 25-word cap. In 12 it stitched verbatim fragments together with
+  "...". In 8 the text was changed, for example a statistic altered from
+  P < 0.0001 to P < 0.001, or a Table 1 row rebuilt. The text normalisation
+  was not at fault.
+- **Decision: matching is not relaxed.** Accepting stitched fragments, fuzzy
+  matches or trimmed long quotes would let a quote join or edit source text in
+  ways that change its meaning. The P-value case shows such edits do happen.
+- **Fix 1: one honest cause per failing quote.** The causes are `over_length`,
+  `ellipsis_stitched`, `not_in_source` and `no_quotes`. The reason names the
+  worst cause first, and the run report buckets each separately. Old reasons
+  are bucketed as "legacy, cause not recorded".
+- **Fix 2: one correction retry.** It runs only when no quote passes. It uses
+  the same excerpts, and the prompt adds only the verifier's own previous
+  answer plus what was wrong with its quotes, nothing from the extraction. The
+  verdict comes from the retry's answer, which may differ from the first
+  verdict; both verdicts are recorded in the call log. A retry served by the
+  extraction model is discarded.
+- **Fix 3: prompt.** It asks for one contiguous span of at most 25 words, with
+  no "...", and a clause rather than the whole sentence. It also forbids
+  rebuilding table rows. This changes `prompt_sha256`, so earlier cached
+  verifier responses do not replay under the new prompt.
+- **Fix 4: metric.** `quote_metrics` (and `alias_quote_metrics`) in the verify
+  manifest: first-pass failures by cause, retries, retries that resolved the
+  quote, retry errors, and claims still without a usable quote, by cause.
+
+## 2026-11-27: Overview pages become the main site; reviews allowed as their sources
+
+- **What the user asked for.** A readable website that summarises the literature
+  by topic: lung cell types, IPF disease cell states, markers, then mechanisms,
+  pathways, cell–cell communication, and drugs. Per-statement citations are not
+  wanted.
+- **Conflict.** CLAUDE.md required every claim to trace to a primary source,
+  and rule 6 allowed reviews only as maps to primary papers. The user chose
+  review-grounded overview pages, with sources listed at the bottom of each
+  page.
+- **Decision.** Overview pages are a separate, lighter tier. Open-access primary
+  atlases and reviews are fetched by the pipeline and are the only allowed
+  inputs. Nothing is written from memory. Each drafted item keeps a verbatim
+  snippet from a fetched text, checked in code. Human and mouse stay separate.
+  Each page is labelled "Overview" and lists its sources.
+- **Evidence browser.** Set aside: removed from the site, code kept. The
+  claim-level pipeline stays in the repository.
+- **First pages.** Healthy lung cell types, IPF disease cell states, and a
+  markers table.
+
+## 2026-11-27: Bexotegrast moved to "Tried and failed" on the registry record
+
+- **What the sources say.** The cached open-access sources (the 2024 INTEGRIS-IPF
+  paper, the 2025 PET paper, and 2025 and 2026 reviews) describe BEACON-IPF as
+  planned or ongoing.
+- **What the registry says.** ClinicalTrials.gov, fetched 2026-11-27, lists
+  NCT06097260 as terminated with the reason "DSMB recommendation". It lists no
+  active IPF trial of the drug.
+- **Decision (the user's).** The card moves to "Tried and failed" and shows a
+  placement note saying why. The card's own text, which is grounded in the
+  reviews, is unchanged, so the disagreement stays visible. Registry checks
+  still never move cards automatically.

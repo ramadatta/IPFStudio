@@ -41,6 +41,22 @@ regression, however good it looks.
 8. **Provenance is a required field.** Funder and author-affiliation conflicts go on every
    record, because sponsor-run studies are common in this field.
 
+### Overview pages (amendment, 2026-11-27)
+
+The site's main content is **overview pages**: readable topic summaries (lung cell types,
+IPF cell states, markers, later mechanisms, pathways, drugs). They follow lighter rules
+than evidence records:
+
+- Sources are open-access **primary atlases and reviews**, fetched into `data/raw/` by the
+  pipeline. Here a review may be a source, not only a map (an exception to rule 6). Each page
+  lists its sources at the bottom; statements are not cited one by one.
+- Rules 1, 2 and 7 still apply. Nothing is written from memory: every statement, gene and
+  label must be grounded in a fetched text, and the drafting record keeps a verbatim snippet
+  for each item, checked in code against the cached text. Citation metadata comes only from
+  API responses. Human and mouse stay separate.
+- Every overview page is labelled "Overview" with its `last updated` date, and says that it
+  is a summary of the listed sources, not evidence-graded.
+
 ---
 
 ## Evidence schema (v1.3.0)

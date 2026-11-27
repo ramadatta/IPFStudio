@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T01:45:58"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"supported\",\n  \"quotes\": [\n    \"Mean αvβ1 protein levels were elevated by 1.6-fold (Fig. 3B; P < 0.01) in bleomycin-challenged lung tissue compared to healthy mouse lung tissue.\"\n  ],\n  \"location\": \"results/2\",\n  \"species_in_source\": \"mouse\",\n  \"direction_in_source\": \"up\",\n  \"is_own_data\": true,\n  \"reason\": \"The document reports a direct measurement showing αvβ1 protein levels increased (1.6‑fold) in fibrotic mouse lungs 21 days after bleomycin versus healthy mouse lungs.\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 307,
+   "prompt_tokens": 6571,
+   "total_tokens": 6878,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 595
+ }
+}

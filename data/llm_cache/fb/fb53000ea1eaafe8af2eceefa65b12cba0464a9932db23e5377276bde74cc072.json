@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T09:44:42"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"supported\",\n  \"quotes\": [\n    \"dual αvβ6/αvβ1 inhibition resulting in a greater reduction in expression of α-smooth muscle actin 2 (ACTA2; 33% decrease\",\n    \"plasminogen activator inhibitor 1 (serpin family E member 1 [SERPINE1]; 45% decrease, P < 0.01)\"\n  ],\n  \"location\": \"results/1\",\n  \"species_in_source\": \"human\",\n  \"direction_in_source\": \"down\",\n  \"is_own_data\": true,\n  \"reason\": \"The document reports that dual αvβ6/αvβ1 inhibition in precision-cut lung slices from IPF patients reduced SERPINE1 mRNA expression by 45%, matching the claim.\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 1433,
+   "prompt_tokens": 7835,
+   "total_tokens": 9268,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 4552
+ }
+}

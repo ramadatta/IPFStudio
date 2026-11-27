@@ -1,0 +1,773 @@
+{
+ "topic": "communication-immune",
+ "title": "Immune signalling and niches",
+ "require_species_basis": true,
+ "require_lr_basis": true,
+ "intro": [
+  {
+   "text": "Immune cells are active players in IPF, not bystanders. Macrophages are thought to be among the strongest influences on fibroblast behaviour, and macrophages that arise from recruited blood monocytes appear more profibrotic than the lung's long-lived resident alveolar macrophages. The traffic runs both ways: fibroblasts also recruit immune cells and help decide which immune states settle in the tissue. Spatial maps of fibrotic lungs show that profibrotic macrophages, helper T cells and inflammatory fibroblasts gather in shared neighbourhoods. One caution applies throughout this page: two cell types sitting side by side, or one making a ligand while the other carries its receptor, suggests signalling but does not prove it.",
+   "evidence": [
+    {
+     "pmid": "42909980",
+     "quote": "Macrophages are among the most influential immune regulators of fibroblast behaviour in pulmonary fibrosis."
+    },
+    {
+     "pmid": "42909980",
+     "quote": "monocyte-derived macrophages appear to exert a more prominent profibrotic influence than embryonically derived resident alveolar macrophages, especially during persistent or progressive disease"
+    },
+    {
+     "pmid": "42909980",
+     "quote": "Fibroblasts therefore do more than recruit immune cells into fibrotic lesions: they help determine which immune-cell states are established and maintained within the local niche"
+    },
+    {
+     "pmid": "41951242",
+     "quote": "Spatial-omic profiling of PF lungs corroborates this model, revealing niches where profibrotic macrophages, T-helper cells and inflammatory fibroblasts colocalise within a stiff, collagen-rich matrix."
+    },
+    {
+     "pmid": "42909980",
+     "quote": "Co-localization indicates spatial association but not direct interaction, whereas ligand-receptor co-expression identifies potential signalling relationships without demonstrating that signalling occurs in situ."
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "immune",
+   "title": "Immune cells, fibroblasts and epithelium",
+   "intro": [
+    {
+     "text": "Single-cell atlases of human lungs find a profibrotic macrophage state in IPF that sits on a path leading from classical monocytes, with SPP1 switched on early along that path. In an integrated atlas pooling many studies, a monocyte-derived macrophage cluster dominated by IPF samples was marked by high SPP1, LPL and CHIT1. The same atlas notes that alveolar fibroblasts and alveolar macrophages interact in a dysregulated circuit in IPF.",
+     "evidence": [
+      {
+       "pmid": "32832599",
+       "quote": "To further elaborate on the features of these cells, we applied archetype analysis in a ternary fashion to classical monocytes, the profibrotic IPF macrophage archetype, and a control-enriched, largely subject-specific, inflammatory macrophage archetype (Fig. 5, C to E)."
+      },
+      {
+       "pmid": "32832599",
+       "quote": "SPP1 and cholesterol esterases lipoprotein lipase and LIPA expression steadily increasing in expression relatively early along the trajectory"
+      },
+      {
+       "pmid": "37291214",
+       "quote": "The final MDM subset was dominated by IPF samples."
+      },
+      {
+       "pmid": "37291214",
+       "quote": "This multidisease cluster is marked by high expression of SPP1, LPL and CHIT1"
+      },
+      {
+       "pmid": "37291214",
+       "quote": "labels of alveolar fibroblasts and alveolar macrophages, which interact to form a dysregulated cellular circuit in idiopathic pulmonary fibrosis (IPFs)"
+      }
+     ]
+    },
+    {
+     "text": "When injury persists, macrophages are described as making TGF-β, PDGF, amphiregulin, IL-13 and other mediators that make fibroblasts divide, move and turn into myofibroblasts. Persistently activated fibroblasts answer with TGF-β, CSF1 and CXCL12. A recent review stresses that in human tissue most of this evidence is associative: direct functional tests, for example of SPP1+ macrophages driving fibroblasts, come mainly from experimental models. The cards below list the best-described signals and say how each was found.",
+     "evidence": [
+      {
+       "pmid": "42909980",
+       "quote": "In this context, macrophages produce TGF-β, PDGF, amphiregulin, IL-13 and other profibrotic mediators that promote fibroblast proliferation, migration and myofibroblast differentiation"
+      },
+      {
+       "pmid": "42909980",
+       "quote": "In turn, persistently activated fibroblasts alter their secretory programmes, producing mediators such as TGF-β, CSF1 and CXCL12"
+      },
+      {
+       "pmid": "42909980",
+       "quote": "Importantly, however, the evidence in human tissues remains largely associative, whereas direct functional support for SPP1+ macrophages in promoting fibroblast activation and sustaining fibrotic niches derives predominantly from experimental fibrosis models and mechanistic studies."
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "id": "spp1-macrophage-fibroblast",
+     "name": "SPP1 from profibrotic macrophages to fibroblasts",
+     "species": "human",
+     "sender": "SPP1-high (profibrotic, monocyte-derived) macrophages",
+     "receiver": "Matrix-producing fibroblasts (CTHRC1+, POSTN+)",
+     "ligand": "SPP1",
+     "lr_basis": "inferred",
+     "species_basis": "human",
+     "summary": "In human fibrotic lungs, SPP1-high macrophages are found next to fibroblasts rich in CTHRC1 and POSTN, and in single-cell spatial data they sit closer together than chance would predict. SPP1 binding to CD44 or to integrins is the proposed link, a suggestion based on this proximity and on matching ligand and receptor expression. SPP1 encodes osteopontin, which in experimental studies makes fibroblasts divide, migrate and produce collagen. A recent review stresses that proximity and receptor matching do not yet show direct signalling in human IPF.",
+     "key_genes": [
+      "SPP1",
+      "CTHRC1",
+      "POSTN"
+     ],
+     "uncertainty": "The pairing with CD44 or integrins is a prediction; the reviews do not say which species or systems the osteopontin experiments used.",
+     "evidence": [
+      {
+       "pmid": "42909980",
+       "quote": "Among the best-supported spatial programmes is the association between SPP1hi macrophages and pathological fibroblast populations enriched for CTHRC1 and matrix-associated genes such as POSTN"
+      },
+      {
+       "pmid": "42909980",
+       "quote": "At single-cell spatial resolution, these populations can occur in closer proximity than expected by chance, suggesting preferential organization within the same pathological neighbourhoods."
+      },
+      {
+       "pmid": "42909980",
+       "quote": "Candidate communication pathways include SPP1-CD44 and SPP1-integrin interactions, and experimental studies indicate that osteopontin can promote fibroblast migration, proliferation and matrix production"
+      },
+      {
+       "pmid": "41951242",
+       "quote": "SPP1 encodes osteopontin, an ECM protein that has strong profibrotic effects on fibroblasts and epithelial cells, inducing proliferation and migration, and production of collagen type I and profibrotic MMPs"
+      },
+      {
+       "pmid": "42909980",
+       "quote": "Nevertheless, spatial adjacency and ligand-receptor compatibility remain insufficient to establish direct causal signalling in human IPF"
+      }
+     ]
+    },
+    {
+     "id": "csf1-csf1r",
+     "name": "CSF1 and its receptor CSF1R on macrophages",
+     "species": "human",
+     "sender": "Profibrotic macrophages (autocrine) and activated fibroblasts",
+     "receiver": "CSF1R-expressing macrophages",
+     "ligand": "CSF1",
+     "receptor": "CSF1R",
+     "lr_basis": "inferred_and_assayed",
+     "species_basis": "human_and_mouse",
+     "summary": "In the human IPF single-cell atlas, macrophages at the far end of the profibrotic path start to express CSF1, which the authors read as a possible self-feeding loop that recruits and activates more macrophages; activated fibroblasts also make CSF1. In normal and fibrotic human lungs, the receptor CSF1R is found only on alveolar and interstitial macrophages and dendritic cells. Experimentally, blocking M-CSFR signalling with an anti-CSF1 antibody or PLX3397 disrupted the fibrotic niche and reduced fibrosis, and in mice inhibiting CSF1R interrupted macrophage–fibroblast signalling loops and reversed established asbestos-induced fibrosis. The CSF1R-blocking antibody axatilimab improved lung fibrosis in 47% of patients with graft-versus-host disease in a phase II trial and is now in a trial in IPF.",
+     "drugs": [
+      "axatilimab",
+      "PLX3397"
+     ],
+     "uncertainty": "The CSF1 autocrine loop in human IPF is inferred from expression. Which CSF1R-expressing cells directly drive fibrosis is still an open question.",
+     "evidence": [
+      {
+       "pmid": "32832599",
+       "quote": "At the terminus of the IPF archetype, macrophage start expressing CSF1, suggesting the possibility of an autocrine feedback loop for recruitment and activation."
+      },
+      {
+       "pmid": "42909980",
+       "quote": "Activated fibroblasts produce TGF-β and CSF1"
+      },
+      {
+       "pmid": "41178721",
+       "quote": "In both normal and fibrotic human lungs, the receptor for colony stimulating factor 1 (CSF1R) is exclusively expressed by alveolar and interstitial macrophages and dendritic cells."
+      },
+      {
+       "pmid": "42897617",
+       "quote": "Pharmacological blockade of M-CSFR signalling (anti-CSF1 antibody, PLX3397)\nDisrupt the fibrotic niche and ameliorates fibrosis"
+      },
+      {
+       "pmid": "41178721",
+       "quote": "They build upon work in mice suggesting that inhibiting CSF1R interrupts reciprocal signaling loops between alveolar macrophages and fibroblasts to reverse established fibrosis induced by asbestos administration"
+      },
+      {
+       "pmid": "41178721",
+       "quote": "the results of a phase II clinical trial of axatilimab, an inhibitory antibody targeting the CSF1R, in patients with multiorgan fibrosis secondary to graft-versus-host disease (GVHD) refractory to other therapies"
+      },
+      {
+       "pmid": "41178721",
+       "quote": "Remarkably, 26% of patients showed reversal of established fibrosis in the skin and 47% showed improvement in lung fibrosis as measured by symptoms or pulmonary function tests."
+      },
+      {
+       "pmid": "41178721",
+       "quote": "These data led to rapid FDA approval of axatilimab for treatment of refractory GVHD and initiation of the MAXPIRe trial of axatilimab in patients with IPF"
+      },
+      {
+       "pmid": "41178721",
+       "quote": "First, which populations of CSF1R-expressing cells in the fibrotic lung directly mediate fibrosis?"
+      }
+     ]
+    },
+    {
+     "id": "arg1-il6-loop",
+     "name": "Arginase 1 and IL-6 loop between macrophages and fibroblasts",
+     "species": "human",
+     "sender": "Monocyte-derived alveolar macrophages (ARG1) and fibroblasts (IL-6)",
+     "receiver": "Fibroblasts (collagen synthesis) and CSF1R+ alveolar macrophages",
+     "ligand": "IL-6",
+     "lr_basis": "review_statement",
+     "species_basis": "human_and_mouse",
+     "summary": "A short commentary describes a two-way loop reported in mouse models. Monocyte-derived alveolar macrophages express arginase 1 (ARG1), the enzyme that makes ornithine, which boosts proline and collagen production by fibroblasts. The fibroblasts in turn make IL-6, which raises ARG1 in CSF1R+ macrophages, driven by extracellular ATP. In human lungs, however, high-depth spatial transcriptomics did not detect ARG1 in monocyte-derived alveolar macrophages but did find it readily in neutrophils, a clear difference between humans and mice.",
+     "key_genes": [
+      "ARG1"
+     ],
+     "uncertainty": "This is a commentary on a primary study that is not among this page's sources, and it does not describe the experiments behind the IL-6 step. The macrophage half of the loop was not seen in human tissue. Another review describes arginase-1 as a feature of profibrotic macrophages without saying which species this comes from.",
+     "evidence": [
+      {
+       "pmid": "41178721",
+       "quote": "Yadav and colleagues found that monocyte-derived alveolar macrophages expressed arginase 1 (ARG1), the enzyme responsible for production of ornithine, which augments proline and collagen synthesis by fibroblasts."
+      },
+      {
+       "pmid": "41178721",
+       "quote": "Fibroblasts in turn produced IL-6 to promote ARG1 expression in CSFR1+ alveolar macrophages in response to signaling by extracellular ATP"
+      },
+      {
+       "pmid": "41178721",
+       "quote": "used high-depth spatial transcriptomics to show that human ARG1 was not detected in monocyte-derived alveolar macrophages. Instead, ARG1 was readily and robustly detected in human neutrophils, reflecting an important discrepancy between humans and mouse models."
+      },
+      {
+       "pmid": "41951242",
+       "quote": "the predominant macrophage phenotype shifts to profibrotic, characterised by expression of arginase-1, chitinase-like proteins and secretion of profibrotic mediators such as TGF-β and CCL18"
+      }
+     ]
+    },
+    {
+     "id": "pdgfaa-transitional-macrophages",
+     "name": "Pdgf-aa from transitional macrophages (mouse)",
+     "species": "mouse",
+     "sender": "Cx3cr1+SiglecF+ transitional macrophages",
+     "receiver": "Pdgfra+ and Pdgfrb+ fibroblasts",
+     "ligand": "Pdgf‐aa",
+     "lr_basis": "assayed",
+     "species_basis": "mouse",
+     "summary": "In mice with bleomycin-induced fibrosis, a macrophage state partway between monocyte-derived and alveolar macrophages (called Cx3cr1+SiglecF+ transitional macrophages) sits in fibrotic niches rich in Pdgfra+ and Pdgfrb+ fibroblasts. Removing these macrophages during the fibrotic phase reduced the build-up of those fibroblasts and lowered total lung collagen. Fibroblast migration and proliferation depended on Pdgf-aa, made mainly by these macrophages.",
+     "key_genes": [
+      "Pdgfra",
+      "Pdgfrb"
+     ],
+     "uncertainty": "The experiments are in mice. One review's figure legend calls this an IPF finding, but its own text places the study in a mouse model. Another review's table lists the matching macrophage state as found in both mouse and human, without describing the human evidence.",
+     "evidence": [
+      {
+       "pmid": "41409095",
+       "quote": "also identified a disease‐associated macrophage subtype characterized by a gene expression profile intermediate between that of monocyte‐derived and AMs in a BLM‐induced murine model."
+      },
+      {
+       "pmid": "41409095",
+       "quote": "This subtype, termed Cx3cr1+SiglecF+ transitional macrophages, is localized to fibrotic niches enriched with Pdgfra+ and Pdgfrb+ fibroblasts."
+      },
+      {
+       "pmid": "41409095",
+       "quote": "During the fibrosis phase, the depletion of these macrophages led to a reduced accumulation of Pdgfra+ or Pdgfrb+ fibroblasts and a significant decrease in the total lung collagen content."
+      },
+      {
+       "pmid": "41409095",
+       "quote": "Furthermore, fibroblast migration and proliferation were found to depend on Pdgf‐aa, a growth factor in fibrotic niches that is derived mainly from Cx3cr1+SiglecF+ macrophages."
+      },
+      {
+       "pmid": "42897617",
+       "quote": "Cx3cr1, Ccr2, Mafb, MHCII, Pdgfa\nPDGF-AA-mediated fibroblast proliferation; M-CSF/M-CSFR signaling\nmouse; Human"
+      },
+      {
+       "pmid": "41409095",
+       "quote": "In IPF, Cx3cr1+SiglecF+ transitional macrophages promote fibroblast activation by producing Pdgf‐aa."
+      }
+     ]
+    },
+    {
+     "id": "ccl2-ccr2",
+     "name": "CCL2 recruits CCR2+ monocytes",
+     "species": "human",
+     "sender": "Stressed or senescent alveolar epithelium (AT2 cells) and inflammatory fibroblasts",
+     "receiver": "CCR2+ classical monocytes",
+     "ligand": "CCL2",
+     "receptor": "CCR2",
+     "lr_basis": "review_statement",
+     "species_basis": "human_and_mouse",
+     "summary": "Stressed epithelium and fibroblasts make the chemokine CCL2, which guides CCR2+ classical monocytes into the alveolar wall, where they become tissue-remodelling macrophages. Senescent AT2 cells take on a secretory state rich in IL-6 and CCL2, and single-cell studies of fibrotic lungs describe an inflammatory fibroblast subset that secretes CCL2 and IL-6. In mice, removing AT2 cells is enough to recruit CCR2+ monocytes and start a fibrotic response, and mouse studies suggest that monocyte-derived macrophages may be the main disease-driving subset.",
+     "uncertainty": "The review states the CCL2–CCR2 step as established but does not describe the experiments or species behind it. The mouse AT2-removal experiment shows that CCR2+ monocytes are recruited, but does not test CCL2 itself.",
+     "evidence": [
+      {
+       "pmid": "41951242",
+       "quote": "Chemokine CCL2 produced by stressed epithelium and fibroblasts guides CCR2+ classical monocytes into the alveolar wall, where they differentiate into collagen-expressing, tissue-remodelling macrophages"
+      },
+      {
+       "pmid": "41951242",
+       "quote": "Senescent AT2 cells adopt a pro-inflammatory “secretory” phenotype rich in IL-6, C-C motif chemokine ligand 2 (CCL2) and matrix metalloproteinase-7 (MMP-7)"
+      },
+      {
+       "pmid": "41951242",
+       "quote": "HAS1+/CXCL14+ inflammatory fibroblasts that secrete CCL2 and IL-6"
+      },
+      {
+       "pmid": "41951242",
+       "quote": "Experimental depletion of AT2 cells in transgenic mice is sufficient to recruit C-C chemokine receptor 2 (CCR2)+ monocytes and trigger a fibroproliferative response that mirrors human disease"
+      },
+      {
+       "pmid": "41951242",
+       "quote": "CCR2+ macrophages accumulate in fibrotic lung tissue and studies in mice show that monocyte-derived macrophages may be the main pathogenic subset, with a limited role for tissue-resident subsets"
+      }
+     ]
+    },
+    {
+     "id": "cxcl12-cxcr4-macrophage",
+     "name": "CXCL12 from fibroblasts to CXCR4+ macrophages",
+     "species": "human",
+     "sender": "Fibroblasts and myofibroblasts",
+     "receiver": "Monocyte-derived alveolar macrophages (CXCR4+)",
+     "ligand": "CXCL12",
+     "receptor": "CXCR4",
+     "lr_basis": "inferred_and_assayed",
+     "species_basis": "not_stated",
+     "summary": "A computational analysis (CellChat) named fibroblasts and myofibroblasts as the main sources of CXCL12 and monocyte-derived alveolar macrophages as the cells carrying its receptor CXCR4. Follow-up experiments showed that CXCL12 increased macrophage recruitment and pushed macrophages towards an M2-like state. Blocking CXCR4 with the drug AMD3100, or knocking it down, weakened these effects, and the activated macrophages in turn made fibroblasts more active.",
+     "drugs": [
+      "AMD3100"
+     ],
+     "uncertainty": "The review does not say which species or systems were used. It is not yet known whether CXCL12-making fibroblasts and CXCR4+ macrophages actually sit together in human IPF tissue.",
+     "evidence": [
+      {
+       "pmid": "42909980",
+       "quote": "In another study, CellChat identified fibroblasts and myofibroblasts as major sources of CXCL12 and monocyte-derived alveolar macrophages as CXCR4-expressing recipients."
+      },
+      {
+       "pmid": "42909980",
+       "quote": "Subsequent experiments showed that CXCL12 promoted macrophage recruitment and M2-like polarization, whereas pharmacological CXCR4 inhibition with AMD3100 or CXCR4 knockdown attenuated these responses; activated macrophages in turn enhanced fibroblast activation"
+      },
+      {
+       "pmid": "42909980",
+       "quote": "Nevertheless, high-resolution spatial validation is still required to establish whether CXCL12-producing fibroblasts and CXCR4-expressing macrophages reproducibly occupy the same cellular neighbourhoods in human IPF."
+      }
+     ]
+    },
+    {
+     "id": "ccl18-ccr6",
+     "name": "CCL18 from profibrotic macrophages",
+     "species": "human",
+     "sender": "Profibrotic macrophages",
+     "receiver": "Fibroblasts (via CCR6); Th2 cells",
+     "ligand": "CCL18",
+     "receptor": "CCR6",
+     "lr_basis": "review_statement",
+     "species_basis": "not_stated",
+     "summary": "Profibrotic macrophages secrete CCL18. CCL18 attracts profibrotic Th2 cells and also acts directly on fibroblasts through CCR6, making them release FGF2 and express collagen-1 and α-smooth muscle actin. In patients, high blood CCL18 levels independently predict death in IPF and in systemic sclerosis-associated lung disease.",
+     "uncertainty": "The review does not describe the experiments or species behind the CCR6 effect on fibroblasts. The link to survival is a clinical association, not proof of signalling.",
+     "evidence": [
+      {
+       "pmid": "41951242",
+       "quote": "CCL18 acts as a chemoattractant for profibrotic Th2 cells, but also directly induces a profibrotic phenotype in fibroblasts, inducing fibroblast growth factor 2 excretion and collagen-1 and α-smooth muscle actin (α-SMA) expression through CCR6"
+      },
+      {
+       "pmid": "41951242",
+       "quote": "High circulating CCL18 levels (>150 ng·mL−1) independently predict mortality in IPF and systemic sclerosis-ILD (SSc-ILD)"
+      }
+     ]
+    },
+    {
+     "id": "th17-il17a-fibroblast",
+     "name": "IL-17A and IL-6 between T cells and fibroblasts",
+     "species": "human",
+     "sender": "Th17 cells (IL-17A); activated fibroblasts (IL-6, TGF-β)",
+     "receiver": "Fibroblasts; developing Th17 cells",
+     "ligand": "IL-17A",
+     "lr_basis": "review_statement",
+     "species_basis": "not_stated",
+     "summary": "Reviews describe a self-reinforcing loop between T cells and fibroblasts. Th17 cells release IL-17A, which activates lung fibroblasts, strengthens their TGF-β signalling and makes them produce IL-6. Activated fibroblasts in turn make IL-6, IL-1β and TGF-β, which favour Th17 development and disturb regulatory T cells. T cells in fibrotic lungs often show exhaustion-like features, which may weaken the immune clearance of abnormal stromal cells.",
+     "uncertainty": "The reviews do not describe the experiments or species. For the exhausted-T-cell part, one review notes that direct human evidence is limited and that most functional support comes from experimental models.",
+     "evidence": [
+      {
+       "pmid": "41409095",
+       "quote": "Th17 cells act mainly as profibrotic mediators in IPF pathogenesis by secreting IL‐17A, which activates pulmonary fibroblasts and thereby drives fibrosis progression"
+      },
+      {
+       "pmid": "41951242",
+       "quote": "Th17-derived IL-17A reinforces fibrosis by enhancing TGF-β signalling in fibroblasts and inducing IL-6 production by fibroblasts and other resident cells"
+      },
+      {
+       "pmid": "42909980",
+       "quote": "Activated fibroblasts produce cytokines and chemokines, including IL-6, IL-1β, TGF-β and selected chemotactic factors, that can promote Th17 differentiation, perturb regulatory T cell function and favour dysfunctional T cell states."
+      },
+      {
+       "pmid": "42909980",
+       "quote": "T cells in fibrotic lungs frequently upregulate inhibitory receptors such as PD-1, TIM-3 and CTLA-4 and display impaired proliferative and cytotoxic capacity"
+      },
+      {
+       "pmid": "42909980",
+       "quote": "However, direct evidence for this mechanism in human pulmonary fibrosis remains limited, and much of the functional support derives from experimental models and mechanistic studies."
+      }
+     ]
+    },
+    {
+     "id": "gd-t-cell-cxcl10",
+     "name": "γδ T cells and CXCL10 in fibrosis resolution (mouse)",
+     "species": "mouse",
+     "sender": "γδ T cells",
+     "receiver": "Not specified (resolution of fibrosis)",
+     "ligand": "CXCL10",
+     "lr_basis": "assayed",
+     "species_basis": "mouse",
+     "summary": "An example of an immune signal that limits scarring. In mice with bleomycin-induced fibrosis, γδ T cells expanded sharply and helped fibrosis resolve by producing CXCL10. Deleting either the γδ T cells or CXCL10 made fibrosis worse and slowed its resolution.",
+     "uncertainty": "The experiments are in mice, and the cell that responds to CXCL10 is not named. The same review notes that some γδ T cells instead make IL-17A and can worsen inflammation and fibrosis.",
+     "evidence": [
+      {
+       "pmid": "41409095",
+       "quote": "In a mouse model of BLM‐induced pulmonary fibrosis, the number of γδ T cells increased dramatically, and these expanded γδ T cells promoted the resolution of fibrosis through the production of CXCL10."
+      },
+      {
+       "pmid": "41409095",
+       "quote": "The deletion of either γδ T cells or CXCL10 in these models significantly worsened the severity of fibrosis and impaired its resolution"
+      },
+      {
+       "pmid": "41409095",
+       "quote": "γδ T cells continue to produce IL‐17A, particularly in the absence of Th17 cells, exacerbating chronic lung inflammation and fibrosis."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "niches",
+   "title": "Signalling neighbourhoods in IPF tissue",
+   "intro": [
+    {
+     "text": "Spatial transcriptomics measures gene activity while keeping each cell, or even each RNA molecule, in its place in the tissue. In a large imaging-based study of IPF and other fibrotic lungs, two independent ways of grouping neighbouring cells or transcripts each found 12 recurring niches. Healthy alveolar niches, containing AT1, AT2 and capillary cells and alveolar fibroblasts, defined unaffected lungs but were much rarer in fibrotic samples. Immune, fibrotic and transitional epithelial niches either appeared only in disease or were enriched in it.",
+     "evidence": [
+      {
+       "pmid": "39901013",
+       "quote": "To this end, we used image-based spatial transcriptomics with subcellular resolution to investigate the evolution of alveolar niche dysregulation in idiopathic and other forms of PF."
+      },
+      {
+       "pmid": "39901013",
+       "quote": "In both analyses, we identified 12 niches (C1–C12 for cell-based and T1–T12 for transcript-based clustering), which displayed distinct gene expression signatures and cell-type compositions"
+      },
+      {
+       "pmid": "39901013",
+       "quote": "The niches also capture more complex relationships between cells of different lineages, including ‘healthy’ alveolar niches (T4; C8), which include AT1, AT2, capillary cells and alveolar fibroblasts among other cell types."
+      },
+      {
+       "pmid": "39901013",
+       "quote": "Unaffected samples were primarily defined by these healthy alveolar niches, which had substantially lower relative abundance in PF samples. Additionally, many niches were either disease-emergent or enriched in disease, including immune (T2, C7, C9), fibrotic (T6, T9, C4) and transitional epithelial niches (T3, C2"
+      }
+     ]
+    },
+    {
+     "text": "Being neighbours, and being statistically more likely to be neighbours than chance predicts, are different from signalling to each other, and a recent review warns against treating them as the same. Most spatial studies also use explanted or late-stage tissue, so they show established damage better than how each niche first forms.",
+     "evidence": [
+      {
+       "pmid": "42909980",
+       "quote": "However, regional co-enrichment, statistically significant spatial adjacency and functional cell-cell communication represent distinct levels of evidence and should not be considered interchangeable."
+      },
+      {
+       "pmid": "42909980",
+       "quote": "Most spatial studies of human IPF analyse explanted or otherwise advanced-stage tissue and therefore capture established pathological architecture more effectively than the processes through which individual niches emerge, expand and mature"
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "id": "fibrotic-niche",
+     "name": "Fibrotic niche: myofibroblasts and aberrant basaloid cells",
+     "species": "human",
+     "sender": "Myofibroblasts and activated (CTHRC1+) fibroblasts; KRT5−/KRT17+ aberrant basaloid cells",
+     "receiver": "(niche)",
+     "lr_basis": "inferred",
+     "species_basis": "human",
+     "summary": "Spatial studies of IPF lungs describe three main disease niches, the first being a fibrotic niche of myofibroblasts and aberrant basaloid cells. One review places it around the airways and notes that it has the highest TGF-β signalling and an enrichment of EMT (epithelial-to-mesenchymal transition) and low-oxygen pathways. Interaction networks predicted within this niche are dominated by matrix signals (collagen, laminin, fibronectin, thrombospondin), mostly from myofibroblasts, with basaloid cells contributing FN1 and TNC. This builds on the earlier atlas picture of aberrant basaloid cells lining the edge of myofibroblast foci.",
+     "key_genes": [
+      "FN1",
+      "TNC"
+     ],
+     "uncertainty": "Membership comes from spatial co-location and the interaction networks are computational predictions; they show where cells sit, not that they signal.",
+     "evidence": [
+      {
+       "pmid": "42897617",
+       "quote": "Three major niche configurations have been described, including a fibrotic niche enriched for activated mesenchymal populations such as myofibroblasts and aberrant basaloid cells, an airway macrophage niche containing SPP1 + macrophages, and a lymphocytic immune niche"
+      },
+      {
+       "pmid": "41409095",
+       "quote": "The fibrotic niche, composed of myofibroblasts and abnormal basal cells, is located around the airways, with the highest TGF‐β signaling activity and enrichment of EMT and hypoxia pathways."
+      },
+      {
+       "pmid": "42897617",
+       "quote": "In particular, ECM-dominant interaction networks involving collagen, laminin, fibronectin, and thrombospondin are enriched within the fibrotic niche, with myofibroblasts providing many of these signals and aberrant basaloid cells contributing ECM-related features such as FN1 and TNC expression"
+      },
+      {
+       "pmid": "32832599",
+       "quote": "Our results provide a comprehensive portrait of the fibrotic niche in IPF, where aberrant basaloid cells interface with myofibroblast foci, forming a lesion vascularized by ectopic bronchial vessels in the presence of profibrotic monocyte-derived macrophage."
+      }
+     ]
+    },
+    {
+     "id": "detachment-front",
+     "name": "Basaloid cells and activated fibroblasts at the fibrotic front",
+     "species": "human",
+     "sender": "KRT5−/KRT17+ cells; activated (CTHRC1+/FAP+) fibrotic fibroblasts; transitional AT2 cells",
+     "receiver": "(niche)",
+     "lr_basis": "inferred",
+     "species_basis": "human",
+     "summary": "Single-cell spatial transcriptomics found two niches strongly linked to areas where the epithelium is coming away from its basement membrane. Within one of them, KRT5−/KRT17+ cells and activated fibrotic fibroblasts are significantly more likely to sit next to each other. This signature was strongest where the advancing fibrotic front meets alveolar epithelium, whereas the larger scarred areas belonged to stable fibrotic niches marked by COL1A1. Such detachment niches were present across fibrotic samples but virtually absent from controls.",
+     "key_genes": [
+      "KRT17",
+      "CTHRC1",
+      "FAP",
+      "COL1A1"
+     ],
+     "uncertainty": "Whether epithelial detachment happens in living lungs or is an artefact of tissue handling is still debated; the authors argue that an artefact is unlikely.",
+     "evidence": [
+      {
+       "pmid": "39901013",
+       "quote": "In our data, epithelial detachment was strongly associated with the transcript- and cell-based niches T3 and C3, respectively, which contain the vast majority of the detected KRT5−/KRT17+ cells"
+      },
+      {
+       "pmid": "39901013",
+       "quote": "while the C3 cell niche captured the relationship between KRT5−/KRT17+ cells and activated fibroblasts expressing CTHRC1 and FAP"
+      },
+      {
+       "pmid": "39901013",
+       "quote": "Indeed, within the C3 niche, we see a significantly increased likelihood for proximity between KRT5−/KRT17+ cells and activated fibrotic fibroblasts and vice versa"
+      },
+      {
+       "pmid": "39901013",
+       "quote": "While the molecular signature of epithelial detachment was prominent at the interface between the putatively advancing fibrotic front (marked by activated fibrotic fibroblasts) and alveolar epithelium, the larger fibrotic region was marked by stable fibrotic niches and pan-fibroblast marker COL1A1"
+      },
+      {
+       "pmid": "39901013",
+       "quote": "We find that the detachment-associated niches are present across disease samples (with slightly increased proportion in less affected biopsies) but virtually absent in controls"
+      },
+      {
+       "pmid": "39901013",
+       "quote": "although there remains debate as to whether this occurs in vivo or reflects an ex vivo artifact. While we cannot conclusively exclude the possibility, we suggest it is unlikely the same feature would be identified in multiple samples, in an analogous cellular and spatial niche context, by chance if this were a stochastic ex vivo artifact."
+      }
+     ]
+    },
+    {
+     "id": "airway-macrophage-niche",
+     "name": "Airway and airspace macrophage niche",
+     "species": "human",
+     "sender": "SPP1+ macrophages; FABP4+ (alveolar) macrophages",
+     "receiver": "(niche)",
+     "lr_basis": "inferred",
+     "species_basis": "human",
+     "summary": "A second disease niche is filled mainly with SPP1+ macrophages inside the distal airways. It shows raised TNF-α signalling, neutrophil activation, interferon-γ response and IL-6 regulation, and lies next to the fibrotic niche, where SPP1+ macrophages are predicted to interact with abnormal basal cells mainly through the MHC class II pathway. A separate single-cell spatial study found a niche of macrophages accumulating in airspaces in every fibrotic sample, made up of two mostly distinct populations, one marked by FABP4 and one by SPP1. SPP1+ macrophages made up a larger share of macrophages in more affected samples, and higher SPP1 expression went with higher pathology scores.",
+     "key_genes": [
+      "SPP1",
+      "FABP4"
+     ],
+     "uncertainty": "The MHC class II interaction is a prediction from spatial data. The authors say it is not yet clear whether these macrophages drive local remodelling or simply respond to their surroundings.",
+     "evidence": [
+      {
+       "pmid": "41409095",
+       "quote": "The airway macrophage niche, which contains mainly SPP1+ macrophages, is located inside the distal airways and shows increased TNF‐α signaling activity, along with increased neutrophil activation, interferon‐γ response and IL‐6 regulation."
+      },
+      {
+       "pmid": "41409095",
+       "quote": "Notably, the airway macrophage niche is adjacent to the fibrotic niche, with SPP1+ macrophages interacting closely with abnormal basal cells, mainly through the major histocompatibility complex II pathway."
+      },
+      {
+       "pmid": "39901013",
+       "quote": "We identified a cell-based niche associated with macrophage accumulation within airspaces that was found across all disease samples irrespective of diagnosis"
+      },
+      {
+       "pmid": "39901013",
+       "quote": "Interestingly, the macrophages associated with airspace accumulation appear to include two mostly distinct populations, one marked predominately by FABP4 and another by SPP1"
+      },
+      {
+       "pmid": "39901013",
+       "quote": "Meanwhile, SPP1+ macrophages are observed in control lungs but comprise a higher proportion of the total macrophage population in more affected samples, and increased expression of SPP1 was associated with higher pathology scores"
+      },
+      {
+       "pmid": "39901013",
+       "quote": "It is not yet clear whether these distinct macrophage subtypes directly promote local remodeling (for example, via SPP1-mediated promotion of transforming growth factor β activity35) or result from differential polarization related to microenvironmental cues."
+      }
+     ]
+    },
+    {
+     "id": "lymphoid-immune-niche",
+     "name": "Lymphoid immune niche",
+     "species": "human",
+     "sender": "B cells and T cells; nearby ectopic COL15A1+ / PLVAP+ endothelial cells",
+     "receiver": "(niche)",
+     "lr_basis": "inferred",
+     "species_basis": "human",
+     "summary": "The third disease niche is a cluster of B and T cells that forms a visible centre of immune infiltration and is not present in healthy lungs. It sits together with unusual blood-vessel cells, described as COL15A1+ peribronchial vascular endothelial cells in one review and as ectopic PLVAP+ endothelial cells in another; these may recruit lymphocytes, possibly through the CXCR4–CXCL12 axis. In single-cell spatial data, granulomas and tertiary lymphoid structures (organised lymphoid aggregates) fell mainly into these immune niches. Niches rich in lymphocytes were much more common in more remodelled samples, hinting at a role later rather than earlier in disease.",
+     "key_genes": [
+      "COL15A1",
+      "PLVAP"
+     ],
+     "uncertainty": "The recruitment signal from endothelial cells is proposed, not shown. Tertiary lymphoid structures may matter more in autoimmune-related lung disease and in a subset of IPF cases.",
+     "evidence": [
+      {
+       "pmid": "41951242",
+       "quote": "Spatial transcriptomic analysis of IPF and healthy lung tissue revealed an immune niche in IPF that is not present in healthy lungs [114]. In these immune foci, B- and T-cells cluster together with ectopic PLVAP+ (plasmalemma vesicle-associated protein) endothelial cells, which may have the capacity to recruit adaptive immune cells through the CXCR4–CXCL12 axis."
+      },
+      {
+       "pmid": "41409095",
+       "quote": "The immune niche, containing mainly B cells and T cells, serves as a histologically visible center of pathological immune cell infiltration and is colocalized with the recently identified COL15A1+ pVEs"
+      },
+      {
+       "pmid": "41409095",
+       "quote": "pVEs, peribronchial vascular endothelial cells."
+      },
+      {
+       "pmid": "39901013",
+       "quote": "For example, granulomas and tertiary lymphoid structures (TLSs) were included predominantly in the disease-enriched C9 and T2 immune niches"
+      },
+      {
+       "pmid": "39901013",
+       "quote": "In particular, niches enriched for lymphocytic inflammation (T2, C9) were much more prevalent in more remodeled samples, potentially implying a role in later (rather than early) disease pathogenesis."
+      },
+      {
+       "pmid": "42909980",
+       "quote": "Such processes are likely to be particularly relevant in autoimmune-associated interstitial lung disease, but may also contribute to subsets of IPF characterized by pronounced immune remodelling"
+      }
+     ]
+    },
+    {
+     "id": "regenerating-alveolar-niche",
+     "name": "Regenerating alveolar niche: CD206-high macrophages beside aberrant basaloid cells",
+     "species": "human",
+     "sender": "Aberrant basaloid intermediates (ABIs); CD206-high and CD206-mid macrophages; CD103+ CD4 T cells",
+     "receiver": "(niche)",
+     "lr_basis": "inferred",
+     "species_basis": "human",
+     "summary": "Imaging mass cytometry, which reads 33 protein markers in every cell of a tissue section, mapped regenerating alveoli in IPF lung regions at early, intermediate and advanced stages. These regions were rich in immune cells at all stages, mainly monocytes, macrophages and CD4 T cells. Using statistics that compare observed neighbours with random placement, CD206-high macrophages were the only immune cells co-located with alveolar epithelial cells at every stage, and they were in direct contact with aberrant basaloid intermediates more often than chance. CD103+ CD4 T cells sat with these basaloid cells early in disease, and at the leading edge of disease CD206-high macrophages linked the immune and epithelial cell communities.",
+     "uncertainty": "Co-location and contact are measured; signalling between these cells is not. The lung samples represent stages by region within diseased lungs rather than following patients over time.",
+     "evidence": [
+      {
+       "pmid": "40759629",
+       "quote": "Using lung biopsies from distinct regions representing progressive stages of the fibrotic process, we used a 33-plex imaging mass cytometry approach to assign both cellular identity and fixed spatial coordinates to every individual cell within the intact tissue architecture."
+      },
+      {
+       "pmid": "40759629",
+       "quote": "We then applied unbiased mathematical methods to quantify the strength of cell–cell spatial associations and determined the cell types that are co-located at frequencies exceeding those expected by chance."
+      },
+      {
+       "pmid": "40759629",
+       "quote": "This reveals an immune cell rich microenvironment in the regenerating alveoli, present across all stages of disease, dominated by monocytes, macrophages and CD4 T cells."
+      },
+      {
+       "pmid": "40759629",
+       "quote": "Within the epithelial and immune cell interactome, the CD206hi macrophage subtype emerges as the only immune cells that are spatially co-located with alveolar epithelial cells across all disease stages."
+      },
+      {
+       "pmid": "40759629",
+       "quote": "CCN revealed that two immune cell types are in direct contact with ABIs above CSR - CD206hi macrophages and CD206mid macrophages, with ABI_b-DC ADJ and ABI_a cells respectively"
+      },
+      {
+       "pmid": "40759629",
+       "quote": "Specifically, we found that CD206hi macrophages were co-located with ABI_b- DC ADJ cell clusters across all disease stages, while CD103+ CD4 T cells were found co-located with this ABI earlier in disease."
+      },
+      {
+       "pmid": "40759629",
+       "quote": "Importantly, at the leading edge of disease, CD206hi macrophages connect communities of immune cells with communities of aberrant alveolar epithelial cells."
+      }
+     ]
+    },
+    {
+     "id": "mif-cd74-abi-macrophage",
+     "name": "MIF from aberrant basaloid cells to CD206-high macrophages",
+     "species": "human",
+     "sender": "Aberrant basaloid intermediates (ABIs)",
+     "receiver": "CD206-high macrophages (and dendritic cells via CXCR4)",
+     "ligand": "MIF",
+     "receptor": "CD74",
+     "lr_basis": "inferred",
+     "species_basis": "human",
+     "summary": "To guess what the touching cells might say to each other, the same study ran a ligand–receptor prediction (CellChat) on a public single-cell dataset of IPF and control lungs, restricted to cell types found in contact in tissue. Among the highest-scoring predictions, aberrant basaloid cells make macrophage migration inhibitory factor (MIF), which would engage CD74-based receptor complexes (with CD44 or CXCR4) on CD206-high macrophages. The authors suggest this could help keep the basaloid cells in place.",
+     "key_genes": [
+      "MIF",
+      "CD74"
+     ],
+     "uncertainty": "A prediction from gene expression plus spatial contact; MIF signalling between these cells was not tested experimentally.",
+     "evidence": [
+      {
+       "pmid": "40759629",
+       "quote": "Communication probabilities (calculated in CellChat based primarily on receptor-ligand gene expression profile)21 identified several receptor-ligand pathways between ABIs and their directly contacting immune cells."
+      },
+      {
+       "pmid": "40759629",
+       "quote": "(a) macrophage migration inhibitory factor (MIF) (as the ligand produced by ABIs) that engages the CD74-CD44 and CD74-CXCR4 complexes on CD206hi macrophages, and CXCR4 on DCs"
+      },
+      {
+       "pmid": "40759629",
+       "quote": "The converse cross-talk, with production of macrophage migration inhibitory factor (MIF) by ABIs and engagement of CD74, CXCR4 and CD44 receptors on CD206hi macrophages, could be important in maintenance of ABIs."
+      },
+      {
+       "pmid": "40759629",
+       "quote": "Our receptor–ligand analysis advances existing approaches by incorporating spatial context, restricting interrogation to cell types that are physically co-located within the tissue."
+      }
+     ]
+    },
+    {
+     "id": "fn-integrin-macrophage-abi",
+     "name": "Fibronectin from CD206-high macrophages to aberrant basaloid cells",
+     "species": "human",
+     "sender": "CD206-high (fibronectin-high) alveolar macrophages",
+     "receiver": "Aberrant basaloid intermediates (ABIs)",
+     "ligand": "fibronectin",
+     "receptor": "αvβ6 integrin",
+     "lr_basis": "inferred",
+     "species_basis": "human",
+     "summary": "The same spatially restricted prediction named fibronectin, made by CD206-high macrophages, as a ligand for integrins, syndecans (SDC1, SDC4) or CD44 on aberrant basaloid cells. These CD206-high macrophages were distinct from the known FABP4+ and SPP1+TREM2+ macrophage subsets and expressed notably more fibronectin, which the authors confirmed at protein level by immunofluorescence on CD206+ macrophages in IPF tissue. The authors single out the fibronectin–αvβ6 integrin route as especially relevant, because αvβ6 integrin is found on epithelial cells, activates TGF-β and has been a drug target in IPF trials.",
+     "key_genes": [
+      "ITGAV",
+      "SDC1"
+     ],
+     "uncertainty": "Only fibronectin protein on macrophages was confirmed; the receptor pairing and its effect on basaloid cells are predictions.",
+     "evidence": [
+      {
+       "pmid": "40759629",
+       "quote": "b) fibronectin (as a ligand produced by CD206hi macrophages) that engages with integrin (ITGA3, ITGAV, ITGB 1 and 6), Syndecan (SDC1 and 4) or CD44 receptors on ABI"
+      },
+      {
+       "pmid": "40759629",
+       "quote": "CD206hi macrophages (cluster 9) were distinct from these two macrophage subsets and, interestingly, expressed conspicuously higher levels of fibronectin"
+      },
+      {
+       "pmid": "40759629",
+       "quote": "We validated this FN expression by immunofluorescent staining in our IPF samples and found differential presence of FN expression on CD206+ macrophages, supporting the transcriptomic findings"
+      },
+      {
+       "pmid": "40759629",
+       "quote": "Of the several receptor-ligand signalling pathways identified by CellChat, a highly relevant one is the FN- αvβ6 integrin pathway."
+      },
+      {
+       "pmid": "40759629",
+       "quote": "αvβ6 integrin is required for fibrosis, and has been a therapeutic target in several clinical trials in IPF27,28. It is specifically found on epithelial cells and upregulated after injury, activating TGF-β, a key profibrogenic cytokine"
+      }
+     ]
+    },
+    {
+     "id": "niche-sequence",
+     "name": "How neighbourhoods change from less to more remodelled tissue",
+     "species": "human",
+     "sender": "Capillary endothelium and AT1 cells (lost early); AT2 and transitional epithelium; activated fibroblasts; FABP4+ then SPP1+ macrophages",
+     "receiver": "(niche)",
+     "lr_basis": "inferred",
+     "species_basis": "human",
+     "summary": "One study ranked 1,747 airspaces from most normal to most remodelled by how much of the healthy alveolar niche they kept. Loss of capillary cells and AT1 cells came first, followed by a rise and then a fall in dividing AT2 cells as the lining took on transitional, airway-like features. Activated fibroblasts appeared around that shift, and build-up of FABP4+ and then SPP1+ macrophages came later. Even the least remodelled regions of fibrotic lungs had a niche make-up closer to badly affected tissue than to controls. In a separate protein-imaging study, the mix of immune cells stayed similar across stages while their spatial arrangement changed.",
+     "key_genes": [
+      "FABP4",
+      "SPP1"
+     ],
+     "uncertainty": "This ordering is reconstructed from single time-point tissue, not followed over time; a review notes that such cross-sectional gradients cannot by themselves establish temporal order.",
+     "evidence": [
+      {
+       "pmid": "39901013",
+       "quote": "Next, we ordered the remaining 1,747 airspaces on a continuum of most normal in composition (that is, ‘homeostatic’) to most remodeled based on the proportion of transcripts corresponding to the healthy alveolar transcript niche T4"
+      },
+      {
+       "pmid": "39901013",
+       "quote": "Supported by both the cell-type and niche analyses, we find that initial loss of alveolar homeostasis was marked by a loss of capillary endothelial cells and AT1 cells."
+      },
+      {
+       "pmid": "39901013",
+       "quote": "We observe an initial increase in proliferating AT2 cells (consistent with the classical description of ‘hyperplastic alveolar epithelial cells’ (AECs)), which then becomes less frequent as the remaining epithelium has increasing ‘transitional’ and terminal airway-type features/niches."
+      },
+      {
+       "pmid": "39901013",
+       "quote": "Emergence of activated (CTHRC1+/FAP+) fibrotic fibroblasts appears around the transition to a more airway-like epithelium, while progressive accumulation of FABP4+ and then SPP1+ macrophages are later events."
+      },
+      {
+       "pmid": "39901013",
+       "quote": "Strikingly, we observed that the niche composition of minimally remodeled regions of PF lungs more closely resembled that of more affected PF than control lungs."
+      },
+      {
+       "pmid": "40759629",
+       "quote": "While the overall proportions of epithelial and immune cell types remain relatively constant across disease stages, their spatial organisation shifts."
+      },
+      {
+       "pmid": "42909980",
+       "quote": "Cross-sectional spatial gradients and inferred cellular trajectories can suggest possible sequences of niche evolution, but they cannot independently establish temporal ordering."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "42909980",
+  "41951242",
+  "32832599",
+  "37291214",
+  "41178721",
+  "42897617",
+  "41409095",
+  "39901013",
+  "40759629"
+ ]
+}

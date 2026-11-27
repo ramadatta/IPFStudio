@@ -1,0 +1,558 @@
+{
+ "topic": "communication-epithelial",
+ "title": "Cell–cell communication",
+ "require_species_basis": true,
+ "require_lr_basis": true,
+ "intro": [
+  {
+   "text": "Cells in the lung constantly signal to each other. On this page, cell–cell communication means one cell type releasing a signalling molecule (a ligand) that binds a receptor on another cell type, as well as signals passed through direct contact and through the surrounding matrix. In IPF, the leading view is that the injured lining of the air sacs (the epithelium) and the scar-forming fibroblasts drive each other in a self-sustaining loop: damaged epithelial cells activate fibroblasts, and activated fibroblasts in turn harm the epithelium. Matrix proteins and integrins, the cell-surface receptors that grip the matrix, are a major part of this conversation.",
+   "evidence": [
+    {
+     "pmid": "41409095",
+     "quote": "these aberrant gene expression profiles are not isolated cellular events, they are part of a dynamic crosstalk network formed by epithelial cells, fibroblasts, and immune cells through various molecular signaling pathways and ligand–receptor interactions within the fibrotic microenvironment"
+    },
+    {
+     "pmid": "38558961",
+     "quote": "Epithelial-mesenchymal interactions create a vicious cycle in which damaged AECs enhance fibroblasts' proliferation, recruitment, and activation, resulting in aberrant ECM deposition. In return, these resultant myofibroblasts provoke epithelial injuries and promote their apoptosis."
+    },
+    {
+     "pmid": "40759629",
+     "quote": "Integrins are a family of cell adhesion molecules which mediate many key cell–cell and cell-matrix interactions during fibrosis"
+    },
+    {
+     "pmid": "38558961",
+     "quote": "Dysregulated bi-directionally controlled paracrine signalling between epithelial and mesenchymal cells is a core feature of a pro-fibrotic microenvironment."
+    }
+   ]
+  },
+  {
+   "text": "The evidence for a given ligand–receptor pair comes in two very different kinds. Many pairs are predicted from single-cell RNA sequencing: computational tools look up known ligand–receptor pairs and score how strongly the ligand is expressed in one cell type and the receptor in another. Such a prediction is a hypothesis, because co-expression of two genes does not show that the proteins meet or that the signal does anything; restricting predictions to cells that actually sit next to each other in tissue makes them more plausible but still does not test them. Other pairs have been shown by experiment, for example by adding the ligand to cells, silencing the ligand or receptor, blocking it with a drug or antibody, or growing two cell types together. Each card below says which kind of evidence it rests on, and predicted pairs are labelled as such.",
+   "evidence": [
+    {
+     "pmid": "41409095",
+     "quote": "While scRNA‐seq can reveal the transcriptional characteristics of cell populations and infer intercellular communication through known ligand‒receptor interactions, these analyses often neglect the spatial proximity of these cells, which is crucial for cellular crosstalk."
+    },
+    {
+     "pmid": "32832598",
+     "quote": "The scaled gene expression matrix for diseased cells from a Seurat subgroup object containing epithelial cells and mesenchymal cells (excluding HAS1hi cells, which localized to subpleural regions and were not in spatial proximity with nonmesothelial epithelial populations) was filtered to contain the top 20% highly expressed genes for each cell type using the iTALK function rawParse"
+    },
+    {
+     "pmid": "42897617",
+     "quote": "A major challenge in translating omics observations into therapy is that transcriptional correlation does not establish functional causality."
+    },
+    {
+     "pmid": "40759629",
+     "quote": "Our receptor–ligand analysis advances existing approaches by incorporating spatial context, restricting interrogation to cell types that are physically co-located within the tissue. This spatial constraint significantly enhances the biological relevance and precision of predicted interactions,"
+    },
+    {
+     "pmid": "42897617",
+     "quote": "Omics studies are most informative when paired with perturbation-based validation instead of being treated primarily as descriptive endpoints."
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "epi-fib",
+   "title": "Epithelium and fibroblasts",
+   "intro": [
+    {
+     "text": "Signals run in both directions between the epithelium and fibroblasts. Injured or abnormal epithelial cells release growth factors and other mediators that make fibroblasts multiply, move and turn into collagen-producing myofibroblasts; fibroblasts send back signals that harm epithelial cells or push alveolar type 2 (AT2) cells, the stem cells of the air sacs, toward an airway-like basal fate. In patients' lungs, activated fibrotic fibroblasts are most concentrated beneath areas of abnormal, airway-like epithelium, and abnormal basaloid epithelial cells line the edges of fibroblast foci, so these cell types are physically close enough to signal to each other.",
+     "evidence": [
+      {
+       "pmid": "38558961",
+       "quote": "In response to injuries, studies found that AECs secrete a group of mediators to enhance pathogenic fibroblast functioning so that these activated AECs may contribute to ECM deposition."
+      },
+      {
+       "pmid": "38558961",
+       "quote": "In return, these resultant myofibroblasts provoke epithelial injuries and promote their apoptosis."
+      },
+      {
+       "pmid": "38980870",
+       "quote": "This AEC2-to-BC metaplastic differentiation is regulated by fibroblast signaling and promoted by the pleotropic growth factor TGF-β1, itself a key mediator of tissue remodeling in IPF (10)."
+      },
+      {
+       "pmid": "39901013",
+       "quote": "‘fibrotic’ fibroblasts expressing varying levels of CTHRC1, FAP and/or POSTN was most concentrated in subepithelial regions underlying areas of extensive epithelial metaplasia"
+      },
+      {
+       "pmid": "32832599",
+       "quote": "In IPF lungs, these cells consistently localize to the epithelial layer covering myofibroblast foci."
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "id": "avb6-tgfb",
+     "name": "TGF-β activation by αvβ6 integrin",
+     "species": "human",
+     "sender": "Abnormal epithelial cells, including aberrant basaloid cells (integrin αvβ6)",
+     "receiver": "Fibroblasts and myofibroblasts (respond to activated TGF-β)",
+     "ligand": "TGF-β",
+     "receptor": "αvβ6",
+     "lr_basis": "inferred_and_assayed",
+     "species_basis": "human_and_mouse",
+     "summary": "TGF-β is made in an inactive (latent) form and has to be activated before it can act. Integrin αvβ6 on abnormal epithelial cells can do this; in IPF lungs, aberrant basaloid cells express the αvβ6 subunit genes most highly, which on RNA evidence suggests they could activate TGF-β locally. Experiments support the link: primary human epithelial cells stuck to the latent TGF-β complex through αvβ6, and in slices of IPF lung grown outside the body, blocking αvβ6 together with αvβ1 (an integrin on fibroblasts) lowered collagen gene expression more than blocking either alone. In mice, a dual inhibitor also reduced lung collagen; that study was funded and largely run by the drug's developer, Pliant Therapeutics.",
+     "key_genes": [
+      "ITGB6"
+     ],
+     "uncertainty": "The epithelial adhesion experiments used bronchial rather than alveolar epithelial cells. The study authors note that αvβ6 on aberrant basaloid cells 'may' drive TGF-β activation in IPF; this has not been shown directly for that cell state. The supporting functional study was funded by Pliant Therapeutics, and many of its authors were company employees.",
+     "evidence": [
+      {
+       "pmid": "34666752",
+       "quote": "TGF-β is secreted in a latent (inactive) form, requiring extracellular enzymatic or mechanically induced activation to engage cell surface receptors [9, 11]."
+      },
+      {
+       "pmid": "34666752",
+       "quote": "αv integrins, key regulators of transforming growth factor-β activation and fibrogenesis in in vivo models of pulmonary fibrosis, are expressed on abnormal epithelial cells (αvβ6) and fibroblasts (αvβ1) in fibrotic lungs."
+      },
+      {
+       "pmid": "32832599",
+       "quote": "the highest normalized expression levels across all profiled cell types of established IPF-related molecules, such as matrix metallopeptidase 7 (MMP7) (13), combined with αVβ6 integrin subunits (14) and EPHB2 (15)."
+      },
+      {
+       "pmid": "32832599",
+       "quote": "Our results suggest that myofibroblast foci are lined by a layer of aberrant basaloid cells that exhibit EMT features, are capable of activating TGFB1 locally through their integrin repertoire"
+      },
+      {
+       "pmid": "34666752",
+       "quote": "PLN-74809 and 3G9 fully inhibited αvβ6 integrin-mediated adhesion to LAP by normal human bronchial epithelial cells"
+      },
+      {
+       "pmid": "34666752",
+       "quote": "Inhibition of integrins αvβ6 and αvβ1 was additive in reducing type I collagen gene expression in explanted lung tissue slices from patients with idiopathic pulmonary fibrosis."
+      },
+      {
+       "pmid": "34666752",
+       "quote": "Antifibrotic efficacy of dual αvβ6/αvβ1 integrin inhibitor PLN-74809 was confirmed in vivo, where dose-dependent inhibition of pulmonary Smad3 phosphorylation and collagen deposition was observed."
+      },
+      {
+       "pmid": "34666752",
+       "quote": "Oral dosing of PLN-74809 starting 7 days post-bleomycin challenge also resulted in a dose-dependent reduction in the density of interstitial collagen fibrils present in the mouse lungs"
+      },
+      {
+       "pmid": "34666752",
+       "quote": "SMT: Employee of Pliant Therapeutics and holds shares in the company."
+      },
+      {
+       "pmid": "34666752",
+       "quote": "While bronchial epithelial cells were utilized here due to availability, alveolar epithelial cells have specifically been shown to overexpress αvβ6 in IPF [14]."
+      },
+      {
+       "pmid": "34666752",
+       "quote": "High expression of αvβ6 on aberrant basaloid cells—a recently described population of cells that co-express basal cell, epithelial-to-mesenchymal, and senescence markers unique to IPF lung tissue [47]—may also drive TGF-β activation and fibroblast activity in the fibrotic lung."
+      },
+      {
+       "pmid": "34666752",
+       "quote": "The study design, and collection, analysis, and interpretation of data was funded by Pliant Therapeutics, Inc."
+      },
+      {
+       "pmid": "41409095",
+       "quote": "with markers including SOX9, NAPSA, ITGB6, and the basal cell transcription factor (TF) TP63. Furthermore, these cells are the primary source of integrin αvβ6"
+      }
+     ]
+    },
+    {
+     "id": "sfrp2-fzd5",
+     "name": "Fibroblast sFRP2 acting on AT2 cells through FZD5",
+     "species": "human",
+     "sender": "Fibroblasts responding to TGF-β1 (secreted sFRP2)",
+     "receiver": "Alveolar type 2 (AT2) cells",
+     "ligand": "sFRP2",
+     "receptor": "FZD5",
+     "lr_basis": "assayed",
+     "species_basis": "human",
+     "summary": "In human lung tissue and cultured human fibroblasts, TGF-β1 switches on the gene for sFRP2, a secreted protein found in fibroblasts close to AT2 cells. When sFRP2 was added to human AT2 cells grown with fibroblasts, in lung slices, or on their own, it pushed them toward an airway basal-cell fate (KRT5-positive); silencing sFRP2 in the fibroblasts reduced this switch. Knocking down the WNT receptor FZD5 on AT2 cells almost completely blocked the effect, and drugs that block calcineurin signalling inside the cell blocked it too. In the same work, TGF-β1 alone pushed AT2 cells to an intermediate KRT17-positive basaloid state, apparently by acting through the fibroblasts.",
+     "key_genes": [
+      "KRT5",
+      "SFTPC",
+      "KRT17"
+     ],
+     "uncertainty": "The authors could not show a direct link from the downstream NFAT signal to the full basal-cell programme, and the number of patient samples was small. Nuclear NFATC3 was shown in a kidney-derived cell line (HEK293) given FZD5, not in AT2 cells.",
+     "evidence": [
+      {
+       "pmid": "38980870",
+       "quote": "Notably, EGCG reduced fibroblast secreted frizzled-related protein 2 (sFRP2), an unrecognized TGF-β1 fibroblast target gene induced near type II alveolar epithelial cells (AEC2s) in situ."
+      },
+      {
+       "pmid": "38980870",
+       "quote": "We confirmed that sFRP2 is a TGF-β1 target gene, based on strong and specific upregulation of sFRP2 mRNA by TGF-β1 in primary human lung fibroblasts that was suppressed when a TGF-β1 inhibitor was added to the culture (Figure 4B)."
+      },
+      {
+       "pmid": "38980870",
+       "quote": "Using AEC2-fibroblast coculture organoids and precision-cut lung slices (PCLSs) from nondiseased donors, we found TGF-β1 signaling promotes a spread AEC2 KRT17+ basaloid state, whereupon sFRP2 then activates a mature cytokeratin 5+ (Krt5+) basal cell program."
+      },
+      {
+       "pmid": "38980870",
+       "quote": "Immunofluorescent staining of parallel AEC2 cell cultures showed that exposure to sFRP2 (60 ng/ml) caused loss of SFTPC and induction of KRT5+ in AEC2s"
+      },
+      {
+       "pmid": "38980870",
+       "quote": "The sfrp2 silencing markedly attenuated both loss of SFTPC and gain of KRT5 protein levels in AEC2s in coculture organoids, as compared with organoids formed with AHLM treated with control siRNA (Figure 5C and Supplemental Table 4)."
+      },
+      {
+       "pmid": "38980870",
+       "quote": "The fzd5 knockdown in AEC2s almost completely blocked the induction of krt5 mRNA expression by sFRP2, while fzd6 knockdown did not have a significant effect (Figure 6C)."
+      },
+      {
+       "pmid": "38980870",
+       "quote": "Similarly, tacrolimus, a direct inhibitor of calcineurin activity, completely blocked sFRP2-induced krt5 expression and restored axin2 levels to those of untreated controls (Figure 6E)."
+      },
+      {
+       "pmid": "38980870",
+       "quote": "suggesting that TGF-β1 promotes KRT17 expression indirectly through the mesenchyme because EGCG does not inhibit TGF-β1 signaling in epithelial cells (11)."
+      },
+      {
+       "pmid": "38980870",
+       "quote": "Another limitation is that while we are able to link sFRP2 signaling through FZD5 to calcineurin and nuclear NFAT in a pathway to BC differentiation, we have no evidence for a direct connection between nuclear NFAT and activation of the BC transcriptional state."
+      }
+     ]
+    },
+    {
+     "id": "nichenet-at2-support",
+     "name": "Predicted loss of supportive fibroblast signals to AT2 cells",
+     "species": "human",
+     "sender": "Fibroblasts",
+     "receiver": "Alveolar type 2 (AT2) cells",
+     "lr_basis": "inferred",
+     "species_basis": "human",
+     "summary": "Using a computational tool (NicheNet) on single-cell RNA data from lung biopsies of patients with interstitial lung disease, researchers predicted which fibroblast ligands act on AT2-cell receptors. In patients who had taken EGCG, a drug that blocks TGF-β1 signalling in fibroblasts, predicted signalling from AT2-supporting factors such as several FGFs, WNT5A, BMP5 and HGF was higher, while predicted profibrotic signals such as collagens, CTGF, IL-6, SERPINE1 and TGF-β1 were lower. This suggests that fibroblast TGF-β1 activity shifts fibroblasts from supporting AT2 cells toward signals linked to fibrosis, but these pairs are predictions from RNA expression, not tested one by one.",
+     "key_genes": [
+      "WNT5A",
+      "BMP5",
+      "HGF",
+      "CTGF",
+      "SERPINE1"
+     ],
+     "uncertainty": "Prediction from RNA expression only; the individual ligand–receptor pairs were not tested experimentally in this analysis. Biopsy samples were few (four EGCG-treated and four untreated in the epithelial analysis).",
+     "evidence": [
+      {
+       "pmid": "38980870",
+       "quote": "The NicheNet receptor-ligand signaling prediction algorithm was used to infer altered signaling from fibroblast ligands to AEC2 receptors due to EGCG. Notably, signaling from numerous AEC2-supporting niche factors, such as multiple FGFs, WNT5A, BMP5, and HGF, was increased in the EGCG-treated group (Figure 3D)."
+      },
+      {
+       "pmid": "38980870",
+       "quote": "Conversely, fibrosis-associated signaling pathways, such as collagens, CTGF, IL-6, SERPINE1/PAI1, COMP, APOE, and TGF-β1, were all predicted to be decreased in EGCG-treated samples (Figure 3E)."
+      },
+      {
+       "pmid": "38980870",
+       "quote": "These findings suggest that inhibition of fibroblast TGF-β1 signaling by EGCG reduces fibroblast-mediated changes in alveolar epithelial cells."
+      },
+      {
+       "pmid": "38980870",
+       "quote": "Dimensional reduction plot of nonciliated epithelial subtypes from donors (10,127 cells, n = 14), untreated biopsy (10,336 cells, n = 4), and EGCG biopsy samples (11,585 cells, n = 4)."
+      }
+     ]
+    },
+    {
+     "id": "italk-network",
+     "name": "Predicted epithelial–fibroblast ligand–receptor network",
+     "species": "human",
+     "sender": "Fibroblasts and myofibroblasts; epithelial cells (both directions)",
+     "receiver": "Epithelial cells; fibroblasts and myofibroblasts",
+     "lr_basis": "inferred",
+     "species_basis": "human",
+     "summary": "A lung atlas of pulmonary fibrosis used a computational tool (iTALK) to list possible ligand–receptor pairs between epithelial and mesenchymal cells from single-cell RNA data, and found hundreds. Signals predicted to go from fibroblasts to epithelium centred on matrix proteins acting through integrin receptors. Signals predicted to go from epithelium to fibroblasts formed a more complex network of growth factors, cytokines and chemokines acting through integrins, WNT co-receptors and other pathways. These are predictions from gene expression and were not tested experimentally in the atlas.",
+     "uncertainty": "Prediction from RNA expression only. The analysis excluded HAS1-high fibroblasts and, for the enrichment tests, groups with too few control cells.",
+     "evidence": [
+      {
+       "pmid": "32832598",
+       "quote": "To determine potential mediators of pathologic mesenchymal-epithelial communication, we performed an interactome-based analysis identifying putative ligand-receptor (LR) binding pairs in epithelial and mesenchymal cells"
+      },
+      {
+       "pmid": "32832598",
+       "quote": "This analysis implicated matrix-driven signaling through integrin receptors as the central mechanisms through which fibroblast lineages interact with epithelial cells in PF lungs."
+      },
+      {
+       "pmid": "32832598",
+       "quote": "In contrast, a more complex network involving multiple growth factors, cytokines, and chemokines signaling through integrins, Wingless (Wnt) co-receptors, and other pathways was observed for epithelial-driven signaling."
+      },
+      {
+       "pmid": "32832598",
+       "quote": "Hundreds of LR pairs were found between epithelial cells and mesenchymal cells (table S10)."
+      }
+     ]
+    },
+    {
+     "id": "epithelial-growth-factors",
+     "name": "Epithelial growth factors that drive fibroblasts (TGF-β, PDGF, CTGF, endothelin-1)",
+     "species": "human",
+     "sender": "Injured alveolar epithelial cells",
+     "receiver": "Fibroblasts",
+     "ligand": "TGFβ",
+     "lr_basis": "review_statement",
+     "species_basis": "not_stated",
+     "summary": "Reviews list many mediators that injured alveolar epithelial cells release and that act on fibroblasts, including the growth factors TGF-β, PDGF, CTGF, TNF-α, osteopontin, angiotensinogen and endothelin-1, and developmental signals such as WNT and Sonic hedgehog. These factors are described as making fibroblasts multiply, migrate and become myofibroblasts, and TGF-β1 and endothelin-1 as protecting fibroblasts from cell death. One review reports that, in a public RNA database, alveolar epithelial cells from IPF lungs express high levels of TGF-β2.",
+     "key_genes": [
+      "PDGF",
+      "CTGF"
+     ],
+     "uncertainty": "This card rests on reviews that summarise earlier studies without describing, here, which experiments or species showed each effect. The TGF-β2 observation comes from RNA data.",
+     "evidence": [
+      {
+       "pmid": "38558961",
+       "quote": "A range of pro-fibrotic mediators acting on fibroblasts derived from AECs have been strongly implicated in IPF, including multiple growth factors (e.g. TGFβ, PDGF, CTGF, TNF-α, osteopontin, angiotensinogen, and endothelin-1) and some developmental pathways (e.g. Wnt/β-catenin and Sonic hedgehog) 74."
+      },
+      {
+       "pmid": "38558961",
+       "quote": "For instance, injured AECs stimulate TGFβ secretion, increasing fibroblast proliferation, recruitment, and activation 75,76. Meanwhile, secreted TGFβ1 and endothelin-1 are required to prevent fibroblast apoptosis by regulating the protein kinase B (AKT) pathway 19,77."
+      },
+      {
+       "pmid": "38558961",
+       "quote": "Studies implicated that these mediators are key to IPF pathogenesis as they may induce EMT, control fibroblast migration and proliferation, augment myofibroblast differentiation, and enhance ECM production."
+      },
+      {
+       "pmid": "38558961",
+       "quote": "Using a publicly available online LGEA portal 111, we found that alveolar epithelial cells from IPF lung tissue express high levels of TGFβ2 and Snail2."
+      },
+      {
+       "pmid": "41409095",
+       "quote": "damaged and senescent epithelial cells secrete a variety of profibrotic factors, which activate adjacent fibroblasts via paracrine signaling"
+      }
+     ]
+    },
+    {
+     "id": "zeb1-tpa",
+     "name": "ZEB1–tPA signalling from AT2 cells to fibroblasts",
+     "species": "human",
+     "sender": "AT2 cells with activated RAS undergoing EMT (ZEB1-driven)",
+     "receiver": "Lung fibroblasts",
+     "ligand": "tPA",
+     "lr_basis": "assayed",
+     "species_basis": "not_stated",
+     "summary": "One research group reports that AT2 cells with activated RAS, which take on mesenchymal features, release factors that make lung fibroblasts migrate and respond more strongly to TGF-β. In culture, conditioned medium from these AT2 cells increased fibroblast migration, and silencing ZEB1 or tPA (tissue plasminogen activator) removed this effect. The same work found that the epithelial medium alone was not enough to turn fibroblasts into myofibroblasts; added TGF-β was needed.",
+     "uncertainty": "Described in a review by the group that did the work; the species of the cells is not stated in this text. Which receptor on fibroblasts receives tPA in this setting is not shown here.",
+     "evidence": [
+      {
+       "pmid": "38558961",
+       "quote": "Our findings illustrate that the ZEB1-tPA axis governs paracrine signaling between RAS-activated ATII cells and fibroblasts, promoting fibroblast migration and intensifying TGFβ-induced fibroblast activation."
+      },
+      {
+       "pmid": "38558961",
+       "quote": "Our research revealed that conditioned media (CM) generated by ATII cells undergoing RAS-induced EMT significantly promoted fibroblast migration."
+      },
+      {
+       "pmid": "38558961",
+       "quote": "The significance of the ZEB1-tPA axis in this phenomenon was subsequently confirmed, as the silencing of these factors eliminated the pro-migratory effects of CM from RAS-activated ATII cells on lung fibroblasts."
+      },
+      {
+       "pmid": "38558961",
+       "quote": "Through the regulation of tPA expression, ZEB1 may facilitate fibroblast recruitment, thereby increasing their presence at the wound site."
+      },
+      {
+       "pmid": "38558961",
+       "quote": "Our research indicates that the level of TGFβ receptor signaling induced by the epithelial-derived CM is insufficient to drive the differentiation of fibroblasts into myofibroblasts."
+      }
+     ]
+    },
+    {
+     "id": "sparc-egfr",
+     "name": "Fibroblast SPARC acting on AT2 cells",
+     "species": "human",
+     "sender": "TGF-β-activated lung fibroblasts and IPF fibroblasts (secreted SPARC)",
+     "receiver": "AT2 cells and the alveolar epithelial barrier",
+     "ligand": "SPARC",
+     "receptor": "EGFR",
+     "lr_basis": "assayed",
+     "species_basis": "not_stated",
+     "summary": "In the reverse direction, the same group reports that fibroblasts activated by TGF-β, or fibroblasts from IPF lungs, switch on RAS signalling and ZEB1 in AT2 cells through secreted factors, partly through the matrix protein SPARC. SPARC alone triggered activation of the EGF receptor (EGFR) in AT2 cells, and it also disrupted the junctions that hold the alveolar epithelium together. The authors propose that this closes a self-sustaining loop between the two cell types.",
+     "uncertainty": "SPARC is said to explain the effect only partly ('at least to some extent'). That SPARC signals through EGFR is a proposal ('may signal'), based on EGFR activation by SPARC alone. The species of the AT2 cells is not stated in this review.",
+     "evidence": [
+      {
+       "pmid": "38558961",
+       "quote": "We found that fibroblasts activated by TGFβ or fibroblasts in IPF have the capacity to trigger RAS activation and induce ZEB1 expression in ATII cells through paracrine signaling. This process is, at least partially, mediated by SPARC"
+      },
+      {
+       "pmid": "38558961",
+       "quote": "In terms of mechanism, SPARC alone is capable of triggering EGFR activation in ATII cells, indicating that SPARC may signal through EGFR in a manner similar to tenascin C 118 via their EGFL repeats 119."
+      },
+      {
+       "pmid": "38558961",
+       "quote": "In return, protein acidic and cysteine rich (SPARC) secreted from IPF fibroblasts could disturb the integrity of the alveolar epithelium by disrupting junctional contacts 83."
+      }
+     ]
+    },
+    {
+     "id": "fibroblast-death-signals",
+     "name": "Fibroblast angiotensin II and hydrogen peroxide harming epithelial cells",
+     "species": "human",
+     "sender": "IPF fibroblasts and myofibroblasts",
+     "receiver": "Alveolar epithelial cells",
+     "ligand": "ANG II",
+     "receptor": "AT1R",
+     "lr_basis": "assayed",
+     "species_basis": "human_and_mouse",
+     "summary": "Medium in which IPF fibroblasts had been grown caused more alveolar epithelial cell death than medium from healthy fibroblasts, and angiotensin II (ANG II) and hydrogen peroxide are named as two of the responsible mediators. In mice, blocking the angiotensin II type 1 receptor (AT1R) with a drug or antisense treatment reduced epithelial cell death and bleomycin-induced fibrosis, and mice lacking AT1R were protected. Added hydrogen peroxide made primary alveolar epithelial cells migrate less and die. Angiotensin II and TGF-β can be made by both epithelial cells and fibroblasts, so they act in both directions.",
+     "uncertainty": "The receptor evidence (AT1R) comes from mice; the review does not say which species the epithelial cells in the hydrogen peroxide experiments came from.",
+     "evidence": [
+      {
+       "pmid": "38558961",
+       "quote": "Additionally, compared to media conditioned by healthy fibroblasts, conditioned media (CM) from IPF fibroblasts was able to promote the apoptosis of AECs 71,87. More importantly, several mediators have been identified to exert this regulatory effect, including Angiotensin II (ANG II) and hydrogen peroxide (H2O2)."
+      },
+      {
+       "pmid": "38558961",
+       "quote": "In WT mice, both epithelial apoptosis and bleomycin-induced fibrosis can be attenuated by treating with ANG II type 1 receptor (AT1R) antagonist or antisense oligonucleotides 90,91. Similarly, mice with AT1R-deficiency were protected from pulmonary fibrosis 90."
+      },
+      {
+       "pmid": "38558961",
+       "quote": "exogenous H2O2 has proved to inhibit migration and induce the apoptosis of primary AECs 95,96."
+      },
+      {
+       "pmid": "38558961",
+       "quote": "Both ANG II and TGFβ serve as pivotal bidirectional mediators, playing a fundamental regulatory role in epithelial-mesenchymal crosstalk,"
+      }
+     ]
+    },
+    {
+     "id": "basal-subsets-opposite",
+     "name": "Basal-cell subsets with opposite effects on fibroblasts",
+     "species": "human",
+     "sender": "Airway basal-cell subsets (Cluster B basal cells; KRT5+/KRT17+ basaloid cells)",
+     "receiver": "Lung fibroblasts",
+     "lr_basis": "assayed",
+     "species_basis": "human_and_mouse",
+     "summary": "A review describes basal-cell subsets in IPF that push fibroblasts in opposite directions. Cluster B basal cells, more common in IPF lungs, turned normal lung fibroblasts into myofibroblasts in laboratory and mouse studies. By contrast, medium from KRT5+/KRT17+ basaloid cells lowered collagen expression in IPF fibroblasts and raised their release of the antifibrotic factor HGF; in mice with bleomycin-induced fibrosis, putting this medium into the airways reduced collagen and lung damage. The signals responsible are not named.",
+     "key_genes": [
+      "HGF"
+     ],
+     "uncertainty": "These findings are from a review summarising separate studies; the specific ligands and receptors are not identified, and the species of the cultured cells is not stated.",
+     "evidence": [
+      {
+       "pmid": "41409095",
+       "quote": "the number of Cluster B cells was significantly increased in IPF patients, and these cells were more abundant in the lower lobes of IPF lungs, which exhibit more severe pathological changes."
+      },
+      {
+       "pmid": "41409095",
+       "quote": "In vitro and murine model studies have demonstrated that Cluster B cells can convert normal lung fibroblasts into pathogenic myofibroblasts and promote fibroblast recruitment."
+      },
+      {
+       "pmid": "41409095",
+       "quote": "The conditioned medium from these basaloid cells suppressed collagen expression in IPF fibroblasts while increasing the secretion of the antifibrotic factor HGF and upregulating MMP‐1 expression."
+      },
+      {
+       "pmid": "41409095",
+       "quote": "In a murine model of BLM‐induced pulmonary fibrosis, the intratracheal instillation of KRT5+/KRT17+ basaloid cell‐conditioned medium significantly reduced collagen levels, α‐SMA expression, and lung structural damage, suggesting that these cells regulate abnormal fibroblast activation."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vascular",
+   "title": "Blood vessels and pericytes",
+   "intro": [
+    {
+     "text": "The source texts say much less about signalling involving blood vessels than about the epithelium. In patients' lungs, capillary endothelial cells are lost early as the air sacs start to remodel, and an unusual population of bronchial-type endothelial cells spreads into the scarred tissue. A few endothelial signalling programmes have been linked to fibroblast activation or to immune cells. Fibroblasts lying around vessels (perivascular mesenchymal cells) are named as one source of myofibroblasts, but none of these texts describes signals from pericytes, the support cells that wrap small vessels, so they are not covered here. Endothelial signals to immune cells are covered in the immune section.",
+     "evidence": [
+      {
+       "pmid": "39901013",
+       "quote": "we find that initial loss of alveolar homeostasis was marked by a loss of capillary endothelial cells and AT1 cells."
+      },
+      {
+       "pmid": "32832599",
+       "quote": "In IPF lungs, COL15A1+ CD31+ VE cells are observed abundantly in areas of bronchiolization and fibrosis (Fig. 3D)."
+      },
+      {
+       "pmid": "34666752",
+       "quote": "This ultimately leads to the activation and differentiation of perivascular and interstitial mesenchymal cells into myofibroblasts"
+      },
+      {
+       "pmid": "42897617",
+       "quote": "More recent single-cell and multi-omics studies have functionally implicated endothelial profibrotic pathways, including mechanosensitive PIEZO1-IL33 signaling linked to fibroblast activation [96] and RAP2A-MAP4K4-VCAM1 signaling associated with inflammatory endothelial activation and immune-vascular crosstalk [97]."
+      },
+      {
+       "pmid": "41409095",
+       "quote": "The immune niche, composed mainly of B and T cells, appears to be recruited by secretory signals from COL15A1+ pVEs."
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "id": "piezo1-endothelium",
+     "name": "Endothelial PIEZO1 signalling linked to fibroblast activation",
+     "species": "human",
+     "sender": "Endothelial cells (mechanosensitive PIEZO1 pathway)",
+     "receiver": "Fibroblasts",
+     "lr_basis": "review_statement",
+     "species_basis": "not_stated",
+     "summary": "A review reports that recent single-cell and multi-omics studies have functionally implicated a mechanosensitive endothelial pathway, PIEZO1–IL33 signalling, in fibroblast activation. PIEZO1 is a sensor of mechanical force. The review states that this pathway is profibrotic but does not describe the experiments, the receiving receptor or the species.",
+     "key_genes": [
+      "PIEZO1"
+     ],
+     "uncertainty": "Only a one-line mention in a review; the experiments, species and receptor on fibroblasts are not described in the available text.",
+     "evidence": [
+      {
+       "pmid": "42897617",
+       "quote": "More recent single-cell and multi-omics studies have functionally implicated endothelial profibrotic pathways, including mechanosensitive PIEZO1-IL33 signaling linked to fibroblast activation [96]"
+      }
+     ]
+    },
+    {
+     "id": "foxf1-endothelium",
+     "name": "Loss of endothelial FOXF1",
+     "species": "human",
+     "sender": "Lung endothelial cells (FOXF1–R-Ras pathway)",
+     "receiver": "Not specified in the source (surrounding lung tissue)",
+     "lr_basis": "assayed",
+     "species_basis": "not_stated",
+     "summary": "FOXF1, a gene-regulating protein, is reduced in endothelial cells in IPF, and a review links this to fibrosis through the FOXF1–R-Ras pathway. In experimental models, restoring FOXF1–R-Ras signalling in lung endothelial cells reduced collagen deposition, inflammation and fibrosis and improved lung function. This shows that endothelial cells influence scarring, but the signal they send and which cells receive it are not described in the text.",
+     "uncertainty": "The review does not name the experimental model or species, nor the ligand and receiving cell, so this is evidence for an endothelial influence on fibrosis rather than for a defined cell–cell signal.",
+     "evidence": [
+      {
+       "pmid": "42897617",
+       "quote": "At the molecular level, FOXF1 downregulation in IPF endothelial cells has been linked to fibrosis through the FOXF1-R-RAS axis, supporting endothelial contributions to tissue remodeling [95]."
+      },
+      {
+       "pmid": "42897617",
+       "quote": "Endothelial-directed strategies have also been proposed, as restoration of FOXF1-R-Ras signaling in lung endothelial cells reduced collagen deposition, inflammation, and fibrosis while improving lung function in experimental models [95]."
+      }
+     ]
+    },
+    {
+     "id": "ectopic-pve-niche",
+     "name": "Bronchial-type vessels in the fibrotic niche",
+     "species": "human",
+     "sender": "Ectopic COL15A1+ peribronchial endothelial cells",
+     "receiver": "Neighbouring cells of the fibrotic niche (aberrant basaloid cells, myofibroblast foci)",
+     "species_basis": "human",
+     "summary": "In patients' lungs, endothelial cells that normally line only the vessels around large airways (COL15A1-positive peribronchial endothelial cells) make up a much larger share of endothelial cells and appear in fibrotic, airway-like areas. One atlas describes the fibrotic niche as aberrant basaloid cells next to myofibroblast foci in a lesion supplied by these ectopic vessels. This is evidence of cells sitting together, shown by tissue staining and spatial RNA mapping; no specific signal between these vessels and the epithelium or fibroblasts has been shown in these texts.",
+     "key_genes": [
+      "COL15A1"
+     ],
+     "uncertainty": "Co-location only. The atlas authors state that it is not yet possible to tell whether these ectopic endothelial cells take part in causing disease.",
+     "evidence": [
+      {
+       "pmid": "32832599",
+       "quote": "While pVE cells are found in subjects from all disease states, they compose a substantially higher portion of the overall VE makeup within IPF samples compared to controls or COPD"
+      },
+      {
+       "pmid": "32832599",
+       "quote": "Our results provide a comprehensive portrait of the fibrotic niche in IPF, where aberrant basaloid cells interface with myofibroblast foci, forming a lesion vascularized by ectopic bronchial vessels"
+      },
+      {
+       "pmid": "32832599",
+       "quote": "While it is impossible at this stage to tell whether the ectopic presence of pVE cells is involved in the pathogenesis of clinical manifestations of IPF"
+      },
+      {
+       "pmid": "39901013",
+       "quote": "COL15A1+ ‘systemic venous’ endothelial cells were found relatively widely in PF samples, particularly those with the most advanced structural remodeling (Extended Data Fig. 6d)."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "41409095",
+  "38558961",
+  "40759629",
+  "32832598",
+  "42897617",
+  "38980870",
+  "39901013",
+  "32832599",
+  "34666752"
+ ]
+}

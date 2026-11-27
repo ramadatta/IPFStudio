@@ -1,0 +1,60 @@
+{
+  "pmid": "43062734",
+  "pmcid": "PMC13788061",
+  "doi": "10.1007/s00408-026-00965-0",
+  "title": "Effect of Nerandomilast in US Patients with Idiopathic Pulmonary Fibrosis: a Subgroup Analysis of the FIBRONEER-IPF Trial.",
+  "first_author": "Oldham JM",
+  "author_string": "Oldham JM, Maher TM, Olson AL, Gu H, Zoz DF, Raghu G, Martinez FJ.",
+  "journal": "Lung",
+  "year": 2026,
+  "is_open_access": true,
+  "license": "cc by",
+  "pub_types": [
+    "Clinical Trial, Phase III",
+    "research-article",
+    "Multicenter Study",
+    "Randomized Controlled Trial",
+    "Journal Article"
+  ],
+  "retracted": false,
+  "grants": [],
+  "source_access": "full_text_oa",
+  "metadata": {
+    "path": "data/raw/papers/43062734/epmc_core.json",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43062734+AND+SRC%3AMED&format=json&resultType=core",
+    "sha256": "e4fc1a1059800a670380bf700345deb19e4c11d065a5c88a02c6bd2ca09d9fca",
+    "fetched_at": "2026-11-27T12:21:00+00:00",
+    "status": 200,
+    "content_type": "application/json;charset=UTF-8",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "fulltext": {
+    "path": "data/raw/papers/43062734/fulltext.xml",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13788061/fullTextXML",
+    "sha256": "c5f1aea8bb4f9297c1e83ab69901a73bbd0b6a358a93dfb0a6dcd10270bb47aa",
+    "fetched_at": "2026-11-27T12:21:29+00:00",
+    "status": 200,
+    "content_type": "application/xml",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "ncbi_summary": {
+    "path": "data/raw/papers/43062734/ncbi_esummary.json",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?tool=ipfstudio&db=pubmed&id=43062734&retmode=json",
+    "sha256": "473ee4538e740e09bcececa29e81144053f68fa537526c7cec9436120b5a36e5",
+    "fetched_at": "2026-11-27T12:21:30+00:00",
+    "status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "ncbi_doi": "10.1007/s00408-026-00965-0",
+  "warnings": []
+}

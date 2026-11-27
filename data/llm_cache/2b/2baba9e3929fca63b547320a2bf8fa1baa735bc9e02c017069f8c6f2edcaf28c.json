@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T09:52:54"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"contradicted\",\n  \"quotes\": [\n    \"pirfenidone alone had no effect on COL1A1 expression when tested at their approximate clinical maximum observed drug concentration (Cmax) levels\"\n  ],\n  \"location\": \"results/3\",\n  \"species_in_source\": \"human\",\n  \"direction_in_source\": \"unchanged\",\n  \"is_own_data\": true,\n  \"reason\": \"The document reports that pirfenidone alone did not reduce COL1A1 expression in IPF patient precision-cut lung slices, directly contradicting the claim.\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 571,
+   "prompt_tokens": 7198,
+   "total_tokens": 7769,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 1729
+ }
+}

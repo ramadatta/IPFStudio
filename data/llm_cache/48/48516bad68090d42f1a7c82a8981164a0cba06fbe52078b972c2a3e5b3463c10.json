@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T01:43:05"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"supported\",\n  \"quotes\": [\n    \"Morphometric analysis of lung tissue sections following SHG imaging showed a dose‑dependent, significant reduction in interstitial fibrillar collagen deposition in bleomycin‑challenged mice receiving PLN‑74809 compared with vehicle.\",\n    \"Dual αvβ6/αvβ1 inhibitor, PLN-74809, was dosed orally (100, 250, and 500 mg/kg twice daily [BID]) from Day 7 to Day 21 following bleomycin challenge.\",\n    \"Morphometric analysis of interstitial fibrillar collagen deposition from SHG imaging, and C pSmad3/Smad3 ratio in lung tissue from bleomycin‑challenged mice treated with PLN‑74809 (100, 250, and 500 mg/kg) or vehicle was compared to sham‑challenged mice.\"\n  ],\n  \"location\": \"results/3\",\n  \"species_in_source\": \"mouse\",\n  \"direction_in_source\": \"down\",\n  \"is_own_data\": true,\n  \"reason\": \"The document reports that PLN-74809 treatment in bleomycin‑challenged mice caused a dose‑dependent reduction in interstitial fibrillar collagen deposition relative to vehicle, directly matching the claim.\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 620,
+   "prompt_tokens": 7258,
+   "total_tokens": 7878,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 1469
+ }
+}

@@ -6,7 +6,7 @@ claim is tied to a retrieved, hashed copy of its source and to a verbatim suppor
 quote. Every claim was checked by a verification pass that re-read the source
 without seeing how the claim was extracted.
 
-Milestone 1 includes no UI. The rules are in [CLAUDE.md](CLAUDE.md), and the places
+A minimal evidence browser lives in [web/](web/) (see *Site* below). The rules are in [CLAUDE.md](CLAUDE.md), and the places
 where practice refined them are in [DECISIONS.md](DECISIONS.md).
 
 ## Pipeline
@@ -23,7 +23,7 @@ eval      ──►  eval/reports/      precision, recall, citation error rate v
 |---|---|---|
 | Retrieve | [pipeline/retrieve.py](pipeline/retrieve.py) | Uses Europe PMC (OA full text), NCBI esummary cross-check, ClinicalTrials.gov v2 and plain URLs. Every response is cached once with a SHA-256. Later stages never touch the network. |
 | Extract | [pipeline/extract.py](pipeline/extract.py) | Runs one call per section chunk ([pipeline/chunk.py](pipeline/chunk.py)). The model proposes claims; code then empties any quote not verbatim in the section it was shown, and any number, figure label, accession, funding or COI text that isn't in the source. Bibliographic fields come from API metadata only. |
-| Verify | [pipeline/verify.py](pipeline/verify.py) | A model from a **different family** gets the claim card (statement, entities, relation, direction, species, evidence class) and source sections chosen from that card, nothing from the extraction. It must quote the source verbatim. Code then decides the status. A third-family model re-verifies a sample every run. |
+| Verify | [pipeline/verify.py](pipeline/verify.py) | A model from a **different family** gets the claim card (statement, entities, relation, direction, species, evidence class) and source sections chosen from that card, nothing from the extraction. It must quote the source verbatim: one contiguous span of at most 25 words. A failing quote is labelled by cause (over length, stitched with "...", not in source), and the verifier gets one correction retry. Matching is never relaxed. Code then decides the status. A third-family model re-verifies a sample every run. |
 | Registry | [pipeline/registry.py](pipeline/registry.py), [data/entities.jsonl](data/entities.jsonl) | Normalises entities to canonical ids. Aliases are provisional until a fetched source states the equivalence. |
 | Schema | [schema/models.py](schema/models.py) | Pydantic v2 models and JSON Schema export. A verified record must have a quote plus a pmid, a doi, or a url + sha256 + cache path. |
 
@@ -141,3 +141,16 @@ _Last updated: 2026-11-27_
 **Precision, recall and citation error rate are withheld** until 50 gold claims are human-reviewed (0/50). Unreviewed gold was derived from the same cached text the pipeline reads, so scoring against it would be circular; and a number over a handful of claims is noise.
 
 <!-- metrics:end -->
+
+## Site
+
+A static evidence browser (Vite + TypeScript, no backend) that reads the pipeline's export.
+
+```
+uv run python -m pipeline.store --export   # data/exports/evidence.json + meta.json
+cd web && npm install && npm run dev       # or: npm run build -> web/dist/
+```
+
+Every claim is shown, whatever its status, with its quote, source links, evidence class
+and species. Inferred signalling is styled differently from assayed evidence, and the
+"last updated" date comes from `meta.json`. `npm run build` fails if the export is missing.

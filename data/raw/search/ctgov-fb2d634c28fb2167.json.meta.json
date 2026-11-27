@@ -1,0 +1,12 @@
+{
+  "path": "data/raw/search/ctgov-fb2d634c28fb2167.json",
+  "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=idiopathic+pulmonary+fibrosis&query.intr=pamrevlumab&pageSize=100&format=json&fields=NCTId%2CBriefTitle%2COverallStatus%2CWhyStopped%2CPhase%2CStudyType%2CEnrollmentCount%2CStartDate%2CPrimaryCompletionDate%2CLeadSponsorName%2CHasResults%2CCondition%2CInterventionName%2CLastUpdatePostDate",
+  "sha256": "d66110bd1651cd7671fb667134421914f8eb6ed1380dd08576893e6eb8b86a27",
+  "fetched_at": "2026-11-27T12:30:47+00:00",
+  "status": 200,
+  "content_type": "application/json",
+  "capture_method": "api",
+  "captured_on": null,
+  "label": null,
+  "note": null
+}

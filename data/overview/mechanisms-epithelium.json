@@ -1,0 +1,919 @@
+{
+  "topic": "mechanisms-epithelium",
+  "title": "Mechanisms",
+  "require_species_basis": true,
+  "intro": [
+    {
+      "text": "Idiopathic pulmonary fibrosis is a progressive scarring disease of the lung whose cause is unknown. It mostly affects older people: pulmonary fibrosis is most often diagnosed between the ages of 50 and 70, IPF is more common in men than in women, and former or current smokers make up up to 85% of patients, which makes tobacco the main environmental risk factor. Inherited susceptibility is also central, ranging from common gene variants to rare familial forms linked to mutations in telomerase or surfactant protein genes.",
+      "evidence": [
+        {
+          "pmid": "37410458",
+          "quote": "Idiopathic pulmonary fibrosis (IPF) is an inexorably progressive interstitial lung disease (ILD) of unknown origin with a poor prognosis"
+        },
+        {
+          "pmid": "39314887",
+          "quote": "Age is a significant risk factor, with PF most commonly diagnosed in individuals aged 50−70 years."
+        },
+        {
+          "pmid": "39314887",
+          "quote": "sex plays a role as IPF, the most common type, is more prevalent in men than in women."
+        },
+        {
+          "pmid": "33208483",
+          "quote": "The disease usually affects elderly patients, and former or current smokers represent up to 85% of patients [2], making tobacco the main environmental risk factor associated with IPF."
+        },
+        {
+          "pmid": "33208483",
+          "quote": "Genetic susceptibility is central to IPF pathophysiology, ranging from common polymorphisms to rare familial forms related to telomerase complex or surfactant protein gene mutations [3, 4]."
+        }
+      ]
+    },
+    {
+      "text": "The sources describe IPF as an epithelium-driven disease. In an ageing, predisposed lung, repeated small injuries (for example from smoking, reflux of stomach contents or chronic viral infection) damage the type 2 alveolar (AT2) cells that line the air sacs and normally repair them. Instead of rebuilding the alveolar lining, the damaged and prematurely aged epithelium gets stuck in incomplete repair states and secretes cytokines and growth factors that recruit inflammatory and immune cells and lead to the accumulation of profibrotic fibroblasts. Profibrotic macrophages add to this vicious circle, so the lung tissue is progressively and irreversibly destroyed; median survival is 3–5 years. One review proposes that a small change in starting conditions may be enough to tip a chronically injured lung toward fibrosis rather than repair.",
+      "evidence": [
+        {
+          "pmid": "33208483",
+          "quote": "Although the precise cause of IPF is unknown, the disease is now considered to be epithelium-driven. In a predisposed aged lung, repeated injury (i.e. smoking, gastro-oesophageal reflux or chronic viral infection) leads to injury of type 2 pneumocytes"
+        },
+        {
+          "pmid": "33208483",
+          "quote": "Activated epithelial cells secrete cytokines and growth factors which promote the recruitment of inflammatory and immune cells, and the accumulation of fibroblasts with a profibrotic phenotype [7]."
+        },
+        {
+          "pmid": "33208483",
+          "quote": "Accumulation of macrophages with a profibrotic phenotype contribute to the vicious circle, leading to progressive irreversible lung tissue destruction and subsequent impairment of lung function, and ultimately leading to death, with a median survival of 3–5 years [8]."
+        },
+        {
+          "pmid": "42613076",
+          "quote": "Thus, IPF can be viewed as a disease in which ageing and senescence of AT2 cells leads to a breakdown of normal regenerative transitions, causing persistent transitional cells and progressive scarring instead of successful alveolar repair."
+        },
+        {
+          "pmid": "33208483",
+          "quote": "meaning that a small change in baseline conditions could be sufficient to trigger fibrosis rather than repair in a chronically injured lung."
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "injury-repair",
+      "title": "Epithelial injury and failed repair",
+      "intro": [
+        {
+          "text": "The leading model holds that IPF starts in the alveolar epithelium rather than in the fibroblasts. Repeated injury to the alveolar lining, mainly to AT2 cells, is followed by abnormal repair: AT2 cells multiply, airway-like epithelium spreads into the alveoli (bronchiolisation), and the injured epithelium signals to fibroblasts, which turn into matrix-producing myofibroblasts. Inflammation and immunity, and the stiffening of the scarred lung, are covered in other sections of this page.",
+          "evidence": [
+            {
+              "pmid": "39314887",
+              "quote": "Current knowledge indicates that PF arises from progressive dysfunction due to abnormal repair mechanisms triggered by repetitive injury to alveolar epithelial cells."
+            },
+            {
+              "pmid": "33208483",
+              "quote": "Current evidence indicates that the disease is triggered by alveolar epithelium activation following chronic lung injury, resulting in alveolar epithelial type 2 cell hyperplasia and bronchiolisation of alveoli. Signals are then delivered to fibroblasts that undergo differentiation into myofibroblasts."
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "id": "repeated-injury",
+          "name": "Repeated micro-injury to the alveolar lining",
+          "species": "human",
+          "species_basis": "not_stated",
+          "summary": "The reviews describe IPF as starting with repeated small injuries to the alveolar epithelium, mainly to AT2 cells. Suggested sources of injury include smoking, gastro-oesophageal reflux with microaspiration of stomach contents, chronic viral infection, and dust or other harmful substances. Injury disrupts the basement membrane under the epithelium, and the alveolar–capillary barrier fails to re-cover with epithelium and endothelium; alveoli collapse and fibroblasts multiply and become myofibroblasts. The reviews present this as a model of disease, not as the result of a single study.",
+          "evidence": [
+            {
+              "pmid": "39314887",
+              "quote": "These microinjuries primarily affect AT2 cells and provoke immune or inflammatory responses in lung immune cells, exacerbating damage to both epithelial and ECs."
+            },
+            {
+              "pmid": "33208483",
+              "quote": "In a predisposed aged lung, repeated injury (i.e. smoking, gastro-oesophageal reflux or chronic viral infection) leads to injury of type 2 pneumocytes"
+            },
+            {
+              "pmid": "39314887",
+              "quote": "Chronic inflammation due to microaspiration is thought to damage the lung epithelium and promote fibrosis."
+            },
+            {
+              "pmid": "39314887",
+              "quote": "This injury disrupts the basement membrane, leading to the abnormal proliferation of AT2 and ECs. This results in the failure of re‐epithelialization and re‐endothelialization of the alveolar–capillary barrier, collapse of the alveoli, formation of fibrous clots, proliferation of fibroblasts, and transformation of fibroblasts into myofibroblasts."
+            }
+          ]
+        },
+        {
+          "id": "at2-stress",
+          "name": "AT2 cell stress: ER stress, unfolded protein response and apoptosis",
+          "species": "human",
+          "species_basis": "human_and_mouse",
+          "summary": "Injured AT2 cells switch on endoplasmic reticulum (ER) stress and the unfolded protein response, the cell's programme for coping with misfolded proteins, and some die early by apoptosis; surviving AT2 cells then become enlarged and multiply as a repair response. In lungs of people with IPF, proteins of the unfolded protein response (p-eIF2α, p-IREα and ATF6) are raised. In distal airways of fibrotic lungs, the stress factors ATF4 and ATF6 sit in the same cells as the mucin MUC5B. In mice engineered to overproduce Muc5b in alveolar epithelium, bleomycin injury caused worse fibrosis and death, and blocking the stress response reduced it. Excessive death of epithelial cells is thought to worsen injury and inflammation.",
+          "changes_in_ipf": "Unfolded protein response proteins raised in IPF lung tissue; ATF4 and ATF6 found together with MUC5B in fibrotic distal airways.",
+          "key_genes": [
+            "ATF4",
+            "ATF6",
+            "MUC5B"
+          ],
+          "uncertainty": "The link from MUC5B to ER stress that drives fibrosis was shown in a genetically engineered mouse with bleomycin injury, not in patients.",
+          "evidence": [
+            {
+              "pmid": "33208483",
+              "quote": "leads to injury of type 2 pneumocytes with activation of endoplasmic reticulum stress and unfolded protein cellular response, and early apoptosis, followed by reactive AE2C hyperplasia and hypertrophy as a repair response [6]."
+            },
+            {
+              "pmid": "39937013",
+              "quote": "In the lungs of IPF patients, UPR pathway proteins are elevated, including p-eIF2α, p-IREα, and ATF6."
+            },
+            {
+              "pmid": "39937013",
+              "quote": "In distal airways in the fibrotic lung, ATF4 and ATF6 co-localized with the mucin MUC5B [124]."
+            },
+            {
+              "pmid": "39937013",
+              "quote": "Using a humanized mouse that overexpressed Muc5b under the control of the human SFTPC promoter showed exaggerated fibrosis and mortality in response to bleomycin in single and repeated doses."
+            },
+            {
+              "pmid": "39937013",
+              "quote": "Supporting the above, inhibition of the ER stress pathway in the same SFTPC-Muc5b bleomycin model decreased the fibrotic injury."
+            },
+            {
+              "pmid": "39314887",
+              "quote": "Conversely, excessive apoptosis of epithelial cells can exacerbate tissue injury and inflammation, further promoting fibrosis."
+            }
+          ]
+        },
+        {
+          "id": "transitional-arrest",
+          "name": "Transitional cells that stall on the way to AT1",
+          "species": "human",
+          "species_basis": "human_and_mouse",
+          "summary": "After injury, AT2 cells multiply and turn into the flat AT1 cells that carry out gas exchange, passing through short-lived intermediate states. In mice these intermediates (called PATS, ADI or DATP) have high keratin 8 and are regulated by TGF-β, IL-1β and p53 signalling; in normal repair they resolve into AT1 cells. In mice, if the inflammatory signal IL-1β persists, these progenitors fail to mature and pile up. Cells with a similar profile (high KRT8, CLDN4 and p21) are seen in human IPF lungs, and a human atlas found transitional AT2 cells with some AT1 features in both control and fibrotic lungs. In human IPF these states are thought to become prolonged or arrested rather than resolving.",
+          "changes_in_ipf": "Transitional epithelial cells persist around fibrotic lesions instead of resolving into AT1 cells.",
+          "key_genes": [
+            "KRT8",
+            "CLDN4",
+            "AGER"
+          ],
+          "uncertainty": "The mouse transitional states and the human ones are linked by similar gene-expression profiles. One human atlas notes it is not yet clear whether its transitional AT2 cells are a step on the way to AT1, a stable niche, or a state any AT2 cell can adopt. A comparative spatial study found that mouse fibrosis largely keeps a normal AT2-to-AT1 repair route, so mice do not fully reproduce the stalled human state.",
+          "evidence": [
+            {
+              "pmid": "42613076",
+              "quote": "After injury, AT2 cells proliferate and transdifferentiate into AT1 cells through transient intermediate states that are essential for alveolar repair [5, 6]. In healthy lungs, these transitional states resolve once regeneration is complete [7], but if this process is interrupted, they may accumulate pathologically [8, 9]."
+            },
+            {
+              "pmid": "42613076",
+              "quote": "first identified this cytokeratin 8 (KRT8)+ “pre-AT1” state termed pre-alveolar type-1 transitional cells (PATS)."
+            },
+            {
+              "pmid": "42613076",
+              "quote": "In mice, AT2 cells pass through transient KRT8+ intermediate states (e.g. connective tissue growth factor (Ctgf)+ pre-alveolar type I transitional state (PATS), alveolar differentiation intermediate (ADI), damage-associated transitional progenitor (DATP)), regulated by transforming growth factor (TGF)-β, interleukin (IL)-1β and p53 signalling, which normally resolve into AT1 cells."
+            },
+            {
+              "pmid": "42613076",
+              "quote": "However, if pro-inflammatory signals like IL-1β persist chronically, AT1 maturation is blocked and DATPs accumulate abnormally, impairing alveolar regeneration [23]."
+            },
+            {
+              "pmid": "42613076",
+              "quote": "Similar cell populations with comparable transcriptional profiles (e.g. high KRT8, CLDN4 and p21 expression) have been observed in human IPF lungs using single-cell RNA sequencing."
+            },
+            {
+              "pmid": "32832598",
+              "quote": "In both control and PF lungs, we identified a transitional AT2 cell state characterized by simultaneous expression of lower levels of canonical AT2 programs compared to AT2 cells in addition to a subset of AT1 markers, including CAV1 and AGER."
+            },
+            {
+              "pmid": "42897617",
+              "quote": "However, unlike the resolving intermediate states in mice, these populations in human IPF are thought to become pathologically prolonged or arrested, consistent with chronic failed regeneration [31]."
+            },
+            {
+              "pmid": "42897617",
+              "quote": "In contrast, human IPF is characterized by aberrant epithelial trajectories that divert into persistent KRT5-/KRT17 + basaloid cells rather than productive regeneration [28, 103]. These cross-species comparisons indicate that murine fibrosis does not fully recapitulate the stalled, non-regenerative spatial programs that define human IPF."
+            },
+            {
+              "pmid": "32832598",
+              "quote": "Further studies will be required to determine whether this reflects an intermediate state along the AT2 → AT1 differentiation axis, a stable and discrete epithelial niche, or a facultative state adopted by any AT2 cell in the proper context."
+            }
+          ]
+        },
+        {
+          "id": "aberrant-basaloid",
+          "name": "Aberrant basaloid cells over the fibroblastic foci",
+          "species": "human",
+          "species_basis": "human",
+          "summary": "Two human IPF single-cell atlases found an epithelial cell type not present in control lungs. One atlas calls them aberrant basaloid cells; the other calls them KRT5−/KRT17+ cells. They carry some airway basal cell markers (TP63, KRT17) but lack the classic basal marker KRT5, and they also express mesenchymal and matrix genes such as COL1A1, senescence and developmental markers, and the IPF marker MMP7. In tissue they form the epithelial layer covering the myofibroblast foci, the active scarring lesions. A review notes they are also found in biopsies from early-stage IPF, which suggests they are not only a late, end-stage feature.",
+          "changes_in_ipf": "Present in nearly every IPF lung in one atlas, absent from control lungs; line the myofibroblast foci.",
+          "key_genes": [
+            "TP63",
+            "KRT17",
+            "KRT5",
+            "COL1A1",
+            "MMP7"
+          ],
+          "uncertainty": "Where these cells come from is disputed. One atlas suggests they seem distinct from resident alveolar epithelial cells and may come from a rare progenitor niche; the other atlas's trajectory analysis suggests they may derive from transitional AT2 cells, while noting that the method cannot assign individual cells to a path. A later review treats them as arrested AT2-derived cells. One spatial study suggests that the human KRT5−/KRT17+ cells and the mouse Krt8+ intermediate cells do not overlap.",
+          "evidence": [
+            {
+              "pmid": "32832599",
+              "quote": "In addition to epithelial markers, these cells express the basal cell markers TP63, KRT17, LAMB3, and LAMC2 but do not express other established basal markers such as KRT5 and KRT15 (9)."
+            },
+            {
+              "pmid": "32832599",
+              "quote": "No aberrant basaloid cells could be detected in control lungs (Fig. 2, A and B)."
+            },
+            {
+              "pmid": "32832599",
+              "quote": "Among epithelial cells enriched in IPF, we identify a previously unidentified population of aberrant basaloid cells that coexpress basal epithelial, mesenchymal, senescence, and developmental markers"
+            },
+            {
+              "pmid": "32832599",
+              "quote": "First, these cells never appear in control lungs and are detectable in some COPD lungs but are observed in nearly every IPF lung we tested, suggesting that they are a feature of the disease."
+            },
+            {
+              "pmid": "32832599",
+              "quote": "While it is impossible to fully ascertain the origin of this population, it seems that it is distinct from resident alveolar epithelial cell populations and perhaps derived from a rare progenitor niche"
+            },
+            {
+              "pmid": "32832598",
+              "quote": "The pseudo-time analysis suggested that the KRT5−/KRT17+ cells may be derived from transitional AT2 cells, which themselves can arise from either AT2 or SCGB3A2+ cells (Fig. 5, A and B)."
+            },
+            {
+              "pmid": "39937013",
+              "quote": "Interestingly, this group suggests that KRT5−/KRT17+ cells in humans and Krt8+ ADI cells in mice do not overlap."
+            },
+            {
+              "pmid": "32832599",
+              "quote": "In IPF lungs, these cells consistently localize to the epithelial layer covering myofibroblast foci."
+            },
+            {
+              "pmid": "32832598",
+              "quote": "Using RNA-ISH, we found that KRT5−/KRT17+ cells intimately overlay foci of high collagen expression in the distal PF lung and coexpressed COL1A1"
+            },
+            {
+              "pmid": "32832599",
+              "quote": "Last, these cells are the highest expressers of genes implicated in the pathogenesis of IPF such as AVB6 (14), MMP7 (13), GDF15 (12), and EPHB2 (15)."
+            },
+            {
+              "pmid": "42613076",
+              "quote": "Importantly, aberrant basaloid cells have also been detected in biopsy samples from patients with early-stage IPF, where AT1 and AT2 cells are already depleted [48]."
+            }
+          ]
+        },
+        {
+          "id": "bronchiolisation",
+          "name": "Bronchiolisation: airway-type cells in the alveolar region",
+          "species": "human",
+          "species_basis": "human",
+          "summary": "Bronchiolisation of the alveolar epithelium is one of the tissue hallmarks of IPF. In a human single-cell atlas, the distal IPF lung had fewer AT1 and AT2 cells and more cells normally restricted to the airways, such as basal cells. Reviews describe club cells that lose their typical shape, take on alveolar features and migrate into the alveolar regions, and basal cells that multiply and form honeycomb cysts in advanced disease. Secretory-primed basal cells are plentiful in areas of honeycomb cysts that express MUC5B, linking basal cell changes to mucus overproduction.",
+          "changes_in_ipf": "Fewer alveolar epithelial cells and more airway-type cells (basal, ciliated, goblet) in the distal IPF lung.",
+          "key_genes": [
+            "MUC5B"
+          ],
+          "uncertainty": "A review describes two routes to airway-like epithelium in IPF: alveolar cells moving through intermediate states toward a basal-like fate, linked to severe alveolar injury and an abnormal fibroblast environment, and airway basal cells, linked to bronchiolisation and honeycombing.",
+          "evidence": [
+            {
+              "pmid": "33208483",
+              "quote": "IPF histological hallmarks include alveolar remodelling with alveolar epithelial type 2 cell (AE2C) hyperplasia, bronchiolisation of the alveolar epithelium and formation of fibroblast foci (figure 1a)."
+            },
+            {
+              "pmid": "32832599",
+              "quote": "AT1 and AT2 that constitute a substantial fraction of epithelial cells in the distal normal lung seem to be replaced with cells usually restricted to the proximal lung and to the airways."
+            },
+            {
+              "pmid": "32832599",
+              "quote": "The epithelial cell repertoire of IPF lungs is characterized by an increased proportion of airway epithelial cells (IPF versus control Wilcoxon false discovery rate (FDR) adjusted P < 0.05 for basal, ciliated, and goblet cells"
+            },
+            {
+              "pmid": "39314887",
+              "quote": "In IPF, club cells undergo phenoconversion, losing their typical morphology and acquiring the properties of alveolar epithelial cells"
+            },
+            {
+              "pmid": "39314887",
+              "quote": "This shift toward a secretory‐primed state is linked to mucociliary dysfunction and mucus overproduction in IPF."
+            },
+            {
+              "pmid": "42613076",
+              "quote": "One is an AT2-to-ABI-to-aberrant basaloid/basal-like trajectory associated with severe alveolar injury and an abnormal fibrogenic mesenchymal niche. The other is an airway basal cell trajectory associated with bronchiolisation and honeycomb remodelling [24, 49]."
+            },
+            {
+              "pmid": "39314887",
+              "quote": "This phenomenon is associated with the initiation and progression of IPF, as phenoconverted club cells exhibit pleomorphism, migrate to alveolar regions, and contribute to alveolar bronchiolization and fibroblastic foci development."
+            },
+            {
+              "pmid": "39314887",
+              "quote": "In IPF, basal cells undergo notable changes, including hyperplasia and honeycomb cyst formation, which are characteristic of advanced IPF."
+            },
+            {
+              "pmid": "39314887",
+              "quote": "SPBs are abundant in regions expressing MUC5B within honeycomb cysts, connecting basal cell plasticity to the pathogenesis of fibrosis."
+            }
+          ]
+        },
+        {
+          "id": "epithelial-signals",
+          "name": "Signals from damaged epithelium to fibroblasts",
+          "species": "human",
+          "species_basis": "human_and_mouse",
+          "summary": "Damaged epithelium loses its normal control over fibroblast growth and matrix deposition. Persistent transitional and aberrant basaloid cells release profibrotic factors, including MMP7, TGF-β and WNT ligands, and interact with SPP1+ macrophages and myofibroblasts; spatial studies of human IPF place these cells next to CTHRC1+ myofibroblasts. Aberrant basaloid cells can activate TGF-β locally through their integrins, and they make the receptor GPR87, which responds to lysophosphatidic acid, a known driver of fibroblast activation. In mice, removing these intermediate epithelial cells reduced lung fibrosis, suggesting they actively drive scarring.",
+          "key_genes": [
+            "MMP7",
+            "CTHRC1",
+            "SPP1",
+            "GPR87"
+          ],
+          "uncertainty": "The experiment showing that removing these intermediate cells reduces fibrosis was done in mice; the human evidence is where the cells sit and which genes they express.",
+          "evidence": [
+            {
+              "pmid": "39314887",
+              "quote": "Moreover, damaged lung epithelium loses its ability to regulate fibroblast proliferation and matrix deposition, leading to excessive ECM accumulation and PF development."
+            },
+            {
+              "pmid": "42613076",
+              "quote": "They secrete profibrotic mediators including MMP7, TGF-β, and Wnt ligands, and engage in crosstalk with secreted phosphoprotein (SPP)1+ macrophages [60] and myofibroblasts [54] (figure 2)."
+            },
+            {
+              "pmid": "42613076",
+              "quote": "showing that aberrant basaloid cells colocalise with CTHRC1+ myofibroblasts in a fibrotic niche around airways that lies adjacent to an airway macrophage niche enriched for SPP1+ macrophages"
+            },
+            {
+              "pmid": "32832599",
+              "quote": "Our results suggest that myofibroblast foci are lined by a layer of aberrant basaloid cells that exhibit EMT features, are capable of activating TGFB1 locally through their integrin repertoire, and are partially senescent but still maintain progenitor features."
+            },
+            {
+              "pmid": "42613076",
+              "quote": "Importantly, they also upregulate GPR87, an orphan G protein-coupled receptor that functions as an alternative receptor for lysophosphatidic acid (LPA) [48]."
+            },
+            {
+              "pmid": "42613076",
+              "quote": "transcriptomic signature-guided depletion of intermediate alveolar epithelial cells attenuated pulmonary fibrosis in mice, indicating that these transitional cells are not merely markers of failed repair, but active contributors to fibrogenesis [63]."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ageing",
+      "title": "Ageing, telomeres and senescence",
+      "intro": [
+        {
+          "text": "IPF mainly affects older people and is widely considered an ageing-related disease. One review argues that all the recognised hallmarks of ageing appear early or in altered form in IPF. In the sources, the central idea is that age-related damage (shortened telomeres, failing mitochondria, cellular senescence) weakens the ability of AT2 cells to regenerate, so repair stalls and scarring takes its place.",
+          "evidence": [
+            {
+              "pmid": "42613076",
+              "quote": "IPF is a chronic, progressive fibrosing interstitial pneumonia that predominantly affects older adults and is widely considered an ageing-related disease [10]."
+            },
+            {
+              "pmid": "39937013",
+              "quote": "As a condition predominantly affecting older people, IPF displays all the original and newly added hallmarks of aging in a manner that is either premature or altered [3]."
+            },
+            {
+              "pmid": "42613076",
+              "quote": "Recurrent epithelial injury, together with age-associated defects such as telomere attrition, mitochondrial dysfunction, and cellular senescence, impairs AT2 regenerative capacity and favours persistence of dysfunctional transitional cells [11–18]."
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "id": "telomeres",
+          "name": "Telomere shortening",
+          "species": "human",
+          "species_basis": "human",
+          "summary": "Telomere shortening is one of the first signs of premature ageing described in IPF. Short telomeres (at or below the 10th percentile for age) are common in people with IPF, whether or not they carry a variant in a telomere-related gene. Unaffected first-degree relatives of people with familial IPF also have shorter than expected telomeres. A review reports that experimentally induced telomere dysfunction in AT2 cells causes alveolar stem cell failure and fibrosis; the system used is not stated in the text.",
+          "changes_in_ipf": "Short telomeres common in patients, with and without telomere-gene variants.",
+          "uncertainty": "It is unclear whether the short telomeres seen later in life are inherited or the result of faster shortening over time.",
+          "evidence": [
+            {
+              "pmid": "39937013",
+              "quote": "One of the first premature aging hallmarks described in IPF was telomere attrition, a risk factor for genomic instability and IPF [191,192,193,194,195]."
+            },
+            {
+              "pmid": "37410458",
+              "quote": "In IPF patients, short telomeres – defined as telomere length at or below the 10th percentile for age – are a common finding regardless of the carriage of variants in TRG [8,9]."
+            },
+            {
+              "pmid": "37410458",
+              "quote": "Salisbury et al. found that unaffected first-degree relatives of patients with familial IPF have shorter than expected telomeres, regardless of personal or familial status of the telomerase mutation carrier."
+            },
+            {
+              "pmid": "42613076",
+              "quote": "Consistently, experimental telomere dysfunction in AT2 cells causes alveolar stem cell failure and initiates lung remodelling with fibrosis [66]."
+            },
+            {
+              "pmid": "37410458",
+              "quote": "However, it is unclear whether short telomeres observed later in life are inherited or a result of accelerated attrition."
+            }
+          ]
+        },
+        {
+          "id": "at2-senescence",
+          "name": "Senescence of AT2 cells",
+          "species": "human",
+          "species_basis": "human_and_mouse",
+          "summary": "Senescence is a stress state in which a cell stably stops dividing, keeps signalling DNA damage and acquires a secretory profile (the SASP). In IPF, AT2 cells show signs of accelerated ageing, with loss of progenitor function and more senescence markers; epithelial cells covering the fibroblastic foci stain strongly for senescence-associated β-galactosidase and p21. In human atlases, aberrant basaloid cells express several senescence genes (CDKN1A, CDKN2A, MDM2, GDF15). In mice, forcing p53-driven senescence in adult AT2 cells caused spontaneous, progressive fibrosis, which was prevented when p53 activation was blocked or senescent cells were removed.",
+          "changes_in_ipf": "Senescence markers raised in IPF AT2 cells and in epithelium over the fibroblastic foci.",
+          "key_genes": [
+            "CDKN1A",
+            "CDKN2A",
+            "MDM2",
+            "GDF15"
+          ],
+          "uncertainty": "Whether AT2 senescence directly causes transitional cells to stall, or the two happen in parallel, is unresolved. Senolytic and senescence-modulating drugs tested so far (dasatinib plus quercetin, mTOR inhibitors) have not shown clinical benefit in patients with IPF.",
+          "evidence": [
+            {
+              "pmid": "42613076",
+              "quote": "In IPF, there is evidence of accelerated ageing in AT2 cells, including loss of progenitor function and increased senescence marker expression [20, 61, 65–67]."
+            },
+            {
+              "pmid": "42613076",
+              "quote": "Cellular senescence is not simply an irreversible growth arrest, but a complex stress-response state characterised by persistent DNA-damage signalling, stable cell-cycle withdrawal, altered mitochondrial homeostasis, broad chromatin remodelling and transcriptional reprogramming, and acquisition of SASP [11, 18, 19]."
+            },
+            {
+              "pmid": "42613076",
+              "quote": "Whether and how this senescent state directly promotes persistence of transitional epithelial states remains unresolved."
+            },
+            {
+              "pmid": "42613076",
+              "quote": "However, randomised controlled trials of senolytic therapies such as dasatinib plus quercetin and senescence-modulating approaches such as mammalian target of rapamycin inhibitors have failed to demonstrate clinical benefit in patients with IPF [104–106]."
+            },
+            {
+              "pmid": "42613076",
+              "quote": "Senescent epithelial cells covering FF exhibit strong SA-β-gal and p21 positivity."
+            },
+            {
+              "pmid": "32832599",
+              "quote": "Fourth, they express multiple markers of senescence (CDKN1A, CDKN2A, MDM2, and GDF15) (11, 12)."
+            },
+            {
+              "pmid": "42613076",
+              "quote": "induced p53-dependent senescence specifically in adult mouse AT2 cells (via Sin3a deletion) and observed spontaneous, progressive lung fibrosis resembling human IPF."
+            },
+            {
+              "pmid": "42613076",
+              "quote": "Importantly, fibrosis in this model was abrogated when p53 activation was blocked or senescent cells were removed, confirming that it was senescence (and its secretory consequences), rather than mere AT2 loss, that actively drove fibrosis."
+            }
+          ]
+        },
+        {
+          "id": "fibroblast-senescence-sasp",
+          "name": "Senescent fibroblasts and the SASP",
+          "species": "human",
+          "species_basis": "human_and_mouse",
+          "summary": "Both epithelial cells and fibroblasts in IPF show features of senescence. Senescent cells release a mix of signals called the senescence-associated secretory phenotype (SASP), which can recruit immune cells and change the extracellular matrix; products of senescent fibroblasts can stiffen the matrix and disturb communication between cells. In mice, senescent human fibroblasts and their SASP were enough to start progressive fibrosis and spread senescence to neighbouring cells, and the senolytic navitoclax reduced this. In cultured cells, mechanical stretch alone pushed lung epithelial cells into senescence.",
+          "uncertainty": "Findings on whether IPF fibroblasts push epithelial cells into senescence are mixed: one group suggested they might, and later reported that matrix made by IPF fibroblasts does not induce senescence in culture.",
+          "evidence": [
+            {
+              "pmid": "39937013",
+              "quote": "Numerous studies have demonstrated that IPF epithelial cells and fibroblasts show morphological features of senescence [178,179,180,181,182]."
+            },
+            {
+              "pmid": "39937013",
+              "quote": "The initial step of senescence is the stable arrest of proliferation, followed by the production of a series of SASP molecules. This secretome can recruit immune cells and/or induce ECM changes, stimulating stem cells to repopulate the tissue [175,176]."
+            },
+            {
+              "pmid": "39937013",
+              "quote": "The extracellular products of these senescent fibroblasts, collectively known as the Senescence-Associated Secretory Phenotype (SASP), can increase matrix stiffness and complicate cell communication [11]."
+            },
+            {
+              "pmid": "42613076",
+              "quote": "senescent human fibroblasts and their SASP were sufficient to trigger progressive fibrosis and paracrine senescence in mice, and navitoclax ameliorated this response [102]."
+            },
+            {
+              "pmid": "39937013",
+              "quote": "Epithelial cells cultured on a special device to simulate stretch entered a senescent state observed by senescence-associated β-Galactosidase activity (SA-βGal) and cell cycle arrest."
+            },
+            {
+              "pmid": "39937013",
+              "quote": "Blokland and collaborators suggested that IPF fibroblasts might induce epithelial senescence [182]. Subsequently, they stated that ECM derived from IPF fibroblasts does not induce cell senescence in vitro [183]."
+            }
+          ]
+        },
+        {
+          "id": "mitochondria",
+          "name": "Mitochondrial dysfunction and failed mitophagy",
+          "species": "human",
+          "species_basis": "human_and_mouse",
+          "summary": "AT2 cells from aged or IPF lungs accumulate misshapen, poorly working mitochondria because the clean-up process for damaged mitochondria (mitophagy) is defective. IPF AT2 cells have swollen mitochondria and low levels of the mitophagy regulators PINK1 and PARK2, and IPF lungs show reduced PARK2. The resulting oxidative stress and protein misfolding push cells toward senescence and death. In mice, loss of Pink1 increased AT2 cell death and worsened fibrosis after injury. SIRT3, a regulator of senescence, is markedly reduced in IPF lungs.",
+          "changes_in_ipf": "Swollen mitochondria and low PINK1/PARK2 in IPF AT2 cells; reduced PARK2 and SIRT3 in IPF lungs.",
+          "key_genes": [
+            "PINK1",
+            "PARK2",
+            "SIRT3"
+          ],
+          "evidence": [
+            {
+              "pmid": "42613076",
+              "quote": "AT2 cells from aged or IPF lungs accumulate dysmorphic, dysfunctional mitochondria due to defective mitophagy (mitochondria-specific autophagy) [72]."
+            },
+            {
+              "pmid": "42613076",
+              "quote": "IPF AT2 cells show abnormally swollen mitochondria with disrupted ultrastructure, associated with low levels of the mitophagy regulators PINK1 and PARK2 (Parkin) [14]."
+            },
+            {
+              "pmid": "42613076",
+              "quote": "This mitophagy failure leads to excess mitochondrial reactive oxygen species and protein misfolding, further driving cellular senescence and death."
+            },
+            {
+              "pmid": "42613076",
+              "quote": "PINK1-deficient mice show increased AT2 apoptosis and develop more severe fibrosis upon injury."
+            },
+            {
+              "pmid": "42613076",
+              "quote": "IPF patient lungs demonstrate reduced PARK2 expression accompanied by aberrant platelet-derived growth factor receptor signalling in fibroblastic foci [15]."
+            },
+            {
+              "pmid": "39314887",
+              "quote": "Studies show that SIRT3 expression is markedly reduced in the lungs of patients with IPF and aged mice with persistent fibrosis."
+            },
+            {
+              "pmid": "39314887",
+              "quote": "Sirtuins, particularly SIRT3, play a significant role in modulating cellular senescence and fibrosis."
+            }
+          ]
+        },
+        {
+          "id": "proteostasis-autophagy",
+          "name": "Loss of proteostasis and disabled autophagy",
+          "species": "human",
+          "species_basis": "human_and_mouse",
+          "summary": "Proteostasis is the cell's system for making, folding and clearing proteins; it includes ER quality control and autophagy, the recycling of cell contents. A review states that disrupted autophagy flux is well established in IPF, with signs such as more p62 and less LC3b, and that these changes mainly alter fibroblasts and myofibroblasts. In lung fibroblasts from older humans and mice, autophagy genes are more active. The chaperone HSP90 is raised in IPF and may contribute to senescence. In a bleomycin injury model, deleting the autophagy gene Atg5 in AT2 cells impaired epithelial repair and worsened fibrosis.",
+          "key_genes": [
+            "HSP90"
+          ],
+          "uncertainty": "The Atg5 experiment's species is not stated in the review. ER stress in AT2 cells is described in the injury-and-repair section above.",
+          "evidence": [
+            {
+              "pmid": "39937013",
+              "quote": "The disruption of the autophagy flux has been well established in IPF, whereas increased autophagy inhibits the IPF onset. Another indicator of insufficient autophagy in lung fibrosis is the upregulation of p62 and the downregulation of LC3b. These autophagy alterations are mainly involved in the phenotypical alteration of fibroblasts and myofibroblasts [103]."
+            },
+            {
+              "pmid": "39937013",
+              "quote": "Many pathways are involved in proteostasis regulation, including (1) protein synthesis at ribosomes, (2) protein folding, transport, and processing in the endoplasmic reticulum (ER), and (3) protein degradation through the action of the Ubiquitin–Proteasome System (UPS) and the Autophagy–Lysosome Pathway System (ALPS)."
+            },
+            {
+              "pmid": "39937013",
+              "quote": "In human and mouse lung fibroblasts from elders, the expression of autophagy pathway genes is elevated."
+            },
+            {
+              "pmid": "39937013",
+              "quote": "In IPF, HSP90 levels are elevated, probably participating in developing a senescent phenotype."
+            },
+            {
+              "pmid": "39314887",
+              "quote": "Selective deletion of Atg5 in AT2 cells resulted in defective alveolar epithelial repair and worsen fibrosis after bleomycin."
+            }
+          ]
+        },
+        {
+          "id": "stem-cell-exhaustion",
+          "name": "Stem-cell exhaustion",
+          "species": "human",
+          "species_basis": "human_and_mouse",
+          "summary": "AT2 cells are the stem cells of the alveolus, and their dysfunction is described as an early event in IPF. Ageing processes, including telomere shortening, epigenetic changes, senescence with its SASP and chronic inflammation, are thought to wear out these lung stem cells. In IPF lungs, the multiplying SOX9+ progenitors that build the developing lung rarely reappear; instead transitional and basal-like cells accumulate. In mice, old animals (12–24 months) resolve bleomycin-induced fibrosis less well than young adults (8–12 weeks) and keep a subset of Krt8+ transitional cells for longer.",
+          "key_genes": [
+            "SOX9"
+          ],
+          "uncertainty": "Direct old-versus-young comparisons of transitional cells are still limited, and the reviewers call this an important knowledge gap.",
+          "evidence": [
+            {
+              "pmid": "39937013",
+              "quote": "Evidence has shown that AT2 dysfunction is an early initial event in the development of IPF [133]."
+            },
+            {
+              "pmid": "39937013",
+              "quote": "Some aging hallmarks, like telomere attrition, epigenetic alterations, activation of senescence pathways with the corresponding SASP, and inflammaging, influence the exhaustion of epithelial lung stem cells [136]."
+            },
+            {
+              "pmid": "42613076",
+              "quote": "However, in IPF lungs, analogous SOX9+ distal tip progenitors are rarely observed. Instead, KRT8+ transitional cells and KRT5+ basal-like cells accumulate, suggesting that developmental reprogramming is incomplete or misdirected in fibrosis."
+            },
+            {
+              "pmid": "42613076",
+              "quote": "Ageing is a critical risk factor for fibrosis, and aged mice (12–24 months old) show impaired resolution of bleomycin-induced lung fibrosis compared to young adult mice (8–12 weeks) [38, 39]."
+            },
+            {
+              "pmid": "42613076",
+              "quote": "Importantly, aged mice exhibit persistence of a subset of transitional states, most notably KRT8+ ADIs, which remain in the resolution phase and maintain prolonged crosstalk with collagen triple helix repeat-containing (CTHRC)1+ myofibroblasts [44]."
+            },
+            {
+              "pmid": "42613076",
+              "quote": "although direct old-versus-young comparisons remain limited and represent an important knowledge gap for future studies."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "genetics",
+      "title": "Genetic risk",
+      "intro": [
+        {
+          "text": "Genetics contributes substantially to the risk of IPF. Both common variants (polymorphisms) and rare variants (mutations) play a part: common variants account for most of the heritability of sporadic disease, while rare variants, mainly in telomere-related genes, are the main contributors to familial disease. Only a small minority of people who carry common risk variants develop pulmonary fibrosis, so other environmental or genetic factors must be needed.",
+          "evidence": [
+            {
+              "pmid": "37410458",
+              "quote": "Both common and rare genetic variants contribute to the overall risk of IPF; however, while common variants (i.e. polymorphisms) account for most of the heritability of sporadic disease, rare variants (i.e. mutations), mainly in telomere-related genes, are the main contributors to the heritability of familial disease."
+            },
+            {
+              "pmid": "37410458",
+              "quote": "Only a small minority of carriers of common risk variants develop pulmonary fibrosis, suggesting that additional environmental and/or genetic factors are needed for the final phenotype to emerge."
+            }
+          ]
+        },
+        {
+          "text": "Genetic studies point to a central role for epithelial cells in IPF risk. The genes implicated are involved in telomere maintenance, host defence, cell–cell adhesion, regulation of TGF-β signalling and spindle assembly. However, many variants lie in non-coding parts of the genome, so how they act on the disease is still largely unknown, and most studies have included only people of European ancestry.",
+          "evidence": [
+            {
+              "pmid": "32832598",
+              "quote": "Genetic studies have suggested a central role of epithelial cells in mediating IPF risk (4, 6, 32, 33)"
+            },
+            {
+              "pmid": "37410458",
+              "quote": "These associations implicate genes involved in telomere maintenance, host defence, cell–cell adhesion, regulation of TGF-β signalling and spindle assembly as biological processes involved in disease pathogenesis [2,3,5]."
+            },
+            {
+              "pmid": "37410458",
+              "quote": "However, many of the reported variants fall in noncoding regions of the genome and their relevance to disease pathobiology remains to be elucidated."
+            },
+            {
+              "pmid": "37410458",
+              "quote": "Genetic studies of IPF have mostly included patients of European ancestry; therefore, common and rare genetic variants have been understudied (and are likely to be underreported) in IPF patients of non-European ancestry."
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "id": "muc5b",
+          "name": "MUC5B promoter variant",
+          "species": "human",
+          "species_basis": "human",
+          "summary": "A gain-of-function variant in the promoter of the mucin gene MUC5B (rs35705950-T) is the risk variant with the largest effect for both sporadic and familial IPF and is carried by approximately 50% of patients. The risk allele is linked to higher MUC5B expression, and the variant changes both expression and DNA methylation of the gene. It is thought to act by altering mucin production, potentially leading to abnormal epithelial repair. Unexpectedly, the same allele is linked to both higher risk of IPF and a more favourable prognosis.",
+          "key_genes": [
+            "MUC5B"
+          ],
+          "uncertainty": "Genotype alone does not explain the large variation in MUC5B levels seen in IPF lungs. A larger effect of this locus in men in a multi-ancestry study is likely due to differences in how cases were collected across biobanks. The mechanism linking MUC5B to ER stress in the epithelium comes from mouse work (see the injury-and-repair section).",
+          "evidence": [
+            {
+              "pmid": "37410458",
+              "quote": "A gain-of-function promoter polymorphism within MUC5B (rs35705950-T), which is carried by approximately 50% of IPF patients, is the risk variant with the largest effect for both sporadic and familial disease [25]."
+            },
+            {
+              "pmid": "37410458",
+              "quote": "Although the minor T allele is associated with increased MUC5B expression, genotype alone does not explain the substantial variability in MUC5B levels observed in IPF [26]."
+            },
+            {
+              "pmid": "37410458",
+              "quote": "they found that the minor variants of MUC5B rs35705950 and DSP rs2076295 altered the expression and DNA methylation of the respective gene in both cases and controls."
+            },
+            {
+              "pmid": "39314887",
+              "quote": "The MUC5B promoter polymorphism (rs35705950) is highly prevalent among patients with IPF and is significantly associated with disease development by altering mucin production, potentially leading to aberrant epithelial repair and fibrosis."
+            },
+            {
+              "pmid": "37410458",
+              "quote": "This concept applies also to MUC5B rs35705950 wherein the minor T allele is associated with both risk of IPF and a more favourable prognosis [36,37]."
+            },
+            {
+              "pmid": "37410458",
+              "quote": "A sex-stratified meta-analysis revealed a 1.6-fold larger effect of the MUC5B rs35705950 locus in male patients, but this is likely due to case ascertainment differences across biobanks."
+            }
+          ]
+        },
+        {
+          "id": "other-common-loci",
+          "name": "Other common risk loci",
+          "species": "human",
+          "species_basis": "human",
+          "summary": "Genome-wide studies have found further IPF risk loci. A meta-analysis of five datasets added signals in KNL1, NPRL3, STMN3, RTEL1 and a region at 10q25.1, implicating mTOR signalling, telomere maintenance and spindle assembly. Other susceptibility loci, such as TOLLIP and DSP, affect immune responses and cell adhesion. Damaging variants in KIF15, a kinesin involved in separating chromosomes during cell division, point to a telomere-independent link between cell proliferation and IPF risk. In a multi-ancestry study, only one of seven new loci would have been found using people of European ancestry alone.",
+          "key_genes": [
+            "KNL1",
+            "NPRL3",
+            "STMN3",
+            "RTEL1",
+            "TOLLIP",
+            "DSP",
+            "KIF15"
+          ],
+          "uncertainty": "A variant near the pseudogene IL9RP3 raises IPF risk but is linked to longer telomeres, which runs against the usual link between short telomeres and IPF; whether it acts independently of telomere length is unknown.",
+          "evidence": [
+            {
+              "pmid": "37410458",
+              "quote": "Five novel association signals were identified within KNL1, NPRL3, STMN3, RTEL1 and in an intergenic region mapping to 10q25.1, which implicates mammalian target of rapamycin signalling, telomere maintenance and spindle assembly genes in susceptibility to IPF."
+            },
+            {
+              "pmid": "39314887",
+              "quote": "GWAS have identified additional susceptibility loci, including TOLLIP and DSP, that affect the immune response and cell adhesion pathways."
+            },
+            {
+              "pmid": "37410458",
+              "quote": "Novel deleterious variants were identified within KIF15, a kinesin involved in spindle separation during mitosis, nearby a common intronic variant previously associated with IPF [4]."
+            },
+            {
+              "pmid": "37410458",
+              "quote": "suggesting a link between telomere-independent pathways of cell proliferation and susceptibility to IPF."
+            },
+            {
+              "pmid": "37410458",
+              "quote": "the authors identified seven novel genome-wide significant loci, including a putative functional variant within KIF15. Significantly, the authors calculated that only one of the novel variants would have been identified had the analysis been limited to individuals of European ancestry."
+            },
+            {
+              "pmid": "37410458",
+              "quote": "Intriguingly, carriage of the IL9RP3 variant is associated with longer telomeres, which is in contrast with the established inverse correlation between telomere length and IPF risk [8,9]. Whether the 16p signal confers susceptibility to IPF through a mechanism independent of telomere length remains to be elucidated."
+            }
+          ]
+        },
+        {
+          "id": "telomere-genes",
+          "name": "Rare variants in telomere-related genes",
+          "species": "human",
+          "species_basis": "human",
+          "summary": "Rare variants in genes that maintain telomeres, such as TERT, TERC and RTEL1, are linked to both familial and sporadic pulmonary fibrosis, through telomere shortening and chromosome instability. In sequencing of 2180 IPF cases, rare variants in TERT and RTEL1 accounted for most of the rare-variant association. In a cohort of 949 patients with IPF or familial pulmonary fibrosis, 14% carried rare damaging variants, mostly in telomere-related genes, linked to shorter telomeres and disease progression. Fibroblasts from a family carrying a new POT1 mutation showed telomere loss and dysfunction. Patients who received lung transplants were twice as likely to carry telomere-gene variants (24 vs. 12%).",
+          "key_genes": [
+            "TERT",
+            "TERC",
+            "RTEL1",
+            "POT1"
+          ],
+          "uncertainty": "The same large sequencing study did not confirm any of the previously reported rare-variant associations. Post-transplant survival was similar whether or not patients carried telomere-gene mutations.",
+          "evidence": [
+            {
+              "pmid": "39314887",
+              "quote": "Telomere‐related genes such as TERT, TERC, and RTEL1 are also critical, with variants linked to both familial and sporadic forms of PF through telomere shortening and chromosomal instability."
+            },
+            {
+              "pmid": "37410458",
+              "quote": "by sequencing 2180 IPF cases and found that rare variants within TERT and RTEL1, one mutation in each of the two genes, are largely responsible for the observed association with IPF."
+            },
+            {
+              "pmid": "37410458",
+              "quote": "Zhang et al.[19] performed WGS on 949 patients with IPF or FPF to determine rare and common variant genotypes, estimate telomere length and assess the association between genetic variants with clinically relevant disease outcomes."
+            },
+            {
+              "pmid": "37410458",
+              "quote": "Rare deleterious variants were carried by 14% of the total cohort, mainly by patients with a family history of the disease were mostly found in TRG and were associated with shorter telomere lengths and disease progression."
+            },
+            {
+              "pmid": "37410458",
+              "quote": "Fibroblasts isolated from patients carrying this mutation showed significant telomere loss and telomere dysfunction, suggesting that POT1 L259S may be pathogenic in IPF – at least in a subset of patients – by leading to accelerated senescence and growth defects."
+            },
+            {
+              "pmid": "37410458",
+              "quote": "twice as likely to carry TRG rare variants (24 vs. 12%) and had shorter telomeres, with 85% of them displaying telomeres below the age-adjusted mean."
+            },
+            {
+              "pmid": "37410458",
+              "quote": "Notably, none of the previously reported associations with rare variants was confirmed."
+            },
+            {
+              "pmid": "37410458",
+              "quote": "However, posttransplant survival was similar regardless of carriage of mutations in TRG and telomere length"
+            }
+          ]
+        },
+        {
+          "id": "surfactant-genes",
+          "name": "Rare variants in surfactant genes",
+          "species": "human",
+          "species_basis": "human",
+          "summary": "Variants in genes for surfactant, the film AT2 cells make to keep alveoli open, occur in 1–3% of IPF patients, often together with lung cancer. In 431 IPF patients screened for five surfactant-related genes (SFTPA1, SFTPA2, SFTPC, ABCA3 and NKX2-1), damaging variants were found in 1.3%, regardless of lung cancer or family history. Carriers of SFTPA2 mutations were younger and had longer telomeres. Such mutations are thought to disrupt surfactant metabolism and so increase lung injury.",
+          "key_genes": [
+            "SFTPA1",
+            "SFTPA2",
+            "SFTPC",
+            "ABCA3",
+            "NKX2-1"
+          ],
+          "evidence": [
+            {
+              "pmid": "37410458",
+              "quote": "Variants in genes related to surfactant biology occur in 1–3% of IPF patients often in association with lung cancer [13]."
+            },
+            {
+              "pmid": "37410458",
+              "quote": "evaluated the prevalence of rare variants in five surfactant-related genes, SFTPA1, SFTPA2, SFTPC, ABCA3 and NKX2-1 in 431 patients with IPF. Functionally deleterious variants were identified in 1.3% of patients regardless of a history of lung cancer or a family history of IPF."
+            },
+            {
+              "pmid": "37410458",
+              "quote": "Notably, patients carrying a SFTPA2 mutation were younger, had longer telomeres and were more likely to have a chest computed tomography inconsistent with usual interstitial pneumonia compared with the remaining patients."
+            },
+            {
+              "pmid": "39314887",
+              "quote": "Mutations in surfactant protein genes, such as SFTPC and SFTPA2, disrupt surfactant metabolism, leading to increased lung injury and fibrosis."
+            },
+            {
+              "pmid": "39314887",
+              "quote": "In contrast, AT2 cells cover only 4% of the surface but constitute 60% of alveolar epithelial cells, producing pulmonary surfactants that reduce surface tension and prevent lung collapse."
+            }
+          ]
+        },
+        {
+          "id": "familial",
+          "name": "Familial pulmonary fibrosis",
+          "species": "human",
+          "species_basis": "human",
+          "summary": "Up to 20% of interstitial lung disease cases are reported to be familial, and familial cases often start earlier and progress more aggressively than sporadic ones. In 569 families, rare variants, mainly in telomere-related genes, accounted for 14.9–23.4% of the genetic risk. The affected genes were over-represented in AT2 cells, smooth muscle cells and endothelial cells, and enriched for focal adhesion and mitochondrial complex I assembly. One review notes that roughly 20% of familial IPF cases carry mutations in telomere or surfactant genes, pointing to defects in AT2 cell function.",
+          "uncertainty": "No new rare-variant gene was shared across several families, which suggests that in most families risk comes from many variants in several genes rather than a few well-defined ones. There are no clinical guidelines on which genetic tests to use, at what age screening should start or how often to repeat it.",
+          "evidence": [
+            {
+              "pmid": "37410458",
+              "quote": "Up to 20% of ILD cases are reported to be familial (Fig. 1) [20–22]."
+            },
+            {
+              "pmid": "39314887",
+              "quote": "Familial aggregation significantly affects the progression and prognosis of IPF, with familial cases often presenting earlier and more aggressively than sporadic cases."
+            },
+            {
+              "pmid": "37410458",
+              "quote": "They found that rare variants, mainly in TRG, account for 14.9–23.4% of FPF genetic risk, with pathways enriched for rare variant-containing genes, including focal adhesion and mitochondrial complex I assembly."
+            },
+            {
+              "pmid": "37410458",
+              "quote": "In addition, rare-variant containing genes were overrepresented in type II alveolar epithelial cells, smooth muscle cells and endothelial cells, indicating a role for these cell types in disease pathogenesis."
+            },
+            {
+              "pmid": "42613076",
+              "quote": "For instance, roughly 20% of familial IPF cases carry mutations in genes involved in telomere maintenance and surfactant homeostasis, which suggests the defects in AT2 cell function play key roles in IPF pathogenesis [68–71]."
+            },
+            {
+              "pmid": "37410458",
+              "quote": "Notably, no new rare variant-containing gene shared across multiple kindreds was identified, suggesting that, in most FPF kindreds, genetic risk is mediated by a multitude of genetic variants involving several (rather than a few well defined) profibrotic genes and pathways."
+            },
+            {
+              "pmid": "37410458",
+              "quote": "However, there are no clinical guidelines on which tests to include, the age at which screening should be initiated and how often to repeat it."
+            }
+          ]
+        },
+        {
+          "id": "genes-environment-course",
+          "name": "Genes, environment and disease course",
+          "species": "human",
+          "species_basis": "human",
+          "summary": "In one large study, risk of IPF was highest among people with both a high polygenic risk score and high air pollution exposure, with signs of a synergistic effect. The genes that set susceptibility may differ from those that drive how fast lung function falls: in a genome-wide study of lung function decline, only one variant, in an antisense RNA gene for PKN2, was associated with decline in forced vital capacity. A functional TLR3 variant (L412F) is linked to faster lung function decline and shorter survival.",
+          "key_genes": [
+            "PKN2",
+            "TLR3"
+          ],
+          "uncertainty": "The lung-function study included only patients of European ancestry and did not test rare coding variants such as those in telomere genes, so its findings may not apply to all groups.",
+          "evidence": [
+            {
+              "pmid": "37410458",
+              "quote": "however, the highest risk of incident IPF was observed among individuals with a high PRS and high air pollution exposure. In addition, the authors observed positive additive interactions between NO2, NOx and PM2.5 and PRS on the risk of IPF, suggesting a synergistic effect."
+            },
+            {
+              "pmid": "37410458",
+              "quote": "Surprisingly, only one variant [located in an antisense RNA gene for protein Kinase N2 (PKN2)] was associated with FVC decline."
+            },
+            {
+              "pmid": "37410458",
+              "quote": "suggests that genetic factors conferring susceptibility to IPF may be different from those driving the trajectory of lung function decline."
+            },
+            {
+              "pmid": "37410458",
+              "quote": "A functional polymorphism within Toll-like 3 (TLR3; L412F) has been associated with accelerated FVC decline and shorter survival in patients with IPF [38]."
+            },
+            {
+              "pmid": "37410458",
+              "quote": "did not assess the effect on FVC decline of rare coding variants, such as those related to telomere maintenance and function, and included only IPF patients of European ancestry. Therefore, its findings are not generalizable to all ethnicities."
+            }
+          ]
+        },
+        {
+          "id": "shared-genetics",
+          "name": "Genetic overlap with other lung diseases",
+          "species": "human",
+          "species_basis": "human",
+          "summary": "IPF shares genetic associations with other fibrotic lung diseases. In 226 patients with hypersensitivity pneumonitis and 1355 controls, six of ten IPF-associated common variants were associated with the disease, MUC5B rs35705950 most strongly (odds ratio 2.11 overall; 2.32 for fibrotic hypersensitivity pneumonitis), supporting a possibly shared mechanism. IPF and severe COVID-19 share genetic signals near MUC5B, DPP9 and ATP11A, although the MUC5B and ATP11A signals have opposite effects on the two diseases.",
+          "key_genes": [
+            "MUC5B",
+            "DPP9",
+            "ATP11A"
+          ],
+          "evidence": [
+            {
+              "pmid": "37410458",
+              "quote": "Furusawa et al.[43] conducted a case–control study of 226 hypersensitivity pneumonitis patients and 1355 controls to investigate the distribution of 10 IPF-associated polymorphisms."
+            },
+            {
+              "pmid": "37410458",
+              "quote": "Six common variants were significantly associated with hypersensitivity pneumonitis, with MUC5B rs35705950 showing the strongest association with both hypersensitivity pneumonitis as a whole [odds ratio (OR); 2.11, P = 1.74 × 10−6] and fibrotic hypersensitivity pneumonitis (OR; 2.32, P = 2.61 × 10−6)."
+            },
+            {
+              "pmid": "37410458",
+              "quote": "Taken together, these findings support the hypothesis that IPF and fibrotic hypersensitivity pneumonitis may share a common pathogenesis."
+            },
+            {
+              "pmid": "37410458",
+              "quote": "Shared genetic signals between IPF and severe COVID-19 were identified near MUC5B, DPP9 and ATP11A, although the signals at MUC5B and ATP11A had opposite effects on the risk for the two diseases."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "32832598",
+    "32832599",
+    "33208483",
+    "37410458",
+    "39314887",
+    "39937013",
+    "42613076",
+    "42897617"
+  ]
+}

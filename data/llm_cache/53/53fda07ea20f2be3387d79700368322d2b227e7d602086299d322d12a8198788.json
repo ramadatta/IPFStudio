@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T09:50:01"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"supported\",\n  \"quotes\": [\n    \"PCLSs prepared from explanted lung tissue from patients with IPF were treated with integrin inhibitors or vehicle for 7 days.\",\n    \"a combination of αvβ6-inhibiting antibody, 3G9, and αvβ1-small-molecule inhibitor, Compound A, significantly reduced collagen type I alpha I (COL1A1) mRNA expression by 39%\"\n  ],\n  \"location\": \"results/1\",\n  \"species_in_source\": \"human\",\n  \"direction_in_source\": \"down\",\n  \"is_own_data\": true,\n  \"reason\": \"The study reports that in human IPF precision‑cut lung slices, the combination of Compound A and 3G9 lowered COL1A1 mRNA levels compared with DMSO control.\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 1111,
+   "prompt_tokens": 8021,
+   "total_tokens": 9132,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 3319
+ }
+}

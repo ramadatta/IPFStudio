@@ -1,0 +1,58 @@
+{
+  "pmid": "37410458",
+  "pmcid": "PMC10470435",
+  "doi": "10.1097/mcp.0000000000000989",
+  "title": "Recent advances in the genetics of idiopathic pulmonary fibrosis.",
+  "first_author": "Spagnolo P",
+  "author_string": "Spagnolo P, Lee JS.",
+  "journal": "Curr Opin Pulm Med",
+  "year": 2023,
+  "is_open_access": true,
+  "license": "cc by",
+  "pub_types": [
+    "research-article",
+    "Review",
+    "Journal Article"
+  ],
+  "retracted": false,
+  "grants": [],
+  "source_access": "full_text_oa",
+  "metadata": {
+    "path": "data/raw/papers/37410458/epmc_core.json",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A37410458+AND+SRC%3AMED&format=json&resultType=core",
+    "sha256": "13d9c94126072983a788c04f38dd6aa67414eee84fac66768c4567d67116f20a",
+    "fetched_at": "2026-11-27T12:45:26+00:00",
+    "status": 200,
+    "content_type": "application/json;charset=UTF-8",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "fulltext": {
+    "path": "data/raw/papers/37410458/fulltext.xml",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10470435/fullTextXML",
+    "sha256": "7dc9eb2349eaac12da390f4fe40e266fe06f0495128a1ab264420a18485f84bb",
+    "fetched_at": "2026-11-27T12:45:30+00:00",
+    "status": 200,
+    "content_type": "application/xml",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "ncbi_summary": {
+    "path": "data/raw/papers/37410458/ncbi_esummary.json",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?tool=ipfstudio&db=pubmed&id=37410458&retmode=json",
+    "sha256": "b21a55013db0a0c30a18fda6dda7bde26a0a6e341fcac79d8f53039ebb665b33",
+    "fetched_at": "2026-11-27T12:45:31+00:00",
+    "status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "capture_method": "api",
+    "captured_on": null,
+    "label": null,
+    "note": null
+  },
+  "ncbi_doi": "10.1097/MCP.0000000000000989",
+  "warnings": []
+}

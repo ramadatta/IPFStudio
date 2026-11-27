@@ -1,0 +1,12 @@
+{
+  "path": "data/raw/search/5056cd0f602f1d16.json",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22Single-cell+RNA-seq+reveals+ectopic+and+aberrant+lung-resident+cell+populations+in+idiopathic+pulmonary+fibrosis%22%29+AND+OPEN_ACCESS%3Ay+AND+IN_EPMC%3Ay+AND+SRC%3AMED&format=json&resultType=lite&pageSize=10",
+  "sha256": "e7780e0d9a0020e3bc929426b968c127b9db5a89c0d5b1988ba41a346c451985",
+  "fetched_at": "2026-11-27T11:26:58+00:00",
+  "status": 200,
+  "content_type": "application/json;charset=UTF-8",
+  "capture_method": "api",
+  "captured_on": null,
+  "label": null,
+  "note": null
+}

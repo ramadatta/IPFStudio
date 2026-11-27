@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T01:49:22"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"stated\",\n  \"quotes\": [\n    \"dual αvβ6/αvβ1 inhibitor, PLN-74809, or a combination of αvβ6‑inhibiting antibody, 3G9, and αvβ1‑small‑molecule inhibitor, Compound A, significantly reduced\",\n    \"dual αvβ6/αvβ1 integrin inhibitor PLN-74809 was dosed orally (100, 250, and 500 mg/kg\",\n    \"dual αvβ6/αvβ1 inhibition (PLN-74809 or Compound A + 3G9) on A COL1A1 mRNA expression\"\n  ],\n  \"reason\": \"The document explicitly equates PLN-74809 with the description \\\"dual αvβ6/αvβ1 inhibitor\\\" in multiple passages, directly naming the compound as the dual inhibitor.\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 832,
+   "prompt_tokens": 7168,
+   "total_tokens": 8000,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 1885
+ }
+}

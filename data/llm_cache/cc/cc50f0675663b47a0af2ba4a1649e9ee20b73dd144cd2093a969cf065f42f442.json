@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T01:47:26"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"partially_supported\",\n  \"quotes\": [\n    \"Compound A (αvβ1 inhibitor) ... αvβ1 2.3 1×\",\n    \"Compound A ... was determined to have an IC50 of 2.3 nM for αvβ1\",\n    \"The potency and selectivity of small-molecule αv integrin inhibitors were profiled using human integrin ligand-binding assays (Table 1).\"\n  ],\n  \"location\": \"Table 1 and results/1\",\n  \"species_in_source\": \"human\",\n  \"direction_in_source\": \"down\",\n  \"is_own_data\": true,\n  \"reason\": \"Document reports Compound A inhibits αvβ1 ligand binding with IC50 2.3 nM in human integrin assays, matching the claim's value and direction but the claim specifies species 'other', creating a species mismatch.\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 679,
+   "prompt_tokens": 7451,
+   "total_tokens": 8130,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 1794
+ }
+}

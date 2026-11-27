@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T09:52:16"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"contradicted\",\n  \"quotes\": [\n    \"PLN-74809, but not 3G9, was also able to block integrin-mediated adhesion to LAP by HLFs isolated from normal or fibrotic lung tissue\",\n    \"Efficacy of integrin inhibitors of αvβ6 (3G9), αvβ1 (Compound A), or αvβ6/αvβ1 (PLN-74809) at blocking ... IPF lung fibroblast adhesion to TGF-β LAP\"\n  ],\n  \"location\": \"results/2\",\n  \"species_in_source\": \"in_vitro_human\",\n  \"direction_in_source\": \"unchanged\",\n  \"is_own_data\": true,\n  \"reason\": \"The document reports that 3G9 did not block adhesion of human lung fibroblasts (including IPF fibroblasts) to TGF-β LAP, contradicting the claim of inhibition.\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 822,
+   "prompt_tokens": 6854,
+   "total_tokens": 7676,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 2310
+ }
+}

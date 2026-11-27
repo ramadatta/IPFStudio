@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T01:48:37"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"partially_supported\",\n  \"quotes\": [\n    \"CWHM-12 (multi-αv inhibitor) ... αvβ6 318.0 159×\",\n    \"CWHM-12 (multi-αv inhibitor) ... αvβ1 2 1×\"\n  ],\n  \"location\": \"Table 1\",\n  \"species_in_source\": \"human\",\n  \"direction_in_source\": \"down\",\n  \"is_own_data\": true,\n  \"reason\": \"The document reports CWHM-12 inhibiting αvβ6-mediated TGF-β activation with IC50 318.0 nM and 159‑fold selectivity versus αvβ1, but the assay was performed with human integrins, whereas the claim specifies species 'other'.\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 1224,
+   "prompt_tokens": 7055,
+   "total_tokens": 8279,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 3409
+ }
+}

@@ -1,0 +1,12 @@
+{
+  "path": "data/raw/search/ctgov-e47d2a1c46ad4fb9.json",
+  "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=idiopathic+pulmonary+fibrosis&query.intr=dasatinib+quercetin&pageSize=100&format=json&fields=NCTId%2CBriefTitle%2COverallStatus%2CWhyStopped%2CPhase%2CStudyType%2CEnrollmentCount%2CStartDate%2CPrimaryCompletionDate%2CLeadSponsorName%2CHasResults%2CCondition%2CInterventionName%2CLastUpdatePostDate",
+  "sha256": "4388009f90af62cc87a6cd9b8bb486a211d7376f792561ac49407c66e021aad0",
+  "fetched_at": "2026-11-27T12:31:16+00:00",
+  "status": 200,
+  "content_type": "application/json",
+  "capture_method": "api",
+  "captured_on": null,
+  "label": null,
+  "note": null
+}

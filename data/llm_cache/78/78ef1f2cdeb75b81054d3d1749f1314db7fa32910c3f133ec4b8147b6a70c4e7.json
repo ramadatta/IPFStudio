@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "provider": "blablador",
+  "model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "extra_body": {},
+  "created": "2026-11-27T09:45:29"
+ },
+ "response": {
+  "text": "{\n  \"verdict\": \"supported\",\n  \"quotes\": [\n    \"significantly reducing Col1a1 mRNA expression in PCLSs prepared from fibrotic mouse lungs, whereas treatment with 3G9 or Compound A alone was not\"\n  ],\n  \"location\": \"results/2\",\n  \"species_in_source\": \"mouse\",\n  \"direction_in_source\": \"unchanged\",\n  \"is_own_data\": true,\n  \"reason\": \"The document reports that 3G9 alone did not significantly reduce Col1a1 mRNA expression in mouse precision-cut lung slices, matching the claim.\"\n}",
+  "finish_reason": "stop",
+  "served_model": "01 - GPT-OSS-120b - an open model released by OpenAI in August 2025",
+  "usage": {
+   "completion_tokens": 916,
+   "prompt_tokens": 6899,
+   "total_tokens": 7815,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": null
+  },
+  "reasoning_chars": 2945
+ }
+}

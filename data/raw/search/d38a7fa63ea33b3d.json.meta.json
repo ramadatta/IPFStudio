@@ -1,0 +1,12 @@
+{
+  "path": "data/raw/search/d38a7fa63ea33b3d.json",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%28MUC5B+OR+genetics+OR+genetic%29+AND+TITLE%3A%28%22pulmonary+fibrosis%22%29+PUB_TYPE%3A%22review%22%29+AND+OPEN_ACCESS%3Ay+AND+IN_EPMC%3Ay+AND+SRC%3AMED&format=json&resultType=lite&pageSize=12",
+  "sha256": "f39d45f0751dc7f132881deed43a3f0fda3d14bf39c7ba66b6072dd9b21bdfe1",
+  "fetched_at": "2026-11-27T12:42:13+00:00",
+  "status": 200,
+  "content_type": "application/json;charset=UTF-8",
+  "capture_method": "api",
+  "captured_on": null,
+  "label": null,
+  "note": null
+}

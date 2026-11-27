@@ -1,0 +1,12 @@
+{
+  "path": "data/raw/papers/28588349/ncbi_esummary.json",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?tool=ipfstudio&db=pubmed&id=28588349&retmode=json",
+  "sha256": "1fe0fa16575b35430430eec13bfd8af75ed44a09332ecc29afb1f889017d918c",
+  "fetched_at": "2026-11-27T11:49:26+00:00",
+  "status": 200,
+  "content_type": "application/json; charset=UTF-8",
+  "capture_method": "api",
+  "captured_on": null,
+  "label": null,
+  "note": null
+}

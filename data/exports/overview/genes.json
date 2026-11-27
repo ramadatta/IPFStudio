@@ -1,0 +1,2924 @@
+{
+ "ABCA3": [
+  {
+   "page": "mechanisms",
+   "id": "surfactant-genes",
+   "label": "Rare variants in surfactant genes",
+   "role": "key gene"
+  }
+ ],
+ "ACKR1": [
+  {
+   "page": "healthy-lung",
+   "id": "vein",
+   "label": "Venous endothelial cell",
+   "role": "marker"
+  },
+  {
+   "page": "healthy-lung",
+   "id": "bronchial-vessel",
+   "label": "Bronchial vessel endothelial cell",
+   "role": "marker"
+  }
+ ],
+ "ACTA2": [
+  {
+   "page": "healthy-lung",
+   "id": "myofibroblast",
+   "label": "Myofibroblast",
+   "role": "marker"
+  },
+  {
+   "page": "ipf-cell-states",
+   "id": "acta2-myofibroblast-habermann",
+   "label": "ACTA2+ myofibroblasts (subepithelial)",
+   "role": "marker"
+  },
+  {
+   "page": "ipf-cell-states",
+   "id": "myofibroblast-adams",
+   "label": "Myofibroblasts and the IPF myofibroblast archetype",
+   "role": "marker"
+  },
+  {
+   "page": "ipf-cell-states",
+   "id": "smooth-muscle",
+   "label": "Smooth muscle cells",
+   "role": "marker"
+  },
+  {
+   "page": "pathways",
+   "id": "tgfb-cells-atlas",
+   "label": "Which human IPF cells carry TGF-β pathway programmes",
+   "role": "key gene"
+  }
+ ],
+ "ACTG2": [
+  {
+   "page": "healthy-lung",
+   "id": "fibromyocyte",
+   "label": "Fibromyocyte",
+   "role": "marker"
+  },
+  {
+   "page": "healthy-lung",
+   "id": "airway-smooth-muscle",
+   "label": "Airway smooth muscle cell",
+   "role": "marker"
+  },
+  {
+   "page": "ipf-cell-states",
+   "id": "smooth-muscle",
+   "label": "Smooth muscle cells",
+   "role": "marker"
+  }
+ ],
+ "AGER": [
+  {
+   "page": "healthy-lung",
+   "id": "at1",
+   "label": "Alveolar type 1 (AT1) cell",
+   "role": "marker"
+  },
+  {
+   "page": "ipf-cell-states",
+   "id": "alveolar-basal-intermediates",
+   "label": "Alveolar–basal intermediates and other transitional alveolar states",
+   "role": "marker"
+  },
+  {
+   "page": "ipf-cell-states",
+   "id": "transitional-at2",
+   "label": "Transitional AT2 cells",
+   "role": "marker"
+  },
+  {
+   "page": "ipf-cell-states",
+   "id": "at2-at1-loss",
+   "label": "Loss and dysfunction of alveolar type 1 and type 2 cells",
+   "role": "marker"
+  },
+  {
+   "page": "mechanisms",
+   "id": "transitional-arrest",
+   "label": "Transitional cells that stall on the way to AT1",
+   "role": "key gene"
+  }
+ ],
+ "ALOX15": [
+  {
+   "page": "healthy-lung",
+   "id": "basal-proximal",
+   "label": "Proximal basal cell",
+   "role": "marker"
+  }
+ ],
+ "APOC1": [
+  {
+   "page": "healthy-lung",
+   "id": "trem2-dc",
+   "label": "TREM2+ dendritic cell",
+   "role": "marker"
+  }
+ ],
+ "APOE": [
+  {
+   "page": "healthy-lung",
+   "id": "lipofibroblast",
+   "label": "Lipofibroblast",
+   "role": "marker"
+  },
+  {
+   "page": "healthy-lung",
+   "id": "trem2-dc",
+   "label": "TREM2+ dendritic cell",
+   "role": "marker"
+  }
+ ],
+ "AREG": [
+  {
+   "page": "healthy-lung",
+   "id": "ereg-dc",
+   "label": "EREG+ dendritic cell",
+   "role": "marker"
+  }
+ ],
+ "ARG1": [
+  {
+   "page": "communication",
+   "id": "arg1-il6-loop",
+   "label": "Arginase 1 and IL-6 loop between macrophages and fibroblasts",
+   "role": "key gene"
+  }
+ ],
+ "ASPN": [
+  {
+   "page": "healthy-lung",
+   "id": "myofibroblast",
+   "label": "Myofibroblast",
+   "role": "marker"
+  },
+  {
+   "page": "healthy-lung",
+   "id": "fibromyocyte",
+   "label": "Fibromyocyte",
+   "role": "marker"
+  }
+ ],
+ "AT1R": [
+  {
+   "page": "communication",
+   "id": "fibroblast-death-signals",
+   "label": "Fibroblast angiotensin II and hydrogen peroxide harming epithelial cells",
+   "role": "receptor"
+  }
+ ],
+ "ATF4": [
+  {
+   "page": "mechanisms",
+   "id": "at2-stress",
+   "label": "AT2 cell stress: ER stress, unfolded protein response and apoptosis",
+   "role": "key gene"
+  }
+ ],
+ "ATF6": [
+  {
+   "page": "mechanisms",
+   "id": "at2-stress",
+   "label": "AT2 cell stress: ER stress, unfolded protein response and apoptosis",
+   "role": "key gene"
+  }
+ ],
+ "ATP11A": [
+  {
+   "page": "mechanisms",
+   "id": "shared-genetics",
+   "label": "Genetic overlap with other lung diseases",
+   "role": "key gene"
+  }
+ ],
+ "AXIN2": [
+  {
+   "page": "pathways",
+   "id": "wnt-sfrp2",
+   "label": "sFRP2 and non-canonical WNT: pushing AT2 cells towards basal cells",
+   "role": "key gene"
+  }
+ ],
+ "BMP5": [
+  {
+   "page": "communication",
+   "id": "nichenet-at2-support",
+   "label": "Predicted loss of supportive fibroblast signals to AT2 cells",
+   "role": "key gene"
+  }
+ ],
+ "BPIFB1": [
+  {
+   "page": "healthy-lung",
+   "id": "serous",
+   "label": "Serous cell",
+   "role": "marker"
+  }
+ ],
+ "CALCA": [
+  {
+   "page": "healthy-lung",
+   "id": "neuroendocrine",
+   "label": "Neuroendocrine cell",
+   "role": "marker"
+  }
+ ],
+ "CAV1": [
+  {
+   "page": "ipf-cell-states",
+   "id": "transitional-at2",
+   "label": "Transitional AT2 cells",
+   "role": "marker"
+  }
+ ],
+ "CCL13": [
+  {
+   "page": "healthy-lung",
+   "id": "igsf21-dc",
+   "label": "IGSF21+ dendritic cell",
+   "role": "marker"
+  }
+ ],
+ "CCL18": [
+  {
+   "page": "communication",
+   "id": "ccl18-ccr6",
+   "label": "CCL18 from profibrotic macrophages",
+   "role": "ligand"
+  }
+ ],
+ "CCL19": [
+  {
+   "page": "healthy-lung",
+   "id": "migratory-dc",
+   "label": "Migratory dendritic cell",
+   "role": "marker"
+  }
+ ],
+ "CCL2": [
+  {
+   "page": "healthy-lung",
+   "id": "igsf21-dc",
+   "label": "IGSF21+ dendritic cell",
+   "role": "marker"
+  },
+  {
+   "page": "ipf-cell-states",
+   "id": "alveolar-macrophages-ipf",
+   "label": "Altered alveolar macrophages",
+   "role": "marker"
+  },
+  {
+   "page": "mechanisms",
+   "id": "macrophages",
+   "label": "Profibrotic and monocyte-derived macrophages",
+   "role": "key gene"
+  },
+  {
+   "page": "communication",
+   "id": "ccl2-ccr2",
+   "label": "CCL2 recruits CCR2+ monocytes",
+   "role": "ligand"
+  }
+ ],
+ "CCL21": [
+  {
+   "page": "healthy-lung",
+   "id": "lymphatic",
+   "label": "Lymphatic endothelial cell",
+   "role": "marker"
+  }
+ ],
+ "CCL23": [
+  {
+   "page": "healthy-lung",
+   "id": "vein",
+   "label": "Venous endothelial cell",
+   "role": "marker"
+  }
+ ],
+ "CCL28": [
+  {
+   "page": "healthy-lung",
+   "id": "serous",
+   "label": "Serous cell",
+   "role": "marker"
+  }
+ ],
+ "CCR1": [
+  {
+   "page": "healthy-lung",
+   "id": "igsf21-dc",
+   "label": "IGSF21+ dendritic cell",
+   "role": "marker"
+  },
+  {
+   "page": "healthy-lung",
+   "id": "ereg-dc",
+   "label": "EREG+ dendritic cell",
+   "role": "marker"
+  },
+  {
+   "page": "healthy-lung",
+   "id": "trem2-dc",
+   "label": "TREM2+ dendritic cell",
+   "role": "marker"
+  }
+ ],
+ "CCR2": [
+  {
+   "page": "communication",
+   "id": "ccl2-ccr2",
+   "label": "CCL2 recruits CCR2+ monocytes",
+   "role": "receptor"
+  }
+ ],
+ "CCR6": [
+  {
+   "page": "communication",
+   "id": "ccl18-ccr6",
+   "label": "CCL18 from profibrotic macrophages",
+   "role": "receptor"
+  }
+ ],
+ "CCR7": [
+  {
+   "page": "healthy-lung",
+   "id": "migratory-dc",
+   "label": "Migratory dendritic cell",
+   "role": "marker"
+  }
+ ],
+ "CD19": [
+  {
+   "page": "healthy-lung",
+   "id": "b-cell",
+   "label": "B cell",
+   "role": "marker"
+  }
+ ],
+ "CD34": [
+  {
+   "page": "healthy-lung",
+   "id": "hsc",
+   "label": "Hematopoietic stem cell",
+   "role": "marker"
+  },
+  {
+   "page": "ipf-cell-states",
+   "id": "fibroblast-invasive-adams",
+   "label": "Fibroblasts and the invasive fibroblast archetype",
+   "role": "marker"
+  }
+ ],
+ "CD4": [
+  {
+   "page": "healthy-lung",
+   "id": "t-cell",
+   "label": "T cells (CD4+ and CD8+)",
+   "role": "marker"
+  }
+ ],
+ "CD69": [
+  {
+   "page": "healthy-lung",
+   "id": "t-cell",
+   "label": "T cells (CD4+ and CD8+)",
+   "role": "marker"
+  }
+ ],
+ "CD74": [
+  {
+   "page": "communication",
+   "id": "mif-cd74-abi-macrophage",
+   "label": "MIF from aberrant basaloid cells to CD206-high macrophages",
+   "role": "key gene"
+  },
+  {
+   "page": "communication",
+   "id": "mif-cd74-abi-macrophage",
+   "label": "MIF from aberrant basaloid cells to CD206-high macrophages",
+   "role": "receptor"
+  }
+ ],
+ "CD8": [
+  {
+   "page": "healthy-lung",
+   "id": "t-cell",
+   "label": "T cells (CD4+ and CD8+)",
+   "role": "marker"
+  }
+ ],
+ "CDHR3": [
+  {
+   "page": "healthy-lung",
+   "id": "neuroendocrine",
+   "label": "Neuroendocrine cell",
+   "role": "marker"
+  }
+ ],
+ "CDKN1A": [
+  {
+   "page": "mechanisms",
+   "id": "at2-senescence",
+   "label": "Senescence of AT2 cells",
+   "role": "key gene"
+  }
+ ],
+ "CDKN2A": [
+  {
+   "page": "ipf-cell-states",
+   "id": "aberrant-basaloid",
+   "label": "Aberrant basaloid cells (KRT5−/KRT17+ epithelial cells)",
+   "role": "marker"
+  },
+  {
+   "page": "mechanisms",
+   "id": "at2-senescence",
+   "label": "Senescence of AT2 cells",
+   "role": "key gene"
+  }
+ ],
+ "CEACAM6": [
+  {
+   "page": "ipf-cell-states",
+   "id": "secretory-primed-basal",
+   "label": "Secretory-primed basal cells",
+   "role": "marker"
+  }
+ ],
+ "CES1": [
+  {
+   "page": "ipf-cell-states",
+   "id": "alveolar-fibroblast",
+   "label": "Alveolar fibroblasts",
+   "role": "marker"
+  }
+ ],
+ "CHI3L1": [
+  {
+   "page": "healthy-lung",
+   "id": "trem2-dc",
+   "label": "TREM2+ dendritic cell",
+   "role": "marker"
+  },
+  {
+   "page": "ipf-cell-states",
+   "id": "spp1hi-macrophages-reviewed",
+   "label": "SPP1-high profibrotic macrophages (as reviewed)",
+   "role": "marker"
+  }
+ ],
+ "CHIT1": [
+  {
+   "page": "ipf-cell-states",
+   "id": "spp1-mdm-cluster",
+   "label": "SPP1+ LPL+ CHIT1+ monocyte-derived macrophages (cross-disease)",
+   "role": "marker"
+  }
+ ],
+ "CLDN4": [
+  {
+   "page": "mechanisms",
+   "id": "transitional-arrest",
+   "label": "Transitional cells that stall on the way to AT1",
+   "role": "key gene"
+  }
+ ],
+ "CLDN5": [
+  {
+   "page": "healthy-lung",
+   "id": "artery",
+   "label": "Arterial endothelial cell",
+   "role": "marker"
+  },
+  {
+   "page": "healthy-lung",
+   "id": "vein",
+   "label": "Venous endothelial cell",
+   "role": "marker"
+  }
+ ],
+ "CNN1": [
+  {
+   "page": "healthy-lung",
+   "id": "fibromyocyte",
+   "label": "Fibromyocyte",
+   "role": "marker"
+  },
+  {
+   "page": "healthy-lung",
+   "id": "smooth-muscle-fam83d",
+   "label": "FAM83D+ smooth muscle cell",
+   "role": "marker"
+  }
+ ],
+ "COL15A1": [
+  {
+   "page": "ipf-cell-states",
+   "id": "col15a1-peribronchial-ve",
+   "label": "COL15A1+ peribronchial endothelial cells",
+   "role": "marker"
+  },
+  {
+   "page": "communication",
+   "id": "ectopic-pve-niche",
+   "label": "Bronchial-type vessels in the fibrotic niche",
+   "role": "key gene"
+  },
+  {
+   "page": "communication",
+   "id": "lymphoid-immune-niche",
+   "label": "Lymphoid immune niche",
+   "role": "key gene"
+  }
+ ],
+ "COL1A1": [
+  {
+   "page": "ipf-cell-states",
+   "id": "aberrant-basaloid",
+   "label": "Aberrant basaloid cells (KRT5−/KRT17+ epithelial cells)",
+   "role": "marker"
+  },
+  {
+   "page": "ipf-cell-states",
+   "id": "cthrc1-fibroblast",
+   "label": "CTHRC1+ pathologic fibroblasts",
+   "role": "marker"
+  },
+  {
+   "page": "ipf-cell-states",
+   "id": "acta2-myofibroblast-habermann",
+   "label": "ACTA2+ myofibroblasts (subepithelial)",
+   "role": "marker"
+  },
+  {
+   "page": "ipf-cell-states",
+   "id": "has1hi-fibroblast",
+   "label": "HAS1-high fibroblasts",
+   "role": "marker"
+  },
+  {
+   "page": "pathways",
+   "id": "tgfb-drugs",
+   "label": "Drugs aimed at the pathway",
+   "role": "key gene"
+  },
+  {
+   "page": "mechanisms",
+   "id": "aberrant-basaloid",
+   "label": "Aberrant basaloid cells over the fibroblastic foci",
+   "role": "key gene"
+  },
+  {
+   "page": "communication",
+   "id": "detachment-front",
+   "label": "Basaloid cells and activated fibroblasts at the fibrotic front",
+   "role": "key gene"
+  }
+ ],
+ "COL1A2": [
+  {
+   "page": "healthy-lung",
+   "id": "alveolar-fibroblast",
+   "label": "Alveolar fibroblast",
+   "role": "marker"
+  },
+  {
+   "page": "healthy-lung",
+   "id": "lipofibroblast",
+   "label": "Lipofibroblast",
+   "role": "marker"
+  }
+ ],
+ "COL3A1": [
+  {
+   "page": "ipf-cell-states",
+   "id": "cthrc1-fibroblast",
+   "label": "CTHRC1+ pathologic fibroblasts",
+   "role": "marker"
+  }
+ ],
+ "COX4I2": [
+  {
+   "page": "healthy-lung",
+   "id": "airway-smooth-muscle",
+   "label": "Airway smooth muscle cell",
+   "role": "marker"
+  },
+  {
+   "page": "healthy-lung",
+   "id": "pericyte",
+   "label": "Pericyte",
+   "role": "marker"
+  },
+  {
+   "page": "ipf-cell-states",
+   "id": "pericyte",
+   "label": "Pericytes",
+   "role": "marker"
+  }
+ ],
+ "CPA6": [
+  {
+   "page": "ipf-cell-states",
+   "id": "alveolar-basal-intermediates",
+   "label": "Alveolar–basal intermediates and other transitional alveolar states",
+   "role": "marker"
+  }
+ ],
+ "CSF1": [
+  {
+   "page": "ipf-cell-states",
+   "id": "ipf-macrophage-archetype",
+   "label": "Profibrotic IPF macrophage archetype (monocyte-derived)",
+   "role": "marker"
+  },
+  {
+   "page": "communication",
+   "id": "csf1-csf1r",
+   "label": "CSF1 and its receptor CSF1R on macrophages",
+   "role": "ligand"
+  }
+ ],
+ "CSF1R": [
+  {
+   "page": "drugs",
+   "id": "axatilimab",
+   "label": "Axatilimab",
+   "role": "key gene"
+  },
+  {
+   "page": "communication",
+   "id": "csf1-csf1r",
+   "label": "CSF1 and its receptor CSF1R on macrophages",
+   "role": "receptor"
+  }
+ ],
+ "CSPG4": [
+  {
+   "page": "ipf-cell-states",
+   "id": "pericyte",
+   "label": "Pericytes",
+   "role": "marker"
+  }
+ ],
+ "CTGF": [
+  {
+   "page": "pathways",
+   "id": "tgfb-fibroblasts",
+   "label": "Effects on fibroblasts",
+   "role": "key gene"
+  },
+  {
+   "page": "drugs",
+   "id": "pamrevlumab",
+   "label": "Pamrevlumab",
+   "role": "key gene"
+  },
+  {
+   "page": "communication",
+   "id": "nichenet-at2-support",
+   "label": "Predicted loss of supportive fibroblast signals to AT2 cells",
+   "role": "key gene"
+  },
+  {
+   "page": "communication",
+   "id": "epithelial-growth-factors",
+   "label": "Epithelial growth factors that drive fibroblasts (TGF-β, PDGF, CTGF, endothelin-1)",
+   "role": "key gene"
+  }
+ ],
+ "CTHRC1": [
+  {
+   "page": "ipf-cell-states",
+   "id": "cthrc1-fibroblast",
+   "label": "CTHRC1+ pathologic fibroblasts",
+   "role": "marker"
+  },
+  {
+   "page": "mechanisms",
+   "id": "epithelial-signals",
+   "label": "Signals from damaged epithelium to fibroblasts",
+   "role": "key gene"
+  },
+  {
+   "page": "communication",
+   "id": "spp1-macrophage-fibroblast",
+   "label": "SPP1 from profibrotic macrophages to fibroblasts",
+   "role": "key gene"
+  },
+  {
+   "page": "communication",
+   "id": "detachment-front",
+   "label": "Basaloid cells and activated fibroblasts at the fibrotic front",
+   "role": "key gene"
+  }
+ ],
+ "CTSK": [
+  {
+   "page": "ipf-cell-states",
+   "id": "ipf-macrophage-archetype",
+   "label": "Profibrotic IPF macrophage archetype (monocyte-derived)",
+   "role": "marker"
+  }
+ ],
+ "CX3CR1": [
+  {
+   "page": "healthy-lung",
+   "id": "monocyte",
+   "label": "Monocytes (classical and nonclassical)",
+   "role": "marker"
+  }
+ ],
+ "CXCL10": [
+  {
+   "page": "communication",
+   "id": "gd-t-cell-cxcl10",
+   "label": "γδ T cells and CXCL10 in fibrosis resolution (mouse)",
+   "role": "ligand"
+  }
+ ],
+ "CXCL12": [
+  {
+   "page": "communication",
+   "id": "cxcl12-cxcr4-macrophage",
+   "label": "CXCL12 from fibroblasts to CXCR4+ macrophages",
+   "role": "ligand"
+  }
+ ],
+ "CXCL13": [
+  {
+   "page": "mechanisms",
+   "id": "lymphocytes",
+   "label": "Lymphocytes and tertiary lymphoid structures",
+   "role": "key gene"
+  }
+ ],
+ "CXCL14": [
+  {
+   "page": "ipf-cell-states",
+   "id": "fibroblast-invasive-adams",
+   "label": "Fibroblasts and the invasive fibroblast archetype",
+   "role": "marker"
+  }
+ ],
+ "CXCR4": [
+  {
+   "page": "healthy-lung",
+   "id": "ionocyte",
+   "label": "Ionocyte",
+   "role": "marker"
+  },
+  {
+   "page": "communication",
+   "id": "cxcl12-cxcr4-macrophage",
+   "label": "CXCL12 from fibroblasts to CXCR4+ macrophages",
+   "role": "receptor"
+  }
+ ],
+ "CYP27A1": [
+  {
+   "page": "healthy-lung",
+   "id": "trem2-dc",
+   "label": "TREM2+ dendritic cell",
+   "role": "marker"
+  }
+ ],
+ "CYP4B1": [
+  {
+   "page": "healthy-lung",
+   "id": "at2-signaling",
+   "label": "Signaling AT2 cell",
+   "role": "marker"
+  }
+ ],
+ "DCN": [
+  {
+   "page": "ipf-cell-states",
+   "id": "adventitial-fibroblast",
+   "label": "Adventitial fibroblasts",
+   "role": "marker"
+  }
+ ],
+ "DES": [
+  {
+   "page": "ipf-cell-states",
+   "id": "smooth-muscle",
+   "label": "Smooth muscle cells",
+   "role": "marker"
+  }
+ ],
+ "DHRS9": [
+  {
+   "page": "healthy-lung",
+   "id": "ciliated-proximal",
+   "label": "Proximal ciliated cell",
+   "role": "marker"
+  }
+ ],
+ "DKK1": [
+  {
+   "page": "pathways",
+   "id": "wnt-core",
+   "label": "How the pathway works",
+   "role": "key gene"
+  }
+ ],
+ "DKK3": [
+  {
+   "page": "pathways",
+   "id": "wnt-core",
+   "label": "How the pathway works",
+   "role": "key gene"
+  }
+ ],
+ "DLL1": [
+  {
+   "page": "pathways",
+   "id": "notch-core",
+   "label": "How the pathway works",
+   "role": "key gene"
+  }
+ ],
+ "DLL3": [
+  {
+   "page": "pathways",
+   "id": "notch-core",
+   "label": "How the pathway works",
+   "role": "key gene"
+  }
+ ],
+ "DLL4": [
+  {
+   "page": "pathways",
+   "id": "notch-core",
+   "label": "How the pathway works",
+   "role": "key gene"
+  }
+ ],
+ "DPP9": [
+  {
+   "page": "mechanisms",
+   "id": "shared-genetics",
+   "label": "Genetic overlap with other lung diseases",
+   "role": "key gene"
+  }
+ ],
+ "DSP": [
+  {
+   "page": "mechanisms",
+   "id": "other-common-loci",
+   "label": "Other common risk loci",
+   "role": "key gene"
+  }
+ ],
+ "EDNRB": [
+  {
+   "page": "healthy-lung",
+   "id": "aerocyte",
+   "label": "Aerocyte (alveolar capillary cell)",
+   "role": "marker"
+  }
+ ],
+ "EGFR": [
+  {
+   "page": "communication",
+   "id": "sparc-egfr",
+   "label": "Fibroblast SPARC acting on AT2 cells",
+   "role": "receptor"
+  }
+ ],
+ "EREG": [
+  {
+   "page": "healthy-lung",
+   "id": "ereg-dc",
+   "label": "EREG+ dendritic cell",
+   "role": "marker"
+  }
+ ],
+ "ETV5": [
+  {
+   "page": "healthy-lung",
+   "id": "at2",
+   "label": "Alveolar type 2 (AT2) cell",
+   "role": "marker"
+  }
+ ],
+ "FABP4": [
+  {
+   "page": "ipf-cell-states",
+   "id": "alveolar-macrophages-ipf",
+   "label": "Altered alveolar macrophages",
+   "role": "marker"
+  },
+  {
+   "page": "communication",
+   "id": "airway-macrophage-niche",
+   "label": "Airway and airspace macrophage niche",
+   "role": "key gene"
+  },
+  {
+   "page": "communication",
+   "id": "niche-sequence",
+   "label": "How neighbourhoods change from less to more remodelled tissue",
+   "role": "key gene"
+  }
+ ],
+ "FAM83D": [
+  {
+   "page": "healthy-lung",
+   "id": "smooth-muscle-fam83d",
+   "label": "FAM83D+ smooth muscle cell",
+   "role": "marker"
+  }
+ ],
+ "FAP": [
+  {
+   "page": "communication",
+   "id": "detachment-front",
+   "label": "Basaloid cells and activated fibroblasts at the fibrotic front",
+   "role": "key gene"
+  }
+ ],
+ "FBLN2": [
+  {
+   "page": "ipf-cell-states",
+   "id": "fibroblast-invasive-adams",
+   "label": "Fibroblasts and the invasive fibroblast archetype",
+   "role": "marker"
+  }
+ ],
+ "FBN1": [
+  {
+   "page": "ipf-cell-states",
+   "id": "fibroblast-invasive-adams",
+   "label": "Fibroblasts and the invasive fibroblast archetype",
+   "role": "marker"
+  }
+ ],
+ "FGF10": [
+  {
+   "page": "pathways",
+   "id": "tgfb-crosstalk",
+   "label": "Cross-talk with other pathways",
+   "role": "key gene"
+  }
+ ],
+ "FGF18": [
+  {
+   "page": "healthy-lung",
+   "id": "myofibroblast",
+   "label": "Myofibroblast",
+   "role": "marker"
+  }
+ ],
+ "FGF9": [
+  {
+   "page": "pathways",
+   "id": "tgfb-crosstalk",
+   "label": "Cross-talk with other pathways",
+   "role": "key gene"
+  }
+ ],
+ "FGFR4": [
+  {
+   "page": "healthy-lung",
+   "id": "alveolar-fibroblast",
+   "label": "Alveolar fibroblast",
+   "role": "marker"
+  }
+ ],
+ "FN1": [
+  {
+   "page": "communication",
+   "id": "fibrotic-niche",
+   "label": "Fibrotic niche: myofibroblasts and aberrant basaloid cells",
+   "role": "key gene"
+  }
+ ],
+ "FOXI1": [
+  {
+   "page": "healthy-lung",
+   "id": "ionocyte",
+   "label": "Ionocyte",
+   "role": "marker"
+  }
+ ],
+ "FST": [
+  {
+   "page": "healthy-lung",
+   "id": "lipofibroblast",
+   "label": "Lipofibroblast",
+   "role": "marker"
+  }
+ ],
+ "FZD2": [
+  {
+   "page": "pathways",
+   "id": "wnt-increased",
+   "label": "WNT signalling is increased in human IPF lungs",
+   "role": "key gene"
+  }
+ ],
+ "FZD3": [
+  {
+   "page": "pathways",
+   "id": "wnt-cells",
+   "label": "Which cells make WNT signals and which respond",
+   "role": "key gene"
+  }
+ ],
+ "FZD5": [
+  {
+   "page": "pathways",
+   "id": "wnt-sfrp2",
+   "label": "sFRP2 and non-canonical WNT: pushing AT2 cells towards basal cells",
+   "role": "key gene"
+  },
+  {
+   "page": "communication",
+   "id": "sfrp2-fzd5",
+   "label": "Fibroblast sFRP2 acting on AT2 cells through FZD5",
+   "role": "receptor"
+  }
+ ],
+ "FZD8": [
+  {
+   "page": "pathways",
+   "id": "wnt-fibroblasts",
+   "label": "Effects on fibroblasts",
+   "role": "key gene"
+  }
+ ],
+ "GDF15": [
+  {
+   "page": "mechanisms",
+   "id": "at2-senescence",
+   "label": "Senescence of AT2 cells",
+   "role": "key gene"
+  }
+ ],
+ "GJA5": [
+  {
+   "page": "healthy-lung",
+   "id": "artery",
+   "label": "Arterial endothelial cell",
+   "role": "marker"
+  }
+ ],
+ "GPC3": [
+  {
+   "page": "healthy-lung",
+   "id": "alveolar-fibroblast",
+   "label": "Alveolar fibroblast",
+   "role": "marker"
+  }
+ ],
+ "GPR183": [
+  {
+   "page": "healthy-lung",
+   "id": "myeloid-dc",
+   "label": "Myeloid dendritic cells (mDC1, mDC2)",
+   "role": "marker"
+  }
+ ],
+ "GPR34": [
+  {
+   "page": "healthy-lung",
+   "id": "igsf21-dc",
+   "label": "IGSF21+ dendritic cell",
+   "role": "marker"
+  }
+ ],
+ "GPR87": [
+  {
+   "page": "mechanisms",
+   "id": "epithelial-signals",
+   "label": "Signals from damaged epithelium to fibroblasts",
+   "role": "key gene"
+  }
+ ],
+ "GRIA1": [
+  {
+   "page": "healthy-lung",
+   "id": "alveolar-fibroblast",
+   "label": "Alveolar fibroblast",
+   "role": "marker"
+  }
+ ],
+ "GSTA1": [
+  {
+   "page": "healthy-lung",
+   "id": "at2-signaling",
+   "label": "Signaling AT2 cell",
+   "role": "marker"
+  }
+ ],
+ "HAS1": [
+  {
+   "page": "ipf-cell-states",
+   "id": "fibroblast-invasive-adams",
+   "label": "Fibroblasts and the invasive fibroblast archetype",
+   "role": "marker"
+  },
+  {
+   "page": "ipf-cell-states",
+   "id": "has1hi-fibroblast",
+   "label": "HAS1-high fibroblasts",
+   "role": "marker"
+  }
+ ],
+ "HAS2": [
+  {
+   "page": "ipf-cell-states",
+   "id": "has1hi-fibroblast",
+   "label": "HAS1-high fibroblasts",
+   "role": "marker"
+  }
+ ],
+ "HES1": [
+  {
+   "page": "healthy-lung",
+   "id": "basal-active",
+   "label": "Proliferating and differentiating basal cells",
+   "role": "marker"
+  }
+ ],
+ "HGF": [
+  {
+   "page": "communication",
+   "id": "nichenet-at2-support",
+   "label": "Predicted loss of supportive fibroblast signals to AT2 cells",
+   "role": "key gene"
+  },
+  {
+   "page": "communication",
+   "id": "basal-subsets-opposite",
+   "label": "Basal-cell subsets with opposite effects on fibroblasts",
+   "role": "key gene"
+  }
+ ],
+ "HHIP": [
+  {
+   "page": "healthy-lung",
+   "id": "at2",
+   "label": "Alveolar type 2 (AT2) cell",
+   "role": "marker"
+  }
+ ],
+ "HMGB1": [
+  {
+   "page": "drugs",
+   "id": "sb17170",
+   "label": "SB17170",
+   "role": "key gene"
+  }
+ ],
+ "HOPX": [
+  {
+   "page": "ipf-cell-states",
+   "id": "scgb3a2-secretory",
+   "label": "SCGB3A2+ secretory cells",
+   "role": "marker"
+  }
+ ],
+ "HP": [
+  {
+   "page": "healthy-lung",
+   "id": "serous",
+   "label": "Serous cell",
+   "role": "marker"
+  }
+ ],
+ "HSP90": [
+  {
+   "page": "mechanisms",
+   "id": "proteostasis-autophagy",
+   "label": "Loss of proteostasis and disabled autophagy",
+   "role": "key gene"
+  }
+ ],
+ "HSPG2": [
+  {
+   "page": "healthy-lung",
+   "id": "bronchial-vessel",
+   "label": "Bronchial vessel endothelial cell",
+   "role": "marker"
+  }
+ ],
+ "IGFBP4": [
+  {
+   "page": "healthy-lung",
+   "id": "adventitial-fibroblast",
+   "label": "Adventitial fibroblast",
+   "role": "marker"
+  }
+ ],
+ "IGSF21": [
+  {
+   "page": "healthy-lung",
+   "id": "igsf21-dc",
+   "label": "IGSF21+ dendritic cell",
+   "role": "marker"
+  }
+ ],
+ "IL-17A": [
+  {
+   "page": "communication",
+   "id": "th17-il17a-fibroblast",
+   "label": "IL-17A and IL-6 between T cells and fibroblasts",
+   "role": "ligand"
+  }
+ ],
+ "IL-6": [
+  {
+   "page": "communication",
+   "id": "arg1-il6-loop",
+   "label": "Arginase 1 and IL-6 loop between macrophages and fibroblasts",
+   "role": "ligand"
+  }
+ ],
+ "IL11": [
+  {
+   "page": "drugs",
+   "id": "bi765423",
+   "label": "BI765423",
+   "role": "key gene"
+  }
+ ],
+ "IL1RN": [
+  {
+   "page": "ipf-cell-states",
+   "id": "spp1hi-macrophages-reviewed",
+   "label": "SPP1-high profibrotic macrophages (as reviewed)",
+   "role": "marker"
+  }
+ ],
+ "ITGA8": [
+  {
+   "page": "ipf-cell-states",
+   "id": "myofibroblast-adams",
+   "label": "Myofibroblasts and the IPF myofibroblast archetype",
+   "role": "marker"
+  }
+ ],
+ "ITGAV": [
+  {
+   "page": "communication",
+   "id": "fn-integrin-macrophage-abi",
+   "label": "Fibronectin from CD206-high macrophages to aberrant basaloid cells",
+   "role": "key gene"
+  }
+ ],
+ "ITGB6": [
+  {
+   "page": "pathways",
+   "id": "tgfb-activation",
+   "label": "How latent TGF-β is activated in the lung",
+   "role": "key gene"
+  },
+  {
+   "page": "pathways",
+   "id": "tgfb-cells-atlas",
+   "label": "Which human IPF cells carry TGF-β pathway programmes",
+   "role": "key gene"
+  },
+  {
+   "page": "communication",
+   "id": "avb6-tgfb",
+   "label": "TGF-β activation by αvβ6 integrin",
+   "role": "key gene"
+  }
+ ],
+ "JAG1": [
+  {
+   "page": "pathways",
+   "id": "notch-core",
+   "label": "How the pathway works",
+   "role": "key gene"
+  }
+ ],
+ "JAG2": [
+  {
+   "page": "pathways",
+   "id": "notch-core",
+   "label": "How the pathway works",
+   "role": "key gene"
+  }
+ ],
+ "KCNK3": [
+  {
+   "page": "healthy-lung",
+   "id": "pericyte",
+   "label": "Pericyte",
+   "role": "marker"
+  }
+ ],
+ "KIF15": [
+  {
+   "page": "mechanisms",
+   "id": "other-common-loci",
+   "label": "Other common risk loci",
+   "role": "key gene"
+  }
+ ],
+ "KNL1": [
+  {
+   "page": "mechanisms",
+   "id": "other-common-loci",
+   "label": "Other common risk loci",
+   "role": "key gene"
+  }
+ ],
+ "KRT13": [
+  {
+   "page": "healthy-lung",
+   "id": "hillock-like",
+   "label": "Hillock-like cell",
+   "role": "marker"
+  }
+ ],
+ "KRT14": [
+  {
+   "page": "healthy-lung",
+   "id": "hillock-like",
+   "label": "Hillock-like cell",
+   "role": "marker"
+  }
+ ],
+ "KRT15": [
+  {
+   "page": "ipf-cell-states",
+   "id": "airway-basal-cells",
+   "label": "Airway basal cells in the distal lung",
+   "role": "marker"
+  }
+ ],
+ "KRT17": [
+  {
+   "page": "ipf-cell-states",
+   "id": "aberrant-basaloid",
+   "label": "Aberrant basaloid cells (KRT5−/KRT17+ epithelial cells)",
+   "role": "marker"
+  },
+  {
+   "page": "ipf-cell-states",
+   "id": "alveolar-basal-intermediates",
+   "label": "Alveolar–basal intermediates and other transitional alveolar states",
+   "role": "marker"
+  },
+  {
+   "page": "ipf-cell-states",
+   "id": "airway-basal-cells",
+   "label": "Airway basal cells in the distal lung",
+   "role": "marker"
+  },
+  {
+   "page": "ipf-cell-states",
+   "id": "secretory-primed-basal",
+   "label": "Secretory-primed basal cells",
+   "role": "marker"
+  },
+  {
+   "page": "pathways",
+   "id": "wnt-tgfb",
+   "label": "Cross-talk with TGF-β",
+   "role": "key gene"
+  },
+  {
+   "page": "mechanisms",
+   "id": "aberrant-basaloid",
+   "label": "Aberrant basaloid cells over the fibroblastic foci",
+   "role": "key gene"
+  },
+  {
+   "page": "communication",
+   "id": "sfrp2-fzd5",
+   "label": "Fibroblast sFRP2 acting on AT2 cells through FZD5",
+   "role": "key gene"
+  },
+  {
+   "page": "communication",
+   "id": "detachment-front",
+   "label": "Basaloid cells and activated fibroblasts at the fibrotic front",
+   "role": "key gene"
+  }
+ ],
+ "KRT5": [
+  {
+   "page": "healthy-lung",
+   "id": "basal",
+   "label": "Basal cell",
+   "role": "marker"
+  },
+  {
+   "page": "healthy-lung",
+   "id": "basal-proximal",
+   "label": "Proximal basal cell",
+   "role": "marker"
+  },
+  {
+   "page": "ipf-cell-states",
+   "id": "airway-basal-cells",
+   "label": "Airway basal cells in the distal lung",
+   "role": "marker"
+  },
+  {
+   "page": "ipf-cell-states",
+   "id": "secretory-primed-basal",
+   "label": "Secretory-primed basal cells",
+   "role": "marker"
+  },
+  {
+   "page": "pathways",
+   "id": "wnt-sfrp2",
+   "label": "sFRP2 and non-canonical WNT: pushing AT2 cells towards basal cells",
+   "role": "key gene"
+  },
+  {
+   "page": "pathways",
+   "id": "wnt-tgfb",
+   "label": "Cross-talk with TGF-β",
+   "role": "key gene"
+  },
+  {
+   "page": "pathways",
+   "id": "notch-epithelium",
+   "label": "Effects on the lung epithelium",
+   "role": "key gene"
+  },
+  {
+   "page": "mechanisms",
+   "id": "aberrant-basaloid",
+   "label": "Aberrant basaloid cells over the fibroblastic foci",
+   "role": "key gene"
+  },
+  {
+   "page": "communication",
+   "id": "sfrp2-fzd5",
+   "label": "Fibroblast sFRP2 acting on AT2 cells through FZD5",
+   "role": "key gene"
+  }
+ ],
+ "KRT6A": [
+  {
+   "page": "healthy-lung",
+   "id": "hillock-like",
+   "label": "Hillock-like cell",
+   "role": "marker"
+  }
+ ],
+ "KRT7": [
+  {
+   "page": "healthy-lung",
+   "id": "basal-active",
+   "label": "Proliferating and differentiating basal cells",
+   "role": "marker"
+  }
+ ],
+ "KRT8": [
+  {
+   "page": "ipf-cell-states",
+   "id": "alveolar-basal-intermediates",
+   "label": "Alveolar–basal intermediates and other transitional alveolar states",
+   "role": "marker"
+  },
+  {
+   "page": "mechanisms",
+   "id": "transitional-arrest",
+   "label": "Transitional cells that stall on the way to AT1",
+   "role": "key gene"
+  }
+ ],
+ "LAD1": [
+  {
+   "page": "healthy-lung",
+   "id": "migratory-dc",
+   "label": "Migratory dendritic cell",
+   "role": "marker"
+  }
+ ],
+ "LAMB1": [
+  {
+   "page": "mechanisms",
+   "id": "matrix-composition",
+   "label": "What fibrotic matrix is made of",
+   "role": "key gene"
+  }
+ ],
+ "LAMC1": [
+  {
+   "page": "mechanisms",
+   "id": "matrix-composition",
+   "label": "What fibrotic matrix is made of",
+   "role": "key gene"
+  }
+ ],
+ "LEF1": [
+  {
+   "page": "pathways",
+   "id": "wnt-core",
+   "label": "How the pathway works",
+   "role": "key gene"
+  },
+  {
+   "page": "pathways",
+   "id": "wnt-increased",
+   "label": "WNT signalling is increased in human IPF lungs",
+   "role": "key gene"
+  },
+  {
+   "page": "pathways",
+   "id": "wnt-cells",
+   "label": "Which cells make WNT signals and which respond",
+   "role": "key gene"
+  }
+ ],
+ "LIPA": [
+  {
+   "page": "ipf-cell-states",
+   "id": "ipf-macrophage-archetype",
+   "label": "Profibrotic IPF macrophage archetype (monocyte-derived)",
+   "role": "marker"
+  }
+ ],
+ "LOXL1": [
+  {
+   "page": "mechanisms",
+   "id": "crosslinking-remodelling",
+   "label": "Cross-linking and remodelling enzymes",
+   "role": "key gene"
+  }
+ ],
+ "LOXL2": [
+  {
+   "page": "mechanisms",
+   "id": "crosslinking-remodelling",
+   "label": "Cross-linking and remodelling enzymes",
+   "role": "key gene"
+  }
+ ],
+ "LOXL4": [
+  {
+   "page": "mechanisms",
+   "id": "crosslinking-remodelling",
+   "label": "Cross-linking and remodelling enzymes",
+   "role": "key gene"
+  }
+ ],
+ "LPL": [
+  {
+   "page": "ipf-cell-states",
+   "id": "spp1-mdm-cluster",
+   "label": "SPP1+ LPL+ CHIT1+ monocyte-derived macrophages (cross-disease)",
+   "role": "marker"
+  }
+ ],
+ "LRMP": [
+  {
+   "page": "healthy-lung",
+   "id": "tuft",
+   "label": "Tuft cell",
+   "role": "marker"
+  }
+ ],
+ "LRP5": [
+  {
+   "page": "healthy-lung",
+   "id": "at2-signaling",
+   "label": "Signaling AT2 cell",
+   "role": "marker"
+  },
+  {
+   "page": "pathways",
+   "id": "wnt-core",
+   "label": "How the pathway works",
+   "role": "key gene"
+  }
+ ],
+ "LTF": [
+  {
+   "page": "healthy-lung",
+   "id": "serous",
+   "label": "Serous cell",
+   "role": "marker"
+  }
+ ],
+ "LUM": [
+  {
+   "page": "ipf-cell-states",
+   "id": "acta2-myofibroblast-habermann",
+   "label": "ACTA2+ myofibroblasts (subepithelial)",
+   "role": "marker"
+  },
+  {
+   "page": "ipf-cell-states",
+   "id": "has1hi-fibroblast",
+   "label": "HAS1-high fibroblasts",
+   "role": "marker"
+  },
+  {
+   "page": "ipf-cell-states",
+   "id": "plin2-lipofibroblast-like",
+   "label": "PLIN2+ lipofibroblast-like fibroblasts",
+   "role": "marker"
+  }
+ ],
+ "LYZ": [
+  {
+   "page": "healthy-lung",
+   "id": "serous",
+   "label": "Serous cell",
+   "role": "marker"
+  }
+ ],
+ "MC1R": [
+  {
+   "page": "healthy-lung",
+   "id": "ionocyte",
+   "label": "Ionocyte",
+   "role": "marker"
+  }
+ ],
+ "MCAM": [
+  {
+   "page": "ipf-cell-states",
+   "id": "pericyte",
+   "label": "Pericytes",
+   "role": "marker"
+  }
+ ],
+ "MDM2": [
+  {
+   "page": "mechanisms",
+   "id": "at2-senescence",
+   "label": "Senescence of AT2 cells",
+   "role": "key gene"
+  }
+ ],
+ "MERTK": [
+  {
+   "page": "ipf-cell-states",
+   "id": "spp1hi-macrophages-reviewed",
+   "label": "SPP1-high profibrotic macrophages (as reviewed)",
+   "role": "marker"
+  },
+  {
+   "page": "mechanisms",
+   "id": "macrophages",
+   "label": "Profibrotic and monocyte-derived macrophages",
+   "role": "key gene"
+  }
+ ],
+ "MIF": [
+  {
+   "page": "communication",
+   "id": "mif-cd74-abi-macrophage",
+   "label": "MIF from aberrant basaloid cells to CD206-high macrophages",
+   "role": "key gene"
+  },
+  {
+   "page": "communication",
+   "id": "mif-cd74-abi-macrophage",
+   "label": "MIF from aberrant basaloid cells to CD206-high macrophages",
+   "role": "ligand"
+  }
+ ],
+ "MKI67": [
+  {
+   "page": "healthy-lung",
+   "id": "basal-active",
+   "label": "Proliferating and differentiating basal cells",
+   "role": "marker"
+  }
+ ],
+ "MMP7": [
+  {
+   "page": "ipf-cell-states",
+   "id": "aberrant-basaloid",
+   "label": "Aberrant basaloid cells (KRT5−/KRT17+ epithelial cells)",
+   "role": "marker"
+  },
+  {
+   "page": "mechanisms",
+   "id": "aberrant-basaloid",
+   "label": "Aberrant basaloid cells over the fibroblastic foci",
+   "role": "key gene"
+  },
+  {
+   "page": "mechanisms",
+   "id": "epithelial-signals",
+   "label": "Signals from damaged epithelium to fibroblasts",
+   "role": "key gene"
+  }
+ ],
+ "MMP9": [
+  {
+   "page": "ipf-cell-states",
+   "id": "ipf-macrophage-archetype",
+   "label": "Profibrotic IPF macrophage archetype (monocyte-derived)",
+   "role": "marker"
+  },
+  {
+   "page": "ipf-cell-states",
+   "id": "spp1hi-macrophages-reviewed",
+   "label": "SPP1-high profibrotic macrophages (as reviewed)",
+   "role": "marker"
+  },
+  {
+   "page": "mechanisms",
+   "id": "macrophages",
+   "label": "Profibrotic and monocyte-derived macrophages",
+   "role": "key gene"
+  }
+ ],
+ "MUC5AC": [
+  {
+   "page": "healthy-lung",
+   "id": "goblet",
+   "label": "Goblet cell",
+   "role": "marker"
+  },
+  {
+   "page": "ipf-cell-states",
+   "id": "muc5b-secretory",
+   "label": "MUC5B+ secretory cells",
+   "role": "marker"
+  }
+ ],
+ "MUC5B": [
+  {
+   "page": "healthy-lung",
+   "id": "goblet",
+   "label": "Goblet cell",
+   "role": "marker"
+  },
+  {
+   "page": "ipf-cell-states",
+   "id": "muc5b-secretory",
+   "label": "MUC5B+ secretory cells",
+   "role": "marker"
+  },
+  {
+   "page": "drugs",
+   "id": "n-acetylcysteine",
+   "label": "N-acetylcysteine (NAC)",
+   "role": "key gene"
+  },
+  {
+   "page": "mechanisms",
+   "id": "at2-stress",
+   "label": "AT2 cell stress: ER stress, unfolded protein response and apoptosis",
+   "role": "key gene"
+  },
+  {
+   "page": "mechanisms",
+   "id": "bronchiolisation",
+   "label": "Bronchiolisation: airway-type cells in the alveolar region",
+   "role": "key gene"
+  },
+  {
+   "page": "mechanisms",
+   "id": "muc5b",
+   "label": "MUC5B promoter variant",
+   "role": "key gene"
+  },
+  {
+   "page": "mechanisms",
+   "id": "shared-genetics",
+   "label": "Genetic overlap with other lung diseases",
+   "role": "key gene"
+  }
+ ],
+ "MYC": [
+  {
+   "page": "healthy-lung",
+   "id": "bronchial-vessel",
+   "label": "Bronchial vessel endothelial cell",
+   "role": "marker"
+  }
+ ],
+ "MYH11": [
+  {
+   "page": "healthy-lung",
+   "id": "fibromyocyte",
+   "label": "Fibromyocyte",
+   "role": "marker"
+  },
+  {
+   "page": "healthy-lung",
+   "id": "smooth-muscle-fam83d",
+   "label": "FAM83D+ smooth muscle cell",
+   "role": "marker"
+  },
+  {
+   "page": "ipf-cell-states",
+   "id": "smooth-muscle",
+   "label": "Smooth muscle cells",
+   "role": "marker"
+  }
+ ],
+ "MYL9": [
+  {
+   "page": "ipf-cell-states",
+   "id": "smooth-muscle",
+   "label": "Smooth muscle cells",
+   "role": "marker"
+  }
+ ],
+ "MYLK": [
+  {
+   "page": "ipf-cell-states",
+   "id": "myofibroblast-adams",
+   "label": "Myofibroblasts and the IPF myofibroblast archetype",
+   "role": "marker"
+  }
+ ],
+ "MYO10": [
+  {
+   "page": "ipf-cell-states",
+   "id": "myofibroblast-adams",
+   "label": "Myofibroblasts and the IPF myofibroblast archetype",
+   "role": "marker"
+  }
+ ],
+ "MYRF": [
+  {
+   "page": "healthy-lung",
+   "id": "at1",
+   "label": "Alveolar type 1 (AT1) cell",
+   "role": "marker"
+  }
+ ],
+ "NEBL": [
+  {
+   "page": "ipf-cell-states",
+   "id": "myofibroblast-adams",
+   "label": "Myofibroblasts and the IPF myofibroblast archetype",
+   "role": "marker"
+  }
+ ],
+ "NFATC3": [
+  {
+   "page": "pathways",
+   "id": "wnt-sfrp2",
+   "label": "sFRP2 and non-canonical WNT: pushing AT2 cells towards basal cells",
+   "role": "key gene"
+  }
+ ],
+ "NKX2-1": [
+  {
+   "page": "ipf-cell-states",
+   "id": "scgb3a2-secretory",
+   "label": "SCGB3A2+ secretory cells",
+   "role": "marker"
+  },
+  {
+   "page": "mechanisms",
+   "id": "surfactant-genes",
+   "label": "Rare variants in surfactant genes",
+   "role": "key gene"
+  }
+ ],
+ "NOTCH3": [
+  {
+   "page": "pathways",
+   "id": "notch-in-ipf-lungs",
+   "label": "Evidence that Notch is active in IPF lungs",
+   "role": "key gene"
+  },
+  {
+   "page": "pathways",
+   "id": "notch-fibroblasts",
+   "label": "Effects on fibroblasts and myofibroblasts",
+   "role": "key gene"
+  }
+ ],
+ "NPNT": [
+  {
+   "page": "ipf-cell-states",
+   "id": "alveolar-fibroblast",
+   "label": "Alveolar fibroblasts",
+   "role": "marker"
+  }
+ ],
+ "NPRL3": [
+  {
+   "page": "mechanisms",
+   "id": "other-common-loci",
+   "label": "Other common risk loci",
+   "role": "key gene"
+  }
+ ],
+ "NR1D1": [
+  {
+   "page": "ipf-cell-states",
+   "id": "transitional-at2",
+   "label": "Transitional AT2 cells",
+   "role": "marker"
+  }
+ ],
+ "OXTR": [
+  {
+   "page": "healthy-lung",
+   "id": "ciliated",
+   "label": "Ciliated cell",
+   "role": "marker"
+  }
+ ],
+ "PARK2": [
+  {
+   "page": "mechanisms",
+   "id": "mitochondria",
+   "label": "Mitochondrial dysfunction and failed mitophagy",
+   "role": "key gene"
+  }
+ ],
+ "PDE4B": [
+  {
+   "page": "drugs",
+   "id": "nerandomilast",
+   "label": "Nerandomilast",
+   "role": "key gene"
+  },
+  {
+   "page": "drugs",
+   "id": "hsk44459",
+   "label": "HSK44459",
+   "role": "key gene"
+  }
+ ],
+ "PDGF": [
+  {
+   "page": "communication",
+   "id": "epithelial-growth-factors",
+   "label": "Epithelial growth factors that drive fibroblasts (TGF-β, PDGF, CTGF, endothelin-1)",
+   "role": "key gene"
+  }
+ ],
+ "PDGFRA": [
+  {
+   "page": "ipf-cell-states",
+   "id": "alveolar-fibroblast",
+   "label": "Alveolar fibroblasts",
+   "role": "marker"
+  },
+  {
+   "page": "ipf-cell-states",
+   "id": "adventitial-fibroblast",
+   "label": "Adventitial fibroblasts",
+   "role": "marker"
+  },
+  {
+   "page": "ipf-cell-states",
+   "id": "plin2-lipofibroblast-like",
+   "label": "PLIN2+ lipofibroblast-like fibroblasts",
+   "role": "marker"
+  },
+  {
+   "page": "pathways",
+   "id": "notch-fibroblasts",
+   "label": "Effects on fibroblasts and myofibroblasts",
+   "role": "key gene"
+  }
+ ],
+ "PDGFRB": [
+  {
+   "page": "ipf-cell-states",
+   "id": "pericyte",
+   "label": "Pericytes",
+   "role": "marker"
+  },
+  {
+   "page": "pathways",
+   "id": "notch-fibroblasts",
+   "label": "Effects on fibroblasts and myofibroblasts",
+   "role": "key gene"
+  }
+ ],
+ "PDGFRL": [
+  {
+   "page": "healthy-lung",
+   "id": "adventitial-fibroblast",
+   "label": "Adventitial fibroblast",
+   "role": "marker"
+  }
+ ],
+ "PECAM1": [
+  {
+   "page": "ipf-cell-states",
+   "id": "col15a1-peribronchial-ve",
+   "label": "COL15A1+ peribronchial endothelial cells",
+   "role": "marker"
+  }
+ ],
+ "PI16": [
+  {
+   "page": "healthy-lung",
+   "id": "adventitial-fibroblast",
+   "label": "Adventitial fibroblast",
+   "role": "marker"
+  },
+  {
+   "page": "ipf-cell-states",
+   "id": "adventitial-fibroblast",
+   "label": "Adventitial fibroblasts",
+   "role": "marker"
+  }
+ ],
+ "PIEZO1": [
+  {
+   "page": "communication",
+   "id": "piezo1-endothelium",
+   "label": "Endothelial PIEZO1 signalling linked to fibroblast activation",
+   "role": "key gene"
+  }
+ ],
+ "PINK1": [
+  {
+   "page": "mechanisms",
+   "id": "mitochondria",
+   "label": "Mitochondrial dysfunction and failed mitophagy",
+   "role": "key gene"
+  }
+ ],
+ "PKN2": [
+  {
+   "page": "mechanisms",
+   "id": "genes-environment-course",
+   "label": "Genes, environment and disease course",
+   "role": "key gene"
+  }
+ ],
+ "PLA2G7": [
+  {
+   "page": "ipf-cell-states",
+   "id": "alveolar-macrophages-ipf",
+   "label": "Altered alveolar macrophages",
+   "role": "marker"
+  }
+ ],
+ "PLIN2": [
+  {
+   "page": "healthy-lung",
+   "id": "lipofibroblast",
+   "label": "Lipofibroblast",
+   "role": "marker"
+  },
+  {
+   "page": "ipf-cell-states",
+   "id": "plin2-lipofibroblast-like",
+   "label": "PLIN2+ lipofibroblast-like fibroblasts",
+   "role": "marker"
+  }
+ ],
+ "PLVAP": [
+  {
+   "page": "healthy-lung",
+   "id": "bronchial-vessel",
+   "label": "Bronchial vessel endothelial cell",
+   "role": "marker"
+  },
+  {
+   "page": "communication",
+   "id": "lymphoid-immune-niche",
+   "label": "Lymphoid immune niche",
+   "role": "key gene"
+  }
+ ],
+ "POSTN": [
+  {
+   "page": "healthy-lung",
+   "id": "basal-proximal",
+   "label": "Proximal basal cell",
+   "role": "marker"
+  },
+  {
+   "page": "ipf-cell-states",
+   "id": "cthrc1-fibroblast",
+   "label": "CTHRC1+ pathologic fibroblasts",
+   "role": "marker"
+  },
+  {
+   "page": "communication",
+   "id": "spp1-macrophage-fibroblast",
+   "label": "SPP1 from profibrotic macrophages to fibroblasts",
+   "role": "key gene"
+  }
+ ],
+ "POT1": [
+  {
+   "page": "mechanisms",
+   "id": "telomere-genes",
+   "label": "Rare variants in telomere-related genes",
+   "role": "key gene"
+  }
+ ],
+ "PPARG": [
+  {
+   "page": "ipf-cell-states",
+   "id": "alveolar-macrophages-ipf",
+   "label": "Altered alveolar macrophages",
+   "role": "marker"
+  }
+ ],
+ "PRSS57": [
+  {
+   "page": "healthy-lung",
+   "id": "hsc",
+   "label": "Hematopoietic stem cell",
+   "role": "marker"
+  }
+ ],
+ "RAC1": [
+  {
+   "page": "pathways",
+   "id": "wnt-core",
+   "label": "How the pathway works",
+   "role": "key gene"
+  }
+ ],
+ "RBPJ": [
+  {
+   "page": "pathways",
+   "id": "notch-core",
+   "label": "How the pathway works",
+   "role": "key gene"
+  }
+ ],
+ "RGS5": [
+  {
+   "page": "ipf-cell-states",
+   "id": "pericyte",
+   "label": "Pericytes",
+   "role": "marker"
+  }
+ ],
+ "RHOA": [
+  {
+   "page": "pathways",
+   "id": "wnt-core",
+   "label": "How the pathway works",
+   "role": "key gene"
+  }
+ ],
+ "ROCK2": [
+  {
+   "page": "drugs",
+   "id": "tdi01",
+   "label": "TDI01",
+   "role": "key gene"
+  }
+ ],
+ "RTEL1": [
+  {
+   "page": "mechanisms",
+   "id": "other-common-loci",
+   "label": "Other common risk loci",
+   "role": "key gene"
+  },
+  {
+   "page": "mechanisms",
+   "id": "telomere-genes",
+   "label": "Rare variants in telomere-related genes",
+   "role": "key gene"
+  }
+ ],
+ "S100A4": [
+  {
+   "page": "drugs",
+   "id": "cal101",
+   "label": "CAL101",
+   "role": "key gene"
+  }
+ ],
+ "SCGB1A1": [
+  {
+   "page": "ipf-cell-states",
+   "id": "muc5b-secretory",
+   "label": "MUC5B+ secretory cells",
+   "role": "marker"
+  }
+ ],
+ "SCGB3A2": [
+  {
+   "page": "healthy-lung",
+   "id": "basal-active",
+   "label": "Proliferating and differentiating basal cells",
+   "role": "marker"
+  },
+  {
+   "page": "healthy-lung",
+   "id": "pre-tb-secretory",
+   "label": "Preterminal bronchiole secretory cell",
+   "role": "marker"
+  },
+  {
+   "page": "healthy-lung",
+   "id": "at0",
+   "label": "Alveolar type 0 (AT0) cell",
+   "role": "marker"
+  },
+  {
+   "page": "ipf-cell-states",
+   "id": "transitional-at2",
+   "label": "Transitional AT2 cells",
+   "role": "marker"
+  },
+  {
+   "page": "ipf-cell-states",
+   "id": "scgb3a2-secretory",
+   "label": "SCGB3A2+ secretory cells",
+   "role": "marker"
+  }
+ ],
+ "SCN7A": [
+  {
+   "page": "healthy-lung",
+   "id": "alveolar-fibroblast",
+   "label": "Alveolar fibroblast",
+   "role": "marker"
+  }
+ ],
+ "SDC1": [
+  {
+   "page": "communication",
+   "id": "fn-integrin-macrophage-abi",
+   "label": "Fibronectin from CD206-high macrophages to aberrant basaloid cells",
+   "role": "key gene"
+  }
+ ],
+ "SEL1L": [
+  {
+   "page": "mechanisms",
+   "id": "crosslinking-remodelling",
+   "label": "Cross-linking and remodelling enzymes",
+   "role": "key gene"
+  }
+ ],
+ "SERPINA1": [
+  {
+   "page": "healthy-lung",
+   "id": "at2",
+   "label": "Alveolar type 2 (AT2) cell",
+   "role": "marker"
+  }
+ ],
+ "SERPINB3": [
+  {
+   "page": "healthy-lung",
+   "id": "basal-proximal",
+   "label": "Proximal basal cell",
+   "role": "marker"
+  }
+ ],
+ "SERPINE1": [
+  {
+   "page": "mechanisms",
+   "id": "mechanotransduction",
+   "label": "How fibroblasts feel the matrix",
+   "role": "key gene"
+  },
+  {
+   "page": "communication",
+   "id": "nichenet-at2-support",
+   "label": "Predicted loss of supportive fibroblast signals to AT2 cells",
+   "role": "key gene"
+  }
+ ],
+ "SERPINF1": [
+  {
+   "page": "healthy-lung",
+   "id": "adventitial-fibroblast",
+   "label": "Adventitial fibroblast",
+   "role": "marker"
+  }
+ ],
+ "SFRP2": [
+  {
+   "page": "healthy-lung",
+   "id": "adventitial-fibroblast",
+   "label": "Adventitial fibroblast",
+   "role": "marker"
+  },
+  {
+   "page": "pathways",
+   "id": "wnt-sfrp2",
+   "label": "sFRP2 and non-canonical WNT: pushing AT2 cells towards basal cells",
+   "role": "key gene"
+  },
+  {
+   "page": "pathways",
+   "id": "wnt-tgfb",
+   "label": "Cross-talk with TGF-β",
+   "role": "key gene"
+  }
+ ],
+ "SFTPA1": [
+  {
+   "page": "healthy-lung",
+   "id": "at2",
+   "label": "Alveolar type 2 (AT2) cell",
+   "role": "marker"
+  },
+  {
+   "page": "mechanisms",
+   "id": "surfactant-genes",
+   "label": "Rare variants in surfactant genes",
+   "role": "key gene"
+  }
+ ],
+ "SFTPA2": [
+  {
+   "page": "mechanisms",
+   "id": "surfactant-genes",
+   "label": "Rare variants in surfactant genes",
+   "role": "key gene"
+  }
+ ],
+ "SFTPB": [
+  {
+   "page": "healthy-lung",
+   "id": "pre-tb-secretory",
+   "label": "Preterminal bronchiole secretory cell",
+   "role": "marker"
+  }
+ ],
+ "SFTPC": [
+  {
+   "page": "healthy-lung",
+   "id": "at2",
+   "label": "Alveolar type 2 (AT2) cell",
+   "role": "marker"
+  },
+  {
+   "page": "healthy-lung",
+   "id": "at2-signaling",
+   "label": "Signaling AT2 cell",
+   "role": "marker"
+  },
+  {
+   "page": "ipf-cell-states",
+   "id": "alveolar-basal-intermediates",
+   "label": "Alveolar–basal intermediates and other transitional alveolar states",
+   "role": "marker"
+  },
+  {
+   "page": "ipf-cell-states",
+   "id": "transitional-at2",
+   "label": "Transitional AT2 cells",
+   "role": "marker"
+  },
+  {
+   "page": "ipf-cell-states",
+   "id": "at2-at1-loss",
+   "label": "Loss and dysfunction of alveolar type 1 and type 2 cells",
+   "role": "marker"
+  },
+  {
+   "page": "ipf-cell-states",
+   "id": "scgb3a2-secretory",
+   "label": "SCGB3A2+ secretory cells",
+   "role": "marker"
+  },
+  {
+   "page": "mechanisms",
+   "id": "surfactant-genes",
+   "label": "Rare variants in surfactant genes",
+   "role": "key gene"
+  },
+  {
+   "page": "communication",
+   "id": "sfrp2-fzd5",
+   "label": "Fibroblast sFRP2 acting on AT2 cells through FZD5",
+   "role": "key gene"
+  }
+ ],
+ "SIRT3": [
+  {
+   "page": "mechanisms",
+   "id": "mitochondria",
+   "label": "Mitochondrial dysfunction and failed mitophagy",
+   "role": "key gene"
+  }
+ ],
+ "SMAD2": [
+  {
+   "page": "pathways",
+   "id": "tgfb-core",
+   "label": "How the pathway works",
+   "role": "key gene"
+  },
+  {
+   "page": "pathways",
+   "id": "tgfb-fibroblasts",
+   "label": "Effects on fibroblasts",
+   "role": "key gene"
+  }
+ ],
+ "SMAD3": [
+  {
+   "page": "pathways",
+   "id": "tgfb-core",
+   "label": "How the pathway works",
+   "role": "key gene"
+  },
+  {
+   "page": "pathways",
+   "id": "tgfb-active-in-ipf",
+   "label": "Evidence that the pathway is active in IPF",
+   "role": "key gene"
+  },
+  {
+   "page": "pathways",
+   "id": "tgfb-caveats",
+   "label": "Why blocking TGF-β is hard",
+   "role": "key gene"
+  }
+ ],
+ "SMAD4": [
+  {
+   "page": "pathways",
+   "id": "tgfb-core",
+   "label": "How the pathway works",
+   "role": "key gene"
+  }
+ ],
+ "SMAD7": [
+  {
+   "page": "pathways",
+   "id": "tgfb-core",
+   "label": "How the pathway works",
+   "role": "key gene"
+  }
+ ],
+ "SMO": [
+  {
+   "page": "drugs",
+   "id": "env-101",
+   "label": "ENV-101",
+   "role": "key gene"
+  }
+ ],
+ "SOX9": [
+  {
+   "page": "ipf-cell-states",
+   "id": "aberrant-basaloid",
+   "label": "Aberrant basaloid cells (KRT5−/KRT17+ epithelial cells)",
+   "role": "marker"
+  },
+  {
+   "page": "mechanisms",
+   "id": "stem-cell-exhaustion",
+   "label": "Stem-cell exhaustion",
+   "role": "key gene"
+  }
+ ],
+ "SPARC": [
+  {
+   "page": "ipf-cell-states",
+   "id": "ipf-macrophage-archetype",
+   "label": "Profibrotic IPF macrophage archetype (monocyte-derived)",
+   "role": "marker"
+  },
+  {
+   "page": "mechanisms",
+   "id": "macrophages",
+   "label": "Profibrotic and monocyte-derived macrophages",
+   "role": "key gene"
+  },
+  {
+   "page": "communication",
+   "id": "sparc-egfr",
+   "label": "Fibroblast SPARC acting on AT2 cells",
+   "role": "ligand"
+  }
+ ],
+ "SPDEF": [
+  {
+   "page": "healthy-lung",
+   "id": "goblet",
+   "label": "Goblet cell",
+   "role": "marker"
+  }
+ ],
+ "SPINK2": [
+  {
+   "page": "healthy-lung",
+   "id": "hsc",
+   "label": "Hematopoietic stem cell",
+   "role": "marker"
+  }
+ ],
+ "SPINT2": [
+  {
+   "page": "healthy-lung",
+   "id": "alveolar-fibroblast",
+   "label": "Alveolar fibroblast",
+   "role": "marker"
+  }
+ ],
+ "SPP1": [
+  {
+   "page": "ipf-cell-states",
+   "id": "ipf-macrophage-archetype",
+   "label": "Profibrotic IPF macrophage archetype (monocyte-derived)",
+   "role": "marker"
+  },
+  {
+   "page": "ipf-cell-states",
+   "id": "spp1-mdm-cluster",
+   "label": "SPP1+ LPL+ CHIT1+ monocyte-derived macrophages (cross-disease)",
+   "role": "marker"
+  },
+  {
+   "page": "ipf-cell-states",
+   "id": "alveolar-macrophages-ipf",
+   "label": "Altered alveolar macrophages",
+   "role": "marker"
+  },
+  {
+   "page": "ipf-cell-states",
+   "id": "spp1hi-macrophages-reviewed",
+   "label": "SPP1-high profibrotic macrophages (as reviewed)",
+   "role": "marker"
+  },
+  {
+   "page": "mechanisms",
+   "id": "epithelial-signals",
+   "label": "Signals from damaged epithelium to fibroblasts",
+   "role": "key gene"
+  },
+  {
+   "page": "mechanisms",
+   "id": "macrophages",
+   "label": "Profibrotic and monocyte-derived macrophages",
+   "role": "key gene"
+  },
+  {
+   "page": "communication",
+   "id": "spp1-macrophage-fibroblast",
+   "label": "SPP1 from profibrotic macrophages to fibroblasts",
+   "role": "key gene"
+  },
+  {
+   "page": "communication",
+   "id": "spp1-macrophage-fibroblast",
+   "label": "SPP1 from profibrotic macrophages to fibroblasts",
+   "role": "ligand"
+  },
+  {
+   "page": "communication",
+   "id": "airway-macrophage-niche",
+   "label": "Airway and airspace macrophage niche",
+   "role": "key gene"
+  },
+  {
+   "page": "communication",
+   "id": "niche-sequence",
+   "label": "How neighbourhoods change from less to more remodelled tissue",
+   "role": "key gene"
+  }
+ ],
+ "SSTR1": [
+  {
+   "page": "healthy-lung",
+   "id": "artery",
+   "label": "Arterial endothelial cell",
+   "role": "marker"
+  }
+ ],
+ "STAT3": [
+  {
+   "page": "drugs",
+   "id": "tti-101",
+   "label": "TTI-101",
+   "role": "key gene"
+  }
+ ],
+ "STAT6": [
+  {
+   "page": "mechanisms",
+   "id": "cytokines",
+   "label": "The cytokine milieu: TGF-β, IL-13 and IL-17",
+   "role": "key gene"
+  }
+ ],
+ "STMN3": [
+  {
+   "page": "mechanisms",
+   "id": "other-common-loci",
+   "label": "Other common risk loci",
+   "role": "key gene"
+  }
+ ],
+ "TAGLN": [
+  {
+   "page": "healthy-lung",
+   "id": "fibromyocyte",
+   "label": "Fibromyocyte",
+   "role": "marker"
+  }
+ ],
+ "TBX5": [
+  {
+   "page": "healthy-lung",
+   "id": "pericyte",
+   "label": "Pericyte",
+   "role": "marker"
+  }
+ ],
+ "TBXA2R": [
+  {
+   "page": "drugs",
+   "id": "ifetroban",
+   "label": "Ifetroban",
+   "role": "key gene"
+  }
+ ],
+ "TCF7L2": [
+  {
+   "page": "healthy-lung",
+   "id": "at2-signaling",
+   "label": "Signaling AT2 cell",
+   "role": "marker"
+  }
+ ],
+ "TERC": [
+  {
+   "page": "mechanisms",
+   "id": "telomere-genes",
+   "label": "Rare variants in telomere-related genes",
+   "role": "key gene"
+  }
+ ],
+ "TERT": [
+  {
+   "page": "mechanisms",
+   "id": "telomere-genes",
+   "label": "Rare variants in telomere-related genes",
+   "role": "key gene"
+  }
+ ],
+ "TGFB1": [
+  {
+   "page": "pathways",
+   "id": "tgfb-active-in-ipf",
+   "label": "Evidence that the pathway is active in IPF",
+   "role": "key gene"
+  },
+  {
+   "page": "pathways",
+   "id": "tgfb-cells-atlas",
+   "label": "Which human IPF cells carry TGF-β pathway programmes",
+   "role": "key gene"
+  }
+ ],
+ "TLR3": [
+  {
+   "page": "mechanisms",
+   "id": "genes-environment-course",
+   "label": "Genes, environment and disease course",
+   "role": "key gene"
+  }
+ ],
+ "TNC": [
+  {
+   "page": "ipf-cell-states",
+   "id": "cthrc1-fibroblast",
+   "label": "CTHRC1+ pathologic fibroblasts",
+   "role": "marker"
+  },
+  {
+   "page": "communication",
+   "id": "fibrotic-niche",
+   "label": "Fibrotic niche: myofibroblasts and aberrant basaloid cells",
+   "role": "key gene"
+  }
+ ],
+ "TNIK": [
+  {
+   "page": "drugs",
+   "id": "rentosertib",
+   "label": "Rentosertib",
+   "role": "key gene"
+  }
+ ],
+ "TOLLIP": [
+  {
+   "page": "drugs",
+   "id": "n-acetylcysteine",
+   "label": "N-acetylcysteine (NAC)",
+   "role": "key gene"
+  },
+  {
+   "page": "mechanisms",
+   "id": "other-common-loci",
+   "label": "Other common risk loci",
+   "role": "key gene"
+  },
+  {
+   "page": "mechanisms",
+   "id": "immunosuppression-failure",
+   "label": "Why broad immunosuppression failed",
+   "role": "key gene"
+  }
+ ],
+ "TP63": [
+  {
+   "page": "ipf-cell-states",
+   "id": "aberrant-basaloid",
+   "label": "Aberrant basaloid cells (KRT5−/KRT17+ epithelial cells)",
+   "role": "marker"
+  },
+  {
+   "page": "ipf-cell-states",
+   "id": "airway-basal-cells",
+   "label": "Airway basal cells in the distal lung",
+   "role": "marker"
+  },
+  {
+   "page": "mechanisms",
+   "id": "aberrant-basaloid",
+   "label": "Aberrant basaloid cells over the fibroblastic foci",
+   "role": "key gene"
+  }
+ ],
+ "TREM2": [
+  {
+   "page": "healthy-lung",
+   "id": "trem2-dc",
+   "label": "TREM2+ dendritic cell",
+   "role": "marker"
+  }
+ ],
+ "VEGFA": [
+  {
+   "page": "healthy-lung",
+   "id": "ereg-dc",
+   "label": "EREG+ dendritic cell",
+   "role": "marker"
+  }
+ ],
+ "VIT": [
+  {
+   "page": "ipf-cell-states",
+   "id": "fibroblast-invasive-adams",
+   "label": "Fibroblasts and the invasive fibroblast archetype",
+   "role": "marker"
+  }
+ ],
+ "VWA1": [
+  {
+   "page": "healthy-lung",
+   "id": "bronchial-vessel",
+   "label": "Bronchial vessel endothelial cell",
+   "role": "marker"
+  }
+ ],
+ "WIF1": [
+  {
+   "page": "healthy-lung",
+   "id": "at2",
+   "label": "Alveolar type 2 (AT2) cell",
+   "role": "marker"
+  },
+  {
+   "page": "healthy-lung",
+   "id": "myofibroblast",
+   "label": "Myofibroblast",
+   "role": "marker"
+  },
+  {
+   "page": "pathways",
+   "id": "wnt-core",
+   "label": "How the pathway works",
+   "role": "key gene"
+  }
+ ],
+ "WISP1": [
+  {
+   "page": "pathways",
+   "id": "wnt-epithelium",
+   "label": "Effects on the alveolar epithelium",
+   "role": "key gene"
+  },
+  {
+   "page": "pathways",
+   "id": "wnt-drugs",
+   "label": "Experimental WNT inhibitors (mouse models only)",
+   "role": "key gene"
+  },
+  {
+   "page": "drugs",
+   "id": "mtx-463",
+   "label": "MTX-463",
+   "role": "key gene"
+  }
+ ],
+ "WNT1": [
+  {
+   "page": "pathways",
+   "id": "wnt-increased",
+   "label": "WNT signalling is increased in human IPF lungs",
+   "role": "key gene"
+  },
+  {
+   "page": "pathways",
+   "id": "wnt-cells",
+   "label": "Which cells make WNT signals and which respond",
+   "role": "key gene"
+  }
+ ],
+ "WNT10A": [
+  {
+   "page": "pathways",
+   "id": "wnt-fibroblasts",
+   "label": "Effects on fibroblasts",
+   "role": "key gene"
+  },
+  {
+   "page": "pathways",
+   "id": "wnt-tgfb",
+   "label": "Cross-talk with TGF-β",
+   "role": "key gene"
+  }
+ ],
+ "WNT11": [
+  {
+   "page": "pathways",
+   "id": "wnt-fibroblasts",
+   "label": "Effects on fibroblasts",
+   "role": "key gene"
+  }
+ ],
+ "WNT3A": [
+  {
+   "page": "pathways",
+   "id": "wnt-increased",
+   "label": "WNT signalling is increased in human IPF lungs",
+   "role": "key gene"
+  },
+  {
+   "page": "pathways",
+   "id": "wnt-fibroblasts",
+   "label": "Effects on fibroblasts",
+   "role": "key gene"
+  }
+ ],
+ "WNT5A": [
+  {
+   "page": "healthy-lung",
+   "id": "at2-signaling",
+   "label": "Signaling AT2 cell",
+   "role": "marker"
+  },
+  {
+   "page": "pathways",
+   "id": "tgfb-crosstalk",
+   "label": "Cross-talk with other pathways",
+   "role": "key gene"
+  },
+  {
+   "page": "pathways",
+   "id": "wnt-cells",
+   "label": "Which cells make WNT signals and which respond",
+   "role": "key gene"
+  },
+  {
+   "page": "pathways",
+   "id": "wnt-fibroblasts",
+   "label": "Effects on fibroblasts",
+   "role": "key gene"
+  },
+  {
+   "page": "communication",
+   "id": "nichenet-at2-support",
+   "label": "Predicted loss of supportive fibroblast signals to AT2 cells",
+   "role": "key gene"
+  }
+ ],
+ "WNT5B": [
+  {
+   "page": "pathways",
+   "id": "wnt-fibroblasts",
+   "label": "Effects on fibroblasts",
+   "role": "key gene"
+  }
+ ],
+ "WNT7B": [
+  {
+   "page": "pathways",
+   "id": "wnt-cells",
+   "label": "Which cells make WNT signals and which respond",
+   "role": "key gene"
+  }
+ ]
+}
