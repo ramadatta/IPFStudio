@@ -144,14 +144,18 @@ _Last updated: 2026-11-27_
 
 ## Site
 
-A static evidence browser (Vite + TypeScript, no backend) that reads the pipeline's export.
+Live at https://ramadatta.github.io/IPFStudio/ (GitHub Pages).
+
+A static website (Vite + TypeScript, no backend) of overview pages: healthy lung cell types,
+IPF cell states, pathways, mechanisms, cell–cell communication and drugs, with cross-links,
+a gene index and site-wide search. Each page is a summary of the open-access sources listed
+at its foot; every item keeps verbatim source snippets checked against the cached text.
 
 ```
-uv run python -m pipeline.store --export   # data/exports/evidence.json + meta.json
-cd web && npm install && npm run dev       # or: npm run build -> web/dist/
+uv run python -m pipeline.overview export   # data/exports/overview/*.json
+cd web && npm install && npm run dev        # or: npm run build -> web/dist/
 ```
 
-Every claim is shown, whatever its status, with its quote, source links, evidence class
-and species. Inferred signalling is styled differently from assayed evidence, and the
-"last updated" date comes from `meta.json`. `npm run build` fails if the export is missing.
-# IPFStudio
+`.github/workflows/pages.yml` rebuilds and publishes the site on every push to `main`, from
+the committed export, so the live site shows exactly what is in the repository. Re-run the
+export and commit it to change the site. `npm run build` fails if the export is missing.
