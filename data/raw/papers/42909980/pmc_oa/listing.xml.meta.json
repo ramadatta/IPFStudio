@@ -1,0 +1,12 @@
+{
+  "path": "data/raw/papers/42909980/pmc_oa/listing.xml",
+  "url": "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC13685760.&max-keys=1000",
+  "sha256": "581145eedae5d804799501bea206ea15bc00acde271fbefd43c9fc807d332ae5",
+  "fetched_at": "2026-11-28T17:36:52+00:00",
+  "status": 200,
+  "content_type": "application/xml",
+  "capture_method": "api",
+  "captured_on": null,
+  "label": null,
+  "note": null
+}

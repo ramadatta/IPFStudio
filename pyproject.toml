@@ -10,6 +10,7 @@ dependencies = [
     "duckdb>=1.0",
     "openai>=3.60.0",
     "jsonschema>=4.26.0",
+    "pillow>=11,<13",
 ]
 
 [dependency-groups]

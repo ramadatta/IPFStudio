@@ -1,4 +1,6 @@
 import { h, withCode } from "./dom";
+import type { DiagramIndexEntry } from "./diagrams/pathway/types";
+import { figureStrip, figureThumbs } from "./figures";
 import { TOPICS } from "./topics";
 import type { GeneIndex, Index, Item, Page, Para, Registry, Section, SourceMeta, Trial } from "./types";
 
@@ -7,6 +9,11 @@ export const PAGE_TITLES: Record<string, string> = {
   drugs: "Drugs", mechanisms: "Mechanisms", communication: "Communication",
 };
 const geneChip = (g: string) => h("a", { class: "gene-chip", href: `#/markers?gene=${encodeURIComponent(g)}`, title: `Everything on this site about ${g}` }, g);
+
+// Interactive maps per (page, section), from index.json; set once by main.ts.
+let DIAGRAMS: DiagramIndexEntry[] = [];
+export function setDiagrams(d: DiagramIndexEntry[]) { DIAGRAMS = d; }
+const diagramFor = (page: string, section: string) => DIAGRAMS.find((d) => d.page === page && d.section === section);
 
 // ---------------------------------------------------------------------------
 // helpers
@@ -169,6 +176,7 @@ function itemCard(page: Page, it: Item, genes: string[]) {
       h("span", { class: "arrow" }, " binds "),
       it.receptor ? geneChip(it.receptor) : h("span", { class: "muted" }, "receptor not named in the sources")) : null,
     h("p", { class: "summary" }, ...withCode(it.summary, genes)),
+    figureThumbs(it.figures, it.name),
     it.location ? h("p", { class: "field" }, h("span", { class: "k" }, "Where: "), it.location) : null,
     it.aliases?.length ? h("p", { class: "field" }, h("span", { class: "k" }, "Also called: "), it.aliases.join(", ")) : null,
     it.drug_class ? h("p", { class: "field" }, h("span", { class: "k" }, "Class: "), it.drug_class) : null,
@@ -239,6 +247,9 @@ function section(page: Page, s: Section, genes: string[]) {
   return h("section", { class: "sec", id: `${page.id}--${s.id}` },
     h("h2", {}, s.title, h("span", { class: "count" }, ` ${s.items.length}`)),
     ...(s.intro ?? []).map((p) => para(p, genes)),
+    diagramFor(page.id, s.id) ? h("div", { class: "diagram", id: `${page.id}--${s.id}-diagram` },
+      h("h3", {}, "Interactive map"),
+      h("div", { "data-island": "pathway", "data-spec": diagramFor(page.id, s.id)!.id }, h("p", { class: "loading" }, "Loading the diagram…"))) : null,
     h("div", { class: "items" }, ...s.items.map((i) => itemCard(page, i, genes))));
 }
 
@@ -255,6 +266,11 @@ export function topicPage(page: Page) {
     overviewLabel(page),
     ...page.intro.map((p) => para(p, genes)),
     toc,
+    page.id === "healthy-lung" ? h("section", { class: "diagram", id: `${page.id}--tissue` },
+      h("h2", {}, "The cells in the lung tissue"),
+      h("p", { class: "muted" }, "Click a cell to see what it is; double-click to open its card."),
+      h("div", { "data-island": "tissue" }, h("p", { class: "loading" }, "Loading the diagram…"))) : null,
+    figureStrip(page),
     drugsTable(page),
     pairsTable(page),
     ...page.sections.map((s) => section(page, s, genes)),

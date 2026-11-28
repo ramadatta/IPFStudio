@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-11-27",
+ "generated_on": "2026-11-28",
  "pages": [
   {
    "id": "healthy-lung",
@@ -38,5 +38,57 @@
    "n_sources": 13
   }
  ],
- "skipped": {}
+ "skipped": {},
+ "figure_problems": [],
+ "n_figures": 39,
+ "diagrams": [
+  {
+   "id": "ageing",
+   "page": "mechanisms",
+   "section": "ageing",
+   "title": "Ageing, telomeres and senescence"
+  },
+  {
+   "id": "genetics",
+   "page": "mechanisms",
+   "section": "genetics",
+   "title": "Genetic risk"
+  },
+  {
+   "id": "inflammation",
+   "page": "mechanisms",
+   "section": "inflammation",
+   "title": "Immune signals that reach fibroblasts in IPF"
+  },
+  {
+   "id": "injury-repair",
+   "page": "mechanisms",
+   "section": "injury-repair",
+   "title": "Epithelial injury and failed repair"
+  },
+  {
+   "id": "matrix",
+   "page": "mechanisms",
+   "section": "matrix",
+   "title": "The stiffness feedback loop"
+  },
+  {
+   "id": "notch",
+   "page": "pathways",
+   "section": "notch",
+   "title": "Notch signalling in IPF"
+  },
+  {
+   "id": "tgfb",
+   "page": "pathways",
+   "section": "tgfb",
+   "title": "TGF-\u03b2 signalling in IPF"
+  },
+  {
+   "id": "wnt",
+   "page": "pathways",
+   "section": "wnt",
+   "title": "WNT signalling in IPF"
+  }
+ ]
 }

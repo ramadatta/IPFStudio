@@ -1,0 +1,595 @@
+{
+ "id": "inflammation",
+ "title": "Immune signals that reach fibroblasts in IPF",
+ "page": "mechanisms",
+ "section": "inflammation",
+ "sources": [
+  "41951242",
+  "39314887",
+  "41409095"
+ ],
+ "lanes": [
+  {
+   "id": "drugs",
+   "label": "Drugs (where they act)"
+  },
+  {
+   "id": "immune",
+   "label": "Immune cells"
+  },
+  {
+   "id": "signals",
+   "label": "Signals"
+  },
+  {
+   "id": "stroma",
+   "label": "Fibroblasts and epithelium"
+  },
+  {
+   "id": "outcome",
+   "label": "Tissue outcome"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "nerandomilast",
+   "kind": "drug",
+   "label": "Nerandomilast",
+   "lane": "drugs",
+   "x": 920,
+   "y": 30,
+   "card": {
+    "page": "drugs",
+    "id": "nerandomilast"
+   },
+   "status": "approved"
+  },
+  {
+   "id": "th1",
+   "kind": "cell",
+   "label": "Th1 cell",
+   "terms": [
+    "Th1 cells",
+    "Th1"
+   ],
+   "lane": "immune",
+   "x": 0,
+   "y": 170
+  },
+  {
+   "id": "th2",
+   "kind": "cell",
+   "label": "Th2 cell",
+   "terms": [
+    "Th2 cells",
+    "Th2"
+   ],
+   "lane": "immune",
+   "x": 220,
+   "y": 170
+  },
+  {
+   "id": "th17",
+   "kind": "cell",
+   "label": "Th17 cell",
+   "terms": [
+    "Th17 cells",
+    "Th17"
+   ],
+   "lane": "immune",
+   "x": 440,
+   "y": 170
+  },
+  {
+   "id": "monocyte",
+   "kind": "cell",
+   "label": "CCR2+ monocyte",
+   "terms": [
+    "CCR2+ classical monocytes",
+    "monocytes"
+   ],
+   "lane": "immune",
+   "x": 700,
+   "y": 170
+  },
+  {
+   "id": "macrophage",
+   "kind": "cell",
+   "label": "Profibrotic macrophage",
+   "terms": [
+    "macrophages",
+    "macrophage"
+   ],
+   "lane": "immune",
+   "x": 920,
+   "y": 170,
+   "card": {
+    "page": "mechanisms",
+    "id": "macrophages"
+   }
+  },
+  {
+   "id": "ifng",
+   "kind": "protein",
+   "label": "IFN-γ",
+   "lane": "signals",
+   "x": 0,
+   "y": 310
+  },
+  {
+   "id": "il4-il13",
+   "kind": "protein",
+   "label": "IL-4/IL-13",
+   "terms": [
+    "IL-13",
+    "IL-4 and IL-13"
+   ],
+   "lane": "signals",
+   "x": 220,
+   "y": 310
+  },
+  {
+   "id": "il17a",
+   "kind": "protein",
+   "label": "IL-17A",
+   "lane": "signals",
+   "x": 440,
+   "y": 310,
+   "card": {
+    "page": "communication",
+    "id": "th17-il17a-fibroblast"
+   }
+  },
+  {
+   "id": "ccl2",
+   "kind": "gene",
+   "label": "CCL2",
+   "lane": "signals",
+   "x": 700,
+   "y": 310,
+   "gene": "CCL2",
+   "card": {
+    "page": "communication",
+    "id": "ccl2-ccr2"
+   }
+  },
+  {
+   "id": "tgfb",
+   "kind": "protein",
+   "label": "TGF-β",
+   "terms": [
+    "transforming growth factor-β"
+   ],
+   "lane": "signals",
+   "x": 920,
+   "y": 310,
+   "card": {
+    "page": "pathways",
+    "id": "tgfb-core"
+   }
+  },
+  {
+   "id": "ccl18",
+   "kind": "gene",
+   "label": "CCL18",
+   "lane": "signals",
+   "x": 1120,
+   "y": 310,
+   "gene": "CCL18",
+   "card": {
+    "page": "communication",
+    "id": "ccl18-ccr6"
+   }
+  },
+  {
+   "id": "fibroblast",
+   "kind": "cell",
+   "label": "Fibroblast",
+   "terms": [
+    "fibroblasts",
+    "fibroblast"
+   ],
+   "lane": "stroma",
+   "x": 300,
+   "y": 450
+  },
+  {
+   "id": "myofibroblast",
+   "kind": "cell",
+   "label": "Myofibroblast",
+   "terms": [
+    "myofibroblasts",
+    "myofibroblast"
+   ],
+   "lane": "stroma",
+   "x": 560,
+   "y": 450
+  },
+  {
+   "id": "epithelium",
+   "kind": "cell",
+   "label": "Stressed epithelium",
+   "terms": [
+    "stressed epithelium"
+   ],
+   "lane": "stroma",
+   "x": 880,
+   "y": 450
+  },
+  {
+   "id": "collagen",
+   "kind": "process",
+   "label": "Collagen deposition",
+   "terms": [
+    "collagen",
+    "collagen deposition"
+   ],
+   "lane": "outcome",
+   "x": 560,
+   "y": 590
+  }
+ ],
+ "edges": [
+  {
+   "id": "epithelium-ccl2",
+   "from": "epithelium",
+   "to": "ccl2",
+   "relation": "secretes",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 1,
+   "evidence": [
+    {
+     "pmid": "41951242",
+     "quote": "Chemokine CCL2 produced by stressed epithelium and fibroblasts guides CCR2+ classical monocytes into the alveolar wall, where they differentiate into collagen-expressing, tissue-remodelling macrophages"
+    }
+   ]
+  },
+  {
+   "id": "fibroblast-ccl2",
+   "from": "fibroblast",
+   "to": "ccl2",
+   "relation": "secretes",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 1,
+   "evidence": [
+    {
+     "pmid": "41951242",
+     "quote": "Chemokine CCL2 produced by stressed epithelium and fibroblasts guides CCR2+ classical monocytes into the alveolar wall, where they differentiate into collagen-expressing, tissue-remodelling macrophages"
+    }
+   ]
+  },
+  {
+   "id": "ccl2-monocyte",
+   "from": "ccl2",
+   "to": "monocyte",
+   "relation": "recruits",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 2,
+   "evidence": [
+    {
+     "pmid": "41951242",
+     "quote": "Chemokine CCL2 produced by stressed epithelium and fibroblasts guides CCR2+ classical monocytes into the alveolar wall, where they differentiate into collagen-expressing, tissue-remodelling macrophages"
+    }
+   ]
+  },
+  {
+   "id": "monocyte-macrophage",
+   "from": "monocyte",
+   "to": "macrophage",
+   "relation": "differentiates_into",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 3,
+   "evidence": [
+    {
+     "pmid": "41951242",
+     "quote": "Chemokine CCL2 produced by stressed epithelium and fibroblasts guides CCR2+ classical monocytes into the alveolar wall, where they differentiate into collagen-expressing, tissue-remodelling macrophages"
+    }
+   ]
+  },
+  {
+   "id": "macrophage-tgfb",
+   "from": "macrophage",
+   "to": "tgfb",
+   "relation": "secretes",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 5,
+   "evidence": [
+    {
+     "pmid": "41951242",
+     "quote": "As the inflammatory milieu becomes dominated by IL-4 and IL-13, the predominant macrophage phenotype shifts to profibrotic, characterised by expression of arginase-1, chitinase-like proteins and secretion of profibrotic mediators such as TGF-β and CCL18"
+    }
+   ]
+  },
+  {
+   "id": "macrophage-ccl18",
+   "from": "macrophage",
+   "to": "ccl18",
+   "relation": "secretes",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 5,
+   "evidence": [
+    {
+     "pmid": "41951242",
+     "quote": "As the inflammatory milieu becomes dominated by IL-4 and IL-13, the predominant macrophage phenotype shifts to profibrotic, characterised by expression of arginase-1, chitinase-like proteins and secretion of profibrotic mediators such as TGF-β and CCL18"
+    }
+   ]
+  },
+  {
+   "id": "ccl18-fibroblast",
+   "from": "ccl18",
+   "to": "fibroblast",
+   "relation": "activates",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 6,
+   "evidence": [
+    {
+     "pmid": "41951242",
+     "quote": "CCL18 acts as a chemoattractant for profibrotic Th2 cells, but also directly induces a profibrotic phenotype in fibroblasts, inducing fibroblast growth factor 2 excretion and collagen-1 and α-smooth muscle actin (α-SMA) expression through CCR6"
+    }
+   ]
+  },
+  {
+   "id": "th2-il4-il13",
+   "from": "th2",
+   "to": "il4-il13",
+   "relation": "secretes",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 7,
+   "evidence": [
+    {
+     "pmid": "41951242",
+     "quote": "Th2-derived IL-4/IL-13 activates signal transducer and activator of transcription 6 (STAT6) in fibroblasts, amplifying TGF-β production and further recruiting CCR4+ Th2 cells"
+    }
+   ]
+  },
+  {
+   "id": "il4-il13-fibroblast",
+   "from": "il4-il13",
+   "to": "fibroblast",
+   "relation": "activates",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 8,
+   "evidence": [
+    {
+     "pmid": "41951242",
+     "quote": "Th2-derived IL-4/IL-13 activates signal transducer and activator of transcription 6 (STAT6) in fibroblasts, amplifying TGF-β production and further recruiting CCR4+ Th2 cells"
+    },
+    {
+     "pmid": "39314887",
+     "quote": "T helper 2 cytokines, such as IL‐4, IL‐5, IL‐9, and IL‐13, produced by CD4+ T cells promote fibrosis by enhancing fibroblast activity and collagen deposition."
+    }
+   ]
+  },
+  {
+   "id": "il4-il13-tgfb",
+   "from": "il4-il13",
+   "to": "tgfb",
+   "relation": "activates",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 8,
+   "evidence": [
+    {
+     "pmid": "41951242",
+     "quote": "Th2-derived IL-4/IL-13 activates signal transducer and activator of transcription 6 (STAT6) in fibroblasts, amplifying TGF-β production and further recruiting CCR4+ Th2 cells"
+    }
+   ]
+  },
+  {
+   "id": "th17-il17a",
+   "from": "th17",
+   "to": "il17a",
+   "relation": "secretes",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 9,
+   "evidence": [
+    {
+     "pmid": "41951242",
+     "quote": "Th17-derived IL-17A reinforces fibrosis by enhancing TGF-β signalling in fibroblasts and inducing IL-6 production by fibroblasts and other resident cells"
+    },
+    {
+     "pmid": "41409095",
+     "quote": "Th17 cells act mainly as profibrotic mediators in IPF pathogenesis by secreting IL‐17A, which activates pulmonary fibroblasts and thereby drives fibrosis progression"
+    }
+   ]
+  },
+  {
+   "id": "il17a-fibroblast",
+   "from": "il17a",
+   "to": "fibroblast",
+   "relation": "activates",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 10,
+   "evidence": [
+    {
+     "pmid": "41951242",
+     "quote": "Th17-derived IL-17A reinforces fibrosis by enhancing TGF-β signalling in fibroblasts and inducing IL-6 production by fibroblasts and other resident cells"
+    },
+    {
+     "pmid": "41409095",
+     "quote": "Th17 cells act mainly as profibrotic mediators in IPF pathogenesis by secreting IL‐17A, which activates pulmonary fibroblasts and thereby drives fibrosis progression"
+    }
+   ]
+  },
+  {
+   "id": "tgfb-fibroblast",
+   "from": "tgfb",
+   "to": "fibroblast",
+   "relation": "activates",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 11,
+   "evidence": [
+    {
+     "pmid": "41951242",
+     "quote": "the resulting cytokine milieu rich in transforming growth factor-β, IL-13, IL-6 and platelet-derived growth factor reprogrammes fibroblasts into collagen-secreting myofibroblasts"
+    }
+   ]
+  },
+  {
+   "id": "fibroblast-myofibroblast",
+   "from": "fibroblast",
+   "to": "myofibroblast",
+   "relation": "differentiates_into",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 12,
+   "evidence": [
+    {
+     "pmid": "41951242",
+     "quote": "the resulting cytokine milieu rich in transforming growth factor-β, IL-13, IL-6 and platelet-derived growth factor reprogrammes fibroblasts into collagen-secreting myofibroblasts"
+    }
+   ]
+  },
+  {
+   "id": "myofibroblast-collagen",
+   "from": "myofibroblast",
+   "to": "collagen",
+   "relation": "secretes",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 13,
+   "evidence": [
+    {
+     "pmid": "41951242",
+     "quote": "the resulting cytokine milieu rich in transforming growth factor-β, IL-13, IL-6 and platelet-derived growth factor reprogrammes fibroblasts into collagen-secreting myofibroblasts"
+    }
+   ]
+  },
+  {
+   "id": "th1-ifng",
+   "from": "th1",
+   "to": "ifng",
+   "relation": "secretes",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 14,
+   "evidence": [
+    {
+     "pmid": "41951242",
+     "quote": "IL-18 fosters IFN-γ production by natural killer (NK) and Th1 cells"
+    }
+   ]
+  },
+  {
+   "id": "ifng-fibroblast",
+   "from": "ifng",
+   "to": "fibroblast",
+   "relation": "inhibits",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 15,
+   "evidence": [
+    {
+     "pmid": "41951242",
+     "quote": "Their key product, IFN-γ, represses TGF-β-driven fibroblast activation, inhibits type 2 macrophage polarisation and restricts Th2 expansion"
+    }
+   ]
+  },
+  {
+   "id": "ifng-th2",
+   "from": "ifng",
+   "to": "th2",
+   "relation": "inhibits",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 15,
+   "evidence": [
+    {
+     "pmid": "41951242",
+     "quote": "Their key product, IFN-γ, represses TGF-β-driven fibroblast activation, inhibits type 2 macrophage polarisation and restricts Th2 expansion"
+    }
+   ]
+  },
+  {
+   "id": "nerandomilast-macrophage",
+   "from": "nerandomilast",
+   "to": "macrophage",
+   "relation": "inhibits",
+   "basis": "assayed",
+   "species": "not_stated",
+   "evidence": [
+    {
+     "pmid": "41951242",
+     "quote": "Nerandomilast also dampens neutrophil recruitment and type 2 macrophage activation, reducing collagen in bleomycin models"
+    }
+   ]
+  }
+ ],
+ "source_meta": [
+  {
+   "pmid": "41951242",
+   "pmcid": "PMC13058739",
+   "doi": "10.1183/16000617.0227-2025",
+   "title": "Immunological mechanisms and therapeutic approaches in pulmonary fibrosis.",
+   "first_author": "Nell LM",
+   "journal": "Eur Respir Rev",
+   "year": 2026,
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ],
+   "funding": []
+  },
+  {
+   "pmid": "39314887",
+   "pmcid": "PMC11417429",
+   "doi": "10.1002/mco2.744",
+   "title": "Pulmonary fibrosis: pathogenesis and therapeutic strategies.",
+   "first_author": "Wang J",
+   "journal": "MedComm (2020)",
+   "year": 2024,
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ],
+   "funding": [
+    {
+     "label": "Funding",
+     "text": "National Natural Science Foundation of China 10.13039/501100001809821000778207000182400091Tianjin second batch of health industry high‐level talent selection and training projectTJSQNYXXR‐D2‐070TJSJMYXYC‐D2‐012Natural Science Foundation of Tianjin 10.13039/50110000660621JCZDJC0043021JCQNJC0055023JCYBJC01560Tianjin Science and Technology Plan Project22JCYBJC00730Science and Technology Planning Project of Tianjin Municipal Education Commission2022YGYB14Tianjin Key Medical Discipline (Specialty) Construction ProjectTJYXZDXK‐067C"
+    },
+    {
+     "label": "CONFLICT OF INTEREST STATEMENT",
+     "text": "The authors declare no conflict of financial interest."
+    }
+   ]
+  },
+  {
+   "pmid": "41409095",
+   "pmcid": "PMC12706183",
+   "doi": "10.1002/mco2.70521",
+   "title": "Idiopathic Pulmonary Fibrosis: Cellular Heterogeneity, Mechanisms, and Therapeutic Implications.",
+   "first_author": "Zuo L",
+   "journal": "MedComm (2020)",
+   "year": 2025,
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ],
+   "funding": [
+    {
+     "label": "Funding",
+     "text": "This work was supported by National Natural Science Foundation of China (8197010641)."
+    },
+    {
+     "label": "Conflicts of Interest",
+     "text": "The authors declare no conflicts of interest."
+    }
+   ]
+  }
+ ]
+}

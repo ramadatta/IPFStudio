@@ -1,0 +1,12 @@
+{
+  "path": "data/raw/papers/38558961/figures/EMS193866-f001.jpg",
+  "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7615773.358/EMS193866-f001.jpg",
+  "sha256": "1b75515e560e4b8234d39bc1cf05a226806c047d9d1907b681b3f2133e253eb1",
+  "fetched_at": "2026-11-28T17:36:49+00:00",
+  "status": 200,
+  "content_type": "binary/octet-stream",
+  "capture_method": "api",
+  "captured_on": null,
+  "label": null,
+  "note": null
+}

@@ -1,0 +1,12 @@
+{
+  "path": "data/raw/papers/38843105/figures/rccm.202403-0636OCf3.jpg",
+  "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11351797.1/rccm.202403-0636OCf3.jpg",
+  "sha256": "7cd0c10678b8a2f5d6d2ffbcd6c3b004f6783fccc86a88288b193bc649999131",
+  "fetched_at": "2026-11-28T17:36:44+00:00",
+  "status": 200,
+  "content_type": "binary/octet-stream",
+  "capture_method": "api",
+  "captured_on": null,
+  "label": null,
+  "note": null
+}

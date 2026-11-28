@@ -1,0 +1,594 @@
+{
+ "id": "notch",
+ "title": "Notch signalling in IPF",
+ "page": "pathways",
+ "section": "notch",
+ "sources": [
+  "39409132",
+  "39450276",
+  "39314887"
+ ],
+ "lanes": [
+  {
+   "id": "extracellular",
+   "label": "Extracellular space / neighbouring cell"
+  },
+  {
+   "id": "surface",
+   "label": "Cell surface"
+  },
+  {
+   "id": "cytoplasm",
+   "label": "Cytoplasm"
+  },
+  {
+   "id": "nucleus",
+   "label": "Nucleus"
+  },
+  {
+   "id": "outputs",
+   "label": "Cell outputs"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "tgfb1",
+   "kind": "protein",
+   "label": "TGF-β1",
+   "terms": [
+    "TGF-β",
+    "TGF‐β",
+    "TGF-β1"
+   ],
+   "lane": "extracellular",
+   "x": 80,
+   "y": 30,
+   "card": {
+    "page": "pathways",
+    "id": "notch-tgfb-crosstalk"
+   }
+  },
+  {
+   "id": "ligand",
+   "kind": "protein",
+   "label": "Jagged / Delta-like ligand",
+   "terms": [
+    "Jagged",
+    "Delta-like",
+    "ligand",
+    "Jagged-1"
+   ],
+   "lane": "extracellular",
+   "x": 420,
+   "y": 30,
+   "card": {
+    "page": "pathways",
+    "id": "notch-core"
+   }
+  },
+  {
+   "id": "notch1",
+   "kind": "gene",
+   "label": "NOTCH1",
+   "terms": [
+    "Notch1",
+    "Notch 1"
+   ],
+   "gene": "NOTCH1",
+   "lane": "surface",
+   "x": 180,
+   "y": 170,
+   "card": {
+    "page": "pathways",
+    "id": "notch-vessels-pericytes"
+   }
+  },
+  {
+   "id": "receptor",
+   "kind": "protein",
+   "label": "Notch receptor",
+   "terms": [
+    "Notch receptors",
+    "receptor"
+   ],
+   "lane": "surface",
+   "x": 420,
+   "y": 170,
+   "card": {
+    "page": "pathways",
+    "id": "notch-core"
+   }
+  },
+  {
+   "id": "gsecretase",
+   "kind": "protein",
+   "label": "γ-secretase",
+   "terms": [
+    "γ-secretase"
+   ],
+   "lane": "surface",
+   "x": 640,
+   "y": 170
+  },
+  {
+   "id": "notch3",
+   "kind": "gene",
+   "label": "NOTCH3",
+   "terms": [
+    "Notch3"
+   ],
+   "gene": "NOTCH3",
+   "lane": "surface",
+   "x": 880,
+   "y": 170,
+   "card": {
+    "page": "pathways",
+    "id": "notch-fibroblasts"
+   }
+  },
+  {
+   "id": "nicd",
+   "kind": "protein",
+   "label": "NICD (Notch intracellular domain)",
+   "terms": [
+    "NICD",
+    "Notch intracellular domain",
+    "N4ICD"
+   ],
+   "lane": "cytoplasm",
+   "x": 420,
+   "y": 310,
+   "card": {
+    "page": "pathways",
+    "id": "notch-core"
+   }
+  },
+  {
+   "id": "csl",
+   "kind": "protein",
+   "label": "CSL (RBPJ)",
+   "terms": [
+    "CSL",
+    "CSL protein"
+   ],
+   "lane": "nucleus",
+   "x": 420,
+   "y": 450,
+   "card": {
+    "page": "pathways",
+    "id": "notch-core"
+   }
+  },
+  {
+   "id": "hes",
+   "kind": "gene",
+   "label": "HES / HEY target genes",
+   "terms": [
+    "HES-1",
+    "Hes",
+    "Hey"
+   ],
+   "gene": "HES1",
+   "lane": "nucleus",
+   "x": 660,
+   "y": 450
+  },
+  {
+   "id": "endmt",
+   "kind": "process",
+   "label": "EndMT",
+   "terms": [
+    "endothelial mesenchymal transition"
+   ],
+   "lane": "outputs",
+   "x": 0,
+   "y": 590,
+   "card": {
+    "page": "pathways",
+    "id": "notch-vessels-pericytes"
+   }
+  },
+  {
+   "id": "pericyte",
+   "kind": "cell",
+   "label": "Pericyte",
+   "terms": [
+    "pericytes",
+    "pericyte"
+   ],
+   "lane": "outputs",
+   "x": 200,
+   "y": 590
+  },
+  {
+   "id": "fibroblast",
+   "kind": "cell",
+   "label": "Fibroblast",
+   "terms": [
+    "fibroblasts",
+    "fibroblast"
+   ],
+   "lane": "outputs",
+   "x": 420,
+   "y": 590
+  },
+  {
+   "id": "myofibroblast",
+   "kind": "cell",
+   "label": "Myofibroblast",
+   "terms": [
+    "myofibroblasts",
+    "myofibroblast"
+   ],
+   "lane": "outputs",
+   "x": 660,
+   "y": 590
+  },
+  {
+   "id": "ecm",
+   "kind": "process",
+   "label": "Extracellular matrix",
+   "terms": [
+    "ECM",
+    "extracellular matrix"
+   ],
+   "lane": "outputs",
+   "x": 880,
+   "y": 590
+  }
+ ],
+ "edges": [
+  {
+   "id": "ligand-binds-receptor",
+   "from": "ligand",
+   "to": "receptor",
+   "relation": "binds",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 1,
+   "evidence": [
+    {
+     "pmid": "39409132",
+     "quote": "The Notch receptor on one cell binds to a transmembrane ligand, such as Jagged or Delta-like, present on a neighboring cell."
+    }
+   ]
+  },
+  {
+   "id": "receptor-nicd",
+   "from": "receptor",
+   "to": "nicd",
+   "relation": "produces",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 2,
+   "evidence": [
+    {
+     "pmid": "39409132",
+     "quote": "ADAM and γ-secretase are needed to cleave Notch receptor and release NICD"
+    }
+   ]
+  },
+  {
+   "id": "gsecretase-nicd",
+   "from": "gsecretase",
+   "to": "nicd",
+   "relation": "produces",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 3,
+   "evidence": [
+    {
+     "pmid": "39450276",
+     "quote": "The final cleavage (S3 cleavage) is carried out by γ-secretase, leading to the release of the Notch intracellular domain (NICD)."
+    },
+    {
+     "pmid": "39409132",
+     "quote": "ADAM and γ-secretase are needed to cleave Notch receptor and release NICD"
+    }
+   ]
+  },
+  {
+   "id": "nicd-binds-csl",
+   "from": "nicd",
+   "to": "csl",
+   "relation": "binds",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 4,
+   "evidence": [
+    {
+     "pmid": "39409132",
+     "quote": "The NICD then moves into the nucleus where it forms a complex with CSL protein (CBF-1/RBPJ, Su(H), Lag-1)."
+    },
+    {
+     "pmid": "39409132",
+     "quote": "CSL is a transcription regulator, which acts as a repressor when not bound to NICD and as an activator when bound to NICD."
+    }
+   ]
+  },
+  {
+   "id": "csl-activates-hes",
+   "from": "csl",
+   "to": "hes",
+   "relation": "activates",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 5,
+   "evidence": [
+    {
+     "pmid": "39450276",
+     "quote": "There, it binds to the DNA-binding protein CSL, thereby upregulating downstream transcription factor HES-1 expression, enhancing extracellular matrix secretion and synthesis, and fostering pulmonary fibrosis development"
+    }
+   ]
+  },
+  {
+   "id": "csl-ecm",
+   "from": "csl",
+   "to": "ecm",
+   "relation": "leads_to",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 6,
+   "evidence": [
+    {
+     "pmid": "39450276",
+     "quote": "There, it binds to the DNA-binding protein CSL, thereby upregulating downstream transcription factor HES-1 expression, enhancing extracellular matrix secretion and synthesis, and fostering pulmonary fibrosis development"
+    }
+   ]
+  },
+  {
+   "id": "receptor-fibroblast",
+   "from": "receptor",
+   "to": "fibroblast",
+   "relation": "activates",
+   "basis": "assayed",
+   "species": "human_cells_in_vitro",
+   "step": 7,
+   "evidence": [
+    {
+     "pmid": "39409132",
+     "quote": "all four Notch receptors can initiate fibroblast to myofibroblast transition in primary human alveolar fibroblast cultures"
+    }
+   ]
+  },
+  {
+   "id": "fibroblast-myofibroblast",
+   "from": "fibroblast",
+   "to": "myofibroblast",
+   "relation": "differentiates_into",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 8,
+   "evidence": [
+    {
+     "pmid": "39314887",
+     "quote": "In PF, Notch signaling is aberrantly activated, contributing to the transition of various cell types such as fibroblasts and pericytes into myofibroblasts, which are pivotal for ECM deposition and tissue remodeling."
+    }
+   ]
+  },
+  {
+   "id": "notch1-pericyte",
+   "from": "notch1",
+   "to": "pericyte",
+   "relation": "activates",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 9,
+   "evidence": [
+    {
+     "pmid": "39314887",
+     "quote": "Notably, Notch1 promotes pericyte‐to‐myofibroblast transition through the PDGFR/ROCK1 signaling pathway, enhancing fibroblast proliferation and differentiation, and exacerbating fibrosis."
+    }
+   ]
+  },
+  {
+   "id": "pericyte-myofibroblast",
+   "from": "pericyte",
+   "to": "myofibroblast",
+   "relation": "differentiates_into",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 10,
+   "evidence": [
+    {
+     "pmid": "39314887",
+     "quote": "In PF, Notch signaling is aberrantly activated, contributing to the transition of various cell types such as fibroblasts and pericytes into myofibroblasts, which are pivotal for ECM deposition and tissue remodeling."
+    }
+   ]
+  },
+  {
+   "id": "myofibroblast-ecm",
+   "from": "myofibroblast",
+   "to": "ecm",
+   "relation": "produces",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 11,
+   "evidence": [
+    {
+     "pmid": "39409132",
+     "quote": "Myofibroblasts synthesize large amounts of ECM, such as collagens and fibronectin, and produce fibrogenic cytokines"
+    }
+   ]
+  },
+  {
+   "id": "notch1-myofibroblast-mouse",
+   "from": "notch1",
+   "to": "myofibroblast",
+   "relation": "activates",
+   "basis": "assayed",
+   "species": "mouse",
+   "step": 12,
+   "evidence": [
+    {
+     "pmid": "39450276",
+     "quote": "in bleomycin-induced pulmonary fibrosis, mice lacking Notch1 exhibit reduced levels of myofibroblasts and collagen I in the lung compared to controls."
+    }
+   ]
+  },
+  {
+   "id": "notch3-myofibroblast-mouse",
+   "from": "notch3",
+   "to": "myofibroblast",
+   "relation": "activates",
+   "basis": "assayed",
+   "species": "mouse_cells_in_vitro",
+   "step": 13,
+   "evidence": [
+    {
+     "pmid": "39409132",
+     "quote": "Primary lung fibroblasts isolated from Notch3 knockout (Notch3-KO) mice exhibit a weak response to TGF-β1 stimulation. The number of α-SMA-positive cells was markedly decreased in Notch3-KO cells at multiple time points, specifically 24 h, 48 h, 72 h, and 5 days after treatment with TGF-β1, indicating reduced myofibroblast differentiation"
+    }
+   ]
+  },
+  {
+   "id": "notch1-endmt",
+   "from": "notch1",
+   "to": "endmt",
+   "relation": "activates",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 14,
+   "evidence": [
+    {
+     "pmid": "39450276",
+     "quote": "researchers discovered activation of the Jagged 1/Notch 1 signaling pathway in pulmonary microvascular endothelial cells (PMVECs), promoting EndMT"
+    }
+   ]
+  },
+  {
+   "id": "tgfb-receptor",
+   "from": "tgfb1",
+   "to": "receptor",
+   "relation": "activates",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 15,
+   "evidence": [
+    {
+     "pmid": "39314887",
+     "quote": "TGF‐β upregulates Notch receptors and ligands, thereby enhancing Notch signaling activity."
+    }
+   ]
+  },
+  {
+   "id": "tgfb-notch1",
+   "from": "tgfb1",
+   "to": "notch1",
+   "relation": "activates",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 16,
+   "evidence": [
+    {
+     "pmid": "39450276",
+     "quote": "Notch1 can function as an effector gene of TGF-β. Activation of the TGF-β/Smad3 pathway facilitates Notch1 binding to its ligand Jagged-1"
+    }
+   ]
+  },
+  {
+   "id": "tgfb-notch3",
+   "from": "tgfb1",
+   "to": "notch3",
+   "relation": "activates",
+   "basis": "assayed",
+   "species": "human_cells_in_vitro",
+   "step": 17,
+   "evidence": [
+    {
+     "pmid": "39409132",
+     "quote": "Incubation with TGF-β1 leads to an increase in the expression of Notch3 in human lung fibroblasts IMR-90"
+    }
+   ]
+  },
+  {
+   "id": "nicd-tgfb",
+   "from": "nicd",
+   "to": "tgfb1",
+   "relation": "activates",
+   "basis": "assayed",
+   "species": "human_cells_in_vitro",
+   "step": 18,
+   "evidence": [
+    {
+     "pmid": "39409132",
+     "quote": "overexpression of the intracellular domain of Notch4 (N4ICD) in primary cultures of human fibroblasts increases expression of TGF-β1 and phosphorylation of SMAD2"
+    }
+   ]
+  }
+ ],
+ "source_meta": [
+  {
+   "pmid": "39409132",
+   "pmcid": "PMC11477142",
+   "doi": "10.3390/ijms251910803",
+   "title": "The Complex Interplay of TGF-β and Notch Signaling in the Pathogenesis of Fibrosis.",
+   "first_author": "Bakalenko N",
+   "journal": "Int J Mol Sci",
+   "year": 2024,
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ],
+   "funding": [
+    {
+     "label": "Conflicts of Interest",
+     "text": "The authors declare no conflicts of interest."
+    },
+    {
+     "label": "Funding Statement",
+     "text": "This work was supported by Ministry of Science and Higher Education of the Russian Federation (Agreement No. 075-15-2021-1075 dated 28 September 2021)."
+    }
+   ]
+  },
+  {
+   "pmid": "39450276",
+   "pmcid": "PMC11499121",
+   "doi": "10.3389/fcell.2024.1450038",
+   "title": "Notch signaling regulates pulmonary fibrosis.",
+   "first_author": "Zhang X",
+   "journal": "Front Cell Dev Biol",
+   "year": 2024,
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ],
+   "funding": [
+    {
+     "label": "Funding Statement",
+     "text": "The author(s) declare that no financial support was received for the research, authorship, and/or publication of this article."
+    },
+    {
+     "label": "Conflict of interest",
+     "text": "The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest."
+    }
+   ]
+  },
+  {
+   "pmid": "39314887",
+   "pmcid": "PMC11417429",
+   "doi": "10.1002/mco2.744",
+   "title": "Pulmonary fibrosis: pathogenesis and therapeutic strategies.",
+   "first_author": "Wang J",
+   "journal": "MedComm (2020)",
+   "year": 2024,
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ],
+   "funding": [
+    {
+     "label": "Funding",
+     "text": "National Natural Science Foundation of China 10.13039/501100001809821000778207000182400091Tianjin second batch of health industry high‐level talent selection and training projectTJSQNYXXR‐D2‐070TJSJMYXYC‐D2‐012Natural Science Foundation of Tianjin 10.13039/50110000660621JCZDJC0043021JCQNJC0055023JCYBJC01560Tianjin Science and Technology Plan Project22JCYBJC00730Science and Technology Planning Project of Tianjin Municipal Education Commission2022YGYB14Tianjin Key Medical Discipline (Specialty) Construction ProjectTJYXZDXK‐067C"
+    },
+    {
+     "label": "CONFLICT OF INTEREST STATEMENT",
+     "text": "The authors declare no conflict of financial interest."
+    }
+   ]
+  }
+ ]
+}

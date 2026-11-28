@@ -168,7 +168,26 @@
        "label": "Aberrant basaloid cells (KRT5−/KRT17+ epithelial cells)"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": [
+      {
+       "src": "figures/34666752-Fig1.jpg",
+       "thumb": "figures/34666752-Fig1-thumb.jpg",
+       "width": 768,
+       "height": 494,
+       "thumb_width": 520,
+       "thumb_height": 334,
+       "label": "Fig. 1",
+       "caption": "Effect of αvβ1-selective inhibition (Compound A), αvβ6-selective inhibition (3G9), and dual αvβ6/αvβ1 inhibition (PLN-74809 or Compound A + 3G9) on A COL1A1 mRNA expression and B expression of additional fibrosis-related genes following 7-day culture of PCLSs prepared from lung explants from patients with IPF. Data represent mean (± SD) of 4–5 independent IPF tissues with ≥ 3 slices analyzed per patient tissue. Each symbol within a group represents an individual patient lung, with treatment effects normalized to vehicle. Data in A and B were generated from the same samples. Compound A = 471 nM; 3G9 = 0.5 µg/ml; PLN-74809 = 1.82 µM; TGF-β type I receptor inhibitor (ALK5i [R 268712]) = 1 µM. ALK5i was used as a positive control to confirm TGF-β-driven collagen expression within lung slices. Concentrations selected for integrin inhibitors were ≥ 10 × IC50, determined to inhibit latent TGF-β activation by αvβ1 or αvβ6 in cell-based assays (see Table 1). **P < 0.01 vs DMSO; ****P < 0.0001 vs DMSO. ACTA2: α-smooth muscle actin 2; ALK5i: Activin receptor-like kinase 5 inhibitor; COL1A1: Collagen type I alpha I; COL1A2: Collagen type I alpha II; COL3A1: Collagen type III alpha I; Cpd A: Compound A; CTGF: Connective tissue growth factor; DMSO: Dimethyl sulfoxide; GUSB: Glucuronidase β; IC50: 50% inhibitory concentration; HPRT1: Hypoxanthine phosphoribosyltransferase 1; IPF: Idiopathic pulmonary fibrosis; ITGB6: Integrin subunit β 6; MMP1: Matrix metalloproteinase 1; MMP2: Matrix metalloproteinase 2; MMP7: Matrix metalloproteinase 7; mRNA: Messenger ribonucleic acid; PCLS: Precision-cut lung slice; RPLP0: Ribosomal lateral stalk subunit P0; SD: Standard deviation; SERPINE1: Serpin family E member 1; SNAI1: Snail family transcriptional repressor 1; TGF-β: Transforming growth factor-β; TIMP1: Tissue inhibitor of metalloproteinase 1",
+       "pmid": "34666752",
+       "pmcid": "PMC8524858",
+       "credit": "Fig. 1 from Decaris et al. 2021, Respir Res",
+       "licence": "CC BY",
+       "licence_url": null,
+       "species": "human",
+       "parts": 1
+      }
+     ]
     },
     {
      "id": "sfrp2-fzd5",
@@ -247,7 +266,26 @@
        "label": "Alveolar type 2 (AT2) cell"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": [
+      {
+       "src": "figures/38980870-F6.jpg",
+       "thumb": "figures/38980870-F6-thumb.jpg",
+       "width": 768,
+       "height": 986,
+       "thumb_width": 520,
+       "thumb_height": 668,
+       "label": "Figure 6",
+       "caption": "sFRP2 acts on AEC2s through the Fzd5 receptor to promote noncanonical Wnt signaling.(A) axin2 gene expression in AEC2s cultured for 48 hours with sFRP2 (60 ng/ml) or Wnt3a (100 ng/ml). n = 4–6 biological replicates. *P < 0.05 (B) Dot plot of Frizzled receptors and related coreceptors from selected epithelial cells from donor, control biopsy, and ILD explant samples. (C) krt5 mRNA levels expressed in AEC2s were measured after silencing the expression of fzd5 or fzd6. The silenced fzd5 and silenced fzd6 AEC2 cells were subsequently treated with 60 ng/ml of sFRP2 for 48 hours. n = 3 independent biological replicates. (D) Levels of expression of krt5 and axin2 mRNA were measured in AEC2 cells treated with CaMKII inhibitor KN93 (1 μg/ml–1) with or without sFRP2 (60 ng/ml) for 48 hours. (E) Levels of expression of krt5 and axin2 mRNA were measured in AEC2 cells treated with tacrolimus (1 μM) with or without sFRP2 (60 ng/ml) for 48 hours. (F) Western blot indicating the presence of NFATC3 in nuclei extract from HEK293 cells transfected with FZD5 plasmid followed by treatment with sFRP2 (30 ng/ml) for 1 hour. n = 3 biological replicates. (G) Schematic of the sFRP2-FZD5 signaling pathway promoting the expression of KRT5 in AECs. Created with BioRender. Statistical significance was determined by Kruskal-Wallis (A), Tukey’s test (C), or Dunnett’s test (axin2 in E) and Mann–Whitney t test (D, krt5 in E).",
+       "pmid": "38980870",
+       "pmcid": "PMC11405054",
+       "credit": "Figure 6 from Cohen et al. 2024, J Clin Invest",
+       "licence": "CC BY",
+       "licence_url": null,
+       "species": "human",
+       "parts": 1
+      }
+     ]
     },
     {
      "id": "nichenet-at2-support",
@@ -300,7 +338,8 @@
        "label": "Alveolar type 2 (AT2) cell"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "italk-network",
@@ -346,7 +385,8 @@
        "label": "HAS1-high fibroblasts"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "epithelial-growth-factors",
@@ -401,7 +441,26 @@
        "label": "WNT"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": [
+      {
+       "src": "figures/38558961-F1.jpg",
+       "thumb": "figures/38558961-F1-thumb.jpg",
+       "width": 800,
+       "height": 494,
+       "thumb_width": 520,
+       "thumb_height": 321,
+       "label": "Figure 1",
+       "caption": "Schematic diagram of epithelial-mesenchymal crosstalk in IPF.Pathogenesis of IPF requires aberrant epithelial-mesenchymal crosstalk. In response to micro-injuries, damaged AECs will enable the secretion of many pro-fibrotic mediators, including multiple growth factors, coagulation factors, and some developmental pathway activators. These mediators act to inhibit apoptosis and stimulate migration, proliferation, and differentiation on fibroblasts. Additionally, RAS-activated AECs augment fibroblast activation by paracrine signalling so that these activated AECs are responsible for increased collagen synthesis and ECM deposition. In return, resultant myofibroblasts provoke epithelial injuries and enhance their apoptosis. Activated myofibroblasts may secrete some death-inducing mediators for epithelial cells, such as ANG II and H2O2. Furthermore, increased matrix metalloproteinases (e.g. MMP-9) from fibroblasts may also destroy the epithelial basement membrane by disrupting collagen IV, a key basement membrane component. Meanwhile, paracrine regulators such as SPARC from activated fibroblasts may interfere with epithelial integrity and migration. (AEC: alveolar epithelial cells; ANG: Angiotensin; CTGF: connective tissue growth factor; ECM: extracellular matrix; EMT: epithelial-mesenchymal transition; H2O2: hydrogen peroxide; MMP: matrix metallopeptidases; PAI-1: plasminogen activator inhibitor-1; PDGF: platelet-derived growth factor; SPARC: secreted protein acidic and rich in cysteine; TF/FVIIa/FX: tissue factor/ factor VIIa/ factor X; TGFβ: transforming growth factor-β; TNF-α: tumour necrosis factor-α; ZEB1: zinc finger E-box binding homeobox 1).",
+       "pmid": "38558961",
+       "pmcid": "PMC7615773",
+       "credit": "Figure 1 from Yao et al. 2024, Chin Med J Pulm Crit Care Med",
+       "licence": "CC BY",
+       "licence_url": null,
+       "species": "not_stated",
+       "parts": 1
+      }
+     ]
     },
     {
      "id": "zeb1-tpa",
@@ -452,7 +511,8 @@
        "label": "Alveolar type 2 (AT2) cell"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "sparc-egfr",
@@ -496,7 +556,26 @@
        "label": "Alveolar type 2 (AT2) cell"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": [
+      {
+       "src": "figures/38558961-F2.jpg",
+       "thumb": "figures/38558961-F2-thumb.jpg",
+       "width": 800,
+       "height": 1151,
+       "thumb_width": 520,
+       "thumb_height": 748,
+       "label": "Figure 2",
+       "caption": "Aberrant epithelial-mesenchymal crosstalk provides self-sustainable activation signals driving disease progression.Dysregulated bi-directional epithelial-mesenchymal crosstalk activates self-sustaining pro-fibrotic signals, driving ECM deposition critical to fibrotic progression. Paracrine signalling between RAS-activated ATII cells and fibroblasts augments fibroblast recruitment and promotes TGFβ-induced activation via a ZEB1-tPA axis. Reciprocally, activated lung fibroblasts induce RAS activation in ATII cells by paracrine signalling, at least partially via SPARC. These myofibroblasts can evade apoptosis and secrete a considerable amount of fibrillar collagens, resulting in IPF progression. (IPF: idiopathic pulmonary fibrosis; ECM: extracellular matrix; ZEB1: zinc finger E-box binding homeobox 1; tPA: tissue plasminogen activator; SPARC: secreted protein acidic and cysteine rich).",
+       "pmid": "38558961",
+       "pmcid": "PMC7615773",
+       "credit": "Figure 2 from Yao et al. 2024, Chin Med J Pulm Crit Care Med",
+       "licence": "CC BY",
+       "licence_url": null,
+       "species": "not_stated",
+       "parts": 1
+      }
+     ]
     },
     {
      "id": "fibroblast-death-signals",
@@ -538,7 +617,8 @@
        "label": "TGF-β"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "basal-subsets-opposite",
@@ -581,7 +661,8 @@
        "label": "Basal cell"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     }
    ]
   },
@@ -638,7 +719,26 @@
      "markers": [],
      "atlas_labels": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": [
+      {
+       "src": "figures/42897617-Fig4.jpg",
+       "thumb": "figures/42897617-Fig4-thumb.jpg",
+       "width": 1400,
+       "height": 855,
+       "thumb_width": 520,
+       "thumb_height": 318,
+       "label": "Fig. 4",
+       "caption": "Single-cell insights into endothelial and vascular remodeling in IPF and COPD. A Fibrosis-associated endothelial remodeling in IPF, including ectopic COL15A1 + peribronchial endothelial cells, ACKR1 + venous endothelial cells, TrkB + capillary endothelial cells, and endothelial signaling programs involving FOXF1-R-Ras, PIEZO1-IL33, and RAP2A-MAP4K4-VCAM1. B Endothelial stress and vascular remodeling in COPD, including inflammatory capillary endothelial programs, altered gCap and aerocyte/aCap features, IL6-high senescence-associated endothelial states, and CXCL12-associated endothelial-T cell signaling. Abbreviations: IPF, idiopathic pulmonary fibrosis; COPD, chronic obstructive pulmonary disease; ECs, endothelial cells; gCap, general capillary; aCap, alveolar capillary; Mac, macrophage; VCAM1, vascular cell adhesion molecule 1. Figure created in https://BioRender.com",
+       "pmid": "42897617",
+       "pmcid": "PMC13681763",
+       "credit": "Fig. 4 from Huang et al. 2026, Respir Res",
+       "licence": "CC BY",
+       "licence_url": null,
+       "species": "not_stated",
+       "parts": 1
+      }
+     ]
     },
     {
      "id": "foxf1-endothelium",
@@ -663,7 +763,8 @@
      "markers": [],
      "atlas_labels": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "ectopic-pve-niche",
@@ -711,7 +812,26 @@
        "label": "COL15A1+ peribronchial endothelial cells"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": [
+      {
+       "src": "figures/32832599-F3.jpg",
+       "thumb": "figures/32832599-F3-thumb.jpg",
+       "width": 640,
+       "height": 585,
+       "thumb_width": 520,
+       "thumb_height": 475,
+       "label": "Fig. 3",
+       "caption": "Identification of disease-enriched VE cell population.(A) UMAPs of 14,985 endothelial and mesenchymal cells from 32 IPF, 18 COPD, and 27 control lungs labeled by cell type, disease status, and subject. In the subject plot, each color was represented by a unique color. The dotted line delineates the VE cells from the other stromal and endothelial cell types. (B) Heat map representing characteristics of five subtypes of VE cells. Gene expression is unity normalized between 0 and 1 across VE cells. Each column represents an individual cell information regarding subject and disease state, and then VE type is represented in the colored annotation bars above. Each subject is represented by a unique color. (C) Boxplots representing the nonzero percent makeup distributions of each VE cell type among all VE cells per subject organized by disease group. Each dot represents a single subject, and whiskers represent 1.5× IQR. FDR-adjusted Wilcoxon rank sum test results comparing IPF and control proportions are reported in data S12. (D) IHC staining for CD31 (PECAM1) and COL15A1 in control distal lung, control proximal lung, and affected regions of distal IPF lungs. Arrows indicate vessels with positive COL15A1 staining. (E) Violin plots of expression of pan-VE markers and pVE-specific markers across VE cells from distal and airway lung samples from independent dataset (20).",
+       "pmid": "32832599",
+       "pmcid": "PMC7439502",
+       "credit": "Fig. 3 from Adams et al. 2020, Sci Adv",
+       "licence": "CC BY-NC",
+       "licence_url": null,
+       "species": "human",
+       "parts": 1
+      }
+     ]
     }
    ]
   },
@@ -829,7 +949,26 @@
      "markers": [],
      "atlas_labels": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": [
+      {
+       "src": "figures/42909980-F2.jpg",
+       "thumb": "figures/42909980-F2-thumb.jpg",
+       "width": 1400,
+       "height": 827,
+       "thumb_width": 520,
+       "thumb_height": 307,
+       "label": "Figure 2",
+       "caption": "Macrophage and T cell programmes license pathogenic fibroblast state transitions. Innate and adaptive immune programmes converge to regulate fibroblast plasticity in pulmonary fibrosis. Following injury, recruited monocytes differentiate into inflammatory macrophages and, under conditions of persistent damage, further acquire profibrotic SPP1+ macrophage states. These macrophages produce mediators including IL-1β, TNF, TGF-β, PDGF and amphiregulin, thereby promoting fibroblast proliferation, migration, inflammatory activation and myofibroblast differentiation. Within fibroblastic niches, SPP1-CD44 signalling represents one candidate mechanism linking profibrotic macrophages to activated stromal cells, while fibroblast-derived signals and matrix remodelling reciprocally reinforce macrophage specialization. Adaptive immune programmes provide a second layer of regulation. Th1-associated responses generally restrain fibrosis, whereas Th2-derived IL-4 and IL-13 and Th17-derived IL-17A promote fibroblast activation and extracellular matrix production. In advanced fibrosis, progressive stromal remodelling can in turn drive T cell dysfunction or exhaustion-like states, characterized by impaired cytotoxicity and increased expression of inhibitory receptors such as PD-1, TIM-3 and CTLA-4. This loss of effective immune surveillance may limit clearance of pathogenic myofibroblasts and further stabilize fibrotic lesions. Together, macrophage-fibroblast and T cell-fibroblast circuits drive the transition from quiescent fibroblasts to inflammatory fibroblast states and CTHRC1+ matrix-producing myofibroblasts, thereby reinforcing the fibrotic niche.",
+       "pmid": "42909980",
+       "pmcid": "PMC13685760",
+       "credit": "Figure 2 from Lu et al. 2026, Int J Biol Sci",
+       "licence": "CC BY",
+       "licence_url": null,
+       "species": "not_stated",
+       "parts": 1
+      }
+     ]
     },
     {
      "id": "csf1-csf1r",
@@ -895,7 +1034,8 @@
        "label": "Axatilimab"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "arg1-il6-loop",
@@ -939,7 +1079,8 @@
        "label": "Alveolar macrophage"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "pdgfaa-transitional-macrophages",
@@ -992,7 +1133,26 @@
        "label": "Alveolar macrophage"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": [
+      {
+       "src": "figures/41409095-mco270521-fig-0005.jpg",
+       "thumb": "figures/41409095-mco270521-fig-0005-thumb.jpg",
+       "width": 720,
+       "height": 476,
+       "thumb_width": 520,
+       "thumb_height": 344,
+       "label": "FIGURE 5",
+       "caption": "Immune cell–fibroblast crosstalk in IPF. In IPF, Cx3cr1+SiglecF+ transitional macrophages promote fibroblast activation by producing Pdgf‐aa. PLA2G7‐high macrophages promote the conversion of fibroblasts to myofibroblasts through the LPC/ATX/LPA/LPA2 axis. IPF‐MΦ inhibit myofibroblast regeneration via the ANXA1–FPR2 axis. Basal cells induce elevated IL‐33 levels through high MIR205HG expression, thereby promoting ILC2‐mediated fibroblast activation. Mast cells in IPF form a positive feedback loop with activated fibroblasts. Mast cells activate fibroblasts through the PAR‐2/PKC‐α/p44/42 signaling pathway, while activated fibroblasts secrete SCF to stimulate mast cell c‐kit receptor, promoting their activation. γδ T cells can suppress fibroblast activation either through direct cell contact or by secreting antifibrotic factors. Abbreviations: FMT, fibroblast–myofibroblast transition; IPF‐MΦ, IPF‐associated macrophage; ILC2s, type 2 innate lymphoid cells.",
+       "pmid": "41409095",
+       "pmcid": "PMC12706183",
+       "credit": "FIGURE 5 from Zuo et al. 2025, MedComm (2020)",
+       "licence": "CC BY",
+       "licence_url": null,
+       "species": "not_stated",
+       "parts": 1
+      }
+     ]
     },
     {
      "id": "ccl2-ccr2",
@@ -1044,7 +1204,8 @@
        "label": "Monocytes (classical and nonclassical)"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "cxcl12-cxcr4-macrophage",
@@ -1085,7 +1246,8 @@
        "label": "Alveolar macrophage"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "ccl18-ccr6",
@@ -1112,7 +1274,8 @@
      "markers": [],
      "atlas_labels": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "th17-il17a-fibroblast",
@@ -1163,7 +1326,8 @@
        "label": "T cells (CD4+ and CD8+)"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "gd-t-cell-cxcl10",
@@ -1200,7 +1364,8 @@
        "label": "T cells (CD4+ and CD8+)"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     }
    ]
   },
@@ -1292,7 +1457,8 @@
        "label": "Aberrant basaloid cells (KRT5−/KRT17+ epithelial cells)"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "detachment-front",
@@ -1358,7 +1524,26 @@
        "label": "Transitional AT2 cells"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": [
+      {
+       "src": "figures/39901013-Fig4.jpg",
+       "thumb": "figures/39901013-Fig4-thumb.jpg",
+       "width": 722,
+       "height": 679,
+       "thumb_width": 520,
+       "thumb_height": 489,
+       "label": "Fig. 4",
+       "caption": "KRT5−/KRT17+ cells detach at sites of active fibrosis identified by spatial niches.a,b, H&Es of epithelial detachment (brackets) directly annotated by a clinician (a) and not annotated (b), overlaying transcript expression of listed genes (colors shown left of d) and compared with the T3 (green) and C3 (red) niches. c, In one sample, we observed a dense fibrotic region marked by fibrotic niches (T6/T9; brown/pink) and COL1A1 expression (gray) lined with epithelial detachment marked by T3/C3 adjacent to normal alveolar niches (T4/C8; light beige/latter not shown) expressing AT1 marker AGER (light blue). d, The same area is depicted, with expression is shown for the same genes as a,b,e–g, except for MMP7, which is omitted for clarity. e–g, This region contained two sites of epithelial detachment originally annotated by the clinician (e), additional examples of detaching KRT5−/KRT17+ and transitional epithelial cells (f) and an instance of nondetaching KRT5−/KRT17+ cells flanked by activated fibrotic fibroblasts (g). Scale bars = 20 µm. Samples—(a) VUILD107MA, (b) VUILD91MA and (c–g) VUILD91LA, all IPF-diagnosed. h, Proportion of cells assigned to the T3 and C3 niches for each sample, split by disease state—unaffected, less affected and more affected (n = 10, n = 15 and n = 20, respectively). Boxplots show the median, hinges extend to first/third quartiles and whiskers extend to the largest/smallest (upper/lower) value to a maximum of 1.5× IQR. Outliers are shown as individual points. i, Proximity of KRT5−/KRT17+ cells and activated fibrotic fibroblasts for each cell niche (n = 6–29,535 per cell type per niche). log OR and error bars (5–95% confidence interval) indicate the likelihood that a KRT5−/KRT17+ cell’s single nearest neighbor was an activated fibroblast (top) or vice versa (bottom). Significant (false discovery rate (FDR) < 0.05, purple) results above or below 0 (dashes) indicate increased or decreased likelihood for the cell types to be in close proximity within a niche. j, Heatmap of selected differentially expressed genes for KRT5−/KRT17+ cells versus all other epithelial cell types. Genes belonging to a specific GO term or PANTHER category are marked (full groupings are provided in Supplementary Table 12). OR, odds ratio.",
+       "pmid": "39901013",
+       "pmcid": "PMC11906353",
+       "credit": "Fig. 4 from Vannan et al. 2025, Nat Genet",
+       "licence": "CC BY",
+       "licence_url": null,
+       "species": "human",
+       "parts": 1
+      }
+     ]
     },
     {
      "id": "airway-macrophage-niche",
@@ -1416,7 +1601,26 @@
        "label": "SPP1-high profibrotic macrophages (as reviewed)"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": [
+      {
+       "src": "figures/39901013-Fig5.jpg",
+       "thumb": "figures/39901013-Fig5-thumb.jpg",
+       "width": 723,
+       "height": 680,
+       "thumb_width": 520,
+       "thumb_height": 489,
+       "label": "Fig. 5",
+       "caption": "FABP4+ and SPP1+ macrophages accumulate in PF airspaces and are characterized by a spatial niche.a, Boxplot showing the proportion of cells assigned to the C11 niche across disease severity, including unaffected (n = 10), less affected (n = 15) and more affected (n = 20) samples. b, Representative example of cell niches, including the C11 macrophage accumulation niche (light blue) in sample VUILD102LA (IPF). c, FABP4+ and SPP1+ macrophages in minimally remodeled alveoli, including FABP4+ macrophages accumulated within an alveolus (denoted by a square bracket). Instances of individual FABP4+ macrophages that have migrated into alveolar lumens and small FABP4+ accumulations (black arrows) and SPP1+ macrophages in the interstitium (white arrows) are marked noncomprehensively. d,e, H&E images of FABP4+ (d) and SPP1+ (e) macrophage accumulations within airways and substantially remodeled distal airspaces overlain with transcript expression for listed genes. f, Distribution of macrophage subtypes as a proportion of the total population of macrophages across disease severity. g,h, Matched Xenium and Visium HD images of FABP4+ (g) and mixed FABP4+/SPP1+ (h) macrophage accumulations within distal airspaces. For g, the Visium HD image (right) shows the sum of the log2 expression of a list of genes marking alveolar macrophages as a density map overlain on the H&E. In h, the sum log2 expression of a list of genes marking alveolar macrophages is compared to a list marking SPP1+ macrophages. Genes that were strong markers for both alveolar and SPP1+ macrophages were not included in h. See Methods for the gene selection process and Supplementary Table 10 for a list of marker genes. For c–e,g,h Xenium images, all listed genes are potentially visible in each example image if expressed, except SCGB3A2, which for clarity is not shown on the two figures that include airways, and AGER, which is only shown in d. Scale bars on the bottom left of each H&E = 20 µm. c, Sample TILD130LA (IPF); d, examples from VUILD91MA (top; IPF) and VUILD96LA (bottom; sarcoidosis); e, samples VUILD78MA (top; IPAF) and VUILD96MA (bottom; sarcoidosis) and g,h, sample VUILD49LA (cHP).",
+       "pmid": "39901013",
+       "pmcid": "PMC11906353",
+       "credit": "Fig. 5 from Vannan et al. 2025, Nat Genet",
+       "licence": "CC BY",
+       "licence_url": null,
+       "species": "human",
+       "parts": 1
+      }
+     ]
     },
     {
      "id": "lymphoid-immune-niche",
@@ -1474,7 +1678,26 @@
        "label": "B cell"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": [
+      {
+       "src": "figures/41409095-mco270521-fig-0006.jpg",
+       "thumb": "figures/41409095-mco270521-fig-0006-thumb.jpg",
+       "width": 720,
+       "height": 427,
+       "thumb_width": 520,
+       "thumb_height": 308,
+       "label": "FIGURE 6",
+       "caption": "Three IPF‐related niches identified by space transcriptomics. The fibrotic niche, predominantly localized in the airway, is characterized by abnormal basal cells and myofibroblasts, exhibiting robust TGF‐β signaling, hypoxic pathways, and activation of EMT. The airway macrophage niche, located in distal airways, consists primarily of SPP1+ macrophages and is marked by strong TNF‐α signaling, IFN‐γ responses, neutrophil activation, and IL‐6 regulation. Notably, abnormal basal cells within the fibrotic niche and SPP1+ macrophages in the airway macrophage niche interact closely via MHC II pathway. The immune niche, composed mainly of B and T cells, appears to be recruited by secretory signals from COL15A1+ pVEs. pVEs, peribronchial vascular endothelial cells. Abbreviation: MHC II pathway, major histocompatibility complex II pathway.",
+       "pmid": "41409095",
+       "pmcid": "PMC12706183",
+       "credit": "FIGURE 6 from Zuo et al. 2025, MedComm (2020)",
+       "licence": "CC BY",
+       "licence_url": null,
+       "species": "not_stated",
+       "parts": 1
+      }
+     ]
     },
     {
      "id": "regenerating-alveolar-niche",
@@ -1532,7 +1755,8 @@
        "label": "Aberrant basaloid cells (KRT5−/KRT17+ epithelial cells)"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "mif-cd74-abi-macrophage",
@@ -1578,7 +1802,26 @@
        "label": "Aberrant basaloid cells (KRT5−/KRT17+ epithelial cells)"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": [
+      {
+       "src": "figures/40759629-Fig6.jpg",
+       "thumb": "figures/40759629-Fig6-thumb.jpg",
+       "width": 780,
+       "height": 994,
+       "thumb_width": 520,
+       "thumb_height": 663,
+       "label": "Fig. 6",
+       "caption": "Receptor-ligand analysis between aberrant basaloid intermediates and CD206hi macrophages.a Data extracted from of single cell RNA sequencing of lung digest cells from IPF (n = 12) and healthy control (n = 12) lungs deposited by Habermann et al.9 reproduced here to demonstrate starting point for further clustering of macrophages. This UMAP retains Habermann’s annotations. Text in red identifies Habermann’s aberrant basaloid intermediate cells (KRT5-KRT17+ cells) and transitional AT II cells, and in blue the two clusters of DCs. Monocytes (Mono) and Macrophage (Mac) cell clusters in broken blue circle are re-clustered (using 0.7 resolution in Seurat) to discriminate levels of CD206 (MRC1) gene expression and where there is a clear CD206hi subcluster (subcluster 9) shown in (b) and (c). Cluster 9 (in broken box) (c) showing the highest CD206 expression is annotated as CD206hi macrophages. d–e Receptor-ligand analysis using CellChat, with ABI as sender and CD206hi macrophages, cDC and pDC as receivers (d) and vice versa (e). Red circles - highest probability of communication (>0.5); large bubbles indicate probability of communication > 0.3, and small bubble < 0.3; no bubble—no communication detected. Colour of the bubble represents levels of communication probability. Y axis – ligand-receptor; x axis ABI - immune cell pairs. tAT2—Transitional ATII; 'prob'—communication probability (f) Marker gene list for Cluster 9 (CD206hi macrophages) compared to the established macrophage subclusters (FABP4+ macrophage and SPP1+ macrophage)8,24,25 found in IPF. Note that cluster 9 (CD206hi macrophages) shows a distinct difference in fibronectin (FN) expression compared to FABP4+ macrophage and SPP1+ macrophage subsets. g Confocal picture of immunofluorescent staining of FN in CD206+ macrophages in one of our IPF lungs (one of 16 ROIs shown, n = 3 patients). h Schema proposing location of ABIs and CD206hi macrophages, and functional consequences of receptor-ligand engagement. 'MIF' - macrophage migration inhibitory factor, 'mac' - macrophages.",
+       "pmid": "40759629",
+       "pmcid": "PMC12322046",
+       "credit": "Fig. 6 from Weeratunga et al. 2025, Nat Commun",
+       "licence": "CC BY",
+       "licence_url": null,
+       "species": "human",
+       "parts": 1
+      }
+     ]
     },
     {
      "id": "fn-integrin-macrophage-abi",
@@ -1640,7 +1883,26 @@
        "label": "Aberrant basaloid cells (KRT5−/KRT17+ epithelial cells)"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": [
+      {
+       "src": "figures/40759629-Fig6.jpg",
+       "thumb": "figures/40759629-Fig6-thumb.jpg",
+       "width": 780,
+       "height": 994,
+       "thumb_width": 520,
+       "thumb_height": 663,
+       "label": "Fig. 6",
+       "caption": "Receptor-ligand analysis between aberrant basaloid intermediates and CD206hi macrophages.a Data extracted from of single cell RNA sequencing of lung digest cells from IPF (n = 12) and healthy control (n = 12) lungs deposited by Habermann et al.9 reproduced here to demonstrate starting point for further clustering of macrophages. This UMAP retains Habermann’s annotations. Text in red identifies Habermann’s aberrant basaloid intermediate cells (KRT5-KRT17+ cells) and transitional AT II cells, and in blue the two clusters of DCs. Monocytes (Mono) and Macrophage (Mac) cell clusters in broken blue circle are re-clustered (using 0.7 resolution in Seurat) to discriminate levels of CD206 (MRC1) gene expression and where there is a clear CD206hi subcluster (subcluster 9) shown in (b) and (c). Cluster 9 (in broken box) (c) showing the highest CD206 expression is annotated as CD206hi macrophages. d–e Receptor-ligand analysis using CellChat, with ABI as sender and CD206hi macrophages, cDC and pDC as receivers (d) and vice versa (e). Red circles - highest probability of communication (>0.5); large bubbles indicate probability of communication > 0.3, and small bubble < 0.3; no bubble—no communication detected. Colour of the bubble represents levels of communication probability. Y axis – ligand-receptor; x axis ABI - immune cell pairs. tAT2—Transitional ATII; 'prob'—communication probability (f) Marker gene list for Cluster 9 (CD206hi macrophages) compared to the established macrophage subclusters (FABP4+ macrophage and SPP1+ macrophage)8,24,25 found in IPF. Note that cluster 9 (CD206hi macrophages) shows a distinct difference in fibronectin (FN) expression compared to FABP4+ macrophage and SPP1+ macrophage subsets. g Confocal picture of immunofluorescent staining of FN in CD206+ macrophages in one of our IPF lungs (one of 16 ROIs shown, n = 3 patients). h Schema proposing location of ABIs and CD206hi macrophages, and functional consequences of receptor-ligand engagement. 'MIF' - macrophage migration inhibitory factor, 'mac' - macrophages.",
+       "pmid": "40759629",
+       "pmcid": "PMC12322046",
+       "credit": "Fig. 6 from Weeratunga et al. 2025, Nat Commun",
+       "licence": "CC BY",
+       "licence_url": null,
+       "species": "human",
+       "parts": 1
+      }
+     ]
     },
     {
      "id": "niche-sequence",
@@ -1708,7 +1970,8 @@
        "label": "SPP1-high profibrotic macrophages (as reviewed)"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     }
    ]
   }
@@ -1900,5 +2163,5 @@
   }
  ],
  "id": "communication",
- "generated_on": "2026-11-27"
+ "generated_on": "2026-11-28"
 }

@@ -1,0 +1,12 @@
+{
+  "path": "data/raw/papers/42613076/figures/ERR-0278-2025.03.jpg",
+  "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13482673.1/ERR-0278-2025.03.jpg",
+  "sha256": "213d6077b379870bb39a9682b98c80f162ea183d2e11ff6ca1c2de6b87bda1c3",
+  "fetched_at": "2026-11-28T17:36:45+00:00",
+  "status": 200,
+  "content_type": "binary/octet-stream",
+  "capture_method": "api",
+  "captured_on": null,
+  "label": null,
+  "note": null
+}

@@ -1,8 +1,10 @@
 import "./style.css";
 import { h } from "./dom";
-import { homePage, markersPage, topicPage } from "./pages";
+import { homePage, markersPage, setDiagrams, topicPage } from "./pages";
 import { buildSearchIndex, searchPage } from "./search";
 import { TOPICS } from "./topics";
+import type { TissueLayout } from "./diagrams/tissue/types";
+import type { DiagramSpec } from "./diagrams/pathway/types";
 import type { GeneIndex, Index, Page } from "./types";
 
 async function load<T>(path: string): Promise<T> {
@@ -44,6 +46,33 @@ async function start() {
   const pages = new Map<string, Page>();
   await Promise.all(index.pages.map(async (p) => pages.set(p.id, await load<Page>(`./data/overview/${p.id}.json`))));
   const genes = await load<GeneIndex>("./data/overview/genes.json");
+  const tissueLayout = await load<TissueLayout>("./data/overview/tissue-layout.json").catch(() => null);
+  const specs = new Map<string, DiagramSpec>();
+  setDiagrams(index.diagrams ?? []);
+  await Promise.all((index.diagrams ?? []).map(async (d) =>
+    specs.set(d.id, await load<DiagramSpec>(`./data/overview/diagrams/${d.id}.json`))));
+  let unmounts: (() => void)[] = [];
+  // React diagrams live in placeholders the page leaves ([data-island]); mounted after each render.
+  // Diagram code is loaded only on pages that show a diagram, keeping the first load light.
+  let renderId = 0;
+  const mountIslands = async (page: Page | undefined) => {
+    const mine = ++renderId;
+    for (const el of document.querySelectorAll<HTMLElement>("[data-island]")) {
+      if (el.dataset.island === "tissue" && page && tissueLayout) {
+        const { mountTissue } = await import("./diagrams/tissue/mount");
+        if (mine === renderId && el.isConnected) unmounts.push(mountTissue(el, page, tissueLayout));
+      } else if (el.dataset.island === "pathway") {
+        const spec = specs.get(el.dataset.spec ?? "");
+        if (!spec) {
+          el.replaceChildren(h("p", { class: "muted" }, "This diagram did not pass its source check and is not shown."));
+          continue;
+        }
+        const { mountPathway } = await import("./diagrams/pathway/mount");
+        if (mine === renderId && el.isConnected) unmounts.push(mountPathway(el, spec));
+      }
+    }
+  };
+
   const docs = buildSearchIndex(pages, genes);
   document.addEventListener("keydown", (e) => {
     const el = e.target as HTMLElement;
@@ -53,7 +82,7 @@ async function start() {
     }
   });
 
-  const route = () => {
+  const route = async () => {
     const raw = location.hash.replace(/^#\/?/, "");
     const [path, query = ""] = raw.split("?");
     const [id = "", anchor] = path.split("/");
@@ -63,7 +92,10 @@ async function start() {
     else if (id === "markers") body = markersPage(genes, new URLSearchParams(query).get("gene") ?? "");
     else if (pages.has(id)) body = topicPage(pages.get(id)!);
     else body = homePage(index);
+    unmounts.forEach((u) => u());
+    unmounts = [];
     root.replaceChildren(...shell(index, pages.has(id) || id === "markers" || id === "search" ? id : "", body, q));
+    await mountIslands(pages.get(id));
     const title = id === "search" ? (q ? `“${q}”` : "Search") : id === "markers" ? "Genes" : pages.get(id)?.title;
     document.title = title ? `${title} · IPF Studio` : "IPF Studio";
     if (id === "search") {  // keep typing where you were after the page re-renders
@@ -80,8 +112,8 @@ async function start() {
       setTimeout(() => target.classList.remove("flash"), 1600);
     } else window.scrollTo(0, 0);
   };
-  window.addEventListener("hashchange", route);
-  route();
+  window.addEventListener("hashchange", () => void route());
+  await route();
 }
 
 start().catch((e: unknown) => {

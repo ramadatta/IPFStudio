@@ -190,12 +190,26 @@ def export(content_dir: Path | None = None, out: Path | None = None, today: date
     # cross-links need every page at once
     from pipeline.links import add_links, gene_index
     add_links(built)
+    # figures from source papers: curated, checked, resized (pipeline/figures.py)
+    from pipeline.figures import check_figures, export_figures, load_curation
+    entries = load_curation()
+    problems = check_figures(entries, built)
+    bad = {p.split(" ")[0] for p in problems}
+    good = [e for i, e in enumerate(entries) if f"figures[{i}]" not in bad]
+    index["figure_problems"] = problems  # reported, never silently dropped
+    index["n_figures"] = export_figures(built, good, out.parent / "figures")
     for page_id, page in built.items():
         (out / f"{page_id}.json").write_text(json.dumps(page, indent=1, ensure_ascii=False) + "\n")
         n_items = sum(len(s.get("items", [])) for s in page["sections"])
         index["pages"].append({"id": page_id, "title": page["title"], "n_items": n_items,
                                "n_sources": len(page["sources"])})
     (out / "genes.json").write_text(json.dumps(gene_index(built), indent=1, ensure_ascii=False) + "\n")
+    # interactive diagrams need the written pages (card links, drug status)
+    from pipeline.diagrams import export as export_diagrams
+    dres = export_diagrams(content_dir=content_dir / "diagrams", out=out / "diagrams", pages_dir=out)
+    index["diagrams"] = dres["exported"]
+    for k, v in dres["skipped"].items():
+        index["skipped"][f"diagram {k}"] = f"{len(v)} problem(s)"
     (out / "index.json").write_text(json.dumps(index, indent=1) + "\n")
     return index
 
@@ -207,7 +221,10 @@ def main(argv: list[str]) -> int:
             print(f"exported {p['id']}: {p['n_items']} items, {p['n_sources']} sources")
         for k, v in idx["skipped"].items():
             print(f"SKIPPED {k}: {v}")
-        return 1 if idx["skipped"] else 0
+        print(f"figures: {idx['n_figures']} attached")
+        for p in idx["figure_problems"]:
+            print(f"FIGURE PROBLEM {p}")
+        return 1 if idx["skipped"] or idx["figure_problems"] else 0
     if argv and argv[0] == "check":
         argv = argv[1:]
     bad = 0

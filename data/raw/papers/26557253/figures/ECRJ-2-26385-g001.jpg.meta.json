@@ -1,0 +1,12 @@
+{
+  "path": "data/raw/papers/26557253/figures/ECRJ-2-26385-g001.jpg",
+  "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4629756.1/ECRJ-2-26385-g001.jpg",
+  "sha256": "e12b05f38ce39acf721ba8f435939f6c099d6da02cd8f0663a3f4df4e1c193d7",
+  "fetched_at": "2026-11-28T17:36:38+00:00",
+  "status": 200,
+  "content_type": "binary/octet-stream",
+  "capture_method": "api",
+  "captured_on": null,
+  "label": null,
+  "note": null
+}

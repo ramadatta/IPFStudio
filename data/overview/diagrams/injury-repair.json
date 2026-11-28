@@ -1,0 +1,575 @@
+{
+ "id": "injury-repair",
+ "title": "Epithelial injury and failed repair",
+ "page": "mechanisms",
+ "section": "injury-repair",
+ "sources": [
+  "33208483",
+  "39314887",
+  "39937013",
+  "42613076",
+  "32832598",
+  "32832599"
+ ],
+ "lanes": [
+  {
+   "id": "triggers",
+   "label": "Triggers and risk factors"
+  },
+  {
+   "id": "processes",
+   "label": "Injury and stress"
+  },
+  {
+   "id": "cells",
+   "label": "Epithelial cells"
+  },
+  {
+   "id": "signals",
+   "label": "Signals"
+  },
+  {
+   "id": "outcome",
+   "label": "Tissue outcome"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "smoking",
+   "kind": "factor",
+   "label": "Smoking",
+   "lane": "triggers",
+   "x": 0,
+   "y": 30
+  },
+  {
+   "id": "reflux",
+   "kind": "factor",
+   "label": "Gastro-oesophageal reflux",
+   "lane": "triggers",
+   "x": 200,
+   "y": 30
+  },
+  {
+   "id": "viral",
+   "kind": "factor",
+   "label": "Chronic viral infection",
+   "lane": "triggers",
+   "x": 400,
+   "y": 30
+  },
+  {
+   "id": "muc5b",
+   "kind": "gene",
+   "label": "Muc5b overexpression (mouse model)",
+   "terms": [
+    "Muc5b"
+   ],
+   "lane": "triggers",
+   "x": 640,
+   "y": 30,
+   "gene": "Muc5b"
+  },
+  {
+   "id": "failed-reepi",
+   "kind": "process",
+   "label": "Failed re-epithelialisation",
+   "terms": [
+    "failure of re-epithelialization"
+   ],
+   "lane": "processes",
+   "x": 0,
+   "y": 170
+  },
+  {
+   "id": "at2-injury",
+   "kind": "process",
+   "label": "Repeated alveolar epithelial injury",
+   "terms": [
+    "injury",
+    "injury of type 2 pneumocytes",
+    "damaged lung epithelium"
+   ],
+   "lane": "processes",
+   "x": 220,
+   "y": 170,
+   "card": {
+    "page": "mechanisms",
+    "id": "repeated-injury"
+   }
+  },
+  {
+   "id": "er-stress",
+   "kind": "process",
+   "label": "ER stress / unfolded protein response",
+   "terms": [
+    "endoplasmic reticulum stress",
+    "unfolded protein cellular response",
+    "ER stress"
+   ],
+   "lane": "processes",
+   "x": 440,
+   "y": 170,
+   "card": {
+    "page": "mechanisms",
+    "id": "at2-stress"
+   }
+  },
+  {
+   "id": "apoptosis",
+   "kind": "process",
+   "label": "Early epithelial apoptosis",
+   "terms": [
+    "apoptosis"
+   ],
+   "lane": "processes",
+   "x": 660,
+   "y": 170
+  },
+  {
+   "id": "at2",
+   "kind": "cell",
+   "label": "AT2 cell",
+   "terms": [
+    "AT2 cells",
+    "AE2C"
+   ],
+   "lane": "cells",
+   "x": 0,
+   "y": 310,
+   "card": {
+    "page": "healthy-lung",
+    "id": "at2"
+   }
+  },
+  {
+   "id": "transitional",
+   "kind": "cell",
+   "label": "Transitional (intermediate) epithelial cells",
+   "terms": [
+    "transient intermediate states",
+    "intermediate states",
+    "transitional AT2 cells",
+    "transitional cells",
+    "intermediate alveolar epithelial cells"
+   ],
+   "lane": "cells",
+   "x": 220,
+   "y": 310,
+   "card": {
+    "page": "mechanisms",
+    "id": "transitional-arrest"
+   }
+  },
+  {
+   "id": "at1",
+   "kind": "cell",
+   "label": "AT1 cell",
+   "terms": [
+    "AT1 cells",
+    "AT1"
+   ],
+   "lane": "cells",
+   "x": 440,
+   "y": 310,
+   "card": {
+    "page": "healthy-lung",
+    "id": "at1"
+   }
+  },
+  {
+   "id": "basaloid",
+   "kind": "cell",
+   "label": "Aberrant basaloid / KRT5−/KRT17+ cells",
+   "terms": [
+    "aberrant basaloid cells",
+    "KRT5−/KRT17+ cells"
+   ],
+   "lane": "cells",
+   "x": 660,
+   "y": 310,
+   "card": {
+    "page": "mechanisms",
+    "id": "aberrant-basaloid"
+   }
+  },
+  {
+   "id": "il1b",
+   "kind": "protein",
+   "label": "IL-1β",
+   "lane": "signals",
+   "x": 440,
+   "y": 450
+  },
+  {
+   "id": "tgfb",
+   "kind": "protein",
+   "label": "TGF-β",
+   "terms": [
+    "TGFB1"
+   ],
+   "lane": "signals",
+   "x": 700,
+   "y": 450,
+   "card": {
+    "page": "pathways",
+    "id": "tgfb-core"
+   }
+  },
+  {
+   "id": "fibroblast",
+   "kind": "cell",
+   "label": "Fibroblast",
+   "terms": [
+    "fibroblasts"
+   ],
+   "lane": "outcome",
+   "x": 660,
+   "y": 590
+  },
+  {
+   "id": "myofibroblast",
+   "kind": "cell",
+   "label": "Myofibroblast",
+   "terms": [
+    "myofibroblasts"
+   ],
+   "lane": "outcome",
+   "x": 880,
+   "y": 590
+  },
+  {
+   "id": "fibrosis",
+   "kind": "process",
+   "label": "Excess matrix and fibrosis",
+   "terms": [
+    "ECM",
+    "ECM proteins",
+    "fibrosis",
+    "pulmonary fibrosis",
+    "fibrotic injury"
+   ],
+   "lane": "outcome",
+   "x": 1100,
+   "y": 590
+  }
+ ],
+ "edges": [
+  {
+   "id": "smoking-injury",
+   "from": "smoking",
+   "to": "at2-injury",
+   "relation": "leads_to",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 1,
+   "evidence": [
+    {
+     "pmid": "33208483",
+     "quote": "In a predisposed aged lung, repeated injury (i.e. smoking, gastro-oesophageal reflux or chronic viral infection) leads to injury of type 2 pneumocytes"
+    }
+   ]
+  },
+  {
+   "id": "reflux-injury",
+   "from": "reflux",
+   "to": "at2-injury",
+   "relation": "leads_to",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 1,
+   "evidence": [
+    {
+     "pmid": "33208483",
+     "quote": "In a predisposed aged lung, repeated injury (i.e. smoking, gastro-oesophageal reflux or chronic viral infection) leads to injury of type 2 pneumocytes"
+    }
+   ]
+  },
+  {
+   "id": "viral-injury",
+   "from": "viral",
+   "to": "at2-injury",
+   "relation": "leads_to",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 1,
+   "evidence": [
+    {
+     "pmid": "33208483",
+     "quote": "In a predisposed aged lung, repeated injury (i.e. smoking, gastro-oesophageal reflux or chronic viral infection) leads to injury of type 2 pneumocytes"
+    }
+   ]
+  },
+  {
+   "id": "injury-er-stress",
+   "from": "at2-injury",
+   "to": "er-stress",
+   "relation": "leads_to",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 2,
+   "evidence": [
+    {
+     "pmid": "33208483",
+     "quote": "leads to injury of type 2 pneumocytes with activation of endoplasmic reticulum stress and unfolded protein cellular response, and early apoptosis"
+    }
+   ]
+  },
+  {
+   "id": "injury-apoptosis",
+   "from": "at2-injury",
+   "to": "apoptosis",
+   "relation": "leads_to",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 2,
+   "evidence": [
+    {
+     "pmid": "33208483",
+     "quote": "leads to injury of type 2 pneumocytes with activation of endoplasmic reticulum stress and unfolded protein cellular response, and early apoptosis"
+    }
+   ]
+  },
+  {
+   "id": "muc5b-er-stress",
+   "from": "muc5b",
+   "to": "er-stress",
+   "relation": "activates",
+   "basis": "assayed",
+   "species": "mouse",
+   "step": 3,
+   "evidence": [
+    {
+     "pmid": "39937013",
+     "quote": "Furthermore, SFTPC-Muc5b AECs had increased expression of Atf4, confirming the relationship between ER stress and lung epithelial cells."
+    },
+    {
+     "pmid": "39937013",
+     "quote": "Thus, Muc5b mediates fibrosis by promoting ATF4-mediated ER stress responses"
+    },
+    {
+     "pmid": "39937013",
+     "quote": "Using a humanized mouse that overexpressed Muc5b under the control of the human SFTPC promoter showed exaggerated fibrosis and mortality in response to bleomycin in single and repeated doses."
+    }
+   ]
+  },
+  {
+   "id": "er-stress-fibrosis",
+   "from": "er-stress",
+   "to": "fibrosis",
+   "relation": "leads_to",
+   "basis": "assayed",
+   "species": "mouse",
+   "step": 4,
+   "evidence": [
+    {
+     "pmid": "39937013",
+     "quote": "Supporting the above, inhibition of the ER stress pathway in the same SFTPC-Muc5b bleomycin model decreased the fibrotic injury."
+    },
+    {
+     "pmid": "39937013",
+     "quote": "Using a humanized mouse that overexpressed Muc5b under the control of the human SFTPC promoter showed exaggerated fibrosis and mortality in response to bleomycin in single and repeated doses."
+    }
+   ]
+  },
+  {
+   "id": "injury-at2",
+   "from": "at2-injury",
+   "to": "at2",
+   "relation": "activates",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 5,
+   "evidence": [
+    {
+     "pmid": "42613076",
+     "quote": "After injury, AT2 cells proliferate and transdifferentiate into AT1 cells through transient intermediate states that are essential for alveolar repair"
+    },
+    {
+     "pmid": "33208483",
+     "quote": "and early apoptosis, followed by reactive AE2C hyperplasia and hypertrophy as a repair response"
+    }
+   ]
+  },
+  {
+   "id": "at2-transitional",
+   "from": "at2",
+   "to": "transitional",
+   "relation": "differentiates_into",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 6,
+   "evidence": [
+    {
+     "pmid": "42613076",
+     "quote": "After injury, AT2 cells proliferate and transdifferentiate into AT1 cells through transient intermediate states that are essential for alveolar repair"
+    }
+   ]
+  },
+  {
+   "id": "transitional-at1-mouse",
+   "from": "transitional",
+   "to": "at1",
+   "relation": "differentiates_into",
+   "basis": "review_statement",
+   "species": "mouse",
+   "step": 7,
+   "evidence": [
+    {
+     "pmid": "42613076",
+     "quote": "In mice, AT2 cells pass through transient KRT8+ intermediate states (e.g. connective tissue growth factor (Ctgf)+ pre-alveolar type I transitional state (PATS), alveolar differentiation intermediate (ADI), damage-associated transitional progenitor (DATP)), regulated by transforming growth factor (TGF)-β, interleukin (IL)-1β and p53 signalling, which normally resolve into AT1 cells."
+    }
+   ]
+  },
+  {
+   "id": "il1b-blocks-at1",
+   "from": "il1b",
+   "to": "at1",
+   "relation": "inhibits",
+   "basis": "review_statement",
+   "species": "mouse",
+   "step": 8,
+   "evidence": [
+    {
+     "pmid": "42613076",
+     "quote": "However, if pro-inflammatory signals like IL-1β persist chronically, AT1 maturation is blocked and DATPs accumulate abnormally, impairing alveolar regeneration"
+    }
+   ]
+  },
+  {
+   "id": "transitional-basaloid",
+   "from": "transitional",
+   "to": "basaloid",
+   "relation": "differentiates_into",
+   "basis": "inferred",
+   "species": "human",
+   "step": 9,
+   "evidence": [
+    {
+     "pmid": "32832598",
+     "quote": "The pseudo-time analysis suggested that the KRT5−/KRT17+ cells may be derived from transitional AT2 cells, which themselves can arise from either AT2 or SCGB3A2+ cells"
+    }
+   ]
+  },
+  {
+   "id": "transitional-tgfb",
+   "from": "transitional",
+   "to": "tgfb",
+   "relation": "secretes",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 10,
+   "evidence": [
+    {
+     "pmid": "42613076",
+     "quote": "Persistent transitional cells in IPF actively fuel fibrosis. They secrete profibrotic mediators including MMP7, TGF-β, and Wnt ligands"
+    }
+   ]
+  },
+  {
+   "id": "basaloid-tgfb",
+   "from": "basaloid",
+   "to": "tgfb",
+   "relation": "activates",
+   "basis": "inferred",
+   "species": "human",
+   "step": 10,
+   "evidence": [
+    {
+     "pmid": "32832599",
+     "quote": "Our results suggest that myofibroblast foci are lined by a layer of aberrant basaloid cells that exhibit EMT features, are capable of activating TGFB1 locally through their integrin repertoire"
+    }
+   ]
+  },
+  {
+   "id": "transitional-fibrosis-mouse",
+   "from": "transitional",
+   "to": "fibrosis",
+   "relation": "leads_to",
+   "basis": "assayed",
+   "species": "mouse",
+   "step": 11,
+   "evidence": [
+    {
+     "pmid": "42613076",
+     "quote": "transcriptomic signature-guided depletion of intermediate alveolar epithelial cells attenuated pulmonary fibrosis in mice"
+    }
+   ]
+  },
+  {
+   "id": "injury-failed-reepi",
+   "from": "at2-injury",
+   "to": "failed-reepi",
+   "relation": "leads_to",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 12,
+   "evidence": [
+    {
+     "pmid": "39314887",
+     "quote": "This injury disrupts the basement membrane, leading to the abnormal proliferation of AT2 and ECs. This results in the failure of re‐epithelialization and re‐endothelialization of the alveolar–capillary barrier"
+    }
+   ]
+  },
+  {
+   "id": "fibroblast-myofibroblast",
+   "from": "fibroblast",
+   "to": "myofibroblast",
+   "relation": "differentiates_into",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 14,
+   "evidence": [
+    {
+     "pmid": "39314887",
+     "quote": "collapse of the alveoli, formation of fibrous clots, proliferation of fibroblasts, and transformation of fibroblasts into myofibroblasts"
+    }
+   ]
+  },
+  {
+   "id": "tgfb-myofibroblast",
+   "from": "tgfb",
+   "to": "myofibroblast",
+   "relation": "activates",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 14,
+   "evidence": [
+    {
+     "pmid": "39314887",
+     "quote": "For instance, TGF‐β induces high MBD2 expression, promoting fibroblast differentiation into myofibroblasts and leading to PF."
+    }
+   ]
+  },
+  {
+   "id": "myofibroblast-ecm",
+   "from": "myofibroblast",
+   "to": "fibrosis",
+   "relation": "produces",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 15,
+   "evidence": [
+    {
+     "pmid": "39314887",
+     "quote": "These activated myofibroblasts accumulate in fibrotic regions, producing large amounts of ECM proteins, particularly collagen, leading to the destruction of the lung architecture and impaired gas exchange."
+    }
+   ]
+  },
+  {
+   "id": "damaged-epithelium-ecm",
+   "from": "at2-injury",
+   "to": "fibrosis",
+   "relation": "leads_to",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 16,
+   "evidence": [
+    {
+     "pmid": "39314887",
+     "quote": "Moreover, damaged lung epithelium loses its ability to regulate fibroblast proliferation and matrix deposition, leading to excessive ECM accumulation and PF development."
+    }
+   ]
+  }
+ ]
+}

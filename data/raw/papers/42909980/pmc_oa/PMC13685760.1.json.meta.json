@@ -1,0 +1,12 @@
+{
+  "path": "data/raw/papers/42909980/pmc_oa/PMC13685760.1.json",
+  "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13685760.1/PMC13685760.1.json",
+  "sha256": "4dffc9fde6cd8679aff036409cf99e2ab4b4828d99c1d00cf71c1ba3e3650632",
+  "fetched_at": "2026-11-28T17:36:52+00:00",
+  "status": 200,
+  "content_type": "binary/octet-stream",
+  "capture_method": "api",
+  "captured_on": null,
+  "label": null,
+  "note": null
+}

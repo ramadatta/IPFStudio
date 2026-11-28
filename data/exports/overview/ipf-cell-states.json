@@ -330,6 +330,42 @@
        "label": "Fibronectin from CD206-high macrophages to aberrant basaloid cells",
        "section": "Signalling neighbourhoods in IPF tissue"
       }
+     ],
+     "figures": [
+      {
+       "src": "figures/32832599-F2.jpg",
+       "thumb": "figures/32832599-F2-thumb.jpg",
+       "width": 640,
+       "height": 580,
+       "thumb_width": 520,
+       "thumb_height": 471,
+       "label": "Fig. 2",
+       "caption": "Identification of aberrant basaloid cells in IPF and COPD lungs.(A) UMAPs of 21,184 epithelial cells from 32 IPF, 18 COPD, and 28 control lungs labeled by cell type (top left), disease status (bottom right), and subject (bottom right). In the subject plot, each color depicts a distinct subject. (B) Boxplots representing the nonzero percent makeup distributions of epithelial cell types as a proportion of all sampled epithelial cells per subject within each disease group. Each dot represents a single subject, and whiskers represent 1.5 × interquartile range (IQR). FDR-adjusted Wilcoxon rank sum test results comparing IPF and control proportions are reported in data S12. (C) Heat map of average gene expression and predicted transcription factor activity per subject across each of the identified epithelial cell types. Columns are hierarchically ordered by disease status and cell type. The average gene expression per subject per cell type is unity normalized between 0 and 1 across samples. Top (green): Transcription factor signatures predicted by analysis with pySCENIC (43), and z scores are calculated across samples. Right: Zoom annotation of distinguishing markers for aberrant basaloid cells. (D) IHC staining of aberrant basaloid cells in IPF lungs: epithelial cells covering fibroblast foci are p63+ KRT17+ basaloid cells staining COX2-, p21-, and HMGA2-positive, while basal cells in bronchi do not. (E) Correlation matrix of epithelial cell populations were identified and reannotated in an independent dataset (3) with analogous cell types from our data. Matrix cells are colored by Spearman’s rho, and cell populations are ordered with hierarchical clustering. The origin dataset for each cell population is denoted by in the annotation bars.",
+       "pmid": "32832599",
+       "pmcid": "PMC7439502",
+       "credit": "Fig. 2 from Adams et al. 2020, Sci Adv",
+       "licence": "CC BY-NC",
+       "licence_url": null,
+       "species": "human",
+       "parts": 1
+      },
+      {
+       "src": "figures/32832598-F4.jpg",
+       "thumb": "figures/32832598-F4-thumb.jpg",
+       "width": 780,
+       "height": 853,
+       "thumb_width": 520,
+       "thumb_height": 569,
+       "label": "Fig. 4",
+       "caption": "KRT5−/KRT17+ epithelial cells emerge in PF lungs.(A) Expression of EPCAM, COL1A1, KRT17, and KRT5 in 37,325 epithelial cells from PF and control lungs. (B) Multiplexed RNA-ISH probing for KRT17, COL1A1, and SFTPC in IPF lung. Original magnification, ×40. (C) Magnification box (×400) from (B). (D to F) Coexpression of COL1A1 and KRT17 in (D and E) two independent IPF lung explants and in (F) a transbronchial biopsy section from an asymptomatic subject with a family history of PF. High-resolution computed tomography corresponding to (F) is shown in fig. S11. (G) Expression of KRT17 in a nonfibrotic control lung. Original magnification, ×400. (H) Selected top genes discriminating KRT5−/KRT17+ cells from other lung epithelial cells. Genes were selected from 240 genes up-regulated [logFC, >0.5; false discovery rate (FDR), <0.1] compared to other epithelial cells. (I and J) Multiplexed RNA-ISH probing for KRT5 and KRT17 in (I) a peripheral fibrotic region versus (J) a large airway. (K) Enrichment analysis for Gene Ontology biological processes, pathways, and kinase targets among group enrichment analysis of 227 genes significantly increased in KRT5−/KRT17+ cells compared to basal cells (logFC, >0.5; FDR, <0.1). MAP kinase 8, mitogen-activated protein kinase 8.",
+       "pmid": "32832598",
+       "pmcid": "PMC7439444",
+       "credit": "Fig. 4 from Habermann et al. 2020, Sci Adv",
+       "licence": "CC BY-NC",
+       "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+       "species": "human",
+       "parts": 1
+      }
      ]
     },
     {
@@ -402,7 +438,8 @@
        "label": "Alveolar type 2 (AT2) cell"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "transitional-at2",
@@ -488,6 +525,25 @@
        "label": "Basaloid cells and activated fibroblasts at the fibrotic front",
        "section": "Signalling neighbourhoods in IPF tissue"
       }
+     ],
+     "figures": [
+      {
+       "src": "figures/32832598-F3.jpg",
+       "thumb": "figures/32832598-F3-thumb.jpg",
+       "width": 640,
+       "height": 449,
+       "thumb_width": 520,
+       "thumb_height": 365,
+       "label": "Fig. 3",
+       "caption": "Trajectory analysis of transitional AT2 cells.(A) Slingshot-based pseudo-time trajectories calculated from UMAP embedding of 14,462 AT2, SCGB3A2+, transitional AT2, and AT1 cells from PF and control lungs starting from either AT2 (orange) or SCGB3A2+ (purple). The trajectories are calculated independently for each lineage, and the robustness of these lineages is demonstrated in fig. S9. (B) Smoothed expression of lineage markers along pseudo-time trajectories from SCGB3A2+ or AT2. The gray shading indicates 99% CI. (C) RNA-ISH demonstrating AGER+/SFTPC+ cells in control lungs (D) and AGER+/SFTPC+/SCGB3A2+ in PF lungs. Green arrowheads denote colocalized signals. (E and F) Quantification of RNA-ISH from control (n = 4) and PF (n = 5) reporting (E) coexpression of SCGB1A1 and AGER as a proportion of all SFTPC+ cells and (F) coexpression of SFTPC and AGER as a proportion of all SCGB3A2+ cells. Data are presented as means ± 95% CI and distributions compared by two-way ANOVA.",
+       "pmid": "32832598",
+       "pmcid": "PMC7439444",
+       "credit": "Fig. 3 from Habermann et al. 2020, Sci Adv",
+       "licence": "CC BY-NC",
+       "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+       "species": "human",
+       "parts": 1
+      }
      ]
     },
     {
@@ -542,7 +598,8 @@
        "label": "Alveolar type 2 (AT2) cell"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "airway-basal-cells",
@@ -611,7 +668,8 @@
        "label": "Basal cell"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "secretory-primed-basal",
@@ -658,7 +716,8 @@
        "label": "Bronchiolisation: airway-type cells in the alveolar region",
        "section": "Epithelial injury and failed repair"
       }
-     ]
+     ],
+     "figures": []
     },
     {
      "id": "muc5b-secretory",
@@ -704,7 +763,26 @@
       }
      ],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": [
+      {
+       "src": "figures/32832598-F2.jpg",
+       "thumb": "figures/32832598-F2-thumb.jpg",
+       "width": 640,
+       "height": 590,
+       "thumb_width": 520,
+       "thumb_height": 479,
+       "label": "Fig. 2",
+       "caption": "Epithelial cell identification and characterization in PF lungs.(A) Normalized expression levels of canonical lineage markers in lung epithelial cells. (B) UMAP embedding of 37,325 epithelial cells annotated by cell type/state from jointly analyzed PF and control lungs. (C) Quantification of cell types as a percent of all epithelial cells in PF versus control lungs. Boxes, interquartile range and range. *P < 0.05 by Mann-Whitney U. (D) RNA in situ hybridization (ISH) of IPF lung labeling secretory lineages using multiplexed RNA-ISH. Original image composed of stitched 40× images. (E) Higher magnification (×200) of box from (D). (F) RNA-ISH demonstrating secretory lineages in control lung. Original magnification, ×400. (G to K) Quantification of (G) SCGB1A1+, (H) MUC5B+, (I) SCGB3A2+, (J) SFTPC+, and (K) AGER+ cells from a total of 100 20× fields per lung from each of four control and five PF lungs, reported as positive cells per square millimeter. Between-group comparisons were performed by Mann-Whitney U. Coexpression profiles of (L) all secretory cells and (M) SCGB3A2+ cells, compared by two-way analysis of variance (ANOVA). Data are presented as means ± 95% confidence interval (CI).",
+       "pmid": "32832598",
+       "pmcid": "PMC7439444",
+       "credit": "Fig. 2 from Habermann et al. 2020, Sci Adv",
+       "licence": "CC BY-NC",
+       "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+       "species": "human",
+       "parts": 1
+      }
+     ]
     },
     {
      "id": "scgb3a2-secretory",
@@ -762,7 +840,26 @@
        "label": "Alveolar type 2 (AT2) cell"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": [
+      {
+       "src": "figures/32832598-F2.jpg",
+       "thumb": "figures/32832598-F2-thumb.jpg",
+       "width": 640,
+       "height": 590,
+       "thumb_width": 520,
+       "thumb_height": 479,
+       "label": "Fig. 2",
+       "caption": "Epithelial cell identification and characterization in PF lungs.(A) Normalized expression levels of canonical lineage markers in lung epithelial cells. (B) UMAP embedding of 37,325 epithelial cells annotated by cell type/state from jointly analyzed PF and control lungs. (C) Quantification of cell types as a percent of all epithelial cells in PF versus control lungs. Boxes, interquartile range and range. *P < 0.05 by Mann-Whitney U. (D) RNA in situ hybridization (ISH) of IPF lung labeling secretory lineages using multiplexed RNA-ISH. Original image composed of stitched 40× images. (E) Higher magnification (×200) of box from (D). (F) RNA-ISH demonstrating secretory lineages in control lung. Original magnification, ×400. (G to K) Quantification of (G) SCGB1A1+, (H) MUC5B+, (I) SCGB3A2+, (J) SFTPC+, and (K) AGER+ cells from a total of 100 20× fields per lung from each of four control and five PF lungs, reported as positive cells per square millimeter. Between-group comparisons were performed by Mann-Whitney U. Coexpression profiles of (L) all secretory cells and (M) SCGB3A2+ cells, compared by two-way analysis of variance (ANOVA). Data are presented as means ± 95% confidence interval (CI).",
+       "pmid": "32832598",
+       "pmcid": "PMC7439444",
+       "credit": "Fig. 2 from Habermann et al. 2020, Sci Adv",
+       "licence": "CC BY-NC",
+       "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+       "species": "human",
+       "parts": 1
+      }
+     ]
     }
    ]
   },
@@ -855,7 +952,26 @@
        "label": "Monocytes (classical and nonclassical)"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": [
+      {
+       "src": "figures/32832599-F5.jpg",
+       "thumb": "figures/32832599-F5-thumb.jpg",
+       "width": 728,
+       "height": 853,
+       "thumb_width": 520,
+       "thumb_height": 609,
+       "label": "Fig. 5",
+       "caption": "Immune analysis confirms profibrotic macrophage archetype in IPF.(A) UMAP of 271,481 immune cells from 32 IPF, 18 COPD, and 28 control lungs labeled by cell type. (B) Boxplots representing the nonzero percent makeup distributions of individual varieties of immune cell as a proportion of all immune cells per subject within each disease group. Each dot represents a single subject, and whiskers represent 1.5 × IQR. FDR-adjusted Wilcoxon rank sum test results comparing IPF and control proportions are reported in data S12. (C) UMAPs of 124,470 classical monocytes and monocyte-derived macrophage cells from 32 IPF, 18 COPD, and 28 control cells labeled by cell type, disease, and subject. Each color represents a unique subject. (D) Archetype analysis of classical monocytes and two macrophage archetypes. Cells are assigned colors along three gradients with a ternary plot based on each cell’s relative DPT distance from three reference points in the UMAP: a monocyte terminus (1, cyan), an inflammatory macrophage archetype (2, yellow), and a profibrotic, IPF-enriched macrophage (3, magenta). Distance color assignments are also projected onto cells for UMAP visualization. UMAP arrows represent the orientation of DPT cell ordering at each terminus and match the arrows above the heat map annotation bar. In the heat map, each column represents a single cell whose respective subject, disease, and DPT color assignment are in the annotation bar above. Macrophage cells belonging to two separate, single-subject–enriched archetypes are removed from analysis. (E) UMAPs of monocyte and macrophage cells colored by gene expression values of features that are associated with increasing aberrancy along the IPF archetype manifold.",
+       "pmid": "32832599",
+       "pmcid": "PMC7439502",
+       "credit": "Fig. 5 from Adams et al. 2020, Sci Adv",
+       "licence": "CC BY-NC",
+       "licence_url": null,
+       "species": "human",
+       "parts": 1
+      }
+     ]
     },
     {
      "id": "spp1-mdm-cluster",
@@ -912,7 +1028,8 @@
        "label": "Alveolar fibroblast"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "alveolar-macrophages-ipf",
@@ -962,7 +1079,8 @@
        "label": "Alveolar macrophage"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "spp1hi-macrophages-reviewed",
@@ -1030,7 +1148,8 @@
        "label": "How neighbourhoods change from less to more remodelled tissue",
        "section": "Signalling neighbourhoods in IPF tissue"
       }
-     ]
+     ],
+     "figures": []
     }
    ]
   },
@@ -1126,6 +1245,25 @@
        "id": "ectopic-pve-niche",
        "label": "Bronchial-type vessels in the fibrotic niche",
        "section": "Blood vessels and pericytes"
+      }
+     ],
+     "figures": [
+      {
+       "src": "figures/32832599-F3.jpg",
+       "thumb": "figures/32832599-F3-thumb.jpg",
+       "width": 640,
+       "height": 585,
+       "thumb_width": 520,
+       "thumb_height": 475,
+       "label": "Fig. 3",
+       "caption": "Identification of disease-enriched VE cell population.(A) UMAPs of 14,985 endothelial and mesenchymal cells from 32 IPF, 18 COPD, and 27 control lungs labeled by cell type, disease status, and subject. In the subject plot, each color was represented by a unique color. The dotted line delineates the VE cells from the other stromal and endothelial cell types. (B) Heat map representing characteristics of five subtypes of VE cells. Gene expression is unity normalized between 0 and 1 across VE cells. Each column represents an individual cell information regarding subject and disease state, and then VE type is represented in the colored annotation bars above. Each subject is represented by a unique color. (C) Boxplots representing the nonzero percent makeup distributions of each VE cell type among all VE cells per subject organized by disease group. Each dot represents a single subject, and whiskers represent 1.5× IQR. FDR-adjusted Wilcoxon rank sum test results comparing IPF and control proportions are reported in data S12. (D) IHC staining for CD31 (PECAM1) and COL15A1 in control distal lung, control proximal lung, and affected regions of distal IPF lungs. Arrows indicate vessels with positive COL15A1 staining. (E) Violin plots of expression of pan-VE markers and pVE-specific markers across VE cells from distal and airway lung samples from independent dataset (20).",
+       "pmid": "32832599",
+       "pmcid": "PMC7439502",
+       "credit": "Fig. 3 from Adams et al. 2020, Sci Adv",
+       "licence": "CC BY-NC",
+       "licence_url": null,
+       "species": "human",
+       "parts": 1
       }
      ]
     }
@@ -1257,7 +1395,8 @@
        "label": "Alveolar fibroblast"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "adventitial-fibroblast",
@@ -1298,7 +1437,8 @@
        "label": "Adventitial fibroblast"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "cthrc1-fibroblast",
@@ -1356,7 +1496,43 @@
       }
      ],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": [
+      {
+       "src": "figures/32317643-Fig5.jpg",
+       "thumb": "figures/32317643-Fig5-thumb.jpg",
+       "width": 792,
+       "height": 711,
+       "thumb_width": 520,
+       "thumb_height": 467,
+       "label": "Fig. 5",
+       "caption": "scRNA-seq identifies CTHRC1+ pathologic fibroblasts in human fibrotic lungs.a UMAP plot of all cells acquired by scRNA-seq of human samples. Cells were obtained from three normal lungs (green), three IPF lungs (red), and two scleroderma lungs (blue). b COL1A1 expression on UMAP plot. See Supplementary Fig. 5a for lineage identification. DC, dendritic cells; Mac, macrophage. c UMAP plot of COL1A1+ cells. d Unsupervised clustering identified 7 clusters. e Expression levels of representative genes are shown on UMAP plots. f Expression of COL1A1, CTHRC1, and ACTA2 are shown on UMAP plots. Cells from normal, IPF, and scleroderma lungs are shown separately in each column. g Expression levels of selected ECM genes on UMAP plots.",
+       "pmid": "32317643",
+       "pmcid": "PMC7174390",
+       "credit": "Fig. 5 from Tsukui et al. 2020, Nat Commun",
+       "licence": "CC BY",
+       "licence_url": null,
+       "species": "human",
+       "parts": 1
+      },
+      {
+       "src": "figures/32317643-Fig6.jpg",
+       "thumb": "figures/32317643-Fig6-thumb.jpg",
+       "width": 687,
+       "height": 731,
+       "thumb_width": 520,
+       "thumb_height": 553,
+       "label": "Fig. 6",
+       "caption": "CTHRC1+ pathologic fibroblasts are localized within fibroblastic foci in IPF.a Representative images of in situ hybridization (ISH) and immunohistochemistry (IHC) for CTHRC1 in the sections from three IPF patients. Scale bars, 100 μm. b CTHRC1 and α-SMA antibody staining in sequential sections of IPF lungs. Fibroblastic foci are outlined by dotted lines. Areas inside blue squares are magnified in lower panels. Arrows indicate α-SMA+ cells outside CTHRC1+ areas. Images are representative from four IPF patients. Scale bars, 100 μm.",
+       "pmid": "32317643",
+       "pmcid": "PMC7174390",
+       "credit": "Fig. 6 from Tsukui et al. 2020, Nat Commun",
+       "licence": "CC BY",
+       "licence_url": null,
+       "species": "human",
+       "parts": 1
+      }
+     ]
     },
     {
      "id": "acta2-myofibroblast-habermann",
@@ -1406,6 +1582,25 @@
        "id": "tgfb-cells-atlas",
        "label": "Which human IPF cells carry TGF-β pathway programmes",
        "section": "TGF-β"
+      }
+     ],
+     "figures": [
+      {
+       "src": "figures/32832598-F6.jpg",
+       "thumb": "figures/32832598-F6-thumb.jpg",
+       "width": 610,
+       "height": 853,
+       "thumb_width": 520,
+       "thumb_height": 727,
+       "label": "Fig. 6",
+       "caption": "Characterization of mesenchymal/stromal cell types in PF lung.(A) UMAP depicting 5232 mesenchymal cells from jointly analyzed PF and control lungs. (B) Distribution of canonical and novel fibroblast subpopulation markers. (C) Expression of selected top discriminating genes among fibroblast subtypes. y axis indicates normalized expression. (D to F) Multiplexed immunofluorescence staining for αSMA (the protein product of ACTA2) and RNA-ISH for LUM (a pan-fibroblast marker) and COL1A1 in (D) PF lung and (F) control lung. (E) ×400 magnification of box from (D). (G and H) Colocalization of RNA-ISH for HAS1 and COL1A1 in IPF lung tissue. (G) ×100 image of subpleural stroma. Rare HAS1+ cells deep to the subpleural region are denoted with white arrows. (H) ×400 magnification of box from (G). Inset with arrows demonstrate COL1A1+ HAS1+ cells. HC, honeycomb cyst; P, pleural; SP, subpleural. (I) Quantification of maximal depth of invasion from the pleural surface of HAS1+ cells in control (n = 2) and PF lungs (n = 6). All HAS1+ cells in at least one ×100 field were counted and depth from the pleural surface measured. (J and K) Multiplexed RNA-ISH probing for fibroblast marker PLIN2, SFTPC (AT2 cells), and COL1A1 from (J) PF and (K) control lung. (L) Schematic summarizing the spatial organization of fibroblast populations identified in PF lungs. (M and N) Cytoscape interactome of the top five most highly coexpressed ligand-receptor (LR) pairs (ranked by the product of mean ligand expression and mean receptor expression for each cell type interaction) for (M) fibroblast ligands and epithelial receptors and (N) epithelial ligands and fibroblast receptors. Edges are colored by the ligand-expressing cell type; arrowheads are colored by the receptor-expressing cell type; red lettering indicates differential expression between PF and control lungs (P < 0.01).",
+       "pmid": "32832598",
+       "pmcid": "PMC7439444",
+       "credit": "Fig. 6 from Habermann et al. 2020, Sci Adv",
+       "licence": "CC BY-NC",
+       "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+       "species": "human",
+       "parts": 1
       }
      ]
     },
@@ -1469,7 +1664,8 @@
       }
      ],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "fibroblast-invasive-adams",
@@ -1524,7 +1720,8 @@
       }
      ],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "has1hi-fibroblast",
@@ -1596,6 +1793,25 @@
        "label": "Predicted epithelial–fibroblast ligand–receptor network",
        "section": "Epithelium and fibroblasts"
       }
+     ],
+     "figures": [
+      {
+       "src": "figures/32832598-F6.jpg",
+       "thumb": "figures/32832598-F6-thumb.jpg",
+       "width": 610,
+       "height": 853,
+       "thumb_width": 520,
+       "thumb_height": 727,
+       "label": "Fig. 6",
+       "caption": "Characterization of mesenchymal/stromal cell types in PF lung.(A) UMAP depicting 5232 mesenchymal cells from jointly analyzed PF and control lungs. (B) Distribution of canonical and novel fibroblast subpopulation markers. (C) Expression of selected top discriminating genes among fibroblast subtypes. y axis indicates normalized expression. (D to F) Multiplexed immunofluorescence staining for αSMA (the protein product of ACTA2) and RNA-ISH for LUM (a pan-fibroblast marker) and COL1A1 in (D) PF lung and (F) control lung. (E) ×400 magnification of box from (D). (G and H) Colocalization of RNA-ISH for HAS1 and COL1A1 in IPF lung tissue. (G) ×100 image of subpleural stroma. Rare HAS1+ cells deep to the subpleural region are denoted with white arrows. (H) ×400 magnification of box from (G). Inset with arrows demonstrate COL1A1+ HAS1+ cells. HC, honeycomb cyst; P, pleural; SP, subpleural. (I) Quantification of maximal depth of invasion from the pleural surface of HAS1+ cells in control (n = 2) and PF lungs (n = 6). All HAS1+ cells in at least one ×100 field were counted and depth from the pleural surface measured. (J and K) Multiplexed RNA-ISH probing for fibroblast marker PLIN2, SFTPC (AT2 cells), and COL1A1 from (J) PF and (K) control lung. (L) Schematic summarizing the spatial organization of fibroblast populations identified in PF lungs. (M and N) Cytoscape interactome of the top five most highly coexpressed ligand-receptor (LR) pairs (ranked by the product of mean ligand expression and mean receptor expression for each cell type interaction) for (M) fibroblast ligands and epithelial receptors and (N) epithelial ligands and fibroblast receptors. Edges are colored by the ligand-expressing cell type; arrowheads are colored by the receptor-expressing cell type; red lettering indicates differential expression between PF and control lungs (P < 0.01).",
+       "pmid": "32832598",
+       "pmcid": "PMC7439444",
+       "credit": "Fig. 6 from Habermann et al. 2020, Sci Adv",
+       "licence": "CC BY-NC",
+       "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+       "species": "human",
+       "parts": 1
+      }
      ]
     },
     {
@@ -1647,7 +1863,26 @@
       }
      ],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": [
+      {
+       "src": "figures/32832598-F6.jpg",
+       "thumb": "figures/32832598-F6-thumb.jpg",
+       "width": 610,
+       "height": 853,
+       "thumb_width": 520,
+       "thumb_height": 727,
+       "label": "Fig. 6",
+       "caption": "Characterization of mesenchymal/stromal cell types in PF lung.(A) UMAP depicting 5232 mesenchymal cells from jointly analyzed PF and control lungs. (B) Distribution of canonical and novel fibroblast subpopulation markers. (C) Expression of selected top discriminating genes among fibroblast subtypes. y axis indicates normalized expression. (D to F) Multiplexed immunofluorescence staining for αSMA (the protein product of ACTA2) and RNA-ISH for LUM (a pan-fibroblast marker) and COL1A1 in (D) PF lung and (F) control lung. (E) ×400 magnification of box from (D). (G and H) Colocalization of RNA-ISH for HAS1 and COL1A1 in IPF lung tissue. (G) ×100 image of subpleural stroma. Rare HAS1+ cells deep to the subpleural region are denoted with white arrows. (H) ×400 magnification of box from (G). Inset with arrows demonstrate COL1A1+ HAS1+ cells. HC, honeycomb cyst; P, pleural; SP, subpleural. (I) Quantification of maximal depth of invasion from the pleural surface of HAS1+ cells in control (n = 2) and PF lungs (n = 6). All HAS1+ cells in at least one ×100 field were counted and depth from the pleural surface measured. (J and K) Multiplexed RNA-ISH probing for fibroblast marker PLIN2, SFTPC (AT2 cells), and COL1A1 from (J) PF and (K) control lung. (L) Schematic summarizing the spatial organization of fibroblast populations identified in PF lungs. (M and N) Cytoscape interactome of the top five most highly coexpressed ligand-receptor (LR) pairs (ranked by the product of mean ligand expression and mean receptor expression for each cell type interaction) for (M) fibroblast ligands and epithelial receptors and (N) epithelial ligands and fibroblast receptors. Edges are colored by the ligand-expressing cell type; arrowheads are colored by the receptor-expressing cell type; red lettering indicates differential expression between PF and control lungs (P < 0.01).",
+       "pmid": "32832598",
+       "pmcid": "PMC7439444",
+       "credit": "Fig. 6 from Habermann et al. 2020, Sci Adv",
+       "licence": "CC BY-NC",
+       "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+       "species": "human",
+       "parts": 1
+      }
+     ]
     },
     {
      "id": "pericyte",
@@ -1708,7 +1943,8 @@
       }
      ],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "smooth-muscle",
@@ -1779,7 +2015,8 @@
        "label": "Familial pulmonary fibrosis",
        "section": "Genetic risk"
       }
-     ]
+     ],
+     "figures": []
     }
    ]
   }
@@ -1876,5 +2113,5 @@
   }
  ],
  "id": "ipf-cell-states",
- "generated_on": "2026-11-27"
+ "generated_on": "2026-11-28"
 }

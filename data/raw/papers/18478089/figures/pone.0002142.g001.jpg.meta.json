@@ -1,0 +1,12 @@
+{
+  "path": "data/raw/papers/18478089/figures/pone.0002142.g001.jpg",
+  "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC2374879.1/pone.0002142.g001.jpg",
+  "sha256": "b749c2477431b3c3615b3dc8bba782d65b588a005753e5fa88bdc7c2ee88bd06",
+  "fetched_at": "2026-11-28T17:36:33+00:00",
+  "status": 200,
+  "content_type": "binary/octet-stream",
+  "capture_method": "api",
+  "captured_on": null,
+  "label": null,
+  "note": null
+}

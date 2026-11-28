@@ -1,0 +1,12 @@
+{
+  "path": "data/raw/papers/41827913/figures/cells-15-00480-g002.jpg",
+  "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12985053.1/cells-15-00480-g002.jpg",
+  "sha256": "085fc8d5378f5792587156d0329b57c23734ba9e9361c663162fac296907ac89",
+  "fetched_at": "2026-11-28T17:36:30+00:00",
+  "status": 200,
+  "content_type": "binary/octet-stream",
+  "capture_method": "api",
+  "captured_on": null,
+  "label": null,
+  "note": null
+}

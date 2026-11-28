@@ -35,8 +35,15 @@ export interface Item {
   links?: { kind: "cell" | "drug" | "pathway"; page: string; id: string; label: string }[];
   mentioned_on?: { page: string; id: string; label: string; section: string }[];
   naming_note?: string;
+  figures?: Figure[];
   uncertainty?: string;
   evidence: Evidence[];
+}
+
+export interface Figure {
+  src: string; thumb: string; width: number; height: number; thumb_width: number; thumb_height: number;
+  label: string; caption: string; pmid: string; pmcid: string | null; credit: string; licence: string;
+  licence_url: string | null; species: string; parts: number;
 }
 
 export interface Trial {
@@ -75,4 +82,5 @@ export interface Index {
   generated_on: string;
   pages: { id: string; title: string; n_items: number; n_sources: number }[];
   skipped: Record<string, string>;
+  diagrams?: { id: string; page: string; section: string; title: string }[];
 }

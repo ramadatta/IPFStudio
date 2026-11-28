@@ -326,3 +326,51 @@ independent IPF tissues" fit neither integer field. They stay verbatim in
   placement note saying why. The card's own text, which is grounded in the
   reviews, is unchanged, so the disagreement stays visible. Registry checks
   still never move cards automatically.
+
+## 2026-11-28: Figures from source papers on overview pages
+
+- **What the user asked for.** Images, so the site is not text only: real figures
+  from the source papers where the concept and the figure are clear.
+- **Source of images.** PMC's open-access dataset (AWS Open Data bucket
+  `pmc-oa-opendata`). The old NCBI OA package service (`oa.fcgi`) no longer
+  responds, and Europe PMC's per-figure URLs refuse automated requests. Each
+  image goes through the write-once cache with a sidecar, and its md5 must match
+  the one PMC publishes in the article's metadata JSON.
+- **Licence.** Only Creative Commons licences, taken from PMC's metadata and
+  cross-checked against Europe PMC's `paper.json`; if the two disagree the figure
+  is not used. Travaglini 2020 has no licence in either source, so none of its
+  figures are shown. CC BY-NC is acceptable because the site is non-commercial;
+  CC BY-NC-ND figures are shown unmodified. Images are resized only, never cropped
+  or edited, and every figure carries a credit line built from API metadata, its
+  licence, and a link to the paper.
+- **Legend.** The figure label and legend are copied verbatim from the cached
+  full-text XML.
+- **Curation.** `data/overview/figures.json` lists which figure illustrates which
+  card. A code check fails a figure that is not from one of the card's own
+  evidence sources, whose legend names nothing the card names, or whose legend
+  describes animal work while the entry says `human`. Dense multi-panel atlas
+  figures that are unreadable at card size were left out.
+
+## 2026-11-28: One interactive map per pathway and mechanism
+
+- **What the user asked for.** An interactive map for each pathway and each
+  mechanism, in addition to the source figures.
+- **Maps.** TGF-β, WNT and Notch on the Pathways page; epithelial injury and
+  repair, ageing, genetic risk, inflammation, and matrix stiffness on the
+  Mechanisms page. "What mouse models can and cannot tell us" has no map: it is
+  about the limits of models, not a causal chain, and a map would imply one.
+- **Grounding.** Every arrow carries a verbatim quote from a cached source that
+  names both ends (checked in code by `pipeline/diagrams.py`). Each arrow records
+  its species and its basis separately. A review that describes a specific
+  experiment counts as "shown by experiment"; a review that states something
+  without saying how counts as "stated by a review".
+- **Independent review.** After drafting, a separate agent that had not seen the
+  drafting checked each of the 147 arrows against its quote for direction,
+  certainty, basis and species. It flagged 16. All were fixed: 5 overstated arrows
+  were removed (including a drug's stated aim drawn as a result, and hedged
+  statements drawn as firm arrows), species were corrected (e.g. a mouse result
+  that was marked "not stated"), and bases were made consistent. The species list
+  gained "rat" and "mouse cells in vitro", and the relations gained "recruits",
+  so results are no longer forced into a nearby category.
+- **Funding.** The evidence panel for each arrow shows the source paper's own
+  funding and competing-interest statements, copied verbatim from the cached text.

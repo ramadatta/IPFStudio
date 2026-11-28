@@ -1,0 +1,811 @@
+{
+ "id": "tgfb",
+ "title": "TGF-β signalling in IPF",
+ "page": "pathways",
+ "section": "tgfb",
+ "sources": [
+  "41827913",
+  "34198949",
+  "34666752",
+  "32832599",
+  "39314887",
+  "41409095"
+ ],
+ "lanes": [
+  {
+   "id": "drugs",
+   "label": "Drugs (where they act)"
+  },
+  {
+   "id": "extracellular",
+   "label": "Extracellular space"
+  },
+  {
+   "id": "surface",
+   "label": "Cell surface"
+  },
+  {
+   "id": "cytoplasm",
+   "label": "Cytoplasm"
+  },
+  {
+   "id": "nucleus",
+   "label": "Nucleus"
+  },
+  {
+   "id": "outputs",
+   "label": "Cell outputs"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "bg00011",
+   "kind": "drug",
+   "label": "BG00011",
+   "lane": "drugs",
+   "x": 110,
+   "y": 30,
+   "card": {
+    "page": "drugs",
+    "id": "bg00011"
+   },
+   "status": "failed"
+  },
+  {
+   "id": "bexotegrast",
+   "kind": "drug",
+   "label": "Bexotegrast",
+   "terms": [
+    "PLN-74809"
+   ],
+   "lane": "drugs",
+   "x": 330,
+   "y": 30,
+   "card": {
+    "page": "drugs",
+    "id": "bexotegrast"
+   },
+   "status": "failed"
+  },
+  {
+   "id": "galunisertib",
+   "kind": "drug",
+   "label": "Galunisertib",
+   "terms": [
+    "LY2157299"
+   ],
+   "lane": "drugs",
+   "x": 730,
+   "y": 30,
+   "card": {
+    "page": "drugs",
+    "id": "galunisertib"
+   },
+   "status": "pipeline"
+  },
+  {
+   "id": "pirfenidone",
+   "kind": "drug",
+   "label": "Pirfenidone",
+   "lane": "drugs",
+   "x": 930,
+   "y": 30,
+   "card": {
+    "page": "drugs",
+    "id": "pirfenidone"
+   },
+   "status": "approved"
+  },
+  {
+   "id": "pamrevlumab",
+   "kind": "drug",
+   "label": "Pamrevlumab",
+   "terms": [
+    "FG-3019"
+   ],
+   "lane": "drugs",
+   "x": 1110,
+   "y": 30,
+   "card": {
+    "page": "drugs",
+    "id": "pamrevlumab"
+   },
+   "status": "failed"
+  },
+  {
+   "id": "latent-tgfb",
+   "kind": "protein",
+   "label": "Latent TGF-β complex",
+   "terms": [
+    "latent TGF-β",
+    "LAP",
+    "latency-associated peptide"
+   ],
+   "lane": "extracellular",
+   "x": 0,
+   "y": 170,
+   "card": {
+    "page": "pathways",
+    "id": "tgfb-activation"
+   }
+  },
+  {
+   "id": "active-tgfb",
+   "kind": "protein",
+   "label": "TGF-β",
+   "terms": [
+    "active TGF-β",
+    "TGF-β1",
+    "TGFB1"
+   ],
+   "lane": "extracellular",
+   "x": 600,
+   "y": 170,
+   "card": {
+    "page": "pathways",
+    "id": "tgfb-core"
+   }
+  },
+  {
+   "id": "ctgf",
+   "kind": "gene",
+   "label": "CTGF",
+   "lane": "extracellular",
+   "x": 1110,
+   "y": 170,
+   "gene": "CTGF"
+  },
+  {
+   "id": "basaloid",
+   "kind": "cell",
+   "label": "Aberrant basaloid cell",
+   "terms": [
+    "aberrant basaloid cells"
+   ],
+   "lane": "surface",
+   "x": -40,
+   "y": 310,
+   "card": {
+    "page": "ipf-cell-states",
+    "id": "aberrant-basaloid"
+   }
+  },
+  {
+   "id": "avb6",
+   "kind": "protein",
+   "label": "Integrin αvβ6",
+   "terms": [
+    "αvβ6"
+   ],
+   "lane": "surface",
+   "x": 180,
+   "y": 310,
+   "card": {
+    "page": "communication",
+    "id": "avb6-tgfb"
+   }
+  },
+  {
+   "id": "avb1",
+   "kind": "protein",
+   "label": "Integrin αvβ1",
+   "terms": [
+    "αvβ1"
+   ],
+   "lane": "surface",
+   "x": 420,
+   "y": 310
+  },
+  {
+   "id": "tbr2",
+   "kind": "protein",
+   "label": "TβRII",
+   "terms": [
+    "type II TGF-β receptor"
+   ],
+   "lane": "surface",
+   "x": 650,
+   "y": 310,
+   "card": {
+    "page": "pathways",
+    "id": "tgfb-core"
+   }
+  },
+  {
+   "id": "tbr1",
+   "kind": "protein",
+   "label": "TβRI (ALK5)",
+   "terms": [
+    "TβRI",
+    "type I receptor",
+    "ALK5"
+   ],
+   "lane": "surface",
+   "x": 850,
+   "y": 310,
+   "card": {
+    "page": "pathways",
+    "id": "tgfb-core"
+   }
+  },
+  {
+   "id": "smad4",
+   "kind": "gene",
+   "label": "SMAD4",
+   "terms": [
+    "Smad4"
+   ],
+   "lane": "cytoplasm",
+   "x": 650,
+   "y": 450,
+   "gene": "SMAD4"
+  },
+  {
+   "id": "smad23",
+   "kind": "gene",
+   "label": "SMAD2/3",
+   "terms": [
+    "Smad2/3",
+    "Smad2",
+    "Smad3",
+    "SMAD3",
+    "R-Smad"
+   ],
+   "lane": "cytoplasm",
+   "x": 850,
+   "y": 450,
+   "gene": "SMAD3"
+  },
+  {
+   "id": "smad7",
+   "kind": "gene",
+   "label": "SMAD7",
+   "terms": [
+    "Smad7"
+   ],
+   "lane": "cytoplasm",
+   "x": 1070,
+   "y": 450,
+   "gene": "SMAD7"
+  },
+  {
+   "id": "transcription",
+   "kind": "process",
+   "label": "Target-gene transcription",
+   "terms": [
+    "target genes",
+    "transcription",
+    "gene transcription"
+   ],
+   "lane": "nucleus",
+   "x": 650,
+   "y": 590
+  },
+  {
+   "id": "ecm",
+   "kind": "process",
+   "label": "Extracellular matrix (collagen, fibronectin)",
+   "terms": [
+    "extracellular matrix",
+    "ECM",
+    "collagen",
+    "fibronectin"
+   ],
+   "lane": "outputs",
+   "x": 600,
+   "y": 730
+  },
+  {
+   "id": "myofibroblast",
+   "kind": "cell",
+   "label": "Myofibroblast",
+   "terms": [
+    "myofibroblasts",
+    "myofibroblast"
+   ],
+   "lane": "outputs",
+   "x": 880,
+   "y": 730
+  },
+  {
+   "id": "fibroblast",
+   "kind": "cell",
+   "label": "Fibroblast",
+   "terms": [
+    "fibroblasts",
+    "fibroblast"
+   ],
+   "lane": "outputs",
+   "x": 1110,
+   "y": 730
+  }
+ ],
+ "edges": [
+  {
+   "id": "basaloid-avb6",
+   "from": "basaloid",
+   "to": "avb6",
+   "relation": "produces",
+   "basis": "review_statement",
+   "species": "human",
+   "step": 1,
+   "evidence": [
+    {
+     "pmid": "34666752",
+     "quote": "High expression of αvβ6 on aberrant basaloid cells—a recently described population of cells that co-express basal cell, epithelial-to-mesenchymal, and senescence markers unique to IPF lung tissue [47]—may also drive TGF-β activation and fibroblast activity in the fibrotic lung."
+    }
+   ]
+  },
+  {
+   "id": "avb6-binds-lap",
+   "from": "avb6",
+   "to": "latent-tgfb",
+   "relation": "binds",
+   "basis": "assayed",
+   "species": "human_cells_in_vitro",
+   "step": 2,
+   "evidence": [
+    {
+     "pmid": "34666752",
+     "quote": "PLN-74809 and 3G9 fully inhibited αvβ6 integrin-mediated adhesion to LAP by normal human bronchial epithelial cells"
+    }
+   ]
+  },
+  {
+   "id": "avb1-binds-lap",
+   "from": "avb1",
+   "to": "latent-tgfb",
+   "relation": "binds",
+   "basis": "assayed",
+   "species": "human_cells_in_vitro",
+   "step": 2,
+   "evidence": [
+    {
+     "pmid": "34666752",
+     "quote": "αvβ1-selective inhibitor, Compound A, also blocked normal and IPF HLFs from adhering to LAP with IC50 values of 26.1 nM and 24.4 nM, respectively."
+    }
+   ]
+  },
+  {
+   "id": "avb6-activates-tgfb",
+   "from": "avb6",
+   "to": "active-tgfb",
+   "relation": "activates",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 3,
+   "evidence": [
+    {
+     "pmid": "41827913",
+     "quote": "The activation of latent TGF-β often requires integrins such as αvβ6 and αvβ1, making these molecules attractive therapeutic targets."
+    },
+    {
+     "pmid": "41827913",
+     "quote": "In the lung—particularly in IPF—αvβ6 integrin–mediated mechanotransduction plays a central role in latent TGF-β activation. Mechanical tension generated by epithelial cells or myofibroblasts induces conformational changes in the LAP complex, releasing active TGF-β without proteolytic cleavage"
+    }
+   ]
+  },
+  {
+   "id": "avb1-activates-tgfb",
+   "from": "avb1",
+   "to": "active-tgfb",
+   "relation": "activates",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 3,
+   "evidence": [
+    {
+     "pmid": "41827913",
+     "quote": "The activation of latent TGF-β often requires integrins such as αvβ6 and αvβ1, making these molecules attractive therapeutic targets."
+    }
+   ]
+  },
+  {
+   "id": "basaloid-activates-tgfb",
+   "from": "basaloid",
+   "to": "active-tgfb",
+   "relation": "activates",
+   "basis": "inferred",
+   "species": "human",
+   "step": 3,
+   "evidence": [
+    {
+     "pmid": "32832599",
+     "quote": "Our results suggest that myofibroblast foci are lined by a layer of aberrant basaloid cells that exhibit EMT features, are capable of activating TGFB1 locally through their integrin repertoire"
+    }
+   ]
+  },
+  {
+   "id": "tgfb-binds-tbr2",
+   "from": "active-tgfb",
+   "to": "tbr2",
+   "relation": "binds",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 4,
+   "evidence": [
+    {
+     "pmid": "41827913",
+     "quote": "Activated TGF-β ligands initially bind to the transmembrane type II TGF-β receptor (TβRII), which subsequently recruits and phosphorylates the type I receptor (TβRI), forming an active receptor complex."
+    }
+   ]
+  },
+  {
+   "id": "tbr2-activates-tbr1",
+   "from": "tbr2",
+   "to": "tbr1",
+   "relation": "activates",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 5,
+   "evidence": [
+    {
+     "pmid": "41827913",
+     "quote": "Activated TGF-β ligands initially bind to the transmembrane type II TGF-β receptor (TβRII), which subsequently recruits and phosphorylates the type I receptor (TβRI), forming an active receptor complex."
+    }
+   ]
+  },
+  {
+   "id": "tbr1-activates-smad23",
+   "from": "tbr1",
+   "to": "smad23",
+   "relation": "activates",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 6,
+   "evidence": [
+    {
+     "pmid": "34198949",
+     "quote": "TGF-β binds to and activates its receptor complex (TβRI and TβRII) and promotes phosphorylation-mediated activation of receptor-regulated Smads (R-Smads) Smad2/3"
+    }
+   ]
+  },
+  {
+   "id": "smad7-inhibits-tbr1",
+   "from": "smad7",
+   "to": "tbr1",
+   "relation": "inhibits",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 7,
+   "evidence": [
+    {
+     "pmid": "34198949",
+     "quote": "I-Smad Smad7 is induced by TGF-β signaling, which binds to activated TβRI to inhibit phosphorylation of R-Smad and negatively regulate the TGF-β-Smad pathway"
+    }
+   ]
+  },
+  {
+   "id": "smad23-binds-smad4",
+   "from": "smad23",
+   "to": "smad4",
+   "relation": "binds",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 8,
+   "evidence": [
+    {
+     "pmid": "34198949",
+     "quote": "Activated Smad2/3 forms a complex with common partner Smads (co-Smads), Smad4"
+    }
+   ]
+  },
+  {
+   "id": "smad4-transcription",
+   "from": "smad4",
+   "to": "transcription",
+   "relation": "activates",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 9,
+   "evidence": [
+    {
+     "pmid": "41827913",
+     "quote": "This receptor activation initiates the canonical Smad pathway, whereby receptor-phosphorylated Smad2 and Smad3 associate with Smad4 and translocate into the nucleus to regulate the transcription of target genes."
+    }
+   ]
+  },
+  {
+   "id": "transcription-ecm",
+   "from": "transcription",
+   "to": "ecm",
+   "relation": "produces",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 10,
+   "evidence": [
+    {
+     "pmid": "34198949",
+     "quote": "TGF-β promotes gene transcription to increase the production of collagen, fibronectin, and proteoglycans, thereby elevating the production and deposition of extracellular matrix"
+    }
+   ]
+  },
+  {
+   "id": "tgfb-induces-ctgf",
+   "from": "active-tgfb",
+   "to": "ctgf",
+   "relation": "activates",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 11,
+   "evidence": [
+    {
+     "pmid": "39314887",
+     "quote": "CTGF, induced by TGF‐β, is crucial in fibroblast activation and ECM production."
+    }
+   ]
+  },
+  {
+   "id": "ctgf-fibroblast",
+   "from": "ctgf",
+   "to": "fibroblast",
+   "relation": "activates",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 12,
+   "evidence": [
+    {
+     "pmid": "39314887",
+     "quote": "CTGF, induced by TGF‐β, is crucial in fibroblast activation and ECM production."
+    },
+    {
+     "pmid": "34198949",
+     "quote": "CTGF mediates TGF-β-induced collagen synthesis by fibroblasts."
+    }
+   ]
+  },
+  {
+   "id": "fibroblast-myofibroblast",
+   "from": "fibroblast",
+   "to": "myofibroblast",
+   "relation": "differentiates_into",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 13,
+   "evidence": [
+    {
+     "pmid": "34198949",
+     "quote": "TGF-β promotes fibroblast transformation into myofibroblasts"
+    }
+   ]
+  },
+  {
+   "id": "myofibroblast-ecm",
+   "from": "myofibroblast",
+   "to": "ecm",
+   "relation": "secretes",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 14,
+   "evidence": [
+    {
+     "pmid": "34198949",
+     "quote": "Myofibroblasts secrete large amounts of extracellular matrix molecules, leading to further development of pulmonary remodeling and fibrosis along with decreased removal of extracellular matrix"
+    }
+   ]
+  },
+  {
+   "id": "smad3-myofibroblast-mouse",
+   "from": "smad23",
+   "to": "myofibroblast",
+   "relation": "activates",
+   "basis": "assayed",
+   "species": "mouse",
+   "step": 15,
+   "evidence": [
+    {
+     "pmid": "41827913",
+     "quote": "SMAD3 knockout mice exhibit reduced myofibroblast differentiation and attenuated ECM deposition following bleomycin challenge"
+    }
+   ]
+  },
+  {
+   "id": "bexotegrast-avb6",
+   "from": "bexotegrast",
+   "to": "avb6",
+   "relation": "inhibits",
+   "basis": "assayed",
+   "species": "human_cells_in_vitro",
+   "evidence": [
+    {
+     "pmid": "34666752",
+     "quote": "PLN-74809 and 3G9 fully inhibited αvβ6 integrin-mediated adhesion to LAP by normal human bronchial epithelial cells"
+    }
+   ]
+  },
+  {
+   "id": "bexotegrast-avb1",
+   "from": "bexotegrast",
+   "to": "avb1",
+   "relation": "inhibits",
+   "basis": "assayed",
+   "species": "not_stated",
+   "evidence": [
+    {
+     "pmid": "34666752",
+     "quote": "PLN-74809 inhibited αvβ6- and αvβ1-induced TGF-β activation with IC50 values of 29.8 nM and 19.2 nM, respectively."
+    }
+   ]
+  },
+  {
+   "id": "bg00011-avb6",
+   "from": "bg00011",
+   "to": "avb6",
+   "relation": "inhibits",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "evidence": [
+    {
+     "pmid": "41409095",
+     "quote": "BG00011 targets the αvβ6 integrin‐mediated activation of TGF‐β in epithelial cells and has been shown to have inhibitory effects on TGF‐β‐related biomarkers in early clinical trials"
+    }
+   ]
+  },
+  {
+   "id": "galunisertib-tbr1",
+   "from": "galunisertib",
+   "to": "tbr1",
+   "relation": "inhibits",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "evidence": [
+    {
+     "pmid": "41827913",
+     "quote": "galunisertib (LY2157299) is a small-molecule inhibitor of ALK5 (TGF-β receptor I kinase) that suppresses downstream SMAD2/3 phosphorylation"
+    }
+   ]
+  },
+  {
+   "id": "pirfenidone-smad3",
+   "from": "pirfenidone",
+   "to": "smad23",
+   "relation": "inhibits",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "evidence": [
+    {
+     "pmid": "41827913",
+     "quote": "Pirfenidone, an oral anti-fibrotic drug approved by the U.S. FDA and European regulatory agencies for IPF, exhibits pleiotropic mechanisms, including the suppression of TGF-β1 expression, inhibition of Smad3 signaling, reduction in fibroblast activation, and attenuation of ECM deposition."
+    }
+   ]
+  },
+  {
+   "id": "pamrevlumab-ctgf",
+   "from": "pamrevlumab",
+   "to": "ctgf",
+   "relation": "inhibits",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "evidence": [
+    {
+     "pmid": "41827913",
+     "quote": "Pamrevlumab (FG-3019), a monoclonal antibody against CTGF"
+    }
+   ]
+  }
+ ],
+ "source_meta": [
+  {
+   "pmid": "41827913",
+   "pmcid": "PMC12985053",
+   "doi": "10.3390/cells15050480",
+   "title": "TGF-β Signaling as a Pathological Continuum Linking Idiopathic Pulmonary Fibrosis and Lung Cancer.",
+   "first_author": "Huang KL",
+   "journal": "Cells",
+   "year": 2026,
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ],
+   "funding": [
+    {
+     "label": "Funding",
+     "text": "Taipei Tzu Chi HospitalTCRD-TPE-113-20(3/3)This research was funded by the Taipei Tzu Chi Hospital through the Buddhist Tzu Chi Medical Foundation, Taipei, Taiwan, under grant number TCRD-TPE-113-20(3/3) (F.-M.T.)."
+    }
+   ]
+  },
+  {
+   "pmid": "34198949",
+   "pmcid": "PMC8201174",
+   "doi": "10.3390/ijms22116107",
+   "title": "Molecular Pathogenesis of Pulmonary Fibrosis, with Focus on Pathways Related to TGF-β and the Ubiquitin-Proteasome Pathway.",
+   "first_author": "Inui N",
+   "journal": "Int J Mol Sci",
+   "year": 2021,
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ],
+   "funding": []
+  },
+  {
+   "pmid": "34666752",
+   "pmcid": "PMC8524858",
+   "doi": "10.1186/s12931-021-01863-0",
+   "title": "Dual inhibition of α<sub>v</sub>β<sub>6</sub> and α<sub>v</sub>β<sub>1</sub> reduces fibrogenesis in lung tissue explants from patients with IPF.",
+   "first_author": "Decaris ML",
+   "journal": "Respir Res",
+   "year": 2021,
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ],
+   "funding": [
+    {
+     "label": "Funding",
+     "text": "The study design, and collection, analysis, and interpretation of data was funded by Pliant Therapeutics, Inc. Editorial assistance was provided by Alpharmaxim Healthcare Communications and was funded by Pliant Therapeutics, Inc."
+    },
+    {
+     "label": "Competing interests",
+     "text": "MLD, JRS, CC, JC, GGL, MR, SSH, VR, MMM, PK, EHB, LH, JW, MF, SPM, SH, MC, MM, TFH, FR, KL, E-IL, EAL, SMT: Employee of Pliant Therapeutics and holds shares in the company. PJW, TJD: Received funding from Pliant Therapeutics for tissue collection/research. DJM, PA: Former employee of Pliant Therapeutics and holds shares in the company."
+    }
+   ]
+  },
+  {
+   "pmid": "32832599",
+   "pmcid": "PMC7439502",
+   "doi": "10.1126/sciadv.aba1983",
+   "title": "Single-cell RNA-seq reveals ectopic and aberrant lung-resident cell populations in idiopathic pulmonary fibrosis.",
+   "first_author": "Adams TS",
+   "journal": "Sci Adv",
+   "year": 2020,
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "funding": []
+  },
+  {
+   "pmid": "39314887",
+   "pmcid": "PMC11417429",
+   "doi": "10.1002/mco2.744",
+   "title": "Pulmonary fibrosis: pathogenesis and therapeutic strategies.",
+   "first_author": "Wang J",
+   "journal": "MedComm (2020)",
+   "year": 2024,
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ],
+   "funding": [
+    {
+     "label": "Funding",
+     "text": "National Natural Science Foundation of China 10.13039/501100001809821000778207000182400091Tianjin second batch of health industry high‐level talent selection and training projectTJSQNYXXR‐D2‐070TJSJMYXYC‐D2‐012Natural Science Foundation of Tianjin 10.13039/50110000660621JCZDJC0043021JCQNJC0055023JCYBJC01560Tianjin Science and Technology Plan Project22JCYBJC00730Science and Technology Planning Project of Tianjin Municipal Education Commission2022YGYB14Tianjin Key Medical Discipline (Specialty) Construction ProjectTJYXZDXK‐067C"
+    },
+    {
+     "label": "CONFLICT OF INTEREST STATEMENT",
+     "text": "The authors declare no conflict of financial interest."
+    }
+   ]
+  },
+  {
+   "pmid": "41409095",
+   "pmcid": "PMC12706183",
+   "doi": "10.1002/mco2.70521",
+   "title": "Idiopathic Pulmonary Fibrosis: Cellular Heterogeneity, Mechanisms, and Therapeutic Implications.",
+   "first_author": "Zuo L",
+   "journal": "MedComm (2020)",
+   "year": 2025,
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ],
+   "funding": [
+    {
+     "label": "Funding",
+     "text": "This work was supported by National Natural Science Foundation of China (8197010641)."
+    },
+    {
+     "label": "Conflicts of Interest",
+     "text": "The authors declare no conflicts of interest."
+    }
+   ]
+  }
+ ]
+}

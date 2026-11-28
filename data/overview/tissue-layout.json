@@ -1,0 +1,105 @@
+{
+  "description": "Zones for the healthy-lung tissue schematic. A card is drawn in a zone only when its `location` text is listed in that zone's `match` (exact string). Cards without a location go in the unplaced tray. tests/test_tissue_layout.py keeps this in step with data/exports/overview/healthy-lung.json.",
+  "zones": [
+    {
+      "id": "proximal-airway",
+      "label": "Proximal (pseudostratified) airways",
+      "match": [
+        "Proximal (pseudostratified) and distal (simple) airways",
+        "Base of proximal, pseudostratified airways; absent from simple airways",
+        "Mostly proximal airways",
+        "Proximal airways",
+        "Proximal, pseudostratified airways",
+        "Airway epithelium, large to distal lobular airways",
+        "Larger airways"
+      ]
+    },
+    {
+      "id": "airway-wall",
+      "label": "Airway wall, smooth muscle layer",
+      "match": [
+        "Wall of pseudostratified airways",
+        "Airway smooth muscle layer and alveoli"
+      ]
+    },
+    {
+      "id": "distal-airway",
+      "label": "Distal (simple) airways",
+      "match": [
+        "Proximal (pseudostratified) and distal (simple) airways",
+        "Airway epithelium, large to distal lobular airways"
+      ]
+    },
+    {
+      "id": "preterminal-bronchiole",
+      "label": "Preterminal bronchioles",
+      "match": ["Preterminal bronchioles"]
+    },
+    {
+      "id": "airways-unspecified",
+      "label": "Airways (level not specified)",
+      "match": ["Mainly airways"]
+    },
+    {
+      "id": "around-bronchi",
+      "label": "Around bronchi",
+      "match": ["Around bronchi"]
+    },
+    {
+      "id": "alveolar-duct",
+      "label": "Alveolar ducts",
+      "match": ["Alveolar ducts"]
+    },
+    {
+      "id": "alveoli",
+      "label": "Alveoli / alveolar epithelium",
+      "match": [
+        "Alveoli",
+        "Alveolar epithelium",
+        "Alveolar epithelium, among AT2 cells",
+        "Airway smooth muscle layer and alveoli",
+        "Vessels and alveoli"
+      ]
+    },
+    {
+      "id": "alveolar-region",
+      "label": "Alveolar region",
+      "match": ["Alveolar region"]
+    },
+    {
+      "id": "alveolar-capillaries",
+      "label": "Alveolar capillaries",
+      "match": ["Alveolar capillaries"]
+    },
+    {
+      "id": "arteries",
+      "label": "Arteries",
+      "match": ["Arteries"]
+    },
+    {
+      "id": "veins",
+      "label": "Veins",
+      "match": ["Veins"]
+    },
+    {
+      "id": "lymphatics",
+      "label": "Lymphatic vessels",
+      "match": ["Lymphatic vessels"]
+    },
+    {
+      "id": "adventitia",
+      "label": "Vascular adventitia",
+      "match": ["Vascular adventitia and nearby airways"]
+    },
+    {
+      "id": "proximal-vessels",
+      "label": "Proximal vessels",
+      "match": ["Proximal vessels"]
+    },
+    {
+      "id": "vessels",
+      "label": "Vessels",
+      "match": ["Vessels and alveoli"]
+    }
+  ]
+}

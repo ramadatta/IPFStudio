@@ -1,0 +1,12 @@
+{
+  "path": "data/raw/papers/32832599/figures/aba1983-F5.jpg",
+  "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7439502.1/aba1983-F5.jpg",
+  "sha256": "3936023fc634e2650ee6e81e19fb405eb33db83846f9eb1fc51a9a2b22c974e5",
+  "fetched_at": "2026-11-28T17:36:25+00:00",
+  "status": 200,
+  "content_type": "binary/octet-stream",
+  "capture_method": "api",
+  "captured_on": null,
+  "label": null,
+  "note": null
+}

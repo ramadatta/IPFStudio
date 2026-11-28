@@ -108,7 +108,8 @@
        "label": "Alveolar type 2 (AT2) cell"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "at2-stress",
@@ -159,7 +160,8 @@
        "label": "Alveolar type 2 (AT2) cell"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "transitional-arrest",
@@ -240,7 +242,26 @@
        "label": "Transitional AT2 cells"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": [
+      {
+       "src": "figures/42613076-F1.jpg",
+       "thumb": "figures/42613076-F1-thumb.jpg",
+       "width": 686,
+       "height": 458,
+       "thumb_width": 520,
+       "thumb_height": 347,
+       "label": "FIGURE 1",
+       "caption": "Age-related persistence of cytokeratin (KRT)8+ transitional epithelial cells lead to impaired fibrosis resolution in mice. Schematic illustrating the divergent fate of alveolar type II (AT2) cells after bleomycin-induced lung injury in young (8–12 weeks) and aged (12–24 months) mice. In mice, AT2 cells pass through transient KRT8+ intermediate states (e.g. connective tissue growth factor (Ctgf)+ pre-alveolar type I transitional state (PATS), alveolar differentiation intermediate (ADI), damage-associated transitional progenitor (DATP)), regulated by transforming growth factor (TGF)-β, interleukin (IL)-1β and p53 signalling, which normally resolve into AT1 cells. Young mice transiently generate KRT8+ transitional epithelial cells that differentiate into AT1 cells, leading to resolution of fibrosis. In aged mice, these transitional cells show delayed induction and persist, resulting in nonresolving fibrosis. The lower graph illustrates their transient rise in young lungs versus delayed and prolonged accumulation in aged lungs. HIF: hypoxia-inducible factor; ADI: alveolar differentiation intermediate; Lgals: galectin. The figure was created using BioRender.com.",
+       "pmid": "42613076",
+       "pmcid": "PMC13482673",
+       "credit": "FIGURE 1 from Yoshida et al. 2026, Eur Respir Rev",
+       "licence": "CC BY-NC",
+       "licence_url": null,
+       "species": "mouse",
+       "parts": 1
+      }
+     ]
     },
     {
      "id": "aberrant-basaloid",
@@ -331,7 +352,26 @@
        "label": "Transitional AT2 cells"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": [
+      {
+       "src": "figures/32832598-F4.jpg",
+       "thumb": "figures/32832598-F4-thumb.jpg",
+       "width": 780,
+       "height": 853,
+       "thumb_width": 520,
+       "thumb_height": 569,
+       "label": "Fig. 4",
+       "caption": "KRT5−/KRT17+ epithelial cells emerge in PF lungs.(A) Expression of EPCAM, COL1A1, KRT17, and KRT5 in 37,325 epithelial cells from PF and control lungs. (B) Multiplexed RNA-ISH probing for KRT17, COL1A1, and SFTPC in IPF lung. Original magnification, ×40. (C) Magnification box (×400) from (B). (D to F) Coexpression of COL1A1 and KRT17 in (D and E) two independent IPF lung explants and in (F) a transbronchial biopsy section from an asymptomatic subject with a family history of PF. High-resolution computed tomography corresponding to (F) is shown in fig. S11. (G) Expression of KRT17 in a nonfibrotic control lung. Original magnification, ×400. (H) Selected top genes discriminating KRT5−/KRT17+ cells from other lung epithelial cells. Genes were selected from 240 genes up-regulated [logFC, >0.5; false discovery rate (FDR), <0.1] compared to other epithelial cells. (I and J) Multiplexed RNA-ISH probing for KRT5 and KRT17 in (I) a peripheral fibrotic region versus (J) a large airway. (K) Enrichment analysis for Gene Ontology biological processes, pathways, and kinase targets among group enrichment analysis of 227 genes significantly increased in KRT5−/KRT17+ cells compared to basal cells (logFC, >0.5; FDR, <0.1). MAP kinase 8, mitogen-activated protein kinase 8.",
+       "pmid": "32832598",
+       "pmcid": "PMC7439444",
+       "credit": "Fig. 4 from Habermann et al. 2020, Sci Adv",
+       "licence": "CC BY-NC",
+       "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+       "species": "human",
+       "parts": 1
+      }
+     ]
     },
     {
      "id": "bronchiolisation",
@@ -410,7 +450,8 @@
        "label": "Secretory-primed basal cells"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "epithelial-signals",
@@ -479,7 +520,8 @@
        "label": "SPP1-high profibrotic macrophages (as reviewed)"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     }
    ]
   },
@@ -546,7 +588,26 @@
        "label": "Alveolar type 2 (AT2) cell"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": [
+      {
+       "src": "figures/42613076-F3.jpg",
+       "thumb": "figures/42613076-F3-thumb.jpg",
+       "width": 794,
+       "height": 596,
+       "thumb_width": 520,
+       "thumb_height": 390,
+       "label": "FIGURE 3",
+       "caption": "Senescence of alveolar type 2 (AT2) cells drives divergent outcomes in lung injury repair. Ageing-associated defects such as telomere shortening, DNA damage, and impaired autophagy promote AT2 cell senescence. In COPD, chronic inflammation drives inflammatory AT2 (iAT2) cells while reparative epithelial states decline with disease progression, resulting in failed regeneration and emphysematous alveolar destruction. In idiopathic pulmonary fibrosis, senescent AT2 cells and arrested cytokeratin (KRT)8+ intermediates give rise to KRT17+ aberrant basaloid cells, accompanied by pronounced alveolar type 1 (AT1)/AT2 loss and progressive fibrosis. In COVID-19 acute respiratory distress syndrome, transitional states are also induced, but typically resolve into AT1 cells to enable repair, whereas in senescent lungs they may persist and lead to post-COVID fibrosis. The schematic illustrates predominant rather than disease-exclusive outcomes; the presence of KRT17+ aberrant basaloid cells has also been suggested in a recent analysis of COPD lungs, although their origin and persistence remain unresolved.",
+       "pmid": "42613076",
+       "pmcid": "PMC13482673",
+       "credit": "FIGURE 3 from Yoshida et al. 2026, Eur Respir Rev",
+       "licence": "CC BY-NC",
+       "licence_url": null,
+       "species": "not_stated",
+       "parts": 1
+      }
+     ]
     },
     {
      "id": "at2-senescence",
@@ -618,7 +679,8 @@
        "label": "Dasatinib plus quercetin"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "fibroblast-senescence-sasp",
@@ -656,7 +718,8 @@
      "markers": [],
      "atlas_labels": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "mitochondria",
@@ -710,7 +773,8 @@
        "label": "Alveolar type 2 (AT2) cell"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "proteostasis-autophagy",
@@ -754,7 +818,8 @@
        "label": "Alveolar type 2 (AT2) cell"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "stem-cell-exhaustion",
@@ -802,7 +867,8 @@
        "label": "Alveolar type 2 (AT2) cell"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     }
    ]
   },
@@ -885,7 +951,8 @@
      "markers": [],
      "atlas_labels": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "other-common-loci",
@@ -932,7 +999,8 @@
      "markers": [],
      "atlas_labels": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "telomere-genes",
@@ -984,7 +1052,8 @@
      "markers": [],
      "atlas_labels": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "surfactant-genes",
@@ -1031,7 +1100,8 @@
        "label": "Alveolar type 2 (AT2) cell"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "familial",
@@ -1086,7 +1156,26 @@
        "label": "Smooth muscle cells"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": [
+      {
+       "src": "figures/37410458-F1.jpg",
+       "thumb": "figures/37410458-F1-thumb.jpg",
+       "width": 800,
+       "height": 354,
+       "thumb_width": 520,
+       "thumb_height": 230,
+       "label": "FIGURE 1",
+       "caption": "A 41-year-old man with familial pulmonary fibrosis listed for lung transplantation. High-resolution computed tomography shows ground glass opacity (continuous arrows), and paraseptal emphysema (dashed arrows). Both abnormalities predominate in the upper zones. This patient was found to carry a heterozygous TERC mutation.",
+       "pmid": "37410458",
+       "pmcid": "PMC10470435",
+       "credit": "FIGURE 1 from Spagnolo et al. 2023, Curr Opin Pulm Med",
+       "licence": "CC BY",
+       "licence_url": null,
+       "species": "human",
+       "parts": 1
+      }
+     ]
     },
     {
      "id": "genes-environment-course",
@@ -1124,7 +1213,8 @@
      "markers": [],
      "atlas_labels": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "shared-genetics",
@@ -1158,7 +1248,8 @@
      "markers": [],
      "atlas_labels": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     }
    ]
   },
@@ -1250,7 +1341,8 @@
      "markers": [],
      "atlas_labels": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "immunosuppression-failure",
@@ -1311,7 +1403,8 @@
        "label": "N-acetylcysteine (NAC)"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "macrophages",
@@ -1356,7 +1449,8 @@
      "markers": [],
      "atlas_labels": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "lymphocytes",
@@ -1397,7 +1491,8 @@
      "markers": [],
      "atlas_labels": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "innate-immunity",
@@ -1442,7 +1537,8 @@
        "label": "Natural killer (NK) cell"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "cytokines",
@@ -1500,7 +1596,8 @@
        "label": "T cells (CD4+ and CD8+)"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "targeted-immunomodulation",
@@ -1557,7 +1654,8 @@
        "label": "Nerandomilast"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     }
    ]
   },
@@ -1628,7 +1726,8 @@
      "markers": [],
      "atlas_labels": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "stiffness-numbers",
@@ -1666,7 +1765,8 @@
      "markers": [],
      "atlas_labels": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "mechanotransduction",
@@ -1714,7 +1814,8 @@
      "markers": [],
      "atlas_labels": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "feed-forward-loop",
@@ -1758,7 +1859,8 @@
        "label": "TGF-β"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "latent-tgfb-release",
@@ -1816,7 +1918,8 @@
        "label": "Bexotegrast"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "crosslinking-remodelling",
@@ -1869,7 +1972,8 @@
      "markers": [],
      "atlas_labels": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "stiffness-gradients",
@@ -1903,7 +2007,8 @@
      "markers": [],
      "atlas_labels": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     }
    ]
   },
@@ -1970,7 +2075,8 @@
      "markers": [],
      "atlas_labels": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "repetitive-bleomycin",
@@ -1999,7 +2105,8 @@
      "markers": [],
      "atlas_labels": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "exposure-models",
@@ -2044,7 +2151,8 @@
      "markers": [],
      "atlas_labels": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "genetic-viral-models",
@@ -2099,7 +2207,8 @@
        "label": "Alveolar type 2 (AT2) cell"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "human-mismatch",
@@ -2144,7 +2253,8 @@
      "markers": [],
      "atlas_labels": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "age-sex-strain",
@@ -2181,7 +2291,8 @@
      "markers": [],
      "atlas_labels": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "translation",
@@ -2240,7 +2351,8 @@
        "label": "Pamrevlumab"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     }
    ]
   }
@@ -2434,5 +2546,5 @@
   }
  ],
  "id": "mechanisms",
- "generated_on": "2026-11-27"
+ "generated_on": "2026-11-28"
 }

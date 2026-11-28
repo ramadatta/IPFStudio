@@ -1,0 +1,179 @@
+/* Healthy-lung tissue schematic. Uses the site's tokens from style.css plus its own lineage
+   and tissue colours, with dark-mode variants. */
+:root {
+  --lin-epithelial: #2f7db3;
+  --lin-endothelial: #c4434f;
+  --lin-stromal: #b27a14;
+  --lin-immune: #7150b4;
+  --tis-bg: #fbfaf6;
+  --tis-wall: #efe7dc;
+  --tis-muscle: #e8cfc4;
+  --tis-lamina: #f5eee6;
+  --tis-epi: #dde9f1;
+  --tis-epi-line: #bccfdd;
+  --tis-lumen: #ffffff;
+  --tis-alv-fill: #fdfcfa;
+  --tis-alv-line: #c9c2b5;
+  --tis-cap: #e09a9f;
+  --tis-artery: #f1d0d0;
+  --tis-artery-line: #d39c9c;
+  --tis-vein: #d6dcef;
+  --tis-vein-line: #9fabcf;
+  --tis-lymph: #e3ecd2;
+  --tis-lymph-line: #aebf8c;
+  --tis-adv: #f3ede2;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --lin-epithelial: #7fbbe6;
+    --lin-endothelial: #f08f98;
+    --lin-stromal: #e9b85a;
+    --lin-immune: #b9a2f2;
+    --tis-bg: #191c21;
+    --tis-wall: #2c2925;
+    --tis-muscle: #3d2c29;
+    --tis-lamina: #26241f;
+    --tis-epi: #1e2c38;
+    --tis-epi-line: #2d4253;
+    --tis-lumen: #14171b;
+    --tis-alv-fill: #1a1d22;
+    --tis-alv-line: #4a4840;
+    --tis-cap: #8a4b50;
+    --tis-artery: #3a2224;
+    --tis-artery-line: #7c4448;
+    --tis-vein: #222a3d;
+    --tis-vein-line: #4f5f8a;
+    --tis-lymph: #27301c;
+    --tis-lymph-line: #5d6d40;
+    --tis-adv: #221f1a;
+  }
+}
+:root[data-theme="dark"] {
+  --lin-epithelial: #7fbbe6;
+  --lin-endothelial: #f08f98;
+  --lin-stromal: #e9b85a;
+  --lin-immune: #b9a2f2;
+  --tis-bg: #191c21;
+  --tis-wall: #2c2925;
+  --tis-muscle: #3d2c29;
+  --tis-lamina: #26241f;
+  --tis-epi: #1e2c38;
+  --tis-epi-line: #2d4253;
+  --tis-lumen: #14171b;
+  --tis-alv-fill: #1a1d22;
+  --tis-alv-line: #4a4840;
+  --tis-cap: #8a4b50;
+  --tis-artery: #3a2224;
+  --tis-artery-line: #7c4448;
+  --tis-vein: #222a3d;
+  --tis-vein-line: #4f5f8a;
+  --tis-lymph: #27301c;
+  --tis-lymph-line: #5d6d40;
+  --tis-adv: #221f1a;
+}
+
+.tx { margin: 16px 0 28px; }
+.tx-legend { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+.tx-toggle {
+  display: inline-flex; align-items: center; gap: 6px; font: inherit; font-size: 0.85rem;
+  padding: 4px 10px 4px 6px; border-radius: 999px; border: 1px solid var(--line);
+  background: var(--surface); color: var(--ink); cursor: pointer;
+}
+.tx-toggle.off { opacity: 0.45; text-decoration: line-through; }
+.tx-toggle:focus-visible, .tx-tray-cell:focus-visible, .tx-open:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.tx-mini { flex: none; vertical-align: middle; }
+
+.tx-main {
+  display: grid; grid-template-columns: minmax(0, 1fr) 250px; grid-template-rows: auto 1fr;
+  grid-template-areas: "fig panel" "tray panel"; column-gap: 14px; align-items: start;
+}
+.tx-figure { min-width: 0; grid-area: fig; }
+.tx-tray { grid-area: tray; }
+.tx-panel { grid-area: panel; }
+.tx-swipe { display: none; }
+.tx-scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; background: var(--tis-bg); }
+.tx-svg { display: block; width: 100%; height: auto; min-width: 640px; user-select: none; -webkit-user-select: none; }
+.tx-caption { margin: 6px 2px 0; font-size: 0.8rem; color: var(--muted); }
+
+/* anatomy */
+.tx-bg { fill: var(--tis-bg); }
+.tx-wall { fill: var(--tis-wall); stroke: var(--tis-alv-line); stroke-width: 1; }
+.tx-muscle { fill: var(--tis-muscle); }
+.tx-lamina { fill: var(--tis-lamina); }
+.tx-epi { fill: var(--tis-epi); }
+.tx-epi-stripe { stroke: var(--tis-epi-line); stroke-width: 1; fill: none; }
+.tx-lumen { fill: var(--tis-lumen); stroke: var(--tis-epi-line); stroke-width: 1; }
+.tx-cut { fill: var(--tis-wall); stroke: var(--tis-alv-line); }
+.tx-cut-lumen { fill: var(--tis-lumen); }
+.tx-alv { fill: var(--tis-alv-fill); stroke: var(--tis-alv-line); stroke-width: 1.4; }
+.tx-cap { fill: none; stroke: var(--tis-cap); stroke-width: 3; stroke-dasharray: 2 4; stroke-linecap: round; opacity: 0.8; }
+.tx-hull { fill: none; stroke: var(--line); stroke-width: 1.5; stroke-dasharray: 6 6; }
+.tx-artery { fill: var(--tis-artery); stroke: var(--tis-artery-line); stroke-width: 1.2; }
+.tx-vein { fill: var(--tis-vein); stroke: var(--tis-vein-line); stroke-width: 1.2; }
+.tx-lymph { fill: var(--tis-lymph); stroke: var(--tis-lymph-line); stroke-width: 1.2; }
+.tx-adv { fill: var(--tis-adv); stroke: var(--line); stroke-width: 1; }
+.tx-bv-a { fill: none; stroke: var(--tis-artery-line); stroke-width: 5; stroke-linecap: round; opacity: 0.75; }
+.tx-bv-v { fill: none; stroke: var(--tis-vein-line); stroke-width: 5; stroke-linecap: round; opacity: 0.75; }
+
+/* zones */
+.tx-zone-pill { fill: var(--surface); fill-opacity: 0.55; stroke: var(--muted); stroke-opacity: 0.45; stroke-width: 1; stroke-dasharray: 3 3; }
+.tx-zone-label { fill: var(--ink); font-family: inherit; font-weight: 600; paint-order: stroke; stroke: var(--tis-bg); stroke-width: 4px; stroke-linejoin: round; }
+.tx-leader { stroke: var(--muted); stroke-width: 1; opacity: 0.6; }
+.tx-zone.active .tx-zone-pill { stroke: var(--accent); stroke-opacity: 1; stroke-dasharray: none; stroke-width: 1.6; fill: var(--accent-soft); fill-opacity: 0.8; }
+.tx-zone.active .tx-zone-label { fill: var(--accent); }
+.tx-zone.active .tx-leader { stroke: var(--accent); opacity: 1; }
+
+/* cells */
+.tx-glyph { stroke: var(--surface); stroke-width: 1.6; }
+.tx-glyph.lin-epithelial { fill: var(--lin-epithelial); }
+.tx-glyph.lin-endothelial { fill: var(--lin-endothelial); }
+.tx-glyph.lin-stromal { fill: var(--lin-stromal); }
+.tx-glyph.lin-immune { fill: var(--lin-immune); }
+.tx-cell { cursor: pointer; outline: none; }
+.tx-hit { fill: transparent; }
+.tx-cell .tx-glyph { transition: transform 0.12s; transform-box: fill-box; transform-origin: center; }
+.tx-cell.hover .tx-glyph, .tx-cell:focus-visible .tx-glyph { transform: scale(1.25); }
+.tx-cell:focus-visible .tx-hit { stroke: var(--accent); stroke-width: 2; stroke-dasharray: 3 2; }
+.tx-ring { fill: none; stroke: var(--ink); stroke-width: 2.5; }
+.tx-tip rect { fill: var(--ink); opacity: 0.92; }
+.tx-tip text { fill: var(--bg); font-size: 14px; font-weight: 600; font-family: inherit; }
+
+/* unplaced tray */
+.tx-tray { margin-top: 12px; padding: 10px 12px; border: 1px dashed var(--line); border-radius: 10px; background: var(--surface); }
+.tx-tray h4 { margin: 0 0 8px; font-size: 0.85rem; color: var(--muted); font-weight: 600; }
+.tx-tray-cells { display: flex; flex-wrap: wrap; gap: 6px; }
+.tx-tray-cell {
+  display: inline-flex; align-items: center; gap: 5px; font: inherit; font-size: 0.82rem;
+  padding: 3px 9px 3px 5px; border-radius: 999px; border: 1px solid var(--line);
+  background: var(--bg); color: var(--ink); cursor: pointer;
+}
+.tx-tray-cell:hover { border-color: var(--muted); }
+.tx-tray-cell.selected { border-color: var(--ink); box-shadow: 0 0 0 1.5px var(--ink); }
+
+/* info panel */
+.tx-panel { border: 1px solid var(--line); border-radius: 12px; background: var(--surface); padding: 14px 14px 12px; font-size: 0.9rem; position: sticky; top: 12px; }
+.tx-panel h3 { margin: 2px 0 10px; font-size: 1.05rem; }
+.tx-panel-kicker { display: flex; align-items: center; gap: 6px; margin: 0; font-size: 0.78rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+.tx-panel dl { margin: 0 0 10px; }
+.tx-panel dt { font-size: 0.75rem; color: var(--muted); margin-top: 8px; }
+.tx-panel dd { margin: 2px 0 0; }
+.tx-chips { display: flex; flex-wrap: wrap; gap: 4px; }
+.tx-summary { margin: 0 0 12px; line-height: 1.45; }
+.tx-open { font: inherit; font-weight: 600; padding: 6px 14px; border-radius: 8px; border: 1px solid var(--accent); background: var(--accent); color: var(--surface); cursor: pointer; }
+.tx-open:hover { filter: brightness(1.1); }
+.tx-hint { margin: 10px 0 0; font-size: 0.78rem; color: var(--muted); }
+.tx-muted { color: var(--muted); }
+
+/* text list */
+.tx-list { margin-top: 14px; font-size: 0.88rem; }
+.tx-list summary { cursor: pointer; color: var(--muted); }
+.tx-list ul { margin: 8px 0 0; padding-left: 18px; }
+.tx-list li { margin: 3px 0; }
+
+@media (max-width: 760px) {
+  .tx-main { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; grid-template-areas: "fig" "panel" "tray"; }
+  .tx-panel { position: static; margin-top: 12px; }
+}
+@media (max-width: 700px) {
+  .tx-swipe { display: inline; }
+}

@@ -151,8 +151,20 @@ IPF cell states, pathways, mechanisms, cell–cell communication and drugs, with
 a gene index and site-wide search. Each page is a summary of the open-access sources listed
 at its foot; every item keeps verbatim source snippets checked against the cached text.
 
+Visuals, all traceable to sources:
+- **Figures from the source papers** (`pipeline/figures.py`, curation in
+  `data/overview/figures.json`): fetched from PMC's open-access dataset with md5 checks,
+  Creative Commons only, shown unmodified with the verbatim legend, licence and credit.
+- **Lung tissue diagram** (healthy-lung page): every cell type, placed only where its card's
+  `location` puts it (`data/overview/tissue-layout.json`); click for details, double-click to
+  open the card.
+- **Interactive pathway map** (TGF-β; `pipeline/diagrams.py`, specs in
+  `data/overview/diagrams/`): every arrow carries a verbatim quote checked against the cached
+  text, its species and its evidence basis (experiment, inferred, or review statement).
+
 ```
-uv run python -m pipeline.overview export   # data/exports/overview/*.json
+uv run python -m pipeline.figures fetch     # curated figure images (network, cached)
+uv run python -m pipeline.overview export   # pages, figures, diagrams -> data/exports/
 cd web && npm install && npm run dev        # or: npm run build -> web/dist/
 ```
 

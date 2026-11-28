@@ -1,0 +1,12 @@
+{
+  "path": "data/raw/papers/42909980/figures/ijbsv22p8532g002.webp",
+  "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13685760.1/ijbsv22p8532g002.webp",
+  "sha256": "7a462ea5b3311e0012f02ff453da2508580432c37a768a27878ceb5ef0743beb",
+  "fetched_at": "2026-11-28T17:38:16+00:00",
+  "status": 200,
+  "content_type": "binary/octet-stream",
+  "capture_method": "api",
+  "captured_on": null,
+  "label": null,
+  "note": null
+}

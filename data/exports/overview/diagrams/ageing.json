@@ -1,0 +1,544 @@
+{
+ "id": "ageing",
+ "title": "Ageing, telomeres and senescence",
+ "page": "mechanisms",
+ "section": "ageing",
+ "sources": [
+  "42613076",
+  "39937013",
+  "42897617"
+ ],
+ "lanes": [
+  {
+   "id": "drugs",
+   "label": "Drugs (where they act)"
+  },
+  {
+   "id": "triggers",
+   "label": "Ageing and other triggers"
+  },
+  {
+   "id": "defects",
+   "label": "Cell-intrinsic defects"
+  },
+  {
+   "id": "states",
+   "label": "Cell states"
+  },
+  {
+   "id": "outcome",
+   "label": "Tissue outcome"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "dasatinib-quercetin",
+   "kind": "drug",
+   "label": "Dasatinib + quercetin",
+   "terms": [
+    "dasatinib plus quercetin"
+   ],
+   "lane": "drugs",
+   "x": 440,
+   "y": 30,
+   "card": {
+    "page": "drugs",
+    "id": "dasatinib-quercetin"
+   },
+   "status": "pipeline"
+  },
+  {
+   "id": "ageing",
+   "kind": "factor",
+   "label": "Ageing",
+   "terms": [
+    "aged mice",
+    "aged"
+   ],
+   "lane": "triggers",
+   "x": 1100,
+   "y": 170
+  },
+  {
+   "id": "stretch",
+   "kind": "factor",
+   "label": "Mechanical stretch",
+   "terms": [
+    "stretch"
+   ],
+   "lane": "triggers",
+   "x": 660,
+   "y": 170
+  },
+  {
+   "id": "telomere",
+   "kind": "process",
+   "label": "Telomere shortening / dysfunction",
+   "terms": [
+    "telomere shortening",
+    "telomere dysfunction",
+    "telomere attrition"
+   ],
+   "lane": "defects",
+   "x": 0,
+   "y": 310,
+   "card": {
+    "page": "mechanisms",
+    "id": "telomeres"
+   }
+  },
+  {
+   "id": "mito",
+   "kind": "process",
+   "label": "Mitochondrial dysfunction (failed mitophagy)",
+   "terms": [
+    "mitochondrial impairment",
+    "mitophagy failure",
+    "mitochondrial depolarisation",
+    "mitochondrial dysfunction"
+   ],
+   "lane": "defects",
+   "x": 220,
+   "y": 310,
+   "card": {
+    "page": "mechanisms",
+    "id": "mitochondria"
+   }
+  },
+  {
+   "id": "pink1",
+   "kind": "gene",
+   "label": "PINK1",
+   "lane": "defects",
+   "x": 440,
+   "y": 310,
+   "gene": "PINK1"
+  },
+  {
+   "id": "autophagy",
+   "kind": "process",
+   "label": "Impaired autophagy",
+   "lane": "defects",
+   "x": 660,
+   "y": 310,
+   "card": {
+    "page": "mechanisms",
+    "id": "proteostasis-autophagy"
+   }
+  },
+  {
+   "id": "p53",
+   "kind": "gene",
+   "label": "p53",
+   "lane": "defects",
+   "x": 880,
+   "y": 310
+  },
+  {
+   "id": "senescence",
+   "kind": "process",
+   "label": "Epithelial (AT2) cell senescence",
+   "terms": [
+    "AT2 senescence",
+    "AT2 cell senescence",
+    "senescent AT2 cells",
+    "cellular senescence",
+    "senescence",
+    "senescent state"
+   ],
+   "lane": "states",
+   "x": 440,
+   "y": 450,
+   "card": {
+    "page": "mechanisms",
+    "id": "at2-senescence"
+   }
+  },
+  {
+   "id": "stem",
+   "kind": "process",
+   "label": "AT2 stem-cell exhaustion",
+   "terms": [
+    "alveolar stem cell failure",
+    "exhaustion of epithelial lung stem cells"
+   ],
+   "lane": "states",
+   "x": 0,
+   "y": 450,
+   "card": {
+    "page": "mechanisms",
+    "id": "stem-cell-exhaustion"
+   }
+  },
+  {
+   "id": "sen-fibroblast",
+   "kind": "cell",
+   "label": "Senescent fibroblasts",
+   "terms": [
+    "senescent fibroblasts",
+    "senescent human fibroblasts"
+   ],
+   "lane": "states",
+   "x": 660,
+   "y": 450
+  },
+  {
+   "id": "sasp",
+   "kind": "process",
+   "label": "SASP (senescence-associated secretory phenotype)",
+   "terms": [
+    "SASP"
+   ],
+   "lane": "states",
+   "x": 880,
+   "y": 450,
+   "card": {
+    "page": "mechanisms",
+    "id": "fibroblast-senescence-sasp"
+   }
+  },
+  {
+   "id": "transitional",
+   "kind": "cell",
+   "label": "Persistent transitional cells",
+   "terms": [
+    "transitional states",
+    "KRT8+ ADIs"
+   ],
+   "lane": "states",
+   "x": 1100,
+   "y": 450,
+   "card": {
+    "page": "mechanisms",
+    "id": "transitional-arrest"
+   }
+  },
+  {
+   "id": "fibrosis",
+   "kind": "process",
+   "label": "Lung fibrosis",
+   "terms": [
+    "fibrosis",
+    "lung fibrosis"
+   ],
+   "lane": "outcome",
+   "x": 440,
+   "y": 590
+  },
+  {
+   "id": "impaired-resolution",
+   "kind": "process",
+   "label": "Impaired resolution of fibrosis",
+   "terms": [
+    "impaired resolution"
+   ],
+   "lane": "outcome",
+   "x": 1100,
+   "y": 590
+  }
+ ],
+ "edges": [
+  {
+   "id": "telomere-senescence",
+   "from": "telomere",
+   "to": "senescence",
+   "relation": "leads_to",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 1,
+   "evidence": [
+    {
+     "pmid": "42613076",
+     "quote": "Within this framework, telomere dysfunction and mitochondrial impairment represent two major upstream drivers of AT2 senescence in IPF."
+    },
+    {
+     "pmid": "42613076",
+     "quote": "Ageing-associated defects such as telomere shortening, DNA damage, and impaired autophagy promote AT2 cell senescence."
+    }
+   ]
+  },
+  {
+   "id": "telomere-stem",
+   "from": "telomere",
+   "to": "stem",
+   "relation": "leads_to",
+   "basis": "assayed",
+   "species": "not_stated",
+   "step": 2,
+   "evidence": [
+    {
+     "pmid": "42613076",
+     "quote": "Consistently, experimental telomere dysfunction in AT2 cells causes alveolar stem cell failure and initiates lung remodelling with fibrosis"
+    }
+   ]
+  },
+  {
+   "id": "telomere-fibrosis",
+   "from": "telomere",
+   "to": "fibrosis",
+   "relation": "leads_to",
+   "basis": "assayed",
+   "species": "not_stated",
+   "step": 2,
+   "evidence": [
+    {
+     "pmid": "42613076",
+     "quote": "Consistently, experimental telomere dysfunction in AT2 cells causes alveolar stem cell failure and initiates lung remodelling with fibrosis"
+    }
+   ]
+  },
+  {
+   "id": "mito-senescence",
+   "from": "mito",
+   "to": "senescence",
+   "relation": "leads_to",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 3,
+   "evidence": [
+    {
+     "pmid": "42613076",
+     "quote": "This mitophagy failure leads to excess mitochondrial reactive oxygen species and protein misfolding, further driving cellular senescence and death."
+    },
+    {
+     "pmid": "42613076",
+     "quote": "Within this framework, telomere dysfunction and mitochondrial impairment represent two major upstream drivers of AT2 senescence in IPF."
+    }
+   ]
+  },
+  {
+   "id": "pink1-mito",
+   "from": "pink1",
+   "to": "mito",
+   "relation": "inhibits",
+   "basis": "assayed",
+   "species": "not_stated",
+   "step": 4,
+   "evidence": [
+    {
+     "pmid": "42613076",
+     "quote": "knockdown of PINK1 in AT2 cells causes mitochondrial depolarisation and induces pro-fibrotic gene expression"
+    }
+   ]
+  },
+  {
+   "id": "pink1-fibrosis-mouse",
+   "from": "pink1",
+   "to": "fibrosis",
+   "relation": "reduces",
+   "basis": "assayed",
+   "species": "mouse",
+   "step": 5,
+   "evidence": [
+    {
+     "pmid": "42613076",
+     "quote": "PINK1-deficient mice show increased AT2 apoptosis and develop more severe fibrosis upon injury."
+    }
+   ]
+  },
+  {
+   "id": "autophagy-senescence",
+   "from": "autophagy",
+   "to": "senescence",
+   "relation": "leads_to",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 6,
+   "evidence": [
+    {
+     "pmid": "42613076",
+     "quote": "Ageing-associated defects such as telomere shortening, DNA damage, and impaired autophagy promote AT2 cell senescence."
+    }
+   ]
+  },
+  {
+   "id": "stretch-senescence",
+   "from": "stretch",
+   "to": "senescence",
+   "relation": "leads_to",
+   "basis": "assayed",
+   "species": "not_stated",
+   "step": 7,
+   "evidence": [
+    {
+     "pmid": "39937013",
+     "quote": "Epithelial cells cultured on a special device to simulate stretch entered a senescent state observed by senescence-associated β-Galactosidase activity (SA-βGal) and cell cycle arrest."
+    }
+   ]
+  },
+  {
+   "id": "p53-senescence-mouse",
+   "from": "p53",
+   "to": "senescence",
+   "relation": "activates",
+   "basis": "assayed",
+   "species": "mouse",
+   "step": 8,
+   "evidence": [
+    {
+     "pmid": "42613076",
+     "quote": "induced p53-dependent senescence specifically in adult mouse AT2 cells (via Sin3a deletion) and observed spontaneous, progressive lung fibrosis resembling human IPF."
+    }
+   ]
+  },
+  {
+   "id": "senescence-fibrosis-mouse",
+   "from": "senescence",
+   "to": "fibrosis",
+   "relation": "leads_to",
+   "basis": "assayed",
+   "species": "mouse",
+   "step": 9,
+   "evidence": [
+    {
+     "pmid": "42613076",
+     "quote": "induced p53-dependent senescence specifically in adult mouse AT2 cells (via Sin3a deletion) and observed spontaneous, progressive lung fibrosis resembling human IPF."
+    },
+    {
+     "pmid": "42613076",
+     "quote": "Importantly, fibrosis in this model was abrogated when p53 activation was blocked or senescent cells were removed, confirming that it was senescence (and its secretory consequences), rather than mere AT2 loss, that actively drove fibrosis."
+    }
+   ]
+  },
+  {
+   "id": "fibroblast-sasp",
+   "from": "sen-fibroblast",
+   "to": "sasp",
+   "relation": "secretes",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 11,
+   "evidence": [
+    {
+     "pmid": "39937013",
+     "quote": "The extracellular products of these senescent fibroblasts, collectively known as the Senescence-Associated Secretory Phenotype (SASP), can increase matrix stiffness and complicate cell communication"
+    }
+   ]
+  },
+  {
+   "id": "sasp-fibrosis-mouse",
+   "from": "sasp",
+   "to": "fibrosis",
+   "relation": "leads_to",
+   "basis": "assayed",
+   "species": "mouse",
+   "step": 12,
+   "evidence": [
+    {
+     "pmid": "42613076",
+     "quote": "senescent human fibroblasts and their SASP were sufficient to trigger progressive fibrosis and paracrine senescence in mice, and navitoclax ameliorated this response"
+    }
+   ]
+  },
+  {
+   "id": "ageing-resolution-mouse",
+   "from": "ageing",
+   "to": "impaired-resolution",
+   "relation": "leads_to",
+   "basis": "assayed",
+   "species": "mouse",
+   "step": 13,
+   "evidence": [
+    {
+     "pmid": "42613076",
+     "quote": "aged mice (12–24 months old) show impaired resolution of bleomycin-induced lung fibrosis compared to young adult mice (8–12 weeks)"
+    }
+   ]
+  },
+  {
+   "id": "ageing-transitional-mouse",
+   "from": "ageing",
+   "to": "transitional",
+   "relation": "leads_to",
+   "basis": "assayed",
+   "species": "mouse",
+   "step": 14,
+   "evidence": [
+    {
+     "pmid": "42613076",
+     "quote": "Importantly, aged mice exhibit persistence of a subset of transitional states, most notably KRT8+ ADIs, which remain in the resolution phase"
+    }
+   ]
+  },
+  {
+   "id": "dq-senescence",
+   "from": "dasatinib-quercetin",
+   "to": "senescence",
+   "relation": "inhibits",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "evidence": [
+    {
+     "pmid": "42897617",
+     "quote": "Other work identified senescent AT2 cells as a therapeutically relevant epithelial state and supported senolytic strategies such as dasatinib plus quercetin to eliminate these dysfunctional cells"
+    }
+   ]
+  }
+ ],
+ "source_meta": [
+  {
+   "pmid": "42613076",
+   "pmcid": "PMC13482673",
+   "doi": "10.1183/16000617.0278-2025",
+   "title": "Ageing-associated regenerative failure in the lung: stem cell senescence and transitional cell persistence in idiopathic pulmonary fibrosis.",
+   "first_author": "Yoshida M",
+   "journal": "Eur Respir Rev",
+   "year": 2026,
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ],
+   "funding": []
+  },
+  {
+   "pmid": "39937013",
+   "pmcid": "PMC11817138",
+   "doi": "10.3390/cells14030222",
+   "title": "Update of Aging Hallmarks in Idiopathic Pulmonary Fibrosis.",
+   "first_author": "Torres-Machorro AL",
+   "journal": "Cells",
+   "year": 2025,
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "review-article",
+    "Review",
+    "Journal Article"
+   ],
+   "funding": [
+    {
+     "label": "Conflicts of Interest",
+     "text": "The authors declare no conflicts of interest."
+    },
+    {
+     "label": "Funding Statement",
+     "text": "This research was funded by Consejo Nacional de Humanidades, Ciencias y Tecnologías (CONAHCYT), Ciencia de Frontera 2023 program grant CF-2023-I-114."
+    }
+   ]
+  },
+  {
+   "pmid": "42897617",
+   "pmcid": "PMC13681763",
+   "doi": "10.1186/s12931-026-03836-7",
+   "title": "Single‑cell and spatial transcriptomics in chronic lung disease: cellular heterogeneity and molecular mechanisms in IPF and COPD.",
+   "first_author": "Huang X",
+   "journal": "Respir Res",
+   "year": 2026,
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ],
+   "funding": [
+    {
+     "label": "Funding",
+     "text": "This work was supported in part by Prevention and Control of Emerging and Major Infectious Diseases-National Science and Technology Major Project (2025ZD01901900), the National Key R&D Program of China (2023YFF1204701, 2025YFE0126600), National Natural Science Foundation of China (82400622), Guangdong Basic and Applied Basic Research Foundation (2025A1515011597), Major Project of Guangzhou National Laboratory (No. SRPG22007), Young Scientists Program of Guangzhou Laboratory (QNPG23-01), and Startup Program of Guangzhou National Laboratory (YW-YFYJ0101)."
+    },
+    {
+     "label": "Competing interests",
+     "text": "The authors declare no competing interests."
+    }
+   ]
+  }
+ ]
+}

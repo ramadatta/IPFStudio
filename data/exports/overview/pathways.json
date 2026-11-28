@@ -159,7 +159,26 @@
      "markers": [],
      "atlas_labels": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": [
+      {
+       "src": "figures/41827913-cells-15-00480-f002.jpg",
+       "thumb": "figures/41827913-cells-15-00480-f002-thumb.jpg",
+       "width": 741,
+       "height": 502,
+       "thumb_width": 520,
+       "thumb_height": 352,
+       "label": "Figure 2",
+       "caption": "An overview of canonical and non-canonical TGF-β signaling pathways. This figure illustrates the major signaling cascades activated by transforming growth factor-β (TGF-β), including the canonical SMAD-dependent pathway and multiple non-canonical (SMAD-independent) pathways. Upon ligand binding, TGF-β receptors initiate phosphorylation and the nuclear translocation of SMAD2/3 to regulate the transcription of target genes involved in tissue homeostasis and repair. In parallel, TGF-β can activate non-canonical signaling pathways, such as PI3K/AKT, MAPK, and Rho-like GTPase signaling, which modulate cell survival, cytoskeletal dynamics, and context-dependent pathological responses. This figure was created in BioRender.",
+       "pmid": "41827913",
+       "pmcid": "PMC12985053",
+       "credit": "Figure 2 from Huang et al. 2026, Cells",
+       "licence": "CC BY",
+       "licence_url": null,
+       "species": "not_stated",
+       "parts": 1
+      }
+     ]
     },
     {
      "id": "tgfb-activation",
@@ -209,7 +228,26 @@
      "markers": [],
      "atlas_labels": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": [
+      {
+       "src": "figures/34666752-Fig1.jpg",
+       "thumb": "figures/34666752-Fig1-thumb.jpg",
+       "width": 768,
+       "height": 494,
+       "thumb_width": 520,
+       "thumb_height": 334,
+       "label": "Fig. 1",
+       "caption": "Effect of αvβ1-selective inhibition (Compound A), αvβ6-selective inhibition (3G9), and dual αvβ6/αvβ1 inhibition (PLN-74809 or Compound A + 3G9) on A COL1A1 mRNA expression and B expression of additional fibrosis-related genes following 7-day culture of PCLSs prepared from lung explants from patients with IPF. Data represent mean (± SD) of 4–5 independent IPF tissues with ≥ 3 slices analyzed per patient tissue. Each symbol within a group represents an individual patient lung, with treatment effects normalized to vehicle. Data in A and B were generated from the same samples. Compound A = 471 nM; 3G9 = 0.5 µg/ml; PLN-74809 = 1.82 µM; TGF-β type I receptor inhibitor (ALK5i [R 268712]) = 1 µM. ALK5i was used as a positive control to confirm TGF-β-driven collagen expression within lung slices. Concentrations selected for integrin inhibitors were ≥ 10 × IC50, determined to inhibit latent TGF-β activation by αvβ1 or αvβ6 in cell-based assays (see Table 1). **P < 0.01 vs DMSO; ****P < 0.0001 vs DMSO. ACTA2: α-smooth muscle actin 2; ALK5i: Activin receptor-like kinase 5 inhibitor; COL1A1: Collagen type I alpha I; COL1A2: Collagen type I alpha II; COL3A1: Collagen type III alpha I; Cpd A: Compound A; CTGF: Connective tissue growth factor; DMSO: Dimethyl sulfoxide; GUSB: Glucuronidase β; IC50: 50% inhibitory concentration; HPRT1: Hypoxanthine phosphoribosyltransferase 1; IPF: Idiopathic pulmonary fibrosis; ITGB6: Integrin subunit β 6; MMP1: Matrix metalloproteinase 1; MMP2: Matrix metalloproteinase 2; MMP7: Matrix metalloproteinase 7; mRNA: Messenger ribonucleic acid; PCLS: Precision-cut lung slice; RPLP0: Ribosomal lateral stalk subunit P0; SD: Standard deviation; SERPINE1: Serpin family E member 1; SNAI1: Snail family transcriptional repressor 1; TGF-β: Transforming growth factor-β; TIMP1: Tissue inhibitor of metalloproteinase 1",
+       "pmid": "34666752",
+       "pmcid": "PMC8524858",
+       "credit": "Fig. 1 from Decaris et al. 2021, Respir Res",
+       "licence": "CC BY",
+       "licence_url": null,
+       "species": "human",
+       "parts": 1
+      }
+     ]
     },
     {
      "id": "tgfb-active-in-ipf",
@@ -272,7 +310,8 @@
      "markers": [],
      "atlas_labels": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "tgfb-fibroblasts",
@@ -321,7 +360,8 @@
      "markers": [],
      "atlas_labels": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "tgfb-epithelium",
@@ -382,7 +422,8 @@
        "label": "Aberrant basaloid cells (KRT5−/KRT17+ epithelial cells)"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "tgfb-cells-atlas",
@@ -442,7 +483,8 @@
        "label": "ACTA2+ myofibroblasts (subepithelial)"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "tgfb-crosstalk",
@@ -487,7 +529,8 @@
      "markers": [],
      "atlas_labels": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "tgfb-drugs",
@@ -626,7 +669,8 @@
        "label": "Galunisertib"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "tgfb-caveats",
@@ -666,7 +710,8 @@
      "markers": [],
      "atlas_labels": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     }
    ]
   },
@@ -775,7 +820,8 @@
      "markers": [],
      "atlas_labels": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "wnt-increased",
@@ -840,7 +886,43 @@
      "markers": [],
      "atlas_labels": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": [
+      {
+       "src": "figures/18478089-pone-0002142-g001.jpg",
+       "thumb": "figures/18478089-pone-0002142-g001-thumb.jpg",
+       "width": 690,
+       "height": 463,
+       "thumb_width": 520,
+       "thumb_height": 349,
+       "label": "Figure 1",
+       "caption": "The mRNA expression profile of canonical Wnt signaling components in IPF.The mRNA levels of the Wnt ligands Wnt1, 2, 3a, 7b, and 10b (a), the receptors frizzled (Fzd) 1–4, low density lipoprotein-related protein (Lrp) 5 and 6 (b), and the intracellular signal transducers glycogen synthase kinase (Gsk)-3β, β-catenin, T-cell-specific transcription facor (Tcf) 3, Tcf 4, lymphoid enhancer-binding factor (Lef) 1 (c) were assessed in donor and IPF lung specimen by quantitative real-time PCR (qRT-PCR). Results are derived from 12 donors and 12 IPF patients and presented as mean±s.e.m., * p<0.05.",
+       "pmid": "18478089",
+       "pmcid": "PMC2374879",
+       "credit": "Figure 1 from Königshoff et al. 2008, PLoS One",
+       "licence": "CC BY",
+       "licence_url": "http://creativecommons.org/licenses/by/4.0/",
+       "species": "human",
+       "parts": 1
+      },
+      {
+       "src": "figures/18478089-pone-0002142-g002.jpg",
+       "thumb": "figures/18478089-pone-0002142-g002-thumb.jpg",
+       "width": 503,
+       "height": 499,
+       "thumb_width": 503,
+       "thumb_height": 499,
+       "label": "Figure 2",
+       "caption": "Expression and localization of Wnt1 in lung tissues of donor and IPF patients.Immunohistochemical staining was performed on tissue sections of donor (a) or IPF lungs (b). Representative pictures with focus on the bronchial (upper panel) or alveolar epithelium (lower panel) are given. Stainings are representative of two independent experiments using at least three different donor or IPF lung tissues (magnification as indicated). Arrowhead indicates positive endothelial cells.",
+       "pmid": "18478089",
+       "pmcid": "PMC2374879",
+       "credit": "Figure 2 from Königshoff et al. 2008, PLoS One",
+       "licence": "CC BY",
+       "licence_url": "http://creativecommons.org/licenses/by/4.0/",
+       "species": "human",
+       "parts": 1
+      }
+     ]
     },
     {
      "id": "wnt-cells",
@@ -900,7 +982,8 @@
        "label": "Alveolar type 2 (AT2) cell"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "wnt-fibroblasts",
@@ -965,7 +1048,8 @@
      "markers": [],
      "atlas_labels": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "wnt-epithelium",
@@ -1020,7 +1104,8 @@
        "label": "Alveolar type 2 (AT2) cell"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "wnt-sfrp2",
@@ -1102,7 +1187,26 @@
        "label": "Alveolar type 2 (AT2) cell"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": [
+      {
+       "src": "figures/38980870-F6.jpg",
+       "thumb": "figures/38980870-F6-thumb.jpg",
+       "width": 768,
+       "height": 986,
+       "thumb_width": 520,
+       "thumb_height": 668,
+       "label": "Figure 6",
+       "caption": "sFRP2 acts on AEC2s through the Fzd5 receptor to promote noncanonical Wnt signaling.(A) axin2 gene expression in AEC2s cultured for 48 hours with sFRP2 (60 ng/ml) or Wnt3a (100 ng/ml). n = 4–6 biological replicates. *P < 0.05 (B) Dot plot of Frizzled receptors and related coreceptors from selected epithelial cells from donor, control biopsy, and ILD explant samples. (C) krt5 mRNA levels expressed in AEC2s were measured after silencing the expression of fzd5 or fzd6. The silenced fzd5 and silenced fzd6 AEC2 cells were subsequently treated with 60 ng/ml of sFRP2 for 48 hours. n = 3 independent biological replicates. (D) Levels of expression of krt5 and axin2 mRNA were measured in AEC2 cells treated with CaMKII inhibitor KN93 (1 μg/ml–1) with or without sFRP2 (60 ng/ml) for 48 hours. (E) Levels of expression of krt5 and axin2 mRNA were measured in AEC2 cells treated with tacrolimus (1 μM) with or without sFRP2 (60 ng/ml) for 48 hours. (F) Western blot indicating the presence of NFATC3 in nuclei extract from HEK293 cells transfected with FZD5 plasmid followed by treatment with sFRP2 (30 ng/ml) for 1 hour. n = 3 biological replicates. (G) Schematic of the sFRP2-FZD5 signaling pathway promoting the expression of KRT5 in AECs. Created with BioRender. Statistical significance was determined by Kruskal-Wallis (A), Tukey’s test (C), or Dunnett’s test (axin2 in E) and Mann–Whitney t test (D, krt5 in E).",
+       "pmid": "38980870",
+       "pmcid": "PMC11405054",
+       "credit": "Figure 6 from Cohen et al. 2024, J Clin Invest",
+       "licence": "CC BY",
+       "licence_url": null,
+       "species": "human",
+       "parts": 1
+      }
+     ]
     },
     {
      "id": "wnt-tgfb",
@@ -1180,7 +1284,8 @@
        "label": "Alveolar type 2 (AT2) cell"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "wnt-drugs",
@@ -1233,7 +1338,8 @@
      "markers": [],
      "atlas_labels": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "wnt-open",
@@ -1277,7 +1383,8 @@
        "label": "Alveolar type 2 (AT2) cell"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     }
    ]
   },
@@ -1400,7 +1507,26 @@
      "markers": [],
      "atlas_labels": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": [
+      {
+       "src": "figures/39409132-ijms-25-10803-f002.jpg",
+       "thumb": "figures/39409132-ijms-25-10803-f002-thumb.jpg",
+       "width": 775,
+       "height": 548,
+       "thumb_width": 520,
+       "thumb_height": 368,
+       "label": "Figure 2",
+       "caption": "TGF-β and Notch signaling pathways. TGF-β—transforming growth factor β; TβRI—TGF-β receptor 1; TβRII—TGF-β receptor 2; NECD—Notch extracellular domain; NICD—Notch intracellular domain; DLL—distal-less like; JAG—Jagged; DLL and JAG are Notch ligands; ADAM—ADAM metallopeptidase; ADAM and γ-secretase are needed to cleave Notch receptor and release NICD; CSL—NICD co-factor, its name is an abbreviation of the first letters of the members of its family from different animal groups: CBF-1/RBPJ (mammalian), Su(H) (drosophila), Lag-1 (nematoda); CoR—co-repressor; CoA—co-activator. See text for detail. “Created with BioRender.com”.",
+       "pmid": "39409132",
+       "pmcid": "PMC11477142",
+       "credit": "Figure 2 from Bakalenko et al. 2024, Int J Mol Sci",
+       "licence": "CC BY",
+       "licence_url": null,
+       "species": "not_stated",
+       "parts": 1
+      }
+     ]
     },
     {
      "id": "notch-normal-lung",
@@ -1439,7 +1565,8 @@
        "label": "Ciliated cell"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "notch-in-ipf-lungs",
@@ -1483,7 +1610,8 @@
        "label": "Basal cell"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "notch-epithelium",
@@ -1549,7 +1677,8 @@
        "label": "Alveolar fibroblast"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "notch-fibroblasts",
@@ -1606,7 +1735,8 @@
        "label": "Alveolar fibroblast"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "notch-vessels-pericytes",
@@ -1644,7 +1774,8 @@
      "markers": [],
      "atlas_labels": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "notch-immune",
@@ -1681,7 +1812,8 @@
        "label": "T cells (CD4+ and CD8+)"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "notch-tgfb-crosstalk",
@@ -1739,7 +1871,8 @@
      "markers": [],
      "atlas_labels": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "notch-inhibitors",
@@ -1785,7 +1918,8 @@
      "markers": [],
      "atlas_labels": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "notch-open-questions",
@@ -1838,7 +1972,8 @@
      "markers": [],
      "atlas_labels": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     }
    ]
   }
@@ -2032,5 +2167,5 @@
   }
  ],
  "id": "pathways",
- "generated_on": "2026-11-27"
+ "generated_on": "2026-11-28"
 }

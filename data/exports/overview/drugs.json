@@ -959,6 +959,25 @@
        "label": "Aiming narrower",
        "section": "Inflammation and immunity"
       }
+     ],
+     "figures": [
+      {
+       "src": "figures/26557253-F0001.jpg",
+       "thumb": "figures/26557253-F0001-thumb.jpg",
+       "width": 727,
+       "height": 703,
+       "thumb_width": 520,
+       "thumb_height": 503,
+       "label": "Fig. 1",
+       "caption": "The timeline from discovery to clinical application of three IPF drugs. The pathway from preclinical discovery to clinical application varies from drug to drug. The development of NAC as an antifibrotic drug required nearly four decades but it did prove to be disappointing in the latest randomized clinical trial, whereas nintedanib had not been extensively tested in experimental animals even though it had been shown to accelerate the FVC decline in humans – only a few years after its initial discovery. The initiation of pirfenidone to clinical applications, on the other hand was delayed by several problems in trial design.",
+       "pmid": "26557253",
+       "pmcid": "PMC4629756",
+       "credit": "Fig. 1 from Myllärniemi et al. 2015, Eur Clin Respir J",
+       "licence": "CC BY",
+       "licence_url": null,
+       "species": "not_stated",
+       "parts": 1
+      }
      ]
     },
     {
@@ -1705,6 +1724,25 @@
        "label": "Aiming narrower",
        "section": "Inflammation and immunity"
       }
+     ],
+     "figures": [
+      {
+       "src": "figures/26557253-F0001.jpg",
+       "thumb": "figures/26557253-F0001-thumb.jpg",
+       "width": 727,
+       "height": 703,
+       "thumb_width": 520,
+       "thumb_height": 503,
+       "label": "Fig. 1",
+       "caption": "The timeline from discovery to clinical application of three IPF drugs. The pathway from preclinical discovery to clinical application varies from drug to drug. The development of NAC as an antifibrotic drug required nearly four decades but it did prove to be disappointing in the latest randomized clinical trial, whereas nintedanib had not been extensively tested in experimental animals even though it had been shown to accelerate the FVC decline in humans – only a few years after its initial discovery. The initiation of pirfenidone to clinical applications, on the other hand was delayed by several problems in trial design.",
+       "pmid": "26557253",
+       "pmcid": "PMC4629756",
+       "credit": "Fig. 1 from Myllärniemi et al. 2015, Eur Clin Respir J",
+       "licence": "CC BY",
+       "licence_url": null,
+       "species": "not_stated",
+       "parts": 1
+      }
      ]
     },
     {
@@ -1937,6 +1975,25 @@
        "label": "Aiming narrower",
        "section": "Inflammation and immunity"
       }
+     ],
+     "figures": [
+      {
+       "src": "figures/43062734-Fig3.jpg",
+       "thumb": "figures/43062734-Fig3-thumb.jpg",
+       "width": 1400,
+       "height": 674,
+       "thumb_width": 520,
+       "thumb_height": 250,
+       "label": "Fig. 3",
+       "caption": "Time-to-event endpoints over the whole trial with nerandomilast 9 mg bid (a) and 18 mg bid (b) in the overall population and in the US subgroup",
+       "pmid": "43062734",
+       "pmcid": "PMC13788061",
+       "credit": "Fig. 3 from Oldham et al. 2026, Lung",
+       "licence": "CC BY",
+       "licence_url": null,
+       "species": "human",
+       "parts": 2
+      }
      ]
     }
    ]
@@ -2022,7 +2079,8 @@
      },
      "registry_flags": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "immunosuppressants-corticosteroids",
@@ -2173,7 +2231,8 @@
       "The registry lists 1 active IPF trial(s) involving this drug: NCT05674994."
      ],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "n-acetylcysteine",
@@ -2340,7 +2399,8 @@
        "label": "Why broad immunosuppression failed",
        "section": "Inflammation and immunity"
       }
-     ]
+     ],
+     "figures": []
     },
     {
      "id": "ziritaxestat",
@@ -2481,7 +2541,8 @@
      },
      "registry_flags": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "pamrevlumab",
@@ -2699,7 +2760,8 @@
        "label": "What has and has not translated",
        "section": "What mouse models can and cannot tell us"
       }
-     ]
+     ],
+     "figures": []
     },
     {
      "id": "zinpentraxin-alfa",
@@ -2864,7 +2926,8 @@
      },
      "registry_flags": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "olitigaltin",
@@ -2945,7 +3008,8 @@
      },
      "registry_flags": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "bg00011",
@@ -3073,7 +3137,8 @@
        "label": "Drugs aimed at the pathway",
        "section": "TGF-β"
       }
-     ]
+     ],
+     "figures": []
     },
     {
      "id": "bms-986020",
@@ -3154,7 +3219,8 @@
       "The reviews describe a terminated trial, but the registry lists no terminated IPF trial for this drug under the names searched."
      ],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "sildenafil-with-pirfenidone",
@@ -3366,7 +3432,8 @@
      },
      "registry_flags": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "bexotegrast",
@@ -3607,6 +3674,25 @@
        "label": "TGF-β stored in the matrix, released by pulling",
        "section": "Matrix stiffness and mechanical feedback"
       }
+     ],
+     "figures": [
+      {
+       "src": "figures/38843105-fig3.jpg",
+       "thumb": "figures/38843105-fig3-thumb.jpg",
+       "width": 1400,
+       "height": 843,
+       "thumb_width": 520,
+       "thumb_height": 313,
+       "label": "Figure 3.",
+       "caption": "Change in FVC from baseline to Week 12 (efficacy for modified intent-to-treat population). (A–D) Change in FVC from baseline through Week 12 in all participants receiving (A) 40 mg, (B) 80 mg, (C) 160 mg, and (D) 320 mg bexotegrast compared with placebo. Change from baseline was analyzed using a mixed model for repeated measures. *P < 0.05 versus placebo. **P < 0.01 versus placebo. LS = least squares.",
+       "pmid": "38843105",
+       "pmcid": "PMC11351797",
+       "credit": "Figure 3 from Lancaster et al. 2024, Am J Respir Crit Care Med",
+       "licence": "CC BY-NC-ND",
+       "licence_url": null,
+       "species": "human",
+       "parts": 1
+      }
      ]
     }
    ]
@@ -3676,7 +3762,8 @@
        "label": "TGF-β"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "lesson-small-trials",
@@ -3709,7 +3796,8 @@
      "markers": [],
      "atlas_labels": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "lesson-background-therapy",
@@ -3738,7 +3826,8 @@
      "markers": [],
      "atlas_labels": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "lesson-preclinical-single-targets",
@@ -3767,7 +3856,8 @@
      "markers": [],
      "atlas_labels": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     }
    ]
   },
@@ -3964,7 +4054,8 @@
        "label": "TGF-β"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "hec585",
@@ -4176,7 +4267,8 @@
        "label": "TGF-β"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "hsk44459",
@@ -4310,7 +4402,8 @@
      },
      "registry_flags": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "bi-1819479",
@@ -4390,7 +4483,8 @@
       "The registry lists no active IPF trial of this drug."
      ],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "hrs-9813",
@@ -4462,7 +4556,8 @@
       "The registry lists no active IPF trial of this drug."
      ],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "admilparant",
@@ -4579,7 +4674,8 @@
      },
      "registry_flags": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "trk-250",
@@ -4664,7 +4760,8 @@
        "label": "Drugs aimed at the pathway",
        "section": "TGF-β"
       }
-     ]
+     ],
+     "figures": []
     },
     {
      "id": "galunisertib",
@@ -4738,7 +4835,8 @@
        "label": "Drugs aimed at the pathway",
        "section": "TGF-β"
       }
-     ]
+     ],
+     "figures": []
     },
     {
      "id": "rentosertib",
@@ -4919,7 +5017,8 @@
        "label": "WNT"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "mtx-463",
@@ -5006,7 +5105,8 @@
        "label": "WNT"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "env-101",
@@ -5176,7 +5276,8 @@
      },
      "registry_flags": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "bi765423",
@@ -5273,7 +5374,8 @@
        "label": "TGF-β"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "axatilimab",
@@ -5373,7 +5475,8 @@
        "label": "CSF1 and its receptor CSF1R on macrophages",
        "section": "Immune cells, fibroblasts and epithelium"
       }
-     ]
+     ],
+     "figures": []
     },
     {
      "id": "sb17170",
@@ -5458,7 +5561,8 @@
       "The registry lists no active IPF trial of this drug."
      ],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "cal101",
@@ -5551,7 +5655,8 @@
        "label": "TGF-β"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "tti-101",
@@ -5625,7 +5730,8 @@
       "The registry lists no active IPF trial of this drug."
      ],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "venetoclax",
@@ -5698,7 +5804,8 @@
       "The registry lists no active IPF trial of this drug."
      ],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "atezolizumab",
@@ -5768,7 +5875,8 @@
      },
      "registry_flags": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "tdi01",
@@ -5877,7 +5985,8 @@
      },
      "registry_flags": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "ifetroban",
@@ -5965,7 +6074,8 @@
      },
      "registry_flags": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "buloxibutid",
@@ -6053,7 +6163,8 @@
        "label": "Alveolar type 2 (AT2) cell"
       }
      ],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "treprostinil",
@@ -6233,7 +6344,8 @@
      },
      "registry_flags": [],
      "links": [],
-     "mentioned_on": []
+     "mentioned_on": [],
+     "figures": []
     },
     {
      "id": "dasatinib-quercetin",
@@ -6322,7 +6434,8 @@
        "label": "Senescence of AT2 cells",
        "section": "Ageing, telomeres and senescence"
       }
-     ]
+     ],
+     "figures": []
     }
    ]
   }
@@ -6489,5 +6602,5 @@
   }
  ],
  "id": "drugs",
- "generated_on": "2026-11-27"
+ "generated_on": "2026-11-28"
 }

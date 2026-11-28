@@ -1,0 +1,111 @@
+/* Pathway diagram. Uses the site's CSS variables so light and dark themes both work. */
+.pw { margin: 16px 0 24px; min-width: 0; max-width: 100%; }
+.pw-root { min-width: 0; }
+.pw-muted { color: var(--muted); }
+.pw-defs { position: absolute; width: 0; height: 0; overflow: hidden; }
+
+.pw-toolbar { display: flex; flex-wrap: wrap; gap: 6px 20px; margin-bottom: 8px; font-size: 0.95rem; }
+.pw-toolbar label { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; }
+.pw-toolbar input { accent-color: var(--accent); }
+
+.pw-legend { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 0.82rem; color: var(--muted); margin-bottom: 6px; }
+.pw-legend-item { display: inline-flex; align-items: center; gap: 6px; }
+.pw-swatch { display: inline-block; width: 14px; height: 14px; border-radius: 4px; border: 2px solid; }
+
+/* stage: canvas, with the evidence panel overlaid on the right on wide screens */
+.pw-stage { position: relative; margin-top: 8px; min-width: 0; }
+.pw-canvas { height: 620px; min-width: 0; border: 1px solid var(--line); border-radius: 12px; background: var(--bg); overflow: hidden; }
+/* phones: keep the map readable at a fixed width and let it scroll sideways */
+@media (max-width: 600px) {
+  .pw-stage { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .pw-canvas { width: 760px; height: 500px; }
+}
+.pw-hint { margin: 6px 0 0; font-size: 0.9rem; color: var(--muted); }
+@media (min-width: 900px) {
+  .pw-stage .pw-panel { position: absolute; top: 10px; right: 10px; width: 330px; max-height: calc(100% - 20px); overflow-y: auto;
+    box-shadow: 0 6px 24px rgb(0 0 0 / 0.18); z-index: 6; }
+}
+@media (max-width: 899px) { .pw-stage .pw-panel { margin-top: 10px; } }
+
+/* React Flow chrome, themed */
+.pw .react-flow { --xy-background-color: transparent; color: var(--ink); }
+.pw .react-flow__controls { box-shadow: none; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.pw .react-flow__controls-button { background: var(--surface); color: var(--ink); border: 0; border-bottom: 1px solid var(--line); width: 28px; height: 28px; }
+.pw .react-flow__controls-button:hover { background: var(--accent-soft); }
+.pw .react-flow__controls-button svg { fill: currentColor; max-width: 12px; max-height: 12px; }
+.pw .react-flow__attribution { background: transparent; color: var(--muted); font-size: 10px; }
+.pw .react-flow__attribution a { color: var(--muted); }
+.pw .react-flow__edge:focus-visible .pw-edge, .pw .react-flow__edge:hover .pw-edge { stroke: var(--accent); }
+.pw .react-flow__edge:focus-visible { outline: none; }
+
+/* lanes */
+.pw-lane { border-top: 1px solid var(--line); background: var(--surface); opacity: 0.55; position: relative; pointer-events: none; }
+.pw-lane-alt { background: transparent; }
+.pw-lane-label { position: absolute; left: 8px; top: 4px; font-size: 11px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); }
+.react-flow__node-lane { pointer-events: none !important; }
+
+/* nodes */
+.pw-node { display: flex; align-items: center; justify-content: center; text-align: center; padding: 4px 8px;
+  border: 1.5px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink);
+  font-size: 13px; line-height: 1.2; transition: opacity .15s; }
+.pw-node a.pw-node-link { color: inherit; text-decoration: none; }
+.pw-node a.pw-node-link:hover, .pw-node a.pw-node-link:focus-visible { text-decoration: underline; }
+.pw-node code { font-family: var(--mono); font-weight: 600; font-size: 13px; }
+.pw-gene { background: var(--code-bg); border-color: var(--muted); }
+.pw-protein { border-color: var(--accent); }
+.pw-cell { border-radius: 26px; background: var(--ipf-soft); border-color: var(--ipf); }
+.pw-process { background: var(--bg); border-color: var(--muted); border-radius: 4px; font-style: italic; }
+.pw-drug { border-width: 2px; font-weight: 600; border-radius: 14px; }
+.pw-status-approved { background: var(--accent-soft); border-color: var(--accent); }
+.pw-status-pipeline { background: var(--warn-soft); border-color: var(--warn); }
+.pw-status-failed { background: var(--ipf-soft); border-color: var(--ipf); }
+.pw-drug { flex-direction: column; gap: 1px; }
+.pw-drug-status { font-size: 10px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
+.pw-dim { opacity: 0.3; }
+.pw-handle { opacity: 0; width: 1px; height: 1px; min-width: 0; min-height: 0; border: 0; pointer-events: none; }
+
+/* edges: basis by dash pattern, never by colour alone */
+.pw-edge { fill: none; stroke: var(--muted); stroke-width: 2; }
+.pw-basis-assayed { stroke-dasharray: none; }
+.pw-basis-inferred { stroke-dasharray: 7 5; }
+.pw-basis-review_statement { stroke-dasharray: 1.5 4.5; stroke-linecap: round; stroke-width: 2.4; }
+.pw-edge-selected { stroke: var(--accent) !important; stroke-width: 3; }
+.pw-marker-fill { fill: var(--muted); }
+.pw-edge-labels { position: absolute; display: flex; flex-direction: column; align-items: center; gap: 2px; pointer-events: none; }
+.pw-edge-hover { background: var(--ink); color: var(--bg); font-size: 11px; padding: 1px 6px; border-radius: 4px; white-space: nowrap; }
+.pw-species-badge { display: inline-block; background: var(--warn-soft); color: var(--warn); border: 1px solid var(--warn);
+  font-size: 10px; font-weight: 600; padding: 0 5px; border-radius: 8px; white-space: nowrap; line-height: 1.5; }
+
+/* evidence panel */
+.pw-panel { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; align-self: start; min-width: 0; overflow-wrap: anywhere; }
+.pw-panel-title { margin: 0 28px 8px 0; font-size: 1rem; line-height: 1.35; font-weight: 500; }
+.pw-close { position: absolute; top: 6px; right: 8px; background: none; border: 0; font-size: 22px; line-height: 1; color: var(--muted); cursor: pointer; padding: 4px; }
+.pw-close:hover { color: var(--ink); }
+.pw-facts { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 2px 10px; margin: 0 0 10px; font-size: 0.88rem; }
+.pw-facts dt { color: var(--muted); }
+.pw-facts dd { margin: 0; }
+.pw-quotes { list-style: none; margin: 0; padding: 0; }
+.pw-quotes li + li { margin-top: 10px; }
+.pw-quotes blockquote { margin: 0; padding-left: 10px; border-left: 3px solid var(--accent); font-family: var(--serif); font-size: 0.95rem; }
+.pw-credit { margin: 4px 0 0; font-size: 0.82rem; color: var(--muted); }
+
+.pw-basis-tag { display: inline-block; font-size: 0.75rem; padding: 0 6px; border-radius: 6px; border: 1px solid var(--line); white-space: nowrap; }
+.pw-tag-assayed { border-style: solid; border-color: var(--accent); color: var(--accent); }
+.pw-tag-inferred { border-style: dashed; border-color: var(--warn); color: var(--warn); }
+.pw-tag-review_statement { border-style: dotted; border-color: var(--muted); color: var(--muted); }
+
+/* step list (plain text version of the diagram) */
+.pw-steps-title { margin: 18px 0 6px; font-size: 1rem; }
+.pw-steps { margin: 0; padding-left: 1.6em; font-size: 0.95rem; }
+.pw-steps li { margin: 4px 0; overflow-wrap: anywhere; }
+.pw-steps code.gene { font-family: var(--mono); }
+.pw-species-text { font-size: 0.8rem; color: var(--muted); }
+.pw-steps details { margin: 2px 0 6px; }
+.pw-steps summary { cursor: pointer; font-size: 0.82rem; color: var(--accent); }
+.pw-facts .pw-basis-tag { white-space: normal; }
+.pw-funding { margin-top: 10px; font-size: 0.85rem; }
+.pw-funding summary { cursor: pointer; color: var(--accent); }
+.pw-funding-text { margin: 4px 0 8px; line-height: 1.45; }
+.pw-factor { border-style: dashed; background: var(--warn-soft); }
+.pw-panel .pw-close { position: sticky; top: 0; float: right; z-index: 1; background: var(--surface); }
+.pw-panel { scroll-margin: 90px 0 20px; }

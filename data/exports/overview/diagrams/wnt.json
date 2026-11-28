@@ -1,0 +1,561 @@
+{
+ "id": "wnt",
+ "title": "WNT signalling in IPF",
+ "page": "pathways",
+ "section": "wnt",
+ "sources": [
+  "39314887",
+  "28588349",
+  "38980870"
+ ],
+ "lanes": [
+  {
+   "id": "extracellular",
+   "label": "Extracellular space"
+  },
+  {
+   "id": "surface",
+   "label": "Cell surface"
+  },
+  {
+   "id": "cytoplasm",
+   "label": "Cytoplasm"
+  },
+  {
+   "id": "nucleus",
+   "label": "Nucleus"
+  },
+  {
+   "id": "outputs",
+   "label": "Cell outputs"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "wnt",
+   "kind": "protein",
+   "label": "WNT ligands",
+   "terms": [
+    "WNT ligand",
+    "Wnt ligand",
+    "Wnt"
+   ],
+   "lane": "extracellular",
+   "x": 300,
+   "y": 30,
+   "card": {
+    "page": "pathways",
+    "id": "wnt-core"
+   }
+  },
+  {
+   "id": "dkk",
+   "kind": "protein",
+   "label": "DKK1 / DKK3",
+   "terms": [
+    "DKK1",
+    "DKK3",
+    "DKK"
+   ],
+   "lane": "extracellular",
+   "x": 520,
+   "y": 30
+  },
+  {
+   "id": "tgfb1",
+   "kind": "protein",
+   "label": "TGF-β1",
+   "terms": [
+    "TGF-β",
+    "TGF-β1"
+   ],
+   "lane": "extracellular",
+   "x": 760,
+   "y": 30,
+   "card": {
+    "page": "pathways",
+    "id": "wnt-tgfb"
+   }
+  },
+  {
+   "id": "sfrp2",
+   "kind": "protein",
+   "label": "sFRP2",
+   "terms": [
+    "SFRP2",
+    "secreted frizzled-related protein 2"
+   ],
+   "lane": "extracellular",
+   "x": 980,
+   "y": 30,
+   "card": {
+    "page": "communication",
+    "id": "sfrp2-fzd5"
+   }
+  },
+  {
+   "id": "frizzled",
+   "kind": "protein",
+   "label": "Frizzled receptors",
+   "terms": [
+    "Frizzled",
+    "FZD"
+   ],
+   "lane": "surface",
+   "x": 200,
+   "y": 170
+  },
+  {
+   "id": "lrp56",
+   "kind": "protein",
+   "label": "LRP5/6",
+   "terms": [
+    "LRP5/6",
+    "coreceptor LRP5/6"
+   ],
+   "lane": "surface",
+   "x": 420,
+   "y": 170
+  },
+  {
+   "id": "fzd5",
+   "kind": "gene",
+   "label": "FZD5",
+   "terms": [
+    "fzd5",
+    "Frizzled 5"
+   ],
+   "gene": "FZD5",
+   "lane": "surface",
+   "x": 980,
+   "y": 170,
+   "card": {
+    "page": "communication",
+    "id": "sfrp2-fzd5"
+   }
+  },
+  {
+   "id": "destruction",
+   "kind": "protein",
+   "label": "Destruction complex (Axin/GSK3β/APC)",
+   "terms": [
+    "Axin/GSK3β/APC complex",
+    "GSK3β",
+    "glycogen synthase kinase 3β (GSK3β)"
+   ],
+   "lane": "cytoplasm",
+   "x": 100,
+   "y": 310
+  },
+  {
+   "id": "bcat",
+   "kind": "protein",
+   "label": "β-catenin",
+   "terms": [
+    "β-catenin"
+   ],
+   "lane": "cytoplasm",
+   "x": 380,
+   "y": 310,
+   "card": {
+    "page": "pathways",
+    "id": "wnt-core"
+   }
+  },
+  {
+   "id": "tcflef",
+   "kind": "protein",
+   "label": "TCF/LEF1",
+   "terms": [
+    "TCF/LEF1",
+    "T-cell factor/lymphoid enhancer factor 1 (TCF/LEF1)"
+   ],
+   "lane": "nucleus",
+   "x": 380,
+   "y": 450
+  },
+  {
+   "id": "targets",
+   "kind": "process",
+   "label": "Wnt target genes",
+   "terms": [
+    "Wnt target gene",
+    "Wnt target genes",
+    "canonical Wnt target"
+   ],
+   "lane": "nucleus",
+   "x": 620,
+   "y": 450
+  },
+  {
+   "id": "nfatc3",
+   "kind": "protein",
+   "label": "NFATC3 (nuclear)",
+   "terms": [
+    "NFATC3",
+    "NFAT"
+   ],
+   "lane": "nucleus",
+   "x": 980,
+   "y": 450
+  },
+  {
+   "id": "wisp1",
+   "kind": "gene",
+   "label": "WISP1",
+   "terms": [
+    "WNT1-inducible signaling protein-1 (WISP1)"
+   ],
+   "gene": "WISP1",
+   "lane": "outputs",
+   "x": 400,
+   "y": 590
+  },
+  {
+   "id": "ecm",
+   "kind": "process",
+   "label": "Extracellular matrix deposition",
+   "terms": [
+    "ECM",
+    "ECM components"
+   ],
+   "lane": "outputs",
+   "x": 620,
+   "y": 590
+  },
+  {
+   "id": "aec2",
+   "kind": "cell",
+   "label": "AEC2",
+   "terms": [
+    "AEC2",
+    "AEC2s",
+    "AEC2 cells"
+   ],
+   "lane": "outputs",
+   "x": 840,
+   "y": 590,
+   "card": {
+    "page": "pathways",
+    "id": "wnt-sfrp2"
+   }
+  },
+  {
+   "id": "basal-like",
+   "kind": "cell",
+   "label": "KRT5+ basal-like cell",
+   "terms": [
+    "KRT5+ basal-like cells"
+   ],
+   "lane": "outputs",
+   "x": 1060,
+   "y": 590,
+   "card": {
+    "page": "pathways",
+    "id": "wnt-sfrp2"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "id": "wnt-binds-frizzled",
+   "from": "wnt",
+   "to": "frizzled",
+   "relation": "binds",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 1,
+   "evidence": [
+    {
+     "pmid": "39314887",
+     "quote": "Activation of the canonical WNT pathway typically involves the binding of WNT ligands to Frizzled receptors and coreceptors, such as LRP5/6, leading to the stabilization and nuclear translocation of β‐catenin."
+    }
+   ]
+  },
+  {
+   "id": "wnt-binds-lrp56",
+   "from": "wnt",
+   "to": "lrp56",
+   "relation": "binds",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 1,
+   "evidence": [
+    {
+     "pmid": "39314887",
+     "quote": "Activation of the canonical WNT pathway typically involves the binding of WNT ligands to Frizzled receptors and coreceptors, such as LRP5/6, leading to the stabilization and nuclear translocation of β‐catenin."
+    }
+   ]
+  },
+  {
+   "id": "dkk-inhibits-lrp56",
+   "from": "dkk",
+   "to": "lrp56",
+   "relation": "inhibits",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 2,
+   "evidence": [
+    {
+     "pmid": "28588349",
+     "quote": "The DKK1 and DKK3 proteins are the most studied members of the family; these can inhibit Wnt signaling by binding to and degrading coreceptor LRP5/6"
+    }
+   ]
+  },
+  {
+   "id": "destruction-inhibits-bcat",
+   "from": "destruction",
+   "to": "bcat",
+   "relation": "inhibits",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 3,
+   "evidence": [
+    {
+     "pmid": "28588349",
+     "quote": "In a steady state without a Wnt ligand, the cytosolic β-catenin is phosphorylated by a complex consisting of glycogen synthase kinase 3β (GSK3β), casein kinase I (CKI), Axin, and adenomatous polyposis coli (APC)"
+    },
+    {
+     "pmid": "28588349",
+     "quote": "The phosphorylated form of β-catenin is recognized by an E3 ubiquitin ligase (β-TrCP) and then targeted for proteosomal degradation"
+    }
+   ]
+  },
+  {
+   "id": "wnt-inhibits-destruction",
+   "from": "wnt",
+   "to": "destruction",
+   "relation": "inhibits",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 4,
+   "evidence": [
+    {
+     "pmid": "28588349",
+     "quote": "Wnt binds to its coreceptor complex and activates Wnt signaling by recruiting the cytosolic disheveled (Dvl) proteins and blocking or destroying Axin/GSK3β/APC complex formation, which in turn inhibits β-catenin degradation"
+    }
+   ]
+  },
+  {
+   "id": "frizzled-activates-bcat",
+   "from": "frizzled",
+   "to": "bcat",
+   "relation": "activates",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 5,
+   "evidence": [
+    {
+     "pmid": "39314887",
+     "quote": "Activation of the canonical WNT pathway typically involves the binding of WNT ligands to Frizzled receptors and coreceptors, such as LRP5/6, leading to the stabilization and nuclear translocation of β‐catenin."
+    }
+   ]
+  },
+  {
+   "id": "bcat-binds-tcflef",
+   "from": "bcat",
+   "to": "tcflef",
+   "relation": "binds",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 6,
+   "evidence": [
+    {
+     "pmid": "28588349",
+     "quote": "The accumulated cytosolic β-catenin is then translocated into the nucleus and bind to transcriptional factors T-cell factor/lymphoid enhancer factor 1 (TCF/LEF1), which initiates the expression of Wnt target genes"
+    }
+   ]
+  },
+  {
+   "id": "tcflef-activates-targets",
+   "from": "tcflef",
+   "to": "targets",
+   "relation": "activates",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 7,
+   "evidence": [
+    {
+     "pmid": "28588349",
+     "quote": "The accumulated cytosolic β-catenin is then translocated into the nucleus and bind to transcriptional factors T-cell factor/lymphoid enhancer factor 1 (TCF/LEF1), which initiates the expression of Wnt target genes"
+    }
+   ]
+  },
+  {
+   "id": "targets-wisp1",
+   "from": "targets",
+   "to": "wisp1",
+   "relation": "produces",
+   "basis": "review_statement",
+   "species": "not_stated",
+   "step": 8,
+   "evidence": [
+    {
+     "pmid": "28588349",
+     "quote": "the expression of WNT1-inducible signaling protein-1 (WISP1), a Wnt target gene, was elevated in AECII cells of both a mouse model of pulmonary fibrosis and in IPF patients"
+    }
+   ]
+  },
+  {
+   "id": "wisp1-ecm",
+   "from": "wisp1",
+   "to": "ecm",
+   "relation": "activates",
+   "basis": "assayed",
+   "species": "human_and_mouse",
+   "step": 9,
+   "evidence": [
+    {
+     "pmid": "28588349",
+     "quote": "Cell exposed to recombinant WISP1 led to an increased proliferation and EMT in mouse primary AECII cells, as well as an increased deposition of ECM components in mouse and human lung fibroblasts."
+    }
+   ]
+  },
+  {
+   "id": "tgfb-induces-sfrp2",
+   "from": "tgfb1",
+   "to": "sfrp2",
+   "relation": "activates",
+   "basis": "assayed",
+   "species": "human_cells_in_vitro",
+   "step": 11,
+   "evidence": [
+    {
+     "pmid": "38980870",
+     "quote": "We confirmed that sFRP2 is a TGF-β1 target gene, based on strong and specific upregulation of sFRP2 mRNA by TGF-β1 in primary human lung fibroblasts that was suppressed when a TGF-β1 inhibitor was added to the culture"
+    }
+   ]
+  },
+  {
+   "id": "sfrp2-activates-fzd5",
+   "from": "sfrp2",
+   "to": "fzd5",
+   "relation": "activates",
+   "basis": "assayed",
+   "species": "human_cells_in_vitro",
+   "step": 12,
+   "evidence": [
+    {
+     "pmid": "38980870",
+     "quote": "The fzd5 knockdown in AEC2s almost completely blocked the induction of krt5 mRNA expression by sFRP2, while fzd6 knockdown did not have a significant effect"
+    },
+    {
+     "pmid": "38980870",
+     "quote": "We observed that sFRP2 in 3 independent experiments induced nuclear NFATC3 accumulation and this was completely dependent on prior transfection of the cells with FZD5 cDNA"
+    }
+   ]
+  },
+  {
+   "id": "fzd5-activates-nfatc3",
+   "from": "fzd5",
+   "to": "nfatc3",
+   "relation": "activates",
+   "basis": "assayed",
+   "species": "human_cells_in_vitro",
+   "step": 13,
+   "evidence": [
+    {
+     "pmid": "38980870",
+     "quote": "We observed that sFRP2 in 3 independent experiments induced nuclear NFATC3 accumulation and this was completely dependent on prior transfection of the cells with FZD5 cDNA"
+    }
+   ]
+  },
+  {
+   "id": "sfrp2-reduces-targets",
+   "from": "sfrp2",
+   "to": "targets",
+   "relation": "reduces",
+   "basis": "assayed",
+   "species": "human_cells_in_vitro",
+   "step": 14,
+   "evidence": [
+    {
+     "pmid": "38980870",
+     "quote": "Because sFRP2 suppressed the canonical Wnt target axin2 in organoids"
+    }
+   ]
+  },
+  {
+   "id": "aec2-basal-like",
+   "from": "aec2",
+   "to": "basal-like",
+   "relation": "differentiates_into",
+   "basis": "assayed",
+   "species": "human_cells_in_vitro",
+   "step": 15,
+   "evidence": [
+    {
+     "pmid": "38980870",
+     "quote": "Low concentrations of sFRP2 (10 ng/ml) supported AEC2 integrity with SFTPC expression, whereas progressively higher concentrations effected transdifferentiation of the AEC2 cells to KRT5+ basal-like cells"
+    }
+   ]
+  }
+ ],
+ "source_meta": [
+  {
+   "pmid": "39314887",
+   "pmcid": "PMC11417429",
+   "doi": "10.1002/mco2.744",
+   "title": "Pulmonary fibrosis: pathogenesis and therapeutic strategies.",
+   "first_author": "Wang J",
+   "journal": "MedComm (2020)",
+   "year": 2024,
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ],
+   "funding": [
+    {
+     "label": "Funding",
+     "text": "National Natural Science Foundation of China 10.13039/501100001809821000778207000182400091Tianjin second batch of health industry high‐level talent selection and training projectTJSQNYXXR‐D2‐070TJSJMYXYC‐D2‐012Natural Science Foundation of Tianjin 10.13039/50110000660621JCZDJC0043021JCQNJC0055023JCYBJC01560Tianjin Science and Technology Plan Project22JCYBJC00730Science and Technology Planning Project of Tianjin Municipal Education Commission2022YGYB14Tianjin Key Medical Discipline (Specialty) Construction ProjectTJYXZDXK‐067C"
+    },
+    {
+     "label": "CONFLICT OF INTEREST STATEMENT",
+     "text": "The authors declare no conflict of financial interest."
+    }
+   ]
+  },
+  {
+   "pmid": "28588349",
+   "pmcid": "PMC5447271",
+   "doi": "10.1155/2017/3520581",
+   "title": "Distinct Roles of Wnt/<i>β</i>-Catenin Signaling in the Pathogenesis of Chronic Obstructive Pulmonary Disease and Idiopathic Pulmonary Fibrosis.",
+   "first_author": "Shi J",
+   "journal": "Mediators Inflamm",
+   "year": 2017,
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ],
+   "funding": [
+    {
+     "label": "Funding",
+     "text": "National Natural Science Foundation of China8146024731472191"
+    },
+    {
+     "label": "Conflicts of Interest",
+     "text": "The authors declare no conflict of interest."
+    }
+   ]
+  },
+  {
+   "pmid": "38980870",
+   "pmcid": "PMC11405054",
+   "doi": "10.1172/jci174598",
+   "title": "A fibroblast-dependent TGF-β1/sFRP2 noncanonical Wnt signaling axis promotes epithelial metaplasia in idiopathic pulmonary fibrosis.",
+   "first_author": "Cohen ML",
+   "journal": "J Clin Invest",
+   "year": 2024,
+   "pub_types": [
+    "Clinical Trial",
+    "Research Support, U.S. Gov't, P.H.S.",
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "funding": []
+  }
+ ]
+}

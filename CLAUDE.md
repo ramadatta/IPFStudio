@@ -56,6 +56,9 @@ than evidence records:
   API responses. Human and mouse stay separate.
 - Every overview page is labelled "Overview" with its `last updated` date, and says that it
   is a summary of the listed sources, not evidence-graded.
+- Figures from source papers (`pipeline/figures.py`) are shown unmodified (resized only)
+  with their verbatim legend, licence and credit. Only Creative Commons figures from a card's
+  own evidence sources; an animal-work legend is never labelled human.
 
 ---
 
